@@ -1,0 +1,48 @@
+# Squad 1: programas, documentos e registro
+
+**Leia antes o [`METODO.md`](../METODO.md)**: o método, as decisões, as regras de pendência, o painel e o build são comuns a todos os squads e ficam lá. Aqui fica só o que é do Squad 1.
+Criado em 15/12/2026. Desde 21/12/2026 a pasta fica em `modelagem-programas-llm/squad1/`, na branch `padronizacao-squads`.
+
+## Pasta
+
+```
+modelagem-programas-llm/squad1/
+├── CONTEXTO.md                 este arquivo
+└── _specs/                     SolanoTrindade.json
+
+modelagem-programas-llm/documentos/squad1/   (fora do git)
+├── PR26. Solano Trindade/      canvas e plano (v2) consolidados, 18/11/2026, validados com a FACEPE
+└── <outros programas>/         ainda vão chegar
+```
+
+O usuário nomeia as pastas de documentos como `PRnn. Nome` (não pela sigla, como no Squad 3). Não renomear.
+
+## Programas
+
+| Pasta dos documentos | Programa | PR | Sigla da spec / pasta no src | Situação |
+|---|---|---|---|---|
+| `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`) | **criado em 15/12**, no bundle, owlReason 48/0. Pendências P58–P72 + G3 e G5 |
+
+Os demais programas do Squad 1 ainda não chegaram. Ao começar cada um:
+
+1. Conferir se o programa já existe em `src/.../programas/` (hoje: CientistaArretado, LabMultiusuarios, PernambucanasInovadoras, PPSUS, SolanoTrindade, DesafiosGov, RedesInovacao, Tecnova, PBPG, AMD, BFP, BIA, BPP, PIBIC, eCRIA, PortoDigital, PROUPE, REPEPE). Programa que já existe é **refeito** a partir dos documentos novos.
+2. Acrescentar a sigla na `ordem` do Squad 1 em `modelagem-programas-llm/geral.json`.
+3. Numerar as pendências a partir da próxima livre (ver o `METODO.md`; em 15/12 era a **P73**).
+
+## O que caracteriza os documentos do Squad 1
+
+O Solano Trindade veio **sem a revisão de padronização** que os documentos do Squad 3 tiveram (nada de `[revisão Claude]`): sem alterações controladas e sem comentários, mas com códigos de fatores externos da numeração anterior à tabela final de 27/11 (FE.OP8/OP16/AM12/AM14 = FE.OP10/OP5/AM13/AM15), códigos que não existem no catálogo de 07/07 (PC3.14, PC3.15, PU1.20, PU1.21, FI2.14, EN5.7 com outro sentido), vários rótulos de fonte trocados no plano e nomes de métrica fora do padrão da ontologia. Esperar o mesmo nos próximos: conferir cada código pelo texto.
+
+Se os PC3.14/PC3.15, PU1.20/PU1.21 e FI2.14 vierem de um catálogo mais novo que o de 07/07/2026, pedir ao usuário esse catálogo antes de seguir.
+
+## Documentos antigos
+
+- `experimento-2026-08/context/canvas-PBPG.pdf` e `canvas-PBPG.txt` (julho/agosto de 2026) são versões antigas. Se o PBPG for do Squad 1, **não usar**.
+- Mesma regra do Squad 3: só valem os documentos de `documentos/squad1/<pasta do programa>/`.
+
+## Registro
+
+| Data | O que |
+|---|---|
+| 15/12/2026 | Pasta `squad1/` criada. Painel passou a ser separado por squad (Squad 1 aparece como "aguardando documentos"). |
+| 15/12/2026 | Primeiro programa recebido: **Solano Trindade** (PR26). `SolanoTrindade.oml` + `PA_SolanoTrindade.oml` criados em `programasApoioAPesquisa/SolanoTrindade/`, no bundle, owlReason 48 testes / 0 falhas. Pendências P58–P72 (5 impedem, 10 ressalvas) + G3 e a nova G5 (EN2.x/EN5.7, catálogo × ontologia). Gerador passou a aceitar várias marcas por métrica e rótulo de exibição no painel. Painel publicado (versão `1797386362-48c2`). Nada commitado. |

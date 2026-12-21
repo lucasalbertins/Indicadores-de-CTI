@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pendências dos squads</title>
+<meta name="claude:search" content="Painel de acompanhamento das pendências que impedem ou ressalvam a criação dos arquivos .oml dos programas de indicadores de CT&amp;I, separado por squad (Squad 1, Squad 3). Em cada squad há uma visão geral com as pendências do squad e uma aba por programa (no Squad 3: AMD, BFP, BIA, BPP, PIBIC, Tecnova) com a situação do .oml, quanto de cada seção do canvas e do plano entrou no modelo e os problemas a corrigir. Funciona como um quadro de issues ou um rastreador de pendências.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f5fa);--panel:light-dark(#ffffff,#0c3344);--line:light-dark(#b4d8e4,#215268);--track:light-dark(#d3e9f0,#173f50);--muted:light-dark(#3c5f6c,#a4c8d4);--hot:#ff2e7e;--hotink:light-dark(#c8105a,#ff6fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.sig,.num,.tab,.sq .n,.sqlab{font-family:"Space Grotesk",Inter,sans-serif}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700}
+h2{font-size:24px;line-height:1.15;margin:0 0 14px;font-weight:700}
+h3{font-size:18px;margin:0 0 10px;font-weight:700}
+p{margin:0}
+header.band{padding-top:clamp(24px,4vw,44px);padding-bottom:22px}
+.lead{max-width:70ch;color:var(--muted)}
+.lead b{color:var(--ink)}
+.squads{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sq{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:72px;min-width:min(100%,220px);padding:12px 20px;background:var(--panel);border:2px solid var(--line);border-radius:14px}
+.sq:hover{border-color:var(--ink)}
+.sq:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sq .n{font-size:24px;font-weight:700;line-height:1.1}
+.sq .s{font-size:14px;color:var(--muted)}
+.sq .s b{color:var(--hotink);font-weight:600}
+.sq[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sq[aria-pressed=true] .s,.sq[aria-pressed=true] .s b{color:inherit;opacity:.85}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+.tabs .wrap{display:flex;align-items:center;gap:12px}
+.sqlab{flex:none;font-size:14px;font-weight:700;background:var(--ink);color:var(--bg);border-radius:999px;padding:4px 12px;white-space:nowrap}
+#tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+.tab{all:unset;box-sizing:border-box;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;font-weight:700;font-size:16px;color:var(--muted);border-bottom:4px solid transparent;margin-bottom:-2px}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.tab:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}
+.tab .b{font:600 12px Inter,sans-serif;border-radius:999px;padding:1px 8px;background:var(--hot);color:#fff}
+.tab .b.z{background:transparent;color:var(--muted);border:1.5px solid var(--line)}
+main.band{padding-top:28px;padding-bottom:28px}
+.figs{display:flex;flex-wrap:wrap;gap:10px 32px;margin-bottom:10px}
+.fig .num{display:block;font-size:40px;line-height:1;font-weight:700}
+.fig.hot .num{color:var(--hotink)}
+.fig span{font-size:14px;color:var(--muted)}
+.note{color:var(--muted);font-size:15px;max-width:80ch;margin-bottom:22px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:12px;margin-bottom:36px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;min-height:176px}
+.tile:hover{border-color:var(--ink)}
+.tile:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.tile.aguardando{border-style:dashed}
+.tile.pendente{border-color:var(--hot)}
+.tile.criado{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tile.criado .muted,.tile.criado .docs{color:inherit;opacity:.8}
+.sig{font-size:28px;font-weight:700;line-height:1}
+.tile .nm{font-size:14px;line-height:1.35}
+.muted{color:var(--muted);font-size:14px}
+.docs{display:flex;gap:10px;font-size:13px;color:var(--muted)}
+.docs i{font-style:normal}
+.docs i::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid currentColor;margin-right:5px;vertical-align:-1px}
+.docs i.on::before{background:currentColor}
+.st{margin-top:auto;font-size:13px;font-weight:600}
+.cnt{display:flex;gap:12px;font-size:14px}
+.cnt b{font-family:"Space Grotesk",sans-serif;font-size:20px}
+.cnt .h b{color:var(--hotink)}
+.tile.criado .cnt .h b{color:inherit}
+.tools{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-bottom:18px}
+.grp{display:flex;flex-direction:column;gap:6px}
+.grp>span{font-size:13px;color:var(--muted);font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible,#q:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+#q{font:16px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:0 12px;min-height:44px;width:min(100%,320px)}
+.list{display:flex;flex-direction:column;gap:10px}
+.sub{font:700 15px "Space Grotesk",sans-serif;margin:14px 0 2px;color:var(--muted)}
+.item{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,200px);gap:8px 24px}
+.item.impede{border-left:6px solid var(--hot)}
+.item.resolvida{opacity:.6}
+.item.resolvida .prob{text-decoration:line-through}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.id{font:700 15px "Space Grotesk",sans-serif}
+.chip{font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;border:1.5px solid var(--line)}
+.chip.impede{background:var(--hot);border-color:var(--hot);color:#fff}
+.chip.ressalva{border-color:var(--hot);color:var(--hotink)}
+.where{font-weight:600}
+.prob{margin-top:4px}
+.acao{margin-top:8px;padding-left:12px;border-left:3px solid var(--line);font-size:15px}
+.acao b{display:block;font-size:13px;color:var(--muted)}
+.meta{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.empty{background:var(--panel);border:1.5px dashed var(--line);border-radius:14px;padding:24px;color:var(--muted)}
+.empty b{color:var(--ink)}
+.wait{margin-bottom:22px}
+.wait code{font:14px ui-monospace,Consolas,monospace;color:var(--ink)}
+.ph{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+.ph .sig{font-size:clamp(40px,6vw,56px)}
+.ph .nm{font-size:20px;font-weight:600;margin-top:6px}
+.badge{display:inline-block;font:600 14px Inter,sans-serif;border-radius:999px;padding:4px 14px;border:2px solid var(--line)}
+.badge.pendente{border-color:var(--hot);color:var(--hotink)}
+.badge.criado{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.badge.aguardando{border-style:dashed;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin-bottom:32px}
+.card{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:18px}
+.card p+p{margin-top:8px}
+.files{margin:8px 0 0;padding:0;list-style:none;font:14px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.files li+li{margin-top:4px}
+.cov{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) auto;gap:10px 14px;align-items:center;font-size:14px}
+.cov .g{grid-column:1/-1;font:700 13px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.cov .g:first-child{margin-top:0}
+.bar{height:8px;border-radius:999px;background:var(--track);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--ink)}
+.bar.falta i{background:var(--hot)}
+.cov .v{white-space:nowrap;text-align:right}
+.cov .v b{font-family:"Space Grotesk",sans-serif}
+.cov .v em{font-style:normal;color:var(--hotink);font-weight:600;margin-left:6px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 28px;font-size:15px;color:var(--muted)}
+.legend b{color:var(--ink)}
+footer.band{padding-bottom:36px}
+[hidden]{display:none!important}
+@media(max-width:640px){.item{grid-template-columns:minmax(0,1fr)}.meta{flex-direction:row;flex-wrap:wrap;gap:6px 20px}.cov{grid-template-columns:minmax(0,1fr) auto}.cov .bar{grid-column:1/-1;order:3}.sqlab{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Squads: o que falta para os .oml</h1>
+<p class="lead">Cada programa vira um arquivo .oml a partir do canvas e do plano de avaliação padronizados. Aqui fica tudo o que <b>impede</b> ou <b>ressalva</b> essa modelagem e precisa de correção do time. Escolha o squad para ver a visão geral dele e uma aba por programa. <span id="upd"></span></p>
+<nav class="squads" id="squads" aria-label="Squads"></nav>
+</div>
+</header>
+<nav class="tabs band" aria-label="Abas do squad"><div class="wrap"><span class="sqlab" id="sqlab"></span><div role="tablist" id="tabs"></div></div></nav>
+<main class="band">
+<div class="wrap">
+<section id="v-geral" role="tabpanel" aria-labelledby="t-">
+<div id="wait"></div>
+<div class="figs" id="figs"></div>
+<p class="note" id="note"></p>
+<div class="board" id="board" aria-label="Programas do squad"></div>
+</section>
+<section id="v-prog" role="tabpanel" hidden>
+<div class="ph" id="ph"></div>
+<div class="cards" id="cards"></div>
+</section>
+<h2 id="lt">Pendências</h2>
+<div class="tools">
+<div class="grp" id="g-prog"><span>Programa</span><div class="seg" id="f-prog"></div></div>
+<div class="grp"><span>Gravidade</span><div class="seg" id="f-grav"></div></div>
+<div class="grp"><span>Quem corrige</span><div class="seg" id="f-quem"></div></div>
+<div class="grp"><span>Situação</span><div class="seg" id="f-sit"></div></div>
+<label class="grp" for="q"><span>Buscar</span><input id="q" type="search" placeholder="Código, texto ou programa" autocomplete="off"></label>
+</div>
+<div class="list" id="lista"><div class="empty">Carregando pendências…</div></div>
+</div>
+</main>
+<footer class="band">
+<div class="wrap legend">
+<p><b>Impede:</b> o item fica fora do .oml até ser corrigido no documento, no catálogo ou na ontologia.</p>
+<p><b>Ressalva:</b> o item entra no .oml com uma suposição que o time precisa confirmar.</p>
+<p><b>Catálogo × ontologia:</b> divergências entre o catálogo de códigos e a ontologia. São comuns a todos os squads e afetam qualquer programa que use esses códigos.</p>
+</div>
+</footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SIT={aguardando:'Aguardando modelagem',modelando:'Em modelagem',pendente:'.oml criado com pendências',criado:'.oml criado'};
+const f={sq:'',tab:'',prog:'',grav:'',quem:'',sit:'aberta',q:''};
+let D=null;
+const aberta=x=>x.situacao!=='resolvida';
+const imp=x=>aberta(x)&&x.gravidade==='impede';
+const comum=x=>x.programas.includes('Geral');
+const SQ=()=>D.squads.find(s=>s.id===f.sq);
+const progs=id=>D.programas.filter(p=>p.squad===id);
+const rot=s=>{const p=D.programas.find(x=>x.sigla===s);return (p&&p.rotulo)||s};
+/* pendências de um squad: as dos programas dele + as do catálogo × ontologia, comuns a todos */
+const doSquad=id=>{const S=D.squads.find(s=>s.id===id);return D.pendencias.filter(x=>comum(x)||x.programas.some(p=>S.programas.includes(p)))};
+const de=(x,p)=>!p||x.programas.includes(p);
+function seg(id,key,opts){
+  $(id).innerHTML=opts.map(([v,l])=>`<button type="button" data-v="${esc(v)}" aria-pressed="${f[key]===v}">${esc(l)}</button>`).join('');
+  $(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;f[key]=b.dataset.v;render()};
+}
+function card(x){
+  return `<article class="item ${esc(x.gravidade)} ${x.situacao==='resolvida'?'resolvida':''}" id="p-${esc(x.id)}">
+    <div><div class="top"><span class="id">${esc(x.id)}</span><span class="chip ${esc(x.gravidade)}">${x.gravidade==='impede'?'Impede':'Ressalva'}</span><span class="chip">${esc(x.doc)}</span>${x.situacao==='resolvida'?'<span class="chip">Resolvida</span>':''}</div>
+    <div class="where">${esc(x.onde)}</div><p class="prob">${esc(x.problema)}</p>
+    <p class="acao"><b>O que fazer</b>${esc(x.acao)}</p></div>
+    <div class="meta"><span><b>Programa</b>${esc(x.programas.map(p=>p==='Geral'?'Catálogo × ontologia':rot(p)).join(', '))}</span><span><b>Quem corrige</b>${esc(x.quem)}</span></div>
+  </article>`;
+}
+function squads(){
+  $('#squads').innerHTML=D.squads.map(s=>{
+    const P=progs(s.id),n=doSquad(s.id).filter(imp).length,feitos=P.filter(p=>p.situacao==='criado'||p.situacao==='pendente').length;
+    const sub=P.length?`${P.length} programa${P.length>1?'s':''} · ${feitos} com .oml · <b>${n} impedem</b>`:'Aguardando documentos';
+    return `<button type="button" class="sq" data-s="${esc(s.id)}" aria-pressed="${f.sq===s.id}"><span class="n">${esc(s.nome)}</span><span class="s">${sub}</span></button>`}).join('');
+}
+function tabs(){
+  const S=SQ();
+  $('#sqlab').textContent=S.nome;
+  const T=[['','Visão geral'],...progs(S.id).map(p=>[p.sigla,rot(p.sigla)]),['Geral','Catálogo × ontologia']];
+  $('#tabs').innerHTML=T.map(([v,l])=>{
+    const n=v?D.pendencias.filter(x=>imp(x)&&x.programas.includes(v)).length:0;
+    return `<button type="button" class="tab" role="tab" id="t-${esc(v)}" data-v="${esc(v)}" aria-selected="${f.tab===v}" tabindex="${f.tab===v?0:-1}">${esc(l)}${v?`<span class="b ${n?'':'z'}" aria-label="${n} impedem">${n}</span>`:''}</button>`}).join('');
+}
+function geral(){
+  const S=SQ(),P=progs(S.id),todas=doSquad(S.id),ab=todas.filter(aberta),ni=ab.filter(x=>x.gravidade==='impede').length;
+  const nc=D.pendencias.filter(x=>comum(x)&&aberta(x)).length;
+  $('#wait').innerHTML=P.length?'':`<div class="empty wait"><b>Nenhum programa do ${esc(S.nome)} ainda.</b> Coloque o canvas e o plano de avaliação de cada programa em <code>modelagem-programas-llm/documentos/${esc(S.pasta)}/&lt;programa&gt;/</code>. Cada programa ganha uma aba aqui assim que for modelado.</div>`;
+  $('#figs').hidden=!P.length;
+  const feitos=P.filter(p=>p.situacao==='criado'||p.situacao==='pendente').length;
+  $('#figs').innerHTML=[[ab.length,'pendências abertas',''],[ni,'impedem a modelagem','hot'],[ab.length-ni,'com ressalva',''],
+    [todas.length-ab.length,'resolvidas',''],[feitos+' de '+P.length,'programas com .oml','']]
+    .map(([n,l,c])=>`<div class="fig ${c}"><span class="num">${esc(n)}</span><span>${esc(l)}</span></div>`).join('');
+  $('#note').textContent=(P.length?S.nota+' ':'')+(nc?`${P.length?'Os números incluem as':'Já valem para este squad as'} ${nc} pendências abertas do catálogo × ontologia, comuns a todos os squads.`:'');
+  const tiles=[...P,{sigla:'Geral',nome:'Catálogo × ontologia',geral:true}];
+  $('#board').innerHTML=tiles.map(p=>{
+    const a=D.pendencias.filter(x=>aberta(x)&&x.programas.includes(p.sigla)),i=a.filter(x=>x.gravidade==='impede').length;
+    return `<button type="button" class="tile ${esc(p.situacao||'')}" data-p="${esc(p.sigla)}" aria-label="Abrir a aba ${esc(p.geral?p.nome:rot(p.sigla))}">
+      <span class="sig">${esc(p.geral?'Geral':rot(p.sigla))}</span>
+      <span class="nm">${esc(p.nome)}${p.pr?` <span class="muted">· ${esc(p.pr)}</span>`:''}</span>
+      ${p.geral?'<span class="muted">Comum a todos os squads</span>':`<span class="docs"><i class="${p.canvas?'on':''}">Canvas</i><i class="${p.plano?'on':''}">Plano</i></span>`}
+      <span class="cnt"><span class="h"><b>${i}</b> impedem</span><span><b>${a.length-i}</b> ressalvas</span></span>
+      ${p.geral?'':`<span class="st">${esc(SIT[p.situacao]||p.situacao)}</span>`}
+    </button>`}).join('');
+}
+function programa(){
+  const p=D.programas.find(x=>x.sigla===f.tab);
+  if(!p){
+    $('#ph').innerHTML=`<div><span class="sig">Catálogo × ontologia</span><p class="nm">Divergências comuns a todos os squads</p></div>`;
+    $('#cards').innerHTML=`<div class="card"><p>Códigos do catálogo de 07/07/2026 cujo texto não bate com a instância da ontologia, ou que não existem nela. Enquanto não forem corrigidos, nenhum canvas, de nenhum squad, é ligado a esses códigos. Cada pendência mostra os programas já afetados.</p></div>`;
+    return;
+  }
+  const a=D.pendencias.filter(x=>aberta(x)&&x.programas.includes(p.sigla)),i=a.filter(x=>x.gravidade==='impede').length;
+  $('#ph').innerHTML=`<div><span class="sig">${esc(rot(p.sigla))}</span><p class="nm">${esc(p.nome)} <span class="muted">· ${esc(p.pr)}</span></p></div>
+    <span class="badge ${esc(p.situacao)}">${esc(SIT[p.situacao]||p.situacao)}</span>`;
+  const figs=`<div class="figs" style="margin:0 0 12px"><div class="fig hot"><span class="num">${i}</span><span>impedem</span></div><div class="fig"><span class="num">${a.length-i}</span><span>ressalvas</span></div></div>`;
+  const resumo=`<div class="card">${figs}<p>${esc(p.nota)}</p>
+    <p class="docs" style="margin-top:12px"><i class="${p.canvas?'on':''}">Canvas recebido</i><i class="${p.plano?'on':''}">Plano recebido</i></p>
+    ${p.arquivos?`<p class="muted" style="margin-top:14px">Arquivos na ontologia (em description/)</p><ul class="files">${p.arquivos.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}</div>`;
+  let cov='';
+  if(p.cobertura){
+    let g='';
+    cov=`<div class="card"><h3>O que entrou no .oml</h3><div class="cov" role="table" aria-label="Itens do documento que entraram no .oml">`+p.cobertura.map(c=>{
+      const head=c.grupo!==g?`<span class="g" role="row">${esc(c.grupo)}</span>`:'';g=c.grupo;
+      const pct=c.doc?Math.round(100*c.oml/c.doc):100,falta=c.doc-c.oml;
+      return head+`<span role="rowheader">${esc(c.secao)}</span>
+        <span class="bar ${falta?'falta':''}" role="cell" title="${esc(c.secao)}: ${c.oml} de ${c.doc}"><i style="width:${pct}%"></i></span>
+        <span class="v" role="cell"><b>${c.oml}</b> de ${c.doc}${falta?`<em>${falta} fora</em>`:''}</span>`}).join('')+`</div></div>`;
+  }
+  $('#cards').innerHTML=resumo+(cov||`<div class="card"><h3>O que entrou no .oml</h3><p class="muted">Programa ainda não modelado.</p></div>`);
+}
+function render(){
+  const S=SQ();
+  squads();tabs();
+  const naGeral=f.tab==='';
+  $('#v-geral').hidden=!naGeral;$('#v-prog').hidden=naGeral;
+  $('#v-prog').setAttribute('aria-labelledby','t-'+f.tab);
+  $('#g-prog').hidden=!naGeral;
+  if(naGeral)geral();else programa();
+  const base=doSquad(S.id);
+  const quem=[...new Set(base.map(x=>x.quem))].sort();
+  if(f.quem&&!quem.includes(f.quem))f.quem='';
+  seg('#f-prog','prog',[['','Todos'],...progs(S.id).map(p=>[p.sigla,rot(p.sigla)]),['Geral','Catálogo']]);
+  seg('#f-grav','grav',[['','Todas'],['impede','Impede'],['ressalva','Ressalva']]);
+  seg('#f-quem','quem',[['','Todos'],...quem.map(q=>[q,q])]);
+  seg('#f-sit','sit',[['aberta','Abertas'],['resolvida','Resolvidas'],['','Todas']]);
+  const prog=naGeral?f.prog:f.tab,q=f.q.trim().toLowerCase();
+  const L=base.filter(x=>de(x,prog)&&(!f.grav||x.gravidade===f.grav)&&(!f.quem||x.quem===f.quem)
+    &&(!f.sit||(f.sit==='resolvida'?x.situacao==='resolvida':aberta(x)))
+    &&(!q||[x.id,x.onde,x.problema,x.acao,x.doc,x.quem,x.programas.join(' ')].join(' ').toLowerCase().includes(q)));
+  $('#lt').textContent=naGeral?`Pendências do ${S.nome}`:f.tab==='Geral'?'Pendências do catálogo × ontologia':`Pendências do ${rot(f.tab)}`;
+  const ri=L.filter(x=>x.gravidade==='impede'),rr=L.filter(x=>x.gravidade!=='impede');
+  const bloco=(t,l)=>l.length?`<p class="sub">${t} (${l.length})</p>`+l.map(card).join(''):'';
+  $('#lista').innerHTML=L.length?bloco('Impedem',ri)+bloco('Ressalvas',rr)
+    :`<div class="empty">${base.some(x=>de(x,prog))?'Nenhuma pendência com esses filtros.':'Nenhuma pendência registrada ainda.'}</div>`;
+}
+function hash(){return f.tab?`#${f.sq}/${encodeURIComponent(f.tab)}`:`#${f.sq}`}
+function sync(){try{if(location.hash!==hash())history.replaceState(null,'',hash())}catch(_){}}
+function ir(v){f.tab=v;sync();render();window.scrollTo({top:0})}
+function squad(id){if(id===f.sq)return;f.sq=id;f.tab='';f.prog='';sync();render()}
+function ler(){
+  const [a,b]=decodeURIComponent(location.hash.slice(1)).split('/');
+  const padrao=(D.squads.find(s=>progs(s.id).length)||D.squads[0]).id;
+  if(D.squads.some(s=>s.id===a)){
+    f.sq=a;f.tab=b==='Geral'||progs(a).some(p=>p.sigla===b)?b:'';
+  }else{
+    const p=D.programas.find(x=>x.sigla===a); /* links antigos: #AMD */
+    f.sq=p?p.squad:padrao;f.tab=p?a:a==='Geral'?'Geral':'';
+  }
+}
+$('#squads').addEventListener('click',e=>{const b=e.target.closest('.sq');if(b)squad(b.dataset.s)});
+$('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(t)ir(t.dataset.v)});
+$('#tabs').addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  const b=[...document.querySelectorAll('.tab')],k=b.findIndex(x=>x.dataset.v===f.tab);
+  const n=e.key==='Home'?0:e.key==='End'?b.length-1:(k+(e.key==='ArrowRight'?1:-1)+b.length)%b.length;
+  e.preventDefault();ir(b[n].dataset.v);document.querySelector(`.tab[data-v="${CSS.escape(b[n].dataset.v)}"]`).focus();
+});
+$('#board').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)ir(t.dataset.p)});
+$('#q').addEventListener('input',e=>{f.q=e.target.value;render()});
+window.addEventListener('hashchange',()=>{if(!D)return;const a=f.sq,b=f.tab;ler();if(a!==f.sq)f.prog='';if(a!==f.sq||b!==f.tab)render()});
+fetch('pendencias.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;
+  const [y,m,dd]=String(d.atualizado||'').split('-');
+  if(y)$('#upd').textContent=`Atualizado em ${dd}/${m}/${y}.`;
+  ler();sync();render();
+}).catch(()=>{$('#lista').innerHTML='<div class="empty">Não foi possível carregar as pendências.</div>'});
+}
+</script>
+</body>
+</html>
