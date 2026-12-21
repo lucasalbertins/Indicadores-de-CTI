@@ -1,0 +1,1307 @@
+{
+ "pr": "PR8",
+ "nome": "BPP",
+ "nome_doc": "Bolsa Pernambucana de Produtividade",
+ "nome_programa": "BPP",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "Bolsa Pernambucana de Produtividade: apoia pesquisadores residentes e atuantes fora da Região Metropolitana do Recife (RMR) que contribuam para o incremento da produção científica, tecnológica e inovadora de qualidade.",
+ "fonte_canvas": "squad3/BPP/Canvas da Estratégia BPP v4. [Padronizado][revisão Claude].docx",
+ "fonte_plano": "squad3/BPP/Plano de Avaliação BPP v3. [padronizado][revisão Claude].docx",
+ "canvas_versao": "V4",
+ "parceiros": [
+  {
+   "local": "PC1.10",
+   "excluir": true,
+   "pend": "G1",
+   "texto": "Secretarias e órgãos do governo estadual: na ontologia o PC1.10 é Consulados e embaixadas."
+  },
+  {
+   "code": "PC2.5",
+   "doc": "FINEP"
+  },
+  {
+   "code": "PC2.6",
+   "doc": "CAPES/MEC"
+  },
+  {
+   "code": "PC2.7",
+   "doc": "CNPq/MCTI"
+  },
+  {
+   "code": "PC2.9",
+   "doc": "Agências internacionais de fomento"
+  },
+  {
+   "local": "PC3.1",
+   "excluir": true,
+   "pend": "G3",
+   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP17",
+   "local": "FE5.OP1",
+   "pend": "P36",
+   "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE5.OP2",
+   "pend": "P36",
+   "doc": "Reconhecimento da importância das pesquisas nas atividades produtivas",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE1.AM1",
+   "pend": "P36",
+   "doc": "Cortes e contingenciamento de recursos estaduais para CT&I",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM13",
+   "local": "FE2.AM1",
+   "pend": "P36",
+   "doc": "Estrutura administrativa de suporte ao BPP insuficiente",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM24",
+   "local": "FE4.AM1",
+   "pend": "P36",
+   "doc": "Evasão das ICTs fora da RMR",
+   "texto": "código local; mapeado por aproximação (a tabela fala em estudantes e participantes)."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida do edital BPP"
+  },
+  {
+   "code": "AC2",
+   "local": "AC2",
+   "doc": "Gestão das bolsas BPP"
+  },
+  {
+   "code": "AC3",
+   "local": "AC3",
+   "doc": "Acompanhamento técnico do BPP"
+  },
+  {
+   "code": "AC4",
+   "local": "AC4",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "code": "AC6",
+   "local": "AC5",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC6",
+   "doc": "Avaliação do BPP"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "BPP gerenciado com sucesso"
+  },
+  {
+   "code": "SA2",
+   "local": "SA2",
+   "doc": "Bolsas implementadas e pagas"
+  },
+  {
+   "code": "SA3",
+   "local": "SA3",
+   "doc": "Relatórios parciais e final de acompanhamento"
+  },
+  {
+   "code": "SA4",
+   "local": "SA4",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "code": "SA6",
+   "local": "SA5",
+   "doc": "Infográfico atualizado de Indicadores"
+  },
+  {
+   "code": "SA7",
+   "local": "SA6",
+   "doc": "Plano de Avaliação do BPP executado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "local": "PU.DI1.2",
+   "doc": "Pesquisadores com doutorado"
+  },
+  {
+   "code": "PU1.8",
+   "tipo": "indireto",
+   "local": "PU.IN1.8",
+   "doc": "Estudantes em geral"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "indireto",
+   "local": "PU.IN1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "indireto",
+   "local": "PU.IN1.15",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "local": "PU.IN2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "local": "PU.IN3.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "indireto",
+   "local": "PU.IN4.9",
+   "doc": "Ambientes promotores de inovação em geral"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Apoiar pesquisadores(as) residentes e atuantes fora da Região Metropolitana do Recife (RMR), que contribuam para o incremento da produção científica, tecnológica e inovadora de qualidade.",
+ "oe": {
+  "OB.ES1": "Estimular a fixação de pesquisadores fora da RMR",
+  "OB.ES2": "Contribuir para fortalecer e/ou nuclear os grupos de pesquisa atuantes no estado fora da RMR",
+  "OB.ES3": "Estimular a produção e a disseminação de conhecimento de vanguarda, além da mão de obra de alto nível para o desenvolvimento competitivo e sustentável do Estado fora da RMR",
+  "OB.ES4": "Contribuir para formação de recursos humanos, a nível técnico, graduação e pós-graduação no estado fora da RMR",
+  "OB.ES5": "Estimular cooperações e transferências científicas e tecnológicas com organizações públicas e privadas, nacionais e internacionais",
+  "OB.ES6": "Ampliar a competitividade do pesquisador para além do âmbito local",
+  "OB.ES7": "Apoiar a criação e consolidação de Programas de Pós-graduação (PPGs) fora da RMR",
+  "OB.ES8": "Estimular a participação em sociedades científicas, conselhos, editoriais de periódicos no país e no exterior"
+ },
+ "janelas": {
+  "curto": "[da concessão até 1 ano de egresso do edital]",
+  "médio": "[a partir de 1 ano de egresso até 3 anos de egresso do edital BPP]",
+  "longo": "[após 3 anos de egresso do edital BPP]"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Aumento da produção científica qualificada e de alto impacto"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Aumento do número de orientações, nos níveis técnico, de graduação e pós-graduação em pesquisa e inovação nas ICTs fora da RMR"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Aumento da proteção intelectual do conhecimento gerado por meio de patentes depositadas e programas de software registrados"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Aumento de cooperações e transferências científicas e tecnológicas com organizações públicas e privadas, nacionais e internacionais"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES6"
+   ],
+   "nome": "Aumento da captação de recursos através de editais de fomento, cooperações e convênios com ICTs e empresas"
+  },
+  {
+   "code": "RE.CP6",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "Aumento da participação em sociedades científicas, conselhos, editoriais de periódicos no país e no exterior"
+  },
+  {
+   "code": "RE.CP7",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES4",
+    "OB.ES5",
+    "OB.ES6",
+    "OB.ES7",
+    "OB.ES8"
+   ],
+   "nome": "Aumento do número de bolsistas que não renovaram a bolsa para adquirir bolsa PQ ou DT do CNPq"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Aumento de Startups de base científica e tecnológica e Spin-offs acadêmicos fora da RMR"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Geração de inovações (produtos, processos, soluções, serviços) para Indústria, Governo e Sociedade"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Licenciamento da propriedade intelectual pela Indústria e Governo"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES6",
+    "OB.ES7"
+   ],
+   "nome": "Fortalecimento da permanência do pesquisador fora da RMR"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Criação de novos PPGs fora da RMR com participação dos bolsistas BPP"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Aumento do conceito CAPES dos PPGs fora da RMR"
+  }
+ ],
+ "plano": {
+  "versao": "V3",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução da produção científica dos bolsistas BPP com/sem coautoria de pesquisadores/alunos de Pernambuco, considerando até um ano de egresso do edital?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4",
+     "PA1.ME5",
+     "PA1.ME6",
+     "PA1.ME7",
+     "PA1.ME8",
+     "PA1.ME9",
+     "PA1.ME10",
+     "PA1.ME11",
+     "PA1.ME12"
+    ],
+    "es": "Identificar a evolução da quantidade e qualidade da produção científica dos bolsistas BPP.  A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsistas BPP) e o grupo controle (candidatos à bolsa BPP que ficaram próximos à linha de corte).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA3",
+      "nome": "Método Econométrico: Regressão Descontínua (RDD)"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "A análise identifica correlação, mas não garante identificar a causalidade entre as cotas BPP utilizadas e a evolução da produção científica dos bolsistas BPP."
+    ],
+    "pend": [
+     {
+      "id": "P40",
+      "texto": "a justificativa do risco (entre parênteses no plano) não entra no .oml: o vocabulário guarda só a classe."
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução do número de trabalhos de conclusão de cursos a nível técnico, graduação e pós-graduação orientados e/ou coorientados (nível pós) pelo bolsista BPP em pesquisa e inovação nas ICTs fora da RMR, considerando até um ano de egresso do edital?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Identificar a evolução do número de trabalhos de conclusão de cursos a nível graduação e pós-graduação orientados e/ou coorientados pelo bolsista BPP em pesquisa e inovação nas ICTs fora da RMR. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsistas BPP) e o grupo controle (candidatos à bolsa BPP que ficaram próximos à linha de corte).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA3",
+      "nome": "Método Econométrico: Regressão Descontínua (RDD)"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "Identifica correlação, mas não garante causalidade isolada."
+    ],
+    "pend": [
+     {
+      "id": "P40",
+      "texto": "a justificativa do risco (entre parênteses no plano) não entra no .oml: o vocabulário guarda só a classe."
+     }
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Quantas patentes foram depositadas e/ou programas de computador foram registrados por bolsistas BPP, considerando até um ano de egresso do edital?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2"
+    ],
+    "es": "Identificar o quantitativo e a evolução de PI dos bolsistas BPP. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsistas BPP) e o grupo controle (candidatos a bolsa BPP que ficaram próximos à linha de corte).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA3",
+      "nome": "Método Econométrico: Regressão Descontínua (RDD)"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "A análise identifica correlação, mas não garante identificar a causalidade entre as cotas BPP utilizadas e a evolução da produção científica dos bolsistas BPP.",
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização."
+    ],
+    "pend": [
+     {
+      "id": "P40",
+      "texto": "a justificativa do risco (entre parênteses no plano) não entra no .oml: o vocabulário guarda só a classe."
+     }
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a evolução da produção científica e tecnológica em coautoria nacional e internacional dos bolsistas BPP em até um ano de egresso do edital?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4",
+     "PA4.ME5",
+     "PA4.ME6"
+    ],
+    "es": "Identificar a evolução das cooperações nacionais e internacionais dos bolsistas BPP a partir da produção científica e tecnológica em coautoria. A comparação será longitudinal (ao longo dos anos) do próprio BPP e transversal entre o grupo tratado (bolsistas BPP) e o grupo controle (candidatos à bolsa BPP que ficaram próximos à linha de corte).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA3",
+      "nome": "Método Econométrico: Regressão Descontínua (RDD)"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "A análise identifica correlação, mas não garante identificar a causalidade entre as cotas BPP utilizadas e a evolução da produção científica dos bolsistas BPP.",
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização."
+    ],
+    "pend": [
+     {
+      "id": "P40",
+      "texto": "a justificativa do risco (entre parênteses no plano) não entra no .oml: o vocabulário guarda só a classe."
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução do número de bolsistas BPP com projetos financiados com recursos de editais de fomento, cooperação e convênios na condição de coordenador?",
+    "re": [
+     "RE.CP5"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4",
+     "PA5.ME5"
+    ],
+    "es": "Compreender a evolução do número de bolsistas BPP que captam recursos através de editais de fomento e/ou parcerias institucionais com financiamento. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização. Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ],
+    "pend": [
+     {
+      "id": "P40",
+      "texto": "a justificativa do risco (entre parênteses no plano) não entra no .oml: o vocabulário guarda só a classe."
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução da participação do bolsista BPP em sociedades científicas, conselhos, editoriais de periódicos no país e no exterior?",
+    "re": [
+     "RE.CP6"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2"
+    ],
+    "es": "Espera-se que o bolsista BPP ao longo do tempo tenha uma participação maior em sociedades científicas e/ou conselhos editoriais de periódicos no país e no exterior. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização.",
+     "Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Quantos bolsistas não renovaram a bolsa e quantos egressos adquiriram bolsa PQ e DT do CNPq?",
+    "re": [
+     "RE.CP7"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3"
+    ],
+    "es": "Identificar a evolução de bolsistas BPP que não renovaram a bolsa e/ou adquiriram bolsa PQ ou DT do CNPq. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização."
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a evolução do número de startups de base científica e tecnológica criados com a participação direta de bolsistas/egressos do BPP, considerando o período de três anos de egresso do edital BPP?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2"
+    ],
+    "es": "Identificar a contribuição do BPP em apoiar a formação de mão de obra qualificada para novos negócios inovadores no estado de Pernambuco. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Quantas inovações (produtos, processos, serviços) fomentadas pelo BPP foram adotadas por empresas ou pelo governo?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2",
+     "PA9.ME3"
+    ],
+    "es": "Espera-se identificar a evolução da contribuição do BPP na entrega de inovações para empresas e governo. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual o quantitativo de patentes e programas de computador de egressos do BPP licenciados e comercializados?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA10.ME1"
+    ],
+    "es": "Identificar a contribuição do bolsista BPP em fomentar a transferência tecnológica. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ]
+   },
+   {
+    "code": "PA11",
+    "nome": "Qual a taxa de fixação do pesquisador bolsista BPP egresso fora da RMR?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA11.ME1",
+     "PA11.ME2"
+    ],
+    "es": "Espera-se identificar a evolução dos bolsistas BPP que após a bolsa permaneceram fora da RMR. A comparação será longitudinal (ao longo dos anos) do próprio BPP.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Dados da Plataforma Lattes são autodeclarados e dependem de atualização.",
+     "Não há garantia da precisão da análise devido a necessidade de dados primários."
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Qual a evolução do número de PPGs criados fora da RMR com a participação de bolsistas BPP?",
+    "re": [
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA12.ME1"
+    ],
+    "es": "Espera-se identificar a evolução da criação de novos PPGs fora da RMR com participação dos bolsistas BPP. A comparação será longitudinal (ao longo dos quadriênios).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA13",
+    "nome": "Qual a evolução do conceito CAPES dos PPGs criados fora da RMR com a participação do bolsista BPP?",
+    "re": [
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA13.ME1",
+     "PA13.ME2",
+     "PA13.ME3"
+    ],
+    "es": "Identificar a evolução da qualidade dos PPGs de Pernambuco que possuem bolsistas BPP fora da RMR.  A comparação será longitudinal (ao longo dos quadriênios).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Produção Científica Bolsistas",
+    "descricao": "Número anual da produção científica em geral dos bolsistas BPP desagregados pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Publicações Periódicos Bolsistas",
+    "descricao": "Número anual de publicações em periódicos em geral dos bolsistas BPP desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Quantidade Publicações Periódicos Scopus Bolsistas",
+    "descricao": "Número anual de publicações em periódicos indexados na base científica Scopus dos bolsistas BPP, desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Taxa Publicações Periódicos Qualificados Bolsistas",
+    "descricao": "Número anual de publicações em periódicos indexados na base Scopus dos bolsistas BPP por quartil sobre o número total de publicações em periódicos indexados na Scopus dos bolsistas BPP no mesmo ano de publicação desagregado pela grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Publicacoes_Periodicos_Qualificados_Bolsistas_ano,area,quartil=(Publicacoes_Bolsistas_BPP_Scopus(ano,area,quartil)) / (Publicacoes_Bolsistas_BPP_Scopus(ano,area))",
+    "pend": "P37",
+    "texto": "taxa sem × 100; numerador sem métrica simples."
+   },
+   {
+    "code": "PA1.ME5",
+    "nome": "Quantidade Citações Bolsistas",
+    "descricao": "Número anual de citações em geral dos bolsistas BPP desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME6",
+    "nome": "Quantidade Citações Scopus Bolsistas",
+    "descricao": "Número anual de citações na base científica Scopus dos bolsistas BPP desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA1.ME7",
+    "nome": "Média Citações por Publicação Scopus Bolsistas",
+    "descricao": "Número anual de citações na base científica Scopus dos bolsistas BPP sobre o número total de publicações indexadas na Scopus dos bolsistas BPP no mesmo ano desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ],
+    "formula": "Media_Citacoes_Por_Publicacao_Scopus_Bolsistas_ano,area=(Citacoes_Bolsistas_BPP_Scopus(ano,area)) / (Publicacoes_Bolsistas_BPP_Scopus(ano,area))"
+   },
+   {
+    "code": "PA1.ME8",
+    "nome": "Taxa Citações Quartil Superior Scopus Bolsistas",
+    "descricao": "Número anual de citações presentes no quartil superior (Top 25%) na base científica Scopus dos bolsistas BPP sobre o número total de citações na Scopus dos bolsistas BPP no mesmo ano desagregado pela grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Citacoes_Quartil_Superior_Scopus_Bolsistas_ano,area=(Citacoes_Bolsistas_BPP_Scopus_Quartil_Superior(ano,area)) / (Citacoes_Bolsistas_BPP_Scopus(ano,area))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA1.ME9",
+    "nome": "Índice h Scopus Bolsistas",
+    "descricao": "Índice h médio na base científica Scopus dos bolsistas BPP desagregado por ano e grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA1.ME10",
+    "nome": "Índice h5 Scopus Bolsistas",
+    "descricao": "Índice h5 médio na base científica Scopus dos bolsistas BPP desagregado por ano e grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA1.ME11",
+    "nome": "Quantidade Publicações Coautoria Bolsistas",
+    "descricao": "Número anual de publicações dos bolsistas BPP, até um ano de egresso do edital em coautoria com pelo menos um autor (aluno/pesquisador) atuante em Pernambuco, desagregado por grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ],
+    "pend": "P39",
+    "texto": "mesmo nome de outra métrica do plano (PA1.ME11 × PA4.ME1), com sentido diferente."
+   },
+   {
+    "code": "PA1.ME12",
+    "nome": "Taxa Publicação Coautoria Bolsistas",
+    "descricao": "número de bolsistas BPP com publicação em coautoria com pelo menos um autor (aluno/pesquisador) atuante em Pernambuco, até um ano de egresso do edital, sobre o número total de bolsistas BPP com pelo menos uma publicação, desagregado por: ano de publicação e grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Publicacao_Coautoria_Bolsistas_ano,area=(Bolsistas_BPP_Publicacao_Coautoria(ano,area)) / (Bolsistas_BPP_Publicacao(ano,area))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Quantidade Orientação Bolsista",
+    "descricao": "Número de trabalhos de Iniciação Científica, Extensão e Inovação com orientação do bolsista BPP fora da RMR por ano, por grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Quantidade Orientação TCC Bolsista",
+    "descricao": "Número de trabalhos conclusão de cursos com orientação do bolsista BPP por ano, por nível (técnico e graduação) fora da RMR e por grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Quantidade (Co)orientação Pós-graduação",
+    "descricao": "Número de trabalhos conclusão de curso de pós-graduação com orientação e/ou coorientação do bolsista BPP por ano e por modalidade (mestrado e doutorado).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Quantidade PI Bolsistas",
+    "descricao": "Número anual da Propriedade Intelectual (PI) dos bolsistas BPP desagregado por grande área do conhecimento FACEPE; e tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, partituras etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Taxa PI Bolsistas BPP",
+    "descricao": "Proporção de bolsistas BPP com Propriedade Intelectual com relação ao total de bolsistas BPP desagregado por ano e por área.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI4.2"
+    ],
+    "formula": "Taxa_PI_Bolsistas_BPP_ano,area =((Quantidade de Bolsistas com Propriedade Intelectual(ano,area)) / (Numero de Bolsistas(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Quantidade Publicações Coautoria Bolsistas",
+    "descricao": "Número anual de publicações dos bolsistas BPP, até um ano de egresso do edital, em coautoria com pelo menos um autor filiado a outra organização, desagregado por: grande área do conhecimento FACEPE; tipo da organização (empresa, ICT e governo); e localização da organização (nacional, exterior).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ],
+    "pend": "P39",
+    "texto": "mesmo nome de outra métrica do plano (PA1.ME11 × PA4.ME1), com sentido diferente."
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Taxa Publicação Coautoria Nacional Bolsistas",
+    "descricao": "número de bolsistas BPP com publicação em coautoria com pelo menos um autor filiado à outra organização nacional, até um ano após egresso do edital, sobre o número total de bolsistas BPP com pelo menos uma publicação, desagregado por: ano de publicação; e grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Publicacao_Coautoria_Nacional_Bolsistas_ano,area =((Bolsistas_BPP_Publicacao_Coautoria_Nacional(ano,area)) / (Bolsistas_BPP_Publicacao(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa Publicação Coautoria Internacional Bolsistas",
+    "descricao": "número de bolsistas BPP com publicação em coautoria com pelo menos um autor filiado à outra organização estrangeira, até um ano após egresso do edital, sobre o número total de bolsistas BPP com pelo menos uma publicação, desagregado por: ano de publicação; e grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Publicacao_Coautoria_Internacional_Bolsistas_ano,area =((Bolsistas_BPP_Publicacao_Coautoria_Internacional(ano,area)) / (Bolsistas_BPP_Publicacao(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Quantidade PI Coautoria Bolsistas",
+    "descricao": "Número anual da Propriedade Intelectual (PI) dos bolsistas BPP, até um ano após egresso de edital, em coautoria com pelo menos um autor filiado a outra organização, desagregado por: grande área do conhecimento FACEPE; tipo da organização coautora (empresa, ICT e governo); localização da organização coautora (nacional, exterior); e tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, partituras, etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA4.ME5",
+    "nome": "Taxa PI Coautoria Bolsistas",
+    "descricao": "Número anual de bolsistas BPP com Propriedade Intelectual (PI) em coautoria com pelo menos um autor filiado à outra organização, até um ano de egresso do edital, sobre o número total de bolsistas BPP com pelo menos uma PI no mesmo ano, desagregado por grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI4.2"
+    ],
+    "formula": "Taxa_PI_Coautoria_Bolsistas_ano,area =((Bolsistas_BPP_PI_Coautoria(ano,area)) / (Bolsistas_BPP_PI(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA4.ME6",
+    "nome": "Quantidade Startups Parcerias Bolsistas",
+    "descricao": "Número anual de startups ativas tendo como sócios bolsistas BPP em até 01 ano de egresso do edital tendo parceria com pessoas de outras organizações desagregados por: grande área do conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI2.6"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Quantidade Projetos Financiados Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, um ano após egresso do edital, com projetos de Pesquisa, Desenvolvimento e Inovação financiado com recursos de editais de fomento desagregado por área de conhecimento FACEPE e instituição financiadora.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa Projetos Financiados Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que possuem projetos PDI financiados por órgãos de fomento, sobre o número de total de bolsistas BPP no ano desagregado por: área de conhecimento FACEPE, órgão financiador.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2"
+    ],
+    "formula": "Taxa_Projetos_Financiados_Bolsistas_ano,area,orgao,condicao =((Bolsistas_BPP_Projetos_Financiados(ano,area,orgao,condicao)) / (Numero_Bolsistas_BPP(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Quantidade Projetos Convênios Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que possuem projetos executados através de parcerias com financiamento com instituições públicas e privadas, desagregada por: grande área de conhecimento FACEPE, tipo da instituição parceira (empresa, governo).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Taxa Projetos Convênios Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que possuem projetos executados através de parcerias com financiamento com instituições públicas ou privadas sobre o total de bolsistas BPP no ano desagregado por:  grande área de conhecimento FACEPE, tipo da instituição parceira (empresa, governo), condição (coordenador, participante).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Projetos_Convenios_Bolsistas_ano,area,tipo,condicao =((Bolsistas_BPP_Projetos_Convenios(ano,area,tipo,condicao)) / (Numero_Bolsistas_BPP(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA5.ME5",
+    "nome": "Valores Captados Bolsista",
+    "descricao": "Valor captado por projetos financiados e/ou parcerias com financiamento por bolsistas BPP, considerando até um ano de egresso do edital desagregado por ano, grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Quantidade Participação Sociedade Bolsista",
+    "descricao": "Número anual de bolsistas BPP, considerando um ano de egresso do edital que são filiados em sociedades científicas, membros de conselhos editoriais de periódicos no país e/ou no exterior desagregado por grande área FACEPE, tipo de filiação (sócio, membro de conselho editorial) procedência (nacional, exterior).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Taxa Participação Sociedade Bolsista",
+    "descricao": "Número anual de bolsistas BPP, considerando um ano de egresso do edital que são filiados em sociedades científicas e membros de conselhos editoriais de periódicos no país e/ou no exterior sobre o número total de bolsistas BPP no mesmo ano, desagregado por: grande área FACEPE, tipo de filiação (sócio, membro de conselho editorial) procedência (nacional, exterior).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Participacao_Sociedade_Bolsistas_ano,area,tipo,procedencia =((Bolsistas_BPP_Participacao_Sociedades(ano,area,tipo,procedencia)) / (Numero_Bolsistas_BPP(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Quantidade Não Renovação Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que não renovaram a bolsa, por grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Quantidade Bolsa PQ/DT Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que obtiveram bolsa PQ ou DT do CNPq, desagregado por área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Taxa Bolsa PQ/DT Bolsistas",
+    "descricao": "Número anual de bolsistas BPP, considerando até um ano de egresso do edital, que obtiveram bolsa PQ ou DT do CNPq sobre o número total de bolsistas no ano, desagregado por área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ],
+    "formula": "Taxa_Bolsa_PQ/DT_Bolsistas_ano,area =((Bolsistas_BPP_Bolsa_PQ/DT_(ano,area)) / (Numero_Bolsistas_BPP(ano,area)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Quantidade Bolsistas em Startups",
+    "descricao": "Número de bolsistas BPP diretamente envolvidos em atividades de empresas nascentes (startups) de base científica e tecnológica, em até 3 anos de egresso do edital, desagregado por edital, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI2.6",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Taxa Bolsistas em Startups",
+    "descricao": "Número de bolsistas BPP diretamente envolvidos em atividades de empresas nascentes (startups) de base científica e tecnológica do estado de Pernambuco, em até 3 anos de egresso do edital, sobre o número de bolsistas BPP respondentes do survey, desagregado por ano, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI2.6",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Bolsistas_em_Startups_ano,area,rde =((Bolsistas_BPP_em_Startups(ano,area,rde)) / (Bolsistas_BPP_Respondentes_Survey(ano,area,rde)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Quantidade Inovações Bolsistas",
+    "descricao": "Número de inovações (produtos, processos, serviços) fomentadas pelo BPP e adotadas pelas empresas ou governo em até 3 anos após o fim do edital, desagregado por ano do fim da concessão do edital, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Média Inovações Bolsistas",
+    "descricao": "Número de inovações (produtos, processos, serviços) fomentadas pelo BPP e adotadas pelas empresas ou governo, em até 3 anos após o fim do edital, sobre o número de bolsistas BPP respondentes do survey, desagregado por ano, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Media_Inovacoes_Bolsistas_edital,area,rde =((Inovacoes_Bolsistas_BPP(edital,area,rde)) / (Bolsistas_BPP_Respondentes_Survey(edital,area,rde)))",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA9.ME3",
+    "nome": "Taxa Inovações Bolsistas",
+    "descricao": "Número de bolsistas BPP com inovações (produtos, processos, serviços) adotadas pelas empresas ou governo, em até 3 anos após o fim do edital, sobre o número de bolsistas BPP respondentes do survey, desagregado por ano do fim do edital, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Inovacoes_Bolsistas_edital,area,rde =((Bolsistas_BPP_Com_Inovacoes(edital,area,rde)) / (Bolsistas_BPP_Respondentes_Survey(edital,area,rde)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Quantidade PI Licenciadas Bolsistas",
+    "descricao": "Número de Propriedade Intelectual (PI) licenciada/comercializada de bolsistas BPP em até 10 anos após o fim do edital, desagregado por ano e grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI4.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA11.ME1",
+    "nome": "Quantidade Bolsistas Permanentes Fora RMR",
+    "descricao": "Número anual de bolsistas BPP, egresso com mais de 3 anos do fim do edital, que permanecem fora da RMR, desagregados por área de conhecimento FACEPE e por Região de Desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA11.ME2",
+    "nome": "Taxa Permanência Bolsistas Fora da RMR",
+    "descricao": "Número anual de bolsistas BPP, com mais de três anos de egresso do edital, que estão fixados fora da RMR sobre o número de bolsistas BPP, desagregado por ano do fim do edital, grande área de conhecimento FACEPE e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Fixacao_Bolsistas_Fora_Da_RMR_edital,area,rde =((Bolsistas_BPP_Fixados_Fora_Da_RMR(edital,area,rde)) / (Numero_Bolsistas_BPP(edital,area,rde)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Quantidade PPGs Criados Fora da RMR",
+    "descricao": "Quantidade de PPGs novos criados com participação de bolsistas BPP, por ano e por grande área de conhecimento FACEPE e por Região de Desenvolvimento do Estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Conceito PPG",
+    "descricao": "Evolução do Conceito CAPES dos Programas de Pós-graduação (PPG) fora da RMR com participação do bolsista BPP por avaliação quadrienal.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA13.ME2",
+    "nome": "Taxa PPG Excelência Fora da RMR",
+    "descricao": "Número de Programas de Pós-graduação (PPG) com participação do bolsista BPP com conceitos de excelência da CAPES (6 e 7) fora da RMR no quadriênio sobre o total de PPG com bolsistas BPP fora da RMR no mesmo quadriênio, desagregado pela grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_PPG_Excelencia_Fora_Da_RMR_quad,area,rde =((PPG_Excelencia_Com_Bolsista_BPP(ano,area,rde)) / (PPG_Com_Bolsistas_BPP(ano,area,rde)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   },
+   {
+    "code": "PA13.ME3",
+    "nome": "Taxa PPG Emergentes Fora da RMR",
+    "descricao": "Número de Programas de Pós-graduação (PPG) com participação do bolsista BPP que elevaram o conceito CAPES fora da RMR no quadriênio sobre o total de PPG com bolsistas BPP fora da RMR no mesmo quadriênio, desagregado pela grande área de conhecimento FACEPE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_PPG_Emergentes_Fora_Da_RMR_quad,area,rde =((PPG_Emergentes_Com_Bolsista_BPP(ano,area,rde)) / (PPG_Com_Bolsistas_BPP(ano,area,rde)))×100",
+    "pend": "P37",
+    "texto": "numerador e/ou denominador sem métrica simples no plano."
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo. O canvas ficou com 4 dos 6 parceiros (PC1.10 e PC3.1 dependem de G1 e G3). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas."
+ },
+ "pendencias": [
+  {
+   "id": "P36",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos",
+   "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P37",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "17 métricas compostas (PA1.ME4, PA1.ME8, PA1.ME12, PA3.ME2, PA4.ME2, PA4.ME3, PA4.ME5, PA5.ME2, PA5.ME4, PA6.ME2, PA7.ME3, PA8.ME2, PA9.ME2, PA9.ME3, PA11.ME2, PA13.ME2, PA13.ME3)",
+   "problema": "O numerador ou o denominador da fórmula não é métrica do plano. Os que mais se repetem são o número de bolsistas BPP (PA3.ME2, PA5.ME2, PA5.ME4, PA6.ME2, PA7.ME3, PA11.ME2) e o de respondentes do survey (PA8.ME2, PA9.ME2, PA9.ME3). Sem isso a fórmula não pode apontar para métricas, como no PBPG.",
+   "acao": "Criar as métricas simples que faltam, declarando uma vez as que se repetem (ex.: Quantidade Bolsistas BPP; Quantidade Bolsistas BPP Respondentes Survey).",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P38",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "Fórmulas",
+   "problema": "Nenhuma fórmula tem o bloco \"Onde:\". Há índices desencontrados: PA7.ME3 (ano × edital), PA9.ME2 e PA9.ME3 (edital na fórmula, ano na descrição), PA13.ME2 e PA13.ME3 (quad × ano), PA5.ME2 (\"condicao\" não aparece na descrição). A PA1.ME4 não tem o × 100. Na PA11.ME2 o título diz Taxa Permanência e a fórmula, Taxa_Fixacao.",
+   "acao": "Incluir o \"Onde:\" e unificar índices e nomes.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P39",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME11 e PA4.ME1",
+   "problema": "As duas se chamam \"Quantidade Publicações Coautoria Bolsistas\", mas medem coisas diferentes: a PA1.ME11, coautoria com autor atuante em Pernambuco; a PA4.ME1, coautoria com autor de outra organização. Na ontologia o nome identifica a métrica entre programas.",
+   "acao": "Dar nomes distintos (ex.: \"Quantidade Publicações Coautoria PE Bolsistas\" e \"Quantidade Publicações Coautoria Outras Organizações Bolsistas\").",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P40",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "Risco e custo de PA1 a PA5",
+   "problema": "O risco (e o custo da PA2) vem com justificativa entre parênteses. O catálogo define só a classe, e o .oml guarda só a classe: a justificativa não entrou.",
+   "acao": "Decidir se a justificativa sai ou vira limitação (LI).",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}
