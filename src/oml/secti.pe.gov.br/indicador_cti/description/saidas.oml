@@ -197,4 +197,8 @@ do programa"
 		base:nome "Estágios de pesquisa (campo ou laboratório) concluídos dentro dos prazos regulamentares"
 		base:id "SA48"
 	]
+	instance SA49 : canvas:Saida [
+		base:nome "Informações dos bolsistas compartilhadas com as Plataformas Lattes e Sucupira"
+		base:id "SA49"
+	]
 }
