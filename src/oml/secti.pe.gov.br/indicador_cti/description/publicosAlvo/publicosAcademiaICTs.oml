@@ -67,4 +67,12 @@ description <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publi
 		base:nome "Mulheres pesquisadoras doutoras"
 		base:id "PU1.16"
 	]
+	instance PU1.17 : canvas:PublicoAlvo [
+		base:nome "Fundações de apoio vinculadas às ICTs"
+		base:id "PU1.17"
+	]
+	instance PU1.18 : canvas:PublicoAlvo [
+		base:nome "Cursos de graduação"
+		base:id "PU1.18"
+	]
 }

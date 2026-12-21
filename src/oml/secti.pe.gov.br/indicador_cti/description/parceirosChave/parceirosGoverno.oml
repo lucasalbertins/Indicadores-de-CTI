@@ -40,26 +40,42 @@ description <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/par
 		base:id "PC1.9"
 	]
 	instance PC1.10 : canvas:ParceiroChave [
-		base:nome "Consulados e embaixadas"
+		base:nome "Secretarias e órgãos do governo estadual"
 		base:id "PC1.10"
 	]
 	
 	//Falta validação
 	instance PC1.11 : canvas:ParceiroChave [
-		base:nome "Órgãos da administração pública direta do Estado"
+		base:nome "Prefeituras, secretarias e órgãos municipais"
 		base:id "PC1.11"
 	]
 	instance PC1.12 : canvas:ParceiroChave [
-		base:nome "Órgãos públicos integrantes apoiadores"
+		base:nome "Ministério da CTI"
 		base:id "PC1.12"
 	]
 	instance PC1.13 : canvas:ParceiroChave [
-		base:nome "Órgãos privados integrantes apoiadores"
+		base:nome "Ministério da Educação"
 		base:id "PC1.13"
 	]
 	
 	instance PC1.14 : canvas:ParceiroChave [
 		base:nome "Ministério da Saúde"
 		base:id "PC1.14"
+	]
+	instance PC1.15 : canvas:ParceiroChave [
+		base:nome "Outros Ministérios e órgãos do governo federal"
+		base:id "PC1.15"
+	]
+	instance PC1.16 : canvas:ParceiroChave [
+		base:nome "Consulados e embaixadas"
+		base:id "PC1.16"
+	]
+	instance PC1.17 : canvas:ParceiroChave [
+		base:nome "Órgãos públicos em geral"
+		base:id "PC1.17"
+	]
+	instance PC1.18 : canvas:ParceiroChave [
+		base:nome "Agências públicas de regulação e controle"
+		base:id "PC1.18"
 	]
 }

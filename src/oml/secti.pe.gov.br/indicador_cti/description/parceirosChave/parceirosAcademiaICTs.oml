@@ -4,11 +4,11 @@ description <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/par
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
 	
 	instance PC3.1 : canvas:ParceiroChave [
-		base:nome "ICT (exceto IES)"
+		base:nome "ICT em geral"
 		base:id "PC3.1"
 	]
 	instance PC3.2 : canvas:ParceiroChave [
-		base:nome "IEs em geral"
+		base:nome "IES em geral"
 		base:id "PC3.2"
 	]
 	instance PC3.3 : canvas:ParceiroChave [

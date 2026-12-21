@@ -20,7 +20,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publi
 		base:id "PU2.4"
 	]
 	instance PU2.5 : canvas:PublicoAlvo [
-		base:nome "Instituições de Ensino Públicas ou Privadas"
+		base:nome "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco"
 		base:id "PU2.5"
 	]
 	instance PU2.6 : canvas:PublicoAlvo [
