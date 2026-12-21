@@ -129,7 +129,8 @@
    {"code": "PA9", "nome": "Qual o índice de empregabilidade, por atividade econômica, de egressos BFP em cargos de alto nível salarial (considerando natureza jurídica e atividade econômica) após 3 anos do fim da concessão da cota?", "re": ["RE.LP3"],
     "metricas": ["PA9.ME1", "PA9.ME2", "PA9.ME3"],
     "es": "Espera-se identificar a empregabilidade, a atuação em atividade econômica e a renda formal de egressos do BFP após 3 anos de egresso. A comparação será longitudinal (ao longo dos anos).",
-    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Alto", "risco": "Médio"},
+    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Alto", "risco": "Médio",
+    "pend": [{"id": "P73", "texto": "a pergunta considera a natureza jurídica do empregador, mas nenhuma métrica desagrega por ela."}]},
    {"code": "PA10", "nome": "Qual o quantitativo de patentes e programas de computador de egressos do BFP licenciados e comercializados?", "re": ["RE.LP2"],
     "metricas": ["PA10.ME1"],
     "es": "Espera-se identificar a evolução do licenciamento e comercialização da produção tecnológica (patentes e programas de computador) fomentada pelo BFP. A comparação será longitudinal (ao longo dos anos) do próprio BFP.",
@@ -203,7 +204,7 @@
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
   {"id": "P20", "programas": ["BFP"], "doc": "Plano", "onde": "PA6.ME2 e PA6.ME3",
    "problema": "São percentuais (PPGs de excelência, PPGs que elevaram o conceito), mas não têm fórmula, bloco \"Onde:\" nem métricas simples. A análise de padronização classificou como erro crítico. Entraram no .oml só com nome, descrição e fontes.",
-   "acao": "Escrever as fórmulas e criar as métricas simples (ex.: Quantidade PPGs Apoiados; Quantidade PPGs de Excelência Apoiados; Quantidade PPGs que Elevaram o Conceito).",
+   "acao": "Escrever as fórmulas e criar as métricas simples (ex.: Quantidade PPGs Apoiados; Quantidade PPGs de Excelência Apoiados; Quantidade PPGs que Elevaram o Conceito). Modelo que já existe na ontologia: \"Taxa PPG Excelência\" e \"Taxa PPG Emergentes\" (PBPG), calculadas como (PPGs apoiados com conceito 6 ou 7 / PPGs apoiados) × 100 e (PPGs apoiados que elevaram o conceito / PPGs apoiados) × 100, por quadriênio e grande área.",
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
   {"id": "P21", "programas": ["BFP"], "doc": "Plano", "onde": "Todas as métricas com fórmula",
    "problema": "Nenhuma fórmula tem o bloco \"Onde:\" descrevendo variáveis e índices (ano, area, rde, quartil, cnae). Na PA2.ME4 há um parêntese a mais em \"Publicacoes_ Bolsistas_Scopus((ano,area)\".",
@@ -220,6 +221,10 @@
   {"id": "P24", "programas": ["BFP"], "doc": "Plano", "onde": "PA3",
    "problema": "A pergunta fala em trabalhos \"orientados e/ou coorientados\", mas as três métricas descrevem só coorientação.",
    "acao": "Ajustar as métricas ou a pergunta.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P73", "programas": ["BFP"], "doc": "Plano", "onde": "PA9",
+   "problema": "A pergunta considera a \"natureza jurídica\" do empregador, além da atividade econômica, mas nenhuma das três métricas desagrega por natureza jurídica: elas desagregam por seção da CNAE, RDE e faixa de renda.",
+   "acao": "Incluir a natureza jurídica na desagregação das métricas (a RAIS/CAGED, FI2.2, já registra a do estabelecimento) ou tirá-la da pergunta.",
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"}
  ]
 }

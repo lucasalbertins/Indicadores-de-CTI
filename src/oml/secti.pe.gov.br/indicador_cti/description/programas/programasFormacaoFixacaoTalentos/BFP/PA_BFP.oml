@@ -104,6 +104,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		planoAvaliacao:temLimitacao PA8.LI1
 		planoAvaliacao:alinhaComResultado BFP:RE.MP3
 	]
+	// RESSALVA (P73): a pergunta considera a natureza jurídica do empregador, mas nenhuma métrica desagrega por ela.
 	instance PA9 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Qual o índice de empregabilidade, por atividade econômica, de egressos BFP em cargos de alto nível salarial (considerando natureza jurídica e atividade econômica) após 3 anos do fim da concessão da cota?"
 		base:id "PA9 - BFP"
