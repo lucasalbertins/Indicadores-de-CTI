@@ -1,0 +1,150 @@
+{
+ "pr": "PR16",
+ "nome": "BIA",
+ "nome_doc": "Programa de Bolsas de Incentivo Acadêmico",
+ "nome_programa": "BIA",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "Programa de Bolsas de Incentivo Acadêmico: incentiva a adaptação à vida acadêmica e a inserção em atividades de ensino, pesquisa e extensão de alunos egressos da rede pública de ensino com as melhores classificações no ENEM nas instituições públicas de ensino superior de Pernambuco, para evitar que abandonem o curso no primeiro ano por carência de recursos financeiros.",
+ "fonte_canvas": "squad3/BIA/Canvas da Estratégia BIA v.2 [padronizado][revisão Claude].docx",
+ "fonte_plano": "squad3/BIA/Plano de Avaliação BIA v2. [consolidado][revisão Claude].docx",
+ "canvas_versao": "V2",
+ "parceiros": [
+  {"code": "PC3.3", "doc": "ICT / IES – Federais e Estaduais"},
+  {"code": "PC3.10", "doc": "Escolas de ensino médio"},
+  {"code": "PC1.1", "doc": "SECTI-PE"}
+ ],
+ "fe": [
+  {"local": "FE5.OP1", "excluir": true, "pend": "P27", "texto": "Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas: ação do próprio programa, sem item na tabela."},
+  {"code": "FE.AM1", "local": "FE1.AM1", "pend": "P26", "doc": "Cortes e contingenciamento de recursos estaduais para CT&I", "texto": "código local; mapeado pelo sentido."},
+  {"code": "FE.AM24", "local": "FE4.AM1", "pend": "P26", "doc": "Evasão dos estudantes dos cursos de graduação", "texto": "código local; mapeado pelo sentido."},
+  {"code": "FE.AM13", "local": "FE2.AM1", "pend": "P26", "doc": "Estrutura administrativa de suporte ao Programa BIA insuficiente", "texto": "código local; mapeado pelo sentido."}
+ ],
+ "entradas": [
+  {"code": "EN1.1", "doc": "Orçamento estadual - FACEPE"},
+  {"code": "EN3.5", "doc": "Câmaras de assessoramento da FACEPE"},
+  {"code": "EN3.7", "doc": "Avaliadores externos e ad-hoc"},
+  {"code": "EN3.1", "doc": "RH FACEPE"},
+  {"code": "EN2.1", "doc": "Sistema AgilFAP"},
+  {"code": "EN5.1", "doc": "Estratégia Estadual CT&I"}
+ ],
+ "atividades": [
+  {"code": "AC1", "local": "AC1", "doc": "Gestão do ciclo de vida da concessão, divulgação, julgamento e resultados"},
+  {"code": "AC2", "local": "AC2", "doc": "Gestão das bolsas BIA"},
+  {"code": "AC3", "local": "AC3", "doc": "Acompanhamento técnico do BIA"},
+  {"code": "AC4", "local": "AC4", "doc": "Manutenção evolutiva e corretiva do AgilFAP"},
+  {"code": "AC6", "local": "AC5", "doc": "Monitoramento dos indicadores de desempenho e impacto"},
+  {"code": "AC7", "local": "AC6", "doc": "Avaliação do BIA"}
+ ],
+ "saidas": [
+  {"code": "SA1", "local": "SA1", "doc": "Edital gerenciado com sucesso"},
+  {"code": "SA2", "local": "SA2", "doc": "Cotas de bolsas implementadas e pagas"},
+  {"code": "SA3", "local": "SA3", "doc": "Relatórios de acompanhamento dos bolsistas BIA"},
+  {"code": "SA4", "local": "SA4", "doc": "AgilFAP em operação plena"},
+  {"code": "SA6", "local": "SA5", "doc": "Infográfico atualizado de Indicadores"},
+  {"code": "SA7", "local": "SA6", "doc": "Plano de Avaliação do BIA executado"}
+ ],
+ "publicos": [
+  {"code": "PU1.10", "tipo": "direto", "local": "PU.DI1.10", "doc": "Estudantes de graduação"},
+  {"code": "PU1.2", "tipo": "direto", "local": "PUDI1.2", "doc": "Pesquisadores com doutorado"},
+  {"tipo": "direto", "local": "sem código", "excluir": true, "pend": "P28", "texto": "Instituições de Ensino Superior Públicas: item sem código."},
+  {"code": "PU2.6", "tipo": "indireto", "local": "PU.IN2.6", "doc": "Escolas de ensino médio"},
+  {"code": "PU2.2", "tipo": "indireto", "local": "PU.IN2.2", "doc": "Órgãos do governo estadual"},
+  {"code": "PU2.3", "tipo": "indireto", "local": "PU.IN2.3", "doc": "Órgãos do governo municipal"},
+  {"code": "PU5.1", "tipo": "indireto", "local": "PU.IN5.1", "doc": "Cidadão e sociedade em geral"}
+ ],
+ "og": "Incentivar a adaptação à vida acadêmica e a inserção em atividades de ensino, pesquisa e extensão de alunos egressos da rede pública de ensino que obtiveram as melhores classificações no ENEM para as Instituições Públicas de Ensino Superior de Pernambuco, federais ou estaduais, buscando evitar que, por carência de recursos financeiros, estes alunos abandonem os cursos ainda no primeiro ano de estudo.",
+ "oe": {
+  "OB.ES1": "Minimizar a evasão universitária no primeiro ano de estudo por carência de recursos financeiros",
+  "OB.ES2": "Incentivar o aluno a dar continuidade na vida acadêmica concorrendo a programas de iniciação científica FACEPE a partir do segundo ano de graduação",
+  "OB.ES3": "Incentivar o aluno a desenvolver habilidades por meio de atividades relacionadas à sua graduação, como outros programas de iniciação científica, programas de extensão ou tecnológico e de estágio, a partir do segundo ano de graduação",
+  "OB.ES4": "Fortalecer o fluxo de talentos para a pós-graduação e diversos setores da economia"
+ },
+ "janelas": {
+  "curto": "[da concessão até o fim da vigência da bolsa]",
+  "médio": "[do fim da vigência até a conclusão do curso]",
+  "longo": "[após a conclusão do curso]"
+ },
+ "re": [
+  {"code": "RE.CP1", "prazo": "curto", "ob": ["OB.ES1"], "nome": "Redução da evasão e retenção de alunos vulneráveis no primeiro ano de graduação"},
+  {"code": "RE.MP1", "prazo": "médio", "ob": ["OB.ES2", "OB.ES3"], "nome": "Migração para programa PIBIC/FACEPE"},
+  {"code": "RE.MP2", "prazo": "médio", "ob": ["OB.ES2", "OB.ES3"], "nome": "Migração para outros programas (PIBIT/PET)"},
+  {"code": "RE.LP1", "prazo": "longo", "ob": ["OB.ES4"], "nome": "Elevação do percentual de egressos matriculados em programas de Mestrado (Acadêmico ou Profissional) em IES de Pernambuco"},
+  {"code": "RE.LP2", "prazo": "longo", "ob": ["OB.ES4"], "nome": "Inserção de egressos em posições estratégicas na indústria/setor público que demandem competências técnicas e analíticas avançadas"}
+ ],
+ "plano": {
+  "versao": "V2",
+  "pas": [
+   {"code": "PA1", "nome": "Qual a taxa de evasão dos bolsistas BIA em relação à evasão geral?", "re": ["RE.CP1"],
+    "metricas": ["PA1.ME1", "PA1.ME2", "PA1.ME3"],
+    "es": "Espera-se identificar a evasão dos bolsistas BIA nos cursos de graduação e comparar com a taxa de evasão geral do curso ao qual o bolsista é vinculado. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Médio", "risco": "Médio"},
+   {"code": "PA2", "nome": "Quantos bolsistas BIA migraram para o PIBIC/FACEPE e outros programas durante a graduação?", "re": ["RE.MP1"],
+    "metricas": ["PA2.ME1", "PA2.ME2"],
+    "es": "Espera-se identificar a migração de bolsistas BIA para PIBIC/FACEPE. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Baixo", "risco": "Baixo",
+    "pend": [{"id": "P31", "excluir": true, "texto": "PA2.ME3 (Taxa de Bolsistas Migrados para PIBIC/FACEPE) ficou fora: não tem fonte."},
+             {"id": "P32", "texto": "a pergunta inclui outros programas; as métricas medem só a migração para o PIBIC/FACEPE."}]},
+   {"code": "PA3", "nome": "Qual a evolução da empregabilidade do bolsista egresso BIA em setores estratégicos em Pernambuco?", "re": ["RE.LP2"],
+    "pend": [{"id": "P33", "excluir": true, "texto": "PA3.ME1 só tem o código; faltam métrica, escopo, método, custo e risco."}]},
+   {"code": "PA4", "nome": "Quantos alunos bolsistas egressos BIA estão matriculados em programas de mestrado acadêmico e profissional em IES pernambucanas?", "re": ["RE.LP1"],
+    "pend": [{"id": "P34", "excluir": true, "texto": "faltam métricas, escopo, método, custo e risco."}]}
+  ],
+  "metricas_fora": ["PA2.ME3"],
+  "metricas": [
+   {"code": "PA1.ME1", "nome": "Quantidade Evasão Bolsistas", "descricao": "Número anual de bolsistas BIA que evadiram do curso vinculado, desagregado pela grande área de conhecimento FACEPE, curso e RDE.", "fontes": ["FI2.1", "FI3.5"]},
+   {"code": "PA1.ME2", "nome": "Taxa Evasão Bolsista", "descricao": "Número anual de bolsistas BIA que evadiram do curso sobre o número total de bolsistas BIA desagregado pela grande área de conhecimento FACEPE, curso e RDE.", "fontes": ["FI2.1", "FI3.5"],
+    "formula": "Taxa_evasao_bolsista(ano,curso,af,rde) = Numero_bolsistas_BIA_desvinculados(ano,curso,af,rde) / Total_bolsistas_BIA(ano,curso,af,rde)", "pend": "P29", "texto": "sem × 100; índice af indefinido; denominador sem métrica simples."},
+   {"code": "PA1.ME3", "nome": "Taxa Evasão Bolsista e Evasão Geral", "descricao": "Evolução anual das taxas de evasão dos bolsistas BIA e da taxa de evasão do curso ao qual o bolsista pertence desagregado pela grande área de conhecimento FACEPE, curso e RDE.", "fontes": ["FI2.1", "FI3.5"], "pend": "P30", "texto": "comparação sem fórmula."},
+   {"code": "PA2.ME1", "nome": "Número de Bolsistas Migrados para PIBIC/FACEPE", "descricao": "Número absoluto de bolsistas BIA que migraram para bolsa PIBIC/FACEPE após o fim da bolsa, desagregados por semestre, grande área de conhecimento, curso e RDE.", "fontes": ["FI2.1"]},
+   {"code": "PA2.ME2", "nome": "Número Total de Concluintes da Bolsa BIA", "descricao": "Número absoluto de bolsistas BIA que encerraram a bolsa, desagregado por semestre, grande área de conhecimento, curso e RDE.", "fontes": ["FI2.1"]}
+  ]
+ },
+ "painel": {"situacao": "pendente", "canvas": true, "plano": true,
+  "nota": "Os documentos dizem PR16; a ontologia tinha PR50. Os .oml foram refeitos como PR16 (ver P25). O plano novo está menos completo que o PA_BIA.oml que já existia: PA3 e PA4 vieram sem métricas, e 10 métricas que estavam na ontologia não aparecem no documento (P35)."},
+ "pendencias": [
+  {"id": "P25", "programas": ["BIA"], "doc": "Canvas e plano × ontologia", "onde": "Número do programa",
+   "problema": "O canvas e o plano identificam o BIA como PR16 (título e \"[PR16.RE.CP1]\"); a ontologia o registrava como PR50. Os .oml novos usam PR16, como os documentos.",
+   "acao": "Confirmar o PR16. Se o correto for o PR50, os documentos precisam mudar e o .oml volta ao PR50.",
+   "quem": "Equipe", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P26", "programas": ["BIA"], "doc": "Canvas", "onde": "Fatores externos",
+   "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE4.AM1, FE2.AM1), não os da tabela final de 27/11/2026.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar.",
+   "quem": "Autoras", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P27", "programas": ["BIA"], "doc": "Canvas", "onde": "FE5.OP1",
+   "problema": "\"Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas\" é uma ação do próprio programa, não um fator fora do controle da gestão. Não há item equivalente na tabela. Ficou fora do .oml.",
+   "acao": "Tirar dos fatores externos ou trocar por uma oportunidade da tabela.",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P28", "programas": ["BIA"], "doc": "Canvas", "onde": "Público direto: Instituições de Ensino Superior Públicas",
+   "problema": "O item não tem código. A autora pediu para manter o texto original (\"o BIA impacta as IES públicas\"). As opções do catálogo são PU2.5 Instituições de Ensino Públicas ou Privadas e PU1.14 ICTs em geral; nenhuma diz IES públicas. Ficou fora do .oml. De passagem: \"PUDI1.2\" está sem o ponto (PU.DI1.2).",
+   "acao": "Escolher o código (PU2.5 ou PU1.14) ou pedir ao catálogo e à ontologia um público próprio para IES públicas.",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P29", "programas": ["BIA"], "doc": "Plano", "onde": "PA1.ME2",
+   "problema": "A taxa não tem o × 100; o índice \"af\" não está definido (nos outros planos é \"area\"); o denominador Total_bolsistas_BIA não é métrica do plano; falta o bloco \"Onde:\".",
+   "acao": "Corrigir a fórmula, criar a métrica simples do total de bolsistas e incluir o \"Onde:\".",
+   "quem": "Autoras", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P30", "programas": ["BIA"], "doc": "Plano", "onde": "PA1.ME3",
+   "problema": "Compara a taxa de evasão dos bolsistas com a evasão geral do curso, mas não tem fórmula nem a métrica da evasão geral do curso (fonte FI3.5). Entrou com nome, descrição e fontes.",
+   "acao": "Criar a métrica da evasão geral do curso e definir a comparação (diferença ou razão), com o \"Onde:\".",
+   "quem": "Autoras", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P31", "programas": ["BIA"], "doc": "Plano", "onde": "PA2.ME3",
+   "problema": "A Taxa de Bolsistas Migrados para PIBIC/FACEPE não tem fonte de informação (toda métrica precisa de pelo menos uma). A fórmula também não tem o × 100, mistura \"RDE\" e \"rde\" e não tem o \"Onde:\". Ficou fora do .oml.",
+   "acao": "Incluir a fonte (provavelmente FI2.1 Sistema AgilFAP, como as métricas que a compõem) e corrigir a fórmula.",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P32", "programas": ["BIA"], "doc": "Plano", "onde": "PA2",
+   "problema": "A pergunta inclui \"e outros programas\", mas as métricas medem só a migração para o PIBIC/FACEPE. O RE.MP2 (Migração para outros programas, PIBIT/PET) não tem pergunta.",
+   "acao": "Separar a pergunta (uma para o RE.MP1, outra para o RE.MP2) ou acrescentar métricas para os outros programas.",
+   "quem": "Autoras", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P33", "programas": ["BIA"], "doc": "Plano", "onde": "PA3",
+   "problema": "A PA3.ME1 só tem o código (sem título, descrição e fonte), e faltam escopo, método, custo e risco. Só a pergunta entrou no .oml.",
+   "acao": "Completar a PA3 (ver P35: a ontologia já tinha métricas para ela).",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P34", "programas": ["BIA"], "doc": "Plano", "onde": "PA4",
+   "problema": "Faltam métricas, escopo, método, custo e risco. Só a pergunta entrou no .oml.",
+   "acao": "Completar a PA4 (ver P35: a ontologia já tinha métricas para ela).",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P35", "programas": ["BIA"], "doc": "Plano × ontologia", "onde": "PA2, PA3 e PA4",
+   "problema": "O PA_BIA.oml que já estava no repositório tinha conteúdo que o plano novo não tem: PA2.ME4 e PA2.ME5 (migração para outros programas), PA3.ME1 a PA3.ME3 (bolsistas empregados), PA4.ME1 a PA4.ME5 (matriculados em PPGs acadêmicos e profissionais) e escopo e método da PA3 e da PA4. Como o .oml segue o documento, esse conteúdo saiu.",
+   "acao": "Recuperar essas métricas no plano (a versão anterior está no git, commit 8433a80, arquivo PA_BIA.oml) ou confirmar que foram retiradas de propósito.",
+   "quem": "Autoras", "gravidade": "impede", "situacao": "aberta"}
+ ]
+}
