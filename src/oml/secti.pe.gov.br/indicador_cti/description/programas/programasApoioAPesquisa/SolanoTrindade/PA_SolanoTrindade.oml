@@ -1,0 +1,463 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/PA_SolanoTrindade#> as PA_SolanoTrindade {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesBasesAcademicasCientificasEducacionais#> as fontesBasesAcademicasCientificasEducacionais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/SolanoTrindade#> as SolanoTrindade
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: squad1/PR26. Solano Trindade/Plano Avaliacao Solano Trindade (v2) consolidado.docx (versão 18/11/2026, validado com a FACEPE).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Programa de Apoio a Estudos Étnico-raciais Solano Trindade"
+		base:id "PA-PR26"
+		base:versao "v2 (18/11/2026)"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9, PA10, PA11
+	]
+
+	// Perguntas de Avaliação (PA)
+	// RESSALVA (P72): limitação (PA1.LI) em branco no plano.
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a taxa de atendimento da demanda do Programa de Apoio a Estudos Étnico-raciais Solano Trindade?"
+		base:id "PA1 - SolanoTrindade"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2, PA1.ME3
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP1
+	]
+	// RESSALVA (P72): limitação (PA2.LI) em branco no plano.
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a taxa de execução financeira dos projetos apoiados pelo Programa de Apoio a Estudos Étnico-raciais Solano Trindade?"
+		base:id "PA2 - SolanoTrindade"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP1
+	]
+	// RESSALVA (P72): limitação (PA3.LI) em branco no plano.
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução do número de NEABs, NEABIs e grupos de pesquisa correlatos apoiados diretamente pelo Programa de Apoio a Estudos Étnico-raciais Solano Trindade?"
+		base:id "PA3 - SolanoTrindade"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA3.ME1
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP2
+	]
+	// RESSALVA (P67): a limitação está rotulada PA2.LI no plano; entrou como limitação da PA4.
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida os projetos apoiados fortaleceram a capacidade institucional e a continuidade de atuação dos NEABs, NEABIs e grupos correlatos?"
+		base:id "PA4 - SolanoTrindade"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP2
+	]
+	// RESSALVA (P72): limitação (PA5.LI) em branco no plano.
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a taxa de interiorização do Programa de Apoio a Estudos Étnico-raciais Solano Trindade?"
+		base:id "PA5 - SolanoTrindade"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2, PA5.ME3, PA5.ME4
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP3
+	]
+	// RESSALVA (P68): o plano tem duas métricas PA6.ME2; a segunda (volume de ações extensionistas) entrou como PA6.ME3.
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa promove a integração entre pesquisa e a realização de extensão acadêmica?"
+		base:id "PA6 - SolanoTrindade"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA6.ME1, PA6.ME2, PA6.ME3
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:temLimitacao PA6.LI1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP4
+	]
+	instance PA7 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa contribuiu para subsidiar a formulação de políticas públicas de ações afirmativas étnico-raciais?"
+		base:id "PA7 - SolanoTrindade"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA7.ME1, PA7.ME2
+		planoAvaliacao:temEscopo PA7.ES
+		planoAvaliacao:temMetodologia PA7.MA1
+		planoAvaliacao:temLimitacao PA7.LI1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.MP1
+	]
+	instance PA8 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a participação de pesquisadoras cis ou trans (transexual, transgênero ou travesti), negras (pretas e pardas), indígenas, quilombolas, ciganas na coordenação dos projetos apoiados pelo Programa?"
+		base:id "PA8 - SolanoTrindade"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA8.ME1, PA8.ME2
+		planoAvaliacao:temEscopo PA8.ES
+		planoAvaliacao:temMetodologia PA8.MA1
+		planoAvaliacao:temLimitacao PA8.LI1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.CP5
+	]
+	instance PA9 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quais soluções tecnológicas e inovações foram desenvolvidas pelos projetos apoiados pelo Programa?"
+		base:id "PA9 - SolanoTrindade"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA9.ME1, PA9.ME2
+		planoAvaliacao:temEscopo PA9.ES
+		planoAvaliacao:temMetodologia PA9.MA1
+		planoAvaliacao:temLimitacao PA9.LI1
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.MP2
+	]
+	instance PA10 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Houve redução das desigualdades étnico-raciais no acesso a oportunidades de CT&I em Pernambuco após a implementação do Programa?"
+		base:id "PA10 - SolanoTrindade"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA10.ME1, PA10.ME2
+		planoAvaliacao:temEscopo PA10.ES
+		planoAvaliacao:temMetodologia PA10.MA1
+		planoAvaliacao:temLimitacao PA10.LI1, PA10.LI2
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.LP1
+	]
+	instance PA11 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como evoluiu a produção científica relacionada ao enfrentamento do racismo e à redução das desigualdades étnico-raciais após o Programa?"
+		base:id "PA11 - SolanoTrindade"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA11.ME1
+		planoAvaliacao:temEscopo PA11.ES
+		planoAvaliacao:temMetodologia PA11.MA1
+		planoAvaliacao:temLimitacao PA11.LI1, PA11.LI2
+		planoAvaliacao:alinhaComResultado SolanoTrindade:RE.LP2
+	]
+
+	// Métricas - PA1
+	// RESSALVA (P71): nome reaproveitado do PPSUS; no plano é Propostas submetidas no Programa (demanda).
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Quantidade Propostas Submetidas"
+		base:descricao "Propostas submetidas no Programa (demanda): número de propostas submetidas, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA1.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Propostas contratadas pelo Programa"
+		base:descricao "Número de propostas contratadas, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA1.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P67): a fonte está rotulada PA1.ME2.FI2.1 no plano.
+	// Fórmula: TADP_e,r=((PC_e,r) / (PS_e,r))×100
+	instance PA1.ME3 : metricas:metrica [
+		base:nome "Taxa de atendimento da demanda do Programa"
+		base:descricao "Proporção de propostas contratadas em relação ao total de propostas submetidas, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Resultado em percentual."
+		base:id "PA1.ME3 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Total dos recursos financeiros disponibilizados"
+		base:descricao "Somatório dos valores disponibilizados no edital, aprovados/contratados e executados, por rubrica (custeio, capital e bolsas), relacionados aos projetos aprovados/contratados, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA2.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// Fórmula: TEF_e,r,u=((∑[→](RE_e,r,u)) / (∑[→](RC_e,r,u)))×100
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Taxa de execução financeira do Programa"
+		base:descricao "Proporção do somatório dos recursos executados em relação ao total dos recursos contratados dos projetos aprovados, por rubrica (custeio, capital e bolsas), por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Resultado em percentual."
+		base:id "PA2.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA3
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Número de NEABs, NEABIs e grupos de pesquisa correlatos relacionados aos projetos apoiados pelo Programa"
+		base:descricao "Número de NEABs, NEABIs e grupos de pesquisa correlatos relacionados aos projetos apoiados pelo Programa, por edital/ano, por instituição proponente e Região de Desenvolvimento do Estado."
+		base:id "PA3.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA4
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	// Fórmula: PNEAB_e,r=((NPA_e,r) / (NPT_e,r))×100
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Proporção de projetos apoiados relacionados a NEABs, NEABIs e grupos de pesquisa correlatos"
+		base:descricao "Número de projetos apoiados relacionados a NEABs, NEABIs e grupos de pesquisa correlatos em relação ao total de projetos apoiados pelo Programa, por edital/ano, por instituição proponente e Região de Desenvolvimento do Estado. Resultado em percentual."
+		base:id "PA4.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Número de pesquisadores relacionados aos projetos que contemplam os NEABs, NEABIs e grupos correlatos"
+		base:descricao "Número de pesquisadores relacionados aos projetos que contemplam os NEABs, NEABIs e grupos correlatos, por edital/ano, grau de instrução (graduação, mestrado ou doutorado), por instituição proponente e Região de Desenvolvimento do Estado."
+		base:id "PA4.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	// RESSALVA (P67): a fonte FI2.14 está rotulada PA4.ME2 no plano.
+	instance PA4.ME3 : metricas:metrica [
+		base:nome "Número de itens relacionados ao fortalecimento institucional de NEABs, NEABIs e grupos de pesquisa correlatos"
+		base:descricao "Número de itens relacionados ao fortalecimento institucional de NEABs, NEABIs e grupos de pesquisa correlatos descritos diretamente nos projetos apoiados (exemplos: equipes de pesquisa ativas, participação ou realização de eventos, divulgação/difusão de informações para os integrantes, insumos para elaboração de material didático, promoção de parcerias formais, projetos continuados, infraestrutura de pesquisa, entre outras)."
+		base:id "PA4.ME3 - SolanoTrindade"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA5
+	// RESSALVA (P71): nome reaproveitado do Pernambucanas Inovadoras.
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Quantidade Total Projetos Aprovados"
+		base:descricao "Número de projetos aprovados, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA5.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P71): nome reaproveitado do PPSUS; no plano é Taxa de interiorização dos projetos do Programa.
+	// RESSALVA (P69): a legenda da fórmula usa o índice a (TI_e,a, PAI_e,a, PAT_e,a), que a fórmula não tem.
+	// Fórmula: TI_e=((PAI_e) / (PAT_e))×100
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Participação Projetos no Interior"
+		base:descricao "Taxa de interiorização dos projetos do Programa: número de projetos aprovados de ICTs localizadas fora da Região Metropolitana do Recife em relação ao número total de projetos aprovados, por edital/ano. Resultado em percentual."
+		base:id "PA5.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P71): nome reaproveitado do PPSUS.
+	instance PA5.ME3 : metricas:metrica [
+		base:nome "Volume Recursos Aprovados"
+		base:descricao "Volume de recursos financeiros dos projetos aprovados, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA5.ME3 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P71): nome reaproveitado do PPSUS; no plano é Taxa de interiorização dos recursos financeiros do Programa.
+	// RESSALVA (P69): a legenda define ∑RAI_e duas vezes; a segunda deveria ser ∑RAT_e.
+	// Fórmula: TIRF_e=((∑[→](RAI_e)) / (∑[→](RAT_e)))×100
+	instance PA5.ME4 : metricas:metrica [
+		base:nome "Participação Recursos no Interior"
+		base:descricao "Taxa de interiorização dos recursos financeiros do Programa: volume dos recursos financeiros de projetos aprovados de ICTs localizadas fora da Região Metropolitana do Recife em relação ao total de recursos financeiros de todos os projetos aprovados, por edital/ano. Resultado em percentual."
+		base:id "PA5.ME4 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA6
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Projetos com pesquisa e extensão integradas"
+		base:descricao "Número de projetos com atividades de extensão executadas e vinculadas à pesquisa, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA6.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// PENDENTE (P66): fonte FI2.14 fora (não existe no catálogo nem na ontologia).
+	// RESSALVA (P67): a fonte FI2.14 está rotulada PA6.ME3 no plano.
+	// Fórmula: TIE_e,r=((PE_e,r) / (PT_e,r))×100
+	instance PA6.ME2 : metricas:metrica [
+		base:nome "Taxa de integração pesquisa-extensão do Programa"
+		base:descricao "Proporção dos projetos apoiados que executaram atividades de extensão vinculadas aos resultados da pesquisa em relação ao total de projetos apoiados, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Resultado em percentual."
+		base:id "PA6.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P68): no plano esta métrica também é PA6.ME2.
+	instance PA6.ME3 : metricas:metrica [
+		base:nome "Volume de ações extensionistas desenvolvidas"
+		base:descricao "Somatório do número de ações extensionistas desenvolvidas a partir dos projetos apoiados, por tipo de ação, edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente e da ação extensionista). Exemplos de ação: oferta de cursos e/ou oficinas, participação em seminários e/ou palestras, prestação de serviços assistenciais/orientações, elaboração de materiais didáticos, entre outras."
+		base:id "PA6.ME3 - SolanoTrindade"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA7
+	instance PA7.ME1 : metricas:metrica [
+		base:nome "Principais insumos produzidos pelos projetos apoiados para subsidiar a formulação de políticas públicas afirmativas"
+		base:descricao "Principais insumos produzidos pelos projetos apoiados para subsidiar a formulação de políticas públicas afirmativas, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Exemplos: mapeamento e diagnóstico situacional, desagregados por território e interseção; evidências de efetividade de políticas existentes, análises de custo, custo-efetividade e impacto; avaliação com egressos; elaboração e revisão de protocolos, entre outros."
+		base:id "PA7.ME1 - SolanoTrindade"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA7.ME2 : metricas:metrica [
+		base:nome "Número de projetos apoiados que produziram subsídios para a formulação e revisão de políticas públicas afirmativas"
+		base:descricao "Número de projetos apoiados que produziram subsídios para a formulação e revisão de políticas públicas afirmativas, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA7.ME2 - SolanoTrindade"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA8
+	instance PA8.ME1 : metricas:metrica [
+		base:nome "Número de projetos desagregado pelo perfil racial, étnico e de gênero dos coordenadores"
+		base:descricao "Número de projetos desagregado pelo perfil racial, étnico e de gênero dos coordenadores, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Gênero: homem ou mulher (cis ou trans); raça/cor: branca, amarela, preta, parda, indígena (classificação do IBGE); étnico: indígena, quilombola e/ou cigana."
+		base:id "PA8.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P71): nome parecido com o da Taxa Diversidade Social dos Projetos (Pernambucanas Inovadoras), que mede integrantes, não a coordenação.
+	// Fórmula: TDS_e,r=((NDS_e,r) / (NTP_e,r))×100
+	instance PA8.ME2 : metricas:metrica [
+		base:nome "Taxa de Diversidade Social do Programa"
+		base:descricao "Percentual de projetos coordenados por mulheres cis ou trans (transexual, transgênero ou travesti), negras (pretas e pardas), indígenas, quilombolas, ciganas, em relação ao total de coordenadores dos projetos (nº de projetos), por edital/ano e Região de Desenvolvimento de Pernambuco (RDE)."
+		base:id "PA8.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA9
+	instance PA9.ME1 : metricas:metrica [
+		base:nome "Soluções tecnológicas e inovações desenvolvidas"
+		base:descricao "Número de soluções tecnológicas e inovações com evidência de desenvolvimento classificado por categoria (produto ou processo), tipo, estágio/grau de desenvolvimento, por edital/ano e Região de Desenvolvimento do Estado (localização da instituição proponente)."
+		base:id "PA9.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P71): nome reaproveitado do PPSUS; no plano é Taxa de inovação tecnológica do Programa.
+	// RESSALVA (P70): taxa sem fórmula no plano.
+	instance PA9.ME2 : metricas:metrica [
+		base:nome "Taxa de Inovação por Edital"
+		base:descricao "Taxa de inovação tecnológica do Programa: proporção de projetos concluídos que produziram ao menos uma inovação documentada segundo critério operacional do Programa, por edital/ano e Região de Desenvolvimento do Estado."
+		base:id "PA9.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA10
+	instance PA10.ME1 : metricas:metrica [
+		base:nome "Número de coordenadores dos projetos de pesquisa (APQ) apoiados na FACEPE, desagregados pelo perfil racial, étnico e de gênero"
+		base:descricao "Número de coordenadores de todos os projetos de pesquisa (APQ) apoiados na FACEPE em execução, desagregados pelo perfil racial, étnico e de gênero, com perfil no AgilFAP atualizado nos últimos 5 anos, por ano e Região de Desenvolvimento do Estado (localização da instituição proponente). Gênero: homem ou mulher (cis ou trans); raça/cor: branca, amarela, preta, parda, indígena (classificação do IBGE); étnico: indígena, quilombola e/ou cigana."
+		base:id "PA10.ME1 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P70): o campo Fórmula está em branco no plano.
+	instance PA10.ME2 : metricas:metrica [
+		base:nome "Taxa de Inclusão étnico-racial nos projetos da FACEPE"
+		base:descricao "Percentual de coordenadoras dos projetos de pesquisa (APQ) apoiados na FACEPE autodeclaradas mulher cis ou trans (transexual, transgênero ou travesti), desde que negra (preta ou parda), indígena, quilombola ou cigana, em relação ao total de coordenadores dos projetos de pesquisa (APQ) apoiados na FACEPE em execução, com perfil no AgilFAP atualizado nos últimos 5 anos, por ano e Região de Desenvolvimento de Pernambuco (RDE)."
+		base:id "PA10.ME2 - SolanoTrindade"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA11
+	// RESSALVA (P67): as fontes estão rotuladas PA11.ME2 e PA11.M2 no plano, que não tem PA11.ME2.
+	instance PA11.ME1 : metricas:metrica [
+		base:nome "Produção Científica derivada dos projetos apoiados"
+		base:descricao "Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos, e mais dissertações e teses defendidas, pelos pesquisadores e integrantes dos projetos apoiados, por ano e Região de Desenvolvimento de Pernambuco (RDE)."
+		base:id "PA11.ME1 - SolanoTrindade"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.3
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Verificar o potencial de desenvolvimento de pesquisas relacionadas aos objetivos do Programa e a taxa de atendimento desse potencial."
+		base:id "PA1.ES - SolanoTrindade"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - SolanoTrindade"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Verificar a eficiência da execução financeira dos projetos contratados. A execução financeira é uma referência para análise de outras métricas."
+		base:id "PA2.ES - SolanoTrindade"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - SolanoTrindade"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Acompanhar a evolução do número de NEABs, NEABIs e grupos de pesquisa correlatos relacionados com os projetos apoiados pelo Programa."
+		base:id "PA3.ES - SolanoTrindade"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - SolanoTrindade"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Analisar a relação dos projetos apoiados pelo Programa com os NEABs, NEABIs e grupos de pesquisa correlatos existentes no estado."
+		base:id "PA4.ES - SolanoTrindade"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - SolanoTrindade"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Medir a taxa de interiorização do Programa em relação ao número de projetos e volume de recursos financeiros a eficiência da política nesse sentido."
+		base:id "PA5.ES - SolanoTrindade"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - SolanoTrindade"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a capacidade do Programa de estimular a realização de ações extensionistas relacionadas a ações afirmativas étnico-racial para redução das desigualdades étnico-raciais."
+		base:id "PA6.ES - SolanoTrindade"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - SolanoTrindade"
+	]
+	instance PA7.ES : planoAvaliacao:escopo [
+		base:descricao "Identificar e mensurar os principais insumos e subsídios produzidos para apoiar a elaboração e o avanço das políticas públicas afirmativas étnico-raciais."
+		base:id "PA7.ES - SolanoTrindade"
+	]
+	instance PA7.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA7.MA1 - SolanoTrindade"
+	]
+	instance PA8.ES : planoAvaliacao:escopo [
+		base:descricao "Quantificar a implementação dos critérios de promoção da diversidade social no Programa."
+		base:id "PA8.ES - SolanoTrindade"
+	]
+	instance PA8.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA8.MA1 - SolanoTrindade"
+	]
+	instance PA9.ES : planoAvaliacao:escopo [
+		base:descricao "Verificar a capacidade do Programa de promover e estimular o desenvolvimento de inovações tecnológicas com vistas a promoção de igualdade étnico-racial, no contexto pernambucano."
+		base:id "PA9.ES - SolanoTrindade"
+	]
+	instance PA9.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA9.MA1 - SolanoTrindade"
+	]
+	instance PA10.ES : planoAvaliacao:escopo [
+		base:descricao "Calcular o número de coordenadoras em todos os projetos APQ em execução na FACEPE (como uma proxy do acesso a oportunidades de CT&I em Pernambuco) autodeclaradas: mulher cis ou trans (transexual, transgênero ou travesti), desde que negra (preta ou parda), indígena, quilombola ou cigana, e a respectiva taxa de participação desse grupo no total dos projetos da FACEPE. O subgrupo de mulheres trans, independente de raça/cor e etnia, é mais vulnerável que as mulheres cis."
+		base:id "PA10.ES - SolanoTrindade"
+	]
+	instance PA10.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA10.MA1 - SolanoTrindade"
+	]
+	instance PA11.ES : planoAvaliacao:escopo [
+		base:descricao "Acompanhar a produção científica dos integrantes dos projetos apoiados até 3 anos após o encerramento do projeto."
+		base:id "PA11.ES - SolanoTrindade"
+	]
+	instance PA11.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA11.MA1 - SolanoTrindade"
+	]
+
+	// Limitações
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "“Fortalecimento institucional” exige critérios comuns; evitar dupla contagem e distinguir melhoria institucional de atuação pontual."
+	]
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A oferta de ações extensionista não garante o acesso e o alcance às respectivas ações."
+	]
+	instance PA7.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A produção do insumo não garante a sua utilização pelos formuladores das políticas públicas."
+	]
+	instance PA8.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A possível baixa participação de mulheres trans (transexual, transgênero ou travesti), negras (pretas e pardas), indígenas, quilombolas, ciganas na coordenação dos projetos apoiados não significa que elas estejam sendo excluídas do processo. Seria preciso confrontar esse resultado com a participação desse grupo no Sistema de CT&I do estado."
+	]
+	instance PA9.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O tipo da solução tecnológica e inovação desenvolvidas e o estágio/grau de desenvolvimento é autodeclaratório e não precisa de comprovação ou validação por parte da FACEPE."
+	]
+	instance PA10.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Depende da autodeclaração dos pesquisadores e bolsistas da FACEPE."
+	]
+	instance PA10.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Múltiplos fatores externos como as políticas afirmativas de outras instituições no âmbito do governo federal, estadual e municipal podem impactar na métrica, desde o fortalecimento da autodeclaração ao aprimoramento das competências científicas do público alvo."
+	]
+	instance PA11.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O Currículo Lattes e Google Scholar podem ter omissões e duplicidades. Volume não mede isoladamente qualidade, impacto social ou causalidade."
+	]
+	instance PA11.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Outros fatores externos, como outras fontes de recursos como CNPq, CAPES, FINEP, influenciam a capacidade e produção científica do pesquisador."
+	]
+}

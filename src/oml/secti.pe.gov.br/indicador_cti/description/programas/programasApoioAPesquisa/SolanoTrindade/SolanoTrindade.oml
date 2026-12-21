@@ -1,0 +1,202 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/SolanoTrindade#> as SolanoTrindade {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/PA_SolanoTrindade#> as PA_SolanoTrindade
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: squad1/PR26. Solano Trindade/Canvas Estrategia Solano Trindade (v2) consolidado.docx (versão 18/11/2026, validado com a FACEPE).
+	instance CanvasPR26 : canvas:canvas [
+		base:nome "Canvas do Programa de Apoio a Estudos Étnico-raciais Solano Trindade"
+		base:id "C-PR26"
+		base:versao "v2 (18/11/2026)"
+		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES).
+		// PENDENTE (P58): PC3.14 FORPROEX (Fórum de Pró-Reitores de Extensão das Instituições Públicas de Educação Superior Brasileiras): não existe no catálogo nem na ontologia.
+		// PENDENTE (P58): PC3.15 Associação Brasileira de Pesquisadores Negros (ABPN): não existe no catálogo nem na ontologia.
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosEmpresas:PC4.6
+		// RESSALVA (P61): FE.OP8 código de numeração anterior; o texto é o do FE.OP10 na tabela final.
+		// RESSALVA (P61): FE.OP16 código de numeração anterior; o texto é o do FE.OP5 na tabela final.
+		// RESSALVA (P61): FE.AM12 código de numeração anterior; o texto é o do FE.AM13 na tabela final.
+		// RESSALVA (P61): FE.AM14 código de numeração anterior; o texto é o do FE.AM15 na tabela final.
+		canvas:condicionadoPor fatoresExternos:FE.OP1, fatoresExternos:FE.OP4, fatoresExternos:FE.OP10, fatoresExternos:FE.OP5, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM13, fatoresExternos:FE.AM15
+		// RESSALVA (G5): EN2.5 Documentos, propostas e projetos dos proponentes: é o EN2.5 do catálogo, mas na ontologia esse sentido está no EN5.7 (o EN2.5 da ontologia é Desafios governamentais).
+		// PENDENTE (P59): EN5.7 Estratégia Nacional de CT&I: no catálogo o EN5.7 está sem texto e na ontologia o EN5.7 é Proposta preliminar e detalhada de projetos.
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.7, entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.7, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
+		// PENDENTE (P62): AC2 Atuação da Comissão de Equidade, Diversidade e Inclusão (CEDI/FACEPE): não há atividade-chave equivalente na ontologia.
+		// RESSALVA (P63): AC4 Liberação de recursos e concessão de bolsas ligada ao AC28 Desembolso de recursos (a concessão de bolsas não tem par direto).
+		// RESSALVA (P63): AC6 Seminários de acompanhamento ligados ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação).
+		// RESSALVA (P63): AC7 Avaliação dos relatórios técnicos parciais ligada ao AC17 Monitoramento e avaliação dos projetos (aproximação).
+		// RESSALVA (P64): AC7 segunda atividade numerada AC7 no canvas (deveria ser AC8).
+		canvas:executa atividadeChave:AC1, atividadeChave:AC27, atividadeChave:AC28, atividadeChave:AC29, atividadeChave:AC36, atividadeChave:AC17, atividadeChave:AC31
+		canvas:geraSaidas saida:SA35, saida:SA46, saida:SA2, saida:SA8, saida:SA3, saida:SA40
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.MP1, RE.MP2, RE.LP1, RE.LP2
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6, OB.ES7
+	]
+
+	instance PR26 : programa:programaCTI [
+		base:nome "Solano Trindade"
+		base:descricao "Solano Trindade: apoia projetos de pesquisa científica, tecnológica e de inovação, em diálogo com a extensão acadêmica, que contribuam para a promoção da igualdade étnico-racial e o enfrentamento do racismo em Pernambuco."
+		base:id "PR26"
+		programa:temCanvas CanvasPR26
+		programa:temPlanoAvaliacao PA_SolanoTrindade:PAV1
+	]
+
+	// Relações SolanoTrindade --> Público-alvo
+	relation instance PR26.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR26.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	relation instance PR26.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	relation instance PR26.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "direto"
+	]
+	// PENDENTE (P60): PU1.20 Pesquisadoras negras, indígenas, quilombolas e ciganas: não existe no catálogo nem na ontologia.
+	// PENDENTE (P60): PU1.21 Pesquisadoras trans (transexual, transgênero ou travesti): não existe no catálogo nem na ontologia.
+	relation instance PR26.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+	relation instance PR26.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+	relation instance PR26.direcionadoA.PU5.3 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosSociedadeTerceiroSetor:PU5.3
+		base:tipo "indireto"
+	]
+	relation instance PR26.direcionadoA.PU5.4 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosSociedadeTerceiroSetor:PU5.4
+		base:tipo "indireto"
+	]
+	relation instance PR26.direcionadoA.PU5.2 : canvas:direcionadoA [
+		from CanvasPR26
+		to publicosSociedadeTerceiroSetor:PU5.2
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Apoiar o desenvolvimento de projetos de pesquisa científica, tecnológica e de inovação, em diálogo com a extensão acadêmica, que contribuam para promoção da igualdade étnico-raciais e enfrentamento do racismo em Pernambuco."
+		base:id "OB.GE - SolanoTrindade"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar o desenvolvimento de pesquisas científicas relacionadas ao enfrentamento do racismo e de redução das desigualdades étnico-raciais na sociedade"
+		base:id "OB.ES1 - SolanoTrindade"
+		canvas:buscaAtingir RE.CP1, RE.LP2
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer os Núcleos de Estudos Afro-Brasileiros (NEABs), Núcleos de Estudos Afro-Brasileiros e Indígenas (NEABIs) e grupos de pesquisa correlatas nas IES e ICTs de Pernambuco"
+		base:id "OB.ES2 - SolanoTrindade"
+		canvas:buscaAtingir RE.CP2
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar a interiorização da pesquisa científica, tecnológica e de inovação que contribuam para promoção da igualdade étnico-raciais e combate ao racismo em Pernambuco"
+		base:id "OB.ES3 - SolanoTrindade"
+		canvas:buscaAtingir RE.CP3
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a relação entre a pesquisa e a extensão acadêmica, mediante projetos que investiguem e promovam ações de redução das desigualdades étnico-raciais"
+		base:id "OB.ES4 - SolanoTrindade"
+		canvas:buscaAtingir RE.CP4
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Contribuir para o avanço das políticas públicas de ações afirmativas étnico-raciais"
+		base:id "OB.ES5 - SolanoTrindade"
+		canvas:buscaAtingir RE.MP1, RE.LP1
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar a diversidade social (racial, étnica e de gênero) nos programas de CT&I do estado"
+		base:id "OB.ES6 - SolanoTrindade"
+		canvas:buscaAtingir RE.CP5, RE.LP1
+	]
+	instance OB.ES7 : canvas:ObjetivoEspecifico [
+		base:nome "Fomentar o desenvolvimento de soluções tecnológicas e inovações voltados para promoção de igualdade étnico-racial, no contexto pernambucano"
+		base:id "OB.ES7 - SolanoTrindade"
+		canvas:buscaAtingir RE.MP2, RE.LP2
+	]
+
+	// Resultados Esperados
+	// Curto Prazo [durante o período de execução do projeto, até 24 meses]
+	// RESSALVA (P64): erros de digitação corrigidos (enfrentamentodo, etnicos-raciais).
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Fortalecer o desenvolvimento de pesquisas em temas relacionados aos estudos étnico-raciais e de enfrentamento do racismo em Pernambuco"
+		base:id "RE.CP1 - SolanoTrindade"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento institucional dos NEABs, NEABIs e grupos de pesquisa correlatas"
+		base:id "RE.CP2 - SolanoTrindade"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Maior participação do interior do estado no desenvolvimento da pesquisa científica, tecnológica e de inovação que contribuam para promoção da igualdade étnico-raciais e combate ao racismo"
+		base:id "RE.CP3 - SolanoTrindade"
+		canvas:prazo "curto"
+	]
+	instance RE.CP4 : canvas:ResultadoEsperado [
+		base:nome "Execução de atividades de extensão acadêmica com ações afirmativas étnico-raciais para redução das desigualdades étnico-raciais"
+		base:id "RE.CP4 - SolanoTrindade"
+		canvas:prazo "curto"
+	]
+	instance RE.CP5 : canvas:ResultadoEsperado [
+		base:nome "Maior participação de pesquisadoras cis ou trans (transexual, transgênero ou travesti), negras (pretas e pardas), indígenas, quilombolas, ciganas na coordenação dos projetos de pesquisa científica, tecnológica e de inovação do estado"
+		base:id "RE.CP5 - SolanoTrindade"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo [de 3 a 4 anos depois do encerramento do projeto]
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Produção de subsídios para a formulação de políticas públicas que visem alcançar a igualdade de direitos e oportunidades e o potencial de transformação social para as pessoas negras, indígenas, quilombolas e ciganas"
+		base:id "RE.MP1 - SolanoTrindade"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Desenvolvimento de soluções tecnológicas e inovações voltadas para promoção de igualdade étnico-racial, no contexto pernambucano"
+		base:id "RE.MP2 - SolanoTrindade"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo [5 anos após o encerramento do projeto]
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Redução das desigualdades étnico-raciais e democratização do acesso a oportunidades na CT&I pernambucana"
+		base:id "RE.LP1 - SolanoTrindade"
+		canvas:prazo "longo"
+	]
+	// RESSALVA (P65): o plano associa este resultado a OB.ES2, OB.ES4 e OB.ES6; o .oml segue o canvas (OB.ES1 e OB.ES7).
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Consolidação da produção científica, tecnológica e de inovação relacionadas ao enfrentamento do racismo e de redução das desigualdades étnico-raciais na sociedade"
+		base:id "RE.LP2 - SolanoTrindade"
+		canvas:prazo "longo"
+	]
+}
