@@ -129,10 +129,9 @@
    "doc": "Manutenção evolutiva e corretiva do AgilFAP"
   },
   {
+   "code": "AC39",
    "local": "AC5",
-   "excluir": true,
-   "pend": "P42",
-   "texto": "Compartilhamento de informações com as Plataformas Lattes e Sucupira: sem atividade equivalente na ontologia."
+   "doc": "Compartilhamento de informações com as Plataformas Lattes e Sucupira"
   },
   {
    "code": "AC6",
@@ -167,10 +166,9 @@
    "doc": "AgilFAP em operação plena"
   },
   {
+   "code": "SA49",
    "local": "SA5",
-   "excluir": true,
-   "pend": "P42",
-   "texto": "Informações dos bolsistas compartilhadas com as Plataformas Lattes e Sucupira: sem saída equivalente na ontologia."
+   "doc": "Informações dos bolsistas PIBIC compartilhadas com as Plataformas Lattes e Sucupira"
   },
   {
    "code": "SA6",
@@ -869,7 +867,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas ficou com 2 dos 5 parceiros (G1, G2 e G3), sem 1 público (G4) e sem a atividade e a saída de compartilhamento com Lattes e Sucupira. O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43)."
+  "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas ficou com 2 dos 5 parceiros (G1, G2 e G3) e sem 1 público (G4); o compartilhamento com Lattes e Sucupira entrou como AC39 e SA49, criadas para ele (P42, resolvida). O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43)."
  },
  "pendencias": [
   {
@@ -893,10 +891,10 @@
    "doc": "Canvas × ontologia",
    "onde": "AC5 e SA5",
    "problema": "\"Compartilhamento de informações com as Plataformas Lattes e Sucupira\" (AC5) e \"Informações dos bolsistas PIBIC compartilhadas com as Plataformas Lattes e Sucupira\" (SA5) não têm atividade nem saída de mesmo sentido na ontologia. O PIBIC.oml antigo ligava o AC5 pelo código, que na ontologia é Gestão de parcerias. Ficaram fora do .oml.",
-   "acao": "Criar a atividade e a saída nos arquivos compartilhados da ontologia.",
+   "acao": "Criar a atividade e a saída nos arquivos compartilhados da ontologia. Feito em 21/12/2026: criadas a AC39 em atividadesChave.oml e a SA49 em saidas.oml, e o .oml do PIBIC passou a ligar a AC5 e a SA5 a elas.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P43",
@@ -905,8 +903,8 @@
    ],
    "doc": "Plano",
    "onde": "Documento inteiro",
-   "problema": "O plano tem 663 inserções e 307 exclusões controladas ainda não aceitas, quase todas da revisão de padronização: métricas simples de base (Bolsistas PIBIC, Egressos PIBIC, Egressos PIBIC Longo Prazo), métricas novas (PA2.ME4 a PA2.ME7, PA3.ME4 a PA3.ME6, PA6.ME3, PA6.ME5), fórmulas reescritas com o bloco \"Onde:\" e a recodificação da PA7. O .oml foi feito com tudo aceito, então inclui essas propostas.",
-   "acao": "Revisar e aceitar ou rejeitar as alterações (ver os 11 comentários). O que for rejeitado precisa sair do .oml.",
+   "problema": "O plano tem 663 inserções e 307 exclusões controladas ainda não aceitas, todas da revisão de padronização: métricas simples de base (Bolsistas PIBIC, Egressos PIBIC, Egressos PIBIC Longo Prazo), métricas novas (PA2.ME4 a PA2.ME7, PA3.ME4 a PA3.ME6, PA6.ME3, PA6.ME5), fórmulas reescritas com o bloco \"Onde:\" e a recodificação da PA7. O .oml foi feito com tudo aceito, então inclui essas propostas. A revisão tem dois erros: ao reescrever 9 fórmulas (PA2.ME3, PA3.ME3, PA4.ME3, PA4.ME5, PA5.ME2, PA5.ME4, PA6.ME4, PA7.ME2 e PA7.ME4), esvaziou as equações originais sem marcar a exclusão, então rejeitar a fórmula nova não traz a antiga de volta; e acrescentou a FI3.2 Plataforma Lattes às PA7.ME1 a PA7.ME3, mas esqueceu a PA7.ME4.",
+   "acao": "Revisar e aceitar ou rejeitar as alterações (ver os 11 comentários). O que for rejeitado precisa sair do .oml. Apagar as 9 equações vazias e, onde a fórmula nova for rejeitada, copiar a original da versão enviada antes da revisão. Se as fontes da PA7 forem aceitas, incluir a FI3.2 também na PA7.ME4.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -918,8 +916,8 @@
    ],
    "doc": "Plano",
    "onde": "Nomes das métricas",
-   "problema": "A revisão renomeou as métricas para o estilo da fórmula (\"Bolsistas PIBIC Evadidos\", \"Egressos PIBIC Matriculados PPG Acadêmico\"). A ontologia usava os nomes antigos (\"Quantidade Egressos Matriculados PPG Acadêmico\") e o BIA usa \"Quantidade Evasão Bolsistas\" para a mesma ideia. Os nomes do plano novo foram usados.",
-   "acao": "Decidir o padrão de nomes entre programas.",
+   "problema": "A revisão renomeou as métricas para o estilo da fórmula (\"Bolsistas PIBIC Evadidos\", \"Egressos PIBIC Matriculados PPG Acadêmico\"). A ontologia usava os nomes antigos (\"Quantidade Egressos Matriculados PPG Acadêmico\") e o BIA usa \"Quantidade Evasão Bolsistas\" para a mesma ideia. O próprio plano mistura os dois estilos: PA5.ME1 \"Quantidade Egressos Migrados Doutorado Acadêmico\" e PA7.ME1 \"Egressos PIBIC Matriculados Doutorado Acadêmico\". Os nomes do plano novo foram usados.",
+   "acao": "Decidir o padrão de nomes entre programas, junto com a P16 do AMD e os nomes do BIA.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"

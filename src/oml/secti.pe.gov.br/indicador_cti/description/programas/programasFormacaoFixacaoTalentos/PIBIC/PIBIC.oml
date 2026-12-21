@@ -35,10 +35,8 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		// RESSALVA (P41): FE4.AM1 código local; mapeado pelo sentido.
 		canvas:condicionadoPor fatoresExternos:FE.OP17, fatoresExternos:FE.OP9, fatoresExternos:FE.AM1, fatoresExternos:FE.AM13, fatoresExternos:FE.AM24
 		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasDadosSistemasPlataformas:EN2.1, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
-		// PENDENTE (P42): AC5 Compartilhamento de informações com as Plataformas Lattes e Sucupira: sem atividade equivalente na ontologia.
-		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
-		// PENDENTE (P42): SA5 Informações dos bolsistas compartilhadas com as Plataformas Lattes e Sucupira: sem saída equivalente na ontologia.
-		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
+		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC39, atividadeChave:AC6, atividadeChave:AC7
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA49, saida:SA6, saida:SA7
 		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.MP1, RE.MP2, RE.LP1, RE.LP2
 		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6
