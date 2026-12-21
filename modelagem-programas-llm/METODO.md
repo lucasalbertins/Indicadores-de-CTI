@@ -151,15 +151,39 @@ Tudo o que não dá para modelar porque o documento está fora do padrão, incom
 | **ressalva** | o item **entra** no `.oml`, com a suposição registrada | AC ou SA mapeada por aproximação; FE com código local ligado pelo sentido; fórmula com índice inconsistente modelada pela leitura mais provável; erro de digitação corrigido |
 
 - No `.oml`, um comentário `// PENDENTE (Pnn): ...` fica no lugar do item que ficou fora, e um `// RESSALVA (Pnn): ...` junto do item que entrou com suposição.
-- Campos de cada pendência: `id`, `programas`, `doc` (canvas, plano, catálogo, ontologia), `onde`, `problema`, `acao`, `quem` (autoras do documento, equipe, catálogo, ontologia), `gravidade` e `situacao` (`aberta` ou `resolvida`).
+- Campos de cada pendência: `id`, `programas`, `doc` (canvas, plano, catálogo, ontologia), `onde`, `problema`, `acao`, `quem` (`Squad` ou `Modelagem`, ver abaixo), `gravidade` e `situacao` (`aberta` ou `resolvida`).
 - **Numeração:** `G*` para as gerais (catálogo × ontologia, em `geral.json`). `P*` sequencial e **único entre todos os squads**, porque o painel é um só e os ids aparecem nos comentários dos `.oml`. A próxima P é a seguinte à maior que já existe no painel.
 - Pendência resolvida não sai da lista: muda para `resolvida`. Quando o squad decide manter algo como está, a decisão é registrada no texto da pendência antes de marcá-la como resolvida.
 - Situação do programa no painel: `aguardando` (sem documentos), `modelando`, `pendente` (`.oml` criado, com pendências) e `criado` (nenhuma pendência que impede).
 - **Não edite `painel/pendencias.json` à mão:** ele é gerado de `geral.json` e das specs.
 
+### Quem corrige
+
+Cada pendência tem um responsável. Ao representante do squad só vão as que ele pode resolver.
+
+- **`Squad`:** o problema está no documento. Exemplos:
+  - código fora do catálogo ou da tabela final de fatores externos, ou código local;
+  - item que não pertence à seção, como um efeito do programa listado como fator externo;
+  - texto que não bate com o código;
+  - campo, métrica ou fórmula faltando, ou incoerente;
+  - alteração controlada ou comentário em aberto.
+
+  Se o catálogo já tem um item equivalente, o squad troca o código no documento. Um fator externo que não está na tabela final é sempre do squad: a tabela é fechada.
+- **`Modelagem`:** o documento segue o padrão, e o problema está na ontologia, no catálogo ou no nosso mapeamento. Exemplos:
+  - item do catálogo ou da tabela final que falta na ontologia ou diverge dela (as `G*`);
+  - atividade ou saída sem instância equivalente: o catálogo não padroniza AC e SA, então o texto livre do canvas é legítimo;
+  - aproximação a confirmar;
+  - padrão de nomes de métrica;
+  - número do programa.
+
+  O catálogo de códigos é mantido pela nossa equipe. Um item legítimo que falta nele (parceiro, entrada, público ou fonte) é incluído por nós, no catálogo e na ontologia. Depois, o squad só põe o código novo no documento.
+
+Pendências de `Modelagem` que mexem em arquivo compartilhado da ontologia dependem de autorização e entram em commit separado (seção 9). Enquanto alguma delas impedir, o programa não passa a `criado`.
+
 ### Painel
 
 - Separado por squad. Cada squad tem uma visão geral (números, quadro dos programas e pendências, com filtros), uma aba por programa (situação, nota, arquivos, "o que entrou no `.oml`" por seção e pendências do programa) e a aba **Catálogo × ontologia**.
+- As pendências aparecem em dois blocos: **Para o squad resolver** (`Squad`), primeiro, e **Com a equipe de modelagem** (`Modelagem`), só para informação.
 - As pendências de um squad são as dos programas dele mais as `G*`.
 - Links por hash: `#squad3`, `#squad3/AMD`, `#squad1/SolanoTrindade`, `#squad1/Geral`.
 - A versão publicada é atualizada por quem mantém a modelagem, a partir de `painel/index.html` e `painel/pendencias.json`. Para ver localmente: `python -m http.server 8000 -d modelagem-programas-llm/painel` e abrir `http://localhost:8000/#squad3`.
@@ -282,7 +306,7 @@ Sobre o processo:
 Todo programa passa por estas fases, sempre na branch `padronizacao-squads`:
 
 1. **Gerar.** Os `.docx` do programa vão para `documentos/squadN/<programa>/`, com cópia de segurança fora do repositório. Escreva a spec, gere os `.oml`, registre no bundle e rode o `owlReason` (0 falhas). Commit: `geração do .oml do <programa> (com pendências)`, com os `.oml`, o bundle, a spec e o `pendencias.json`.
-2. **Conferir.** Relate o que entrou no `.oml`, o que ficou fora e por quê, no formato *feito / validar / mudado*. Atualize as pendências do programa no painel, republique-o e envie o link da aba do programa (ex.: `#squad1/SolanoTrindade`) ao representante do squad.
+2. **Conferir.** Relate o que entrou no `.oml`, o que ficou fora e por quê, no formato *feito / validar / mudado*. Atualize as pendências do programa no painel, conferindo o responsável de cada uma (seção 6). Republique o painel e envie ao representante do squad o link da aba do programa (ex.: `#squad1/SolanoTrindade`): o bloco "Para o squad resolver" é o que cabe a ele.
 3. **Corrigir com o squad.**
    - Os `.docx` corrigidos pelo squad voltam para `documentos/`, com a versão no nome. A versão anterior não é apagada.
    - Quando a correção é feita por nós no `.docx`: nova versão com o motivo no nome e um relatório "como estava e como ficou" de cada seção alterada, em `squadN/<SIGLA>/mudancas/` (seção 7). O relatório vai ao representante do squad junto com o documento.

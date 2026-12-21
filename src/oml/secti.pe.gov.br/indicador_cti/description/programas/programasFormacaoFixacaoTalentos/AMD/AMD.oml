@@ -35,8 +35,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		canvas:executa atividadeChave:AC1, atividadeChave:AC26, atividadeChave:AC33, atividadeChave:AC28, atividadeChave:AC3, atividadeChave:AC31
 		// RESSALVA (P5): SA1 aproximado: auxílio, não bolsa/subvenção.
 		// RESSALVA (P5): SA2 aproximado.
-		// PENDENTE (P6): SA3 Estágios de pesquisa concluídos dentro dos prazos: sem saída equivalente na ontologia.
-		canvas:geraSaidas saida:SA2, saida:SA37, saida:SA40
+		canvas:geraSaidas saida:SA2, saida:SA37, saida:SA48, saida:SA40
 		canvas:produzResultados RE.CP1, RE.MP1, RE.MP2, RE.LP1
 		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2

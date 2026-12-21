@@ -23,7 +23,7 @@ O usuário nomeia as pastas de documentos como `PRnn. Nome` (não pela sigla, co
 |---|---|---|---|---|---|
 | `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`), novo em 15/12 | **1. Gerado, com pendências** (`7c6ceff`). Pendências P58–P72 + G3 e G5 | canvas e plano (v2) consolidados |
 
-Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da fase. No painel, a fase 1 aparece como `pendente`.
+Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da geração (fase 1) ou da finalização (fase 4). No painel, as fases 1 a 3 aparecem como `pendente`.
 
 Os demais programas do Squad 1 ainda não chegaram. Ao começar cada um:
 
@@ -35,7 +35,7 @@ Os demais programas do Squad 1 ainda não chegaram. Ao começar cada um:
 
 O Solano Trindade veio **sem a revisão de padronização** que os documentos do Squad 3 tiveram (nada de `[revisão Claude]`): sem alterações controladas e sem comentários, mas com códigos de fatores externos da numeração anterior à tabela final de 27/11 (FE.OP8/OP16/AM12/AM14 = FE.OP10/OP5/AM13/AM15), códigos que não existem no catálogo de 07/07 (PC3.14, PC3.15, PU1.20, PU1.21, FI2.14, EN5.7 com outro sentido), vários rótulos de fonte trocados no plano e nomes de métrica fora do padrão da ontologia. Esperar o mesmo nos próximos: conferir cada código pelo texto.
 
-Se os PC3.14/PC3.15, PU1.20/PU1.21 e FI2.14 vierem de um catálogo mais novo que o de 07/07/2026, pedir ao usuário esse catálogo antes de seguir.
+O catálogo de códigos é mantido pela nossa equipe (`METODO.md`, seção 6). PC3.14/PC3.15, PU1.20/PU1.21 e a Estratégia Nacional de CT&I (P58–P60) são itens legítimos que faltam no catálogo: quem os inclui, no catálogo e na ontologia, somos nós. O FI2.14 (P66) fica com o squad, que o troca pelo FI2.1 AgilFAP; se for outra fonte, o squad avisa.
 
 ## Documentos antigos
 
@@ -49,5 +49,6 @@ Se os PC3.14/PC3.15, PU1.20/PU1.21 e FI2.14 vierem de um catálogo mais novo que
 | 15/12/2026 | Pasta `squad1/` criada. Painel passou a ser separado por squad (Squad 1 aparece como "aguardando documentos"). |
 | 15/12/2026 | Primeiro programa recebido: **Solano Trindade** (PR26). `SolanoTrindade.oml` + `PA_SolanoTrindade.oml` criados em `programasApoioAPesquisa/SolanoTrindade/`, no bundle, owlReason 48 testes / 0 falhas. Pendências P58–P72 (5 impedem, 10 ressalvas) + G3 e a nova G5 (EN2.x/EN5.7, catálogo × ontologia). Gerador passou a aceitar várias marcas por métrica e rótulo de exibição no painel. Painel publicado (versão `1797386362-48c2`). Nada commitado. |
 | 21/12/2026 | Migração para a branch `padronizacao-squads`: spec e este arquivo em `modelagem-programas-llm/squad1/`; documentos em `documentos/squad1/` (fora do git). Solano Trindade na **fase 1** (gerado, com pendências), commit `7c6ceff`. No bundle, owlReason 48/0. Branch publicada no GitHub. |
+| 21/12/2026 | Pendências divididas entre squad e equipe de modelagem (`METODO.md`, seção 6). No Solano Trindade, 9 ficam com o squad e 6 com a modelagem (P58, P59, P60, P62, P63, P71), além das G*. A ação da P58 deixou de pedir um catálogo mais novo, e a da P66 passou a ser trocar o FI2.14 pelo FI2.1. Painel republicado (versão `1797858370-5605`). |
 
 Próximo: fase 2 (conferir) do Solano Trindade; os demais programas do Squad 1 entram pela fase 1 quando os documentos chegarem.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pendências dos squads</title>
-<meta name="claude:search" content="Painel de acompanhamento das pendências que impedem ou ressalvam a criação dos arquivos .oml dos programas de indicadores de CT&amp;I, separado por squad (Squad 1, Squad 3). Em cada squad há uma visão geral com as pendências do squad e uma aba por programa (no Squad 3: AMD, BFP, BIA, BPP, PIBIC, Tecnova) com a situação do .oml, quanto de cada seção do canvas e do plano entrou no modelo e os problemas a corrigir. Funciona como um quadro de issues ou um rastreador de pendências.">
+<meta name="claude:search" content="Painel de acompanhamento das pendências que impedem ou ressalvam a criação dos arquivos .oml dos programas de indicadores de CT&amp;I, separado por squad (Squad 1, Squad 3). Em cada squad há uma visão geral com as pendências do squad e uma aba por programa (no Squad 3: AMD, BFP, BIA, BPP, PIBIC, Tecnova) com a situação do .oml, quanto de cada seção do canvas e do plano entrou no modelo e os problemas a corrigir, separados entre o que o squad corrige no documento e o que fica com a equipe de modelagem. Funciona como um quadro de issues ou um rastreador de pendências.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
@@ -77,6 +77,10 @@ main.band{padding-top:28px;padding-bottom:28px}
 #q{font:16px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:0 12px;min-height:44px;width:min(100%,320px)}
 .list{display:flex;flex-direction:column;gap:10px}
 .sub{font:700 15px "Space Grotesk",sans-serif;margin:14px 0 2px;color:var(--muted)}
+.bl{margin-top:26px}
+.bl:first-child{margin-top:0}
+.bl h3{margin:0}
+.bl p{color:var(--muted);font-size:15px;margin-top:2px;max-width:80ch}
 .item{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,200px);gap:8px 24px}
 .item.impede{border-left:6px solid var(--hot)}
 .item.resolvida{opacity:.6}
@@ -129,7 +133,7 @@ footer.band{padding-bottom:36px}
 <header class="band">
 <div class="wrap">
 <h1>Squads: o que falta para os .oml</h1>
-<p class="lead">Cada programa vira um arquivo .oml a partir do canvas e do plano de avaliação padronizados. Aqui fica tudo o que <b>impede</b> ou <b>ressalva</b> essa modelagem e precisa de correção do time. Escolha o squad para ver a visão geral dele e uma aba por programa. <span id="upd"></span></p>
+<p class="lead">Cada programa vira um arquivo .oml a partir do canvas e do plano de avaliação padronizados. Aqui fica tudo o que <b>impede</b> ou <b>ressalva</b> essa modelagem e precisa de correção do time: primeiro o que o squad resolve no documento, depois o que fica com a equipe de modelagem. Escolha o squad para ver a visão geral dele e uma aba por programa. <span id="upd"></span></p>
 <nav class="squads" id="squads" aria-label="Squads"></nav>
 </div>
 </header>
@@ -162,6 +166,7 @@ footer.band{padding-bottom:36px}
 <p><b>Impede:</b> o item fica fora do .oml até ser corrigido no documento, no catálogo ou na ontologia.</p>
 <p><b>Ressalva:</b> o item entra no .oml com uma suposição que o time precisa confirmar.</p>
 <p><b>Catálogo × ontologia:</b> divergências entre o catálogo de códigos e a ontologia. São comuns a todos os squads e afetam qualquer programa que use esses códigos.</p>
+<p><b>Quem corrige:</b> o <b>squad</b> corrige o que está no canvas ou no plano; a <b>equipe de modelagem</b> cuida do que depende da ontologia, do catálogo de códigos ou do mapeamento.</p>
 </div>
 </footer>
 <script>
@@ -177,6 +182,12 @@ const comum=x=>x.programas.includes('Geral');
 const SQ=()=>D.squads.find(s=>s.id===f.sq);
 const progs=id=>D.programas.filter(p=>p.squad===id);
 const rot=s=>{const p=D.programas.find(x=>x.sigla===s);return (p&&p.rotulo)||s};
+/* quem corrige: o squad (documento) ou a equipe de modelagem (ontologia, catálogo, mapeamento) */
+const QUEM={Squad:'Squad',Modelagem:'Equipe de modelagem'};
+const BLOCOS=[['Squad','Para o squad resolver','Problemas no canvas ou no plano: o squad corrige o documento.'],
+  ['Modelagem','Com a equipe de modelagem','Dependem da ontologia, do catálogo de códigos ou do mapeamento. O squad não precisa agir: ficam aqui para informação.']];
+const oq=q=>{const i=BLOCOS.findIndex(b=>b[0]===q);return i<0?BLOCOS.length:i};
+const doSq=x=>x.quem==='Squad';
 /* pendências de um squad: as dos programas dele + as do catálogo × ontologia, comuns a todos */
 const doSquad=id=>{const S=D.squads.find(s=>s.id===id);return D.pendencias.filter(x=>comum(x)||x.programas.some(p=>S.programas.includes(p)))};
 const de=(x,p)=>!p||x.programas.includes(p);
@@ -189,7 +200,7 @@ function card(x){
     <div><div class="top"><span class="id">${esc(x.id)}</span><span class="chip ${esc(x.gravidade)}">${x.gravidade==='impede'?'Impede':'Ressalva'}</span><span class="chip">${esc(x.doc)}</span>${x.situacao==='resolvida'?'<span class="chip">Resolvida</span>':''}</div>
     <div class="where">${esc(x.onde)}</div><p class="prob">${esc(x.problema)}</p>
     <p class="acao"><b>O que fazer</b>${esc(x.acao)}</p></div>
-    <div class="meta"><span><b>Programa</b>${esc(x.programas.map(p=>p==='Geral'?'Catálogo × ontologia':rot(p)).join(', '))}</span><span><b>Quem corrige</b>${esc(x.quem)}</span></div>
+    <div class="meta"><span><b>Programa</b>${esc(x.programas.map(p=>p==='Geral'?'Catálogo × ontologia':rot(p)).join(', '))}</span><span><b>Quem corrige</b>${esc(QUEM[x.quem]||x.quem)}</span></div>
   </article>`;
 }
 function squads(){
@@ -213,7 +224,7 @@ function geral(){
   $('#figs').hidden=!P.length;
   const feitos=P.filter(p=>p.situacao==='criado'||p.situacao==='pendente').length;
   $('#figs').innerHTML=[[ab.length,'pendências abertas',''],[ni,'impedem a modelagem','hot'],[ab.length-ni,'com ressalva',''],
-    [todas.length-ab.length,'resolvidas',''],[feitos+' de '+P.length,'programas com .oml','']]
+    [ab.filter(doSq).length,'para o squad resolver',''],[todas.length-ab.length,'resolvidas',''],[feitos+' de '+P.length,'programas com .oml','']]
     .map(([n,l,c])=>`<div class="fig ${c}"><span class="num">${esc(n)}</span><span>${esc(l)}</span></div>`).join('');
   $('#note').textContent=(P.length?S.nota+' ':'')+(nc?`${P.length?'Os números incluem as':'Já valem para este squad as'} ${nc} pendências abertas do catálogo × ontologia, comuns a todos os squads.`:'');
   const tiles=[...P,{sigla:'Geral',nome:'Catálogo × ontologia',geral:true}];
@@ -237,7 +248,7 @@ function programa(){
   const a=D.pendencias.filter(x=>aberta(x)&&x.programas.includes(p.sigla)),i=a.filter(x=>x.gravidade==='impede').length;
   $('#ph').innerHTML=`<div><span class="sig">${esc(rot(p.sigla))}</span><p class="nm">${esc(p.nome)} <span class="muted">· ${esc(p.pr)}</span></p></div>
     <span class="badge ${esc(p.situacao)}">${esc(SIT[p.situacao]||p.situacao)}</span>`;
-  const figs=`<div class="figs" style="margin:0 0 12px"><div class="fig hot"><span class="num">${i}</span><span>impedem</span></div><div class="fig"><span class="num">${a.length-i}</span><span>ressalvas</span></div></div>`;
+  const figs=`<div class="figs" style="margin:0 0 12px"><div class="fig hot"><span class="num">${i}</span><span>impedem</span></div><div class="fig"><span class="num">${a.length-i}</span><span>ressalvas</span></div><div class="fig"><span class="num">${a.filter(doSq).length}</span><span>para o squad resolver</span></div></div>`;
   const resumo=`<div class="card">${figs}<p>${esc(p.nota)}</p>
     <p class="docs" style="margin-top:12px"><i class="${p.canvas?'on':''}">Canvas recebido</i><i class="${p.plano?'on':''}">Plano recebido</i></p>
     ${p.arquivos?`<p class="muted" style="margin-top:14px">Arquivos na ontologia (em description/)</p><ul class="files">${p.arquivos.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}</div>`;
@@ -262,20 +273,22 @@ function render(){
   $('#g-prog').hidden=!naGeral;
   if(naGeral)geral();else programa();
   const base=doSquad(S.id);
-  const quem=[...new Set(base.map(x=>x.quem))].sort();
+  const quem=[...new Set(base.map(x=>x.quem))].sort((a,b)=>oq(a)-oq(b)||a.localeCompare(b));
   if(f.quem&&!quem.includes(f.quem))f.quem='';
   seg('#f-prog','prog',[['','Todos'],...progs(S.id).map(p=>[p.sigla,rot(p.sigla)]),['Geral','Catálogo']]);
   seg('#f-grav','grav',[['','Todas'],['impede','Impede'],['ressalva','Ressalva']]);
-  seg('#f-quem','quem',[['','Todos'],...quem.map(q=>[q,q])]);
+  seg('#f-quem','quem',[['','Todos'],...quem.map(q=>[q,QUEM[q]||q])]);
   seg('#f-sit','sit',[['aberta','Abertas'],['resolvida','Resolvidas'],['','Todas']]);
   const prog=naGeral?f.prog:f.tab,q=f.q.trim().toLowerCase();
   const L=base.filter(x=>de(x,prog)&&(!f.grav||x.gravidade===f.grav)&&(!f.quem||x.quem===f.quem)
     &&(!f.sit||(f.sit==='resolvida'?x.situacao==='resolvida':aberta(x)))
-    &&(!q||[x.id,x.onde,x.problema,x.acao,x.doc,x.quem,x.programas.join(' ')].join(' ').toLowerCase().includes(q)));
+    &&(!q||[x.id,x.onde,x.problema,x.acao,x.doc,x.quem,QUEM[x.quem],x.programas.join(' ')].join(' ').toLowerCase().includes(q)));
   $('#lt').textContent=naGeral?`Pendências do ${S.nome}`:f.tab==='Geral'?'Pendências do catálogo × ontologia':`Pendências do ${rot(f.tab)}`;
-  const ri=L.filter(x=>x.gravidade==='impede'),rr=L.filter(x=>x.gravidade!=='impede');
   const bloco=(t,l)=>l.length?`<p class="sub">${t} (${l.length})</p>`+l.map(card).join(''):'';
-  $('#lista').innerHTML=L.length?bloco('Impedem',ri)+bloco('Ressalvas',rr)
+  const porGrav=l=>bloco('Impedem',l.filter(x=>x.gravidade==='impede'))+bloco('Ressalvas',l.filter(x=>x.gravidade!=='impede'));
+  /* primeiro o que o squad resolve, depois o que fica com a equipe de modelagem */
+  const grupos=[...BLOCOS.map(([q,t,d])=>[t,d,L.filter(x=>x.quem===q)]),['Outros','',L.filter(x=>oq(x.quem)===BLOCOS.length)]].filter(g=>g[2].length);
+  $('#lista').innerHTML=L.length?grupos.map(([t,d,l])=>`<div class="bl"><h3>${esc(t)} (${l.length})</h3>${d?`<p>${esc(d)}</p>`:''}</div>`+porGrav(l)).join('')
     :`<div class="empty">${base.some(x=>de(x,prog))?'Nenhuma pendência com esses filtros.':'Nenhuma pendência registrada ainda.'}</div>`;
 }
 function hash(){return f.tab?`#${f.sq}/${encodeURIComponent(f.tab)}`:`#${f.sq}`}

@@ -750,7 +750,7 @@
    "onde": "Documento inteiro",
    "problema": "Os dois arquivos têm alterações controladas não aceitas (canvas: 21 inserções e 18 exclusões, nas janelas de prazo e nos FE; plano: 121 inserções e 105 exclusões, da revisão de padronização) e comentários em aberto (3 no canvas, 25 no plano). O .oml foi feito com tudo aceito. Confirmar também o número PR28, que está no canvas, no plano e no cabeçalho.",
    "acao": "Aceitar ou rejeitar as alterações e responder aos comentários; confirmar o PR28.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -763,7 +763,7 @@
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada não tem código: o catálogo só tem orçamento federal do Ministério da Saúde. Ficou fora do .oml.",
    "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios.",
-   "quem": "Catálogo",
+   "quem": "Modelagem",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -776,7 +776,7 @@
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE2.OP1, FE2.OP2, FE5.OP1, FE5.OP2, FE1.AM1), não os da tabela final de 27/11/2026.",
    "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -789,7 +789,7 @@
    "onde": "FE5.OP2",
    "problema": "\"Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade\" não tem item claro na tabela de fatores externos. Ficou fora do .oml.",
    "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -802,7 +802,7 @@
    "onde": "AC1 e SA6",
    "problema": "Ligadas à instância mais próxima: AC1 Descentralização e gestão do convênio → AC5 Gestão de parcerias com entes públicos e privados; SA6 Concessão de recursos não reembolsáveis → SA2 Bolsas/subvenções implementadas e pagas. As demais batem (AC2 → AC1, AC3 → AC3, AC4 → AC4, AC5 → AC6, AC6 → AC7; SA1 → SA1, SA2 → SA3, SA3 → SA4, SA4 → SA6, SA5 → SA7).",
    "acao": "Confirmar as aproximações ou criar instâncias próprias.",
-   "quem": "Equipe",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -815,7 +815,7 @@
    "onde": "PA1.ME2 e PA2.ME1",
    "problema": "As duas têm o título \"Quantidade Total Projetos Fomentados\", mas a PA1.ME2 conta empresas participantes e a PA2.ME1, projetos. Entraram como duas métricas.",
    "acao": "Se for a mesma medida, a PA1 passa a citar a PA2.ME1; se a PA1 conta empresas, dar título próprio (ex.: Quantidade Total Empresas Fomentadas).",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -828,7 +828,7 @@
    "onde": "PA1.ME1 e PA6.ME1 a PA6.ME6",
    "problema": "Métricas compostas sem fórmula: a média de TRL (PA1.ME1; medir avanço pede TRL inicial e final) e as de crescimento da PA6 (crescimento em relação a quê? com que pesos na PA6.ME1?). A PA6.ME3 (clientes) não aparece no RE.LP1.",
    "acao": "Escrever as fórmulas com o \"Onde:\". O Desafios.gov já tem Taxa Crescim. Emprego, Faturamento e Carteira, definidas sobre o ano anterior: avaliar reusar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -841,7 +841,7 @@
    "onde": "PA1.ME4, PA2.ME3, PA3.ME3, PA4, PA5.ME3, PA7.ME3",
    "problema": "Unidade e índices desencontrados: as taxas dividem empresas por projetos (PA1.ME4, PA3.ME3, PA7.ME3) e a PA4 pergunta por empresas mas conta projetos; na PA2.ME3 o denominador só tem (edt) e o setor econômico da descrição não está na fórmula; na PA5.ME3 o numerador conta PIs (dá PI por projeto, não proporção) e o denominador usa (edt,tpi) no lugar de (edt,rde).",
    "acao": "Decidir a unidade (empresa ou projeto) e alinhar fórmulas, índices e descrições.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -854,7 +854,7 @@
    "onde": "Nomes das métricas",
    "problema": "Cinco títulos usam sublinhado (PA2.ME1, PA2.ME2, PA2.ME3, PA4.ME2 e a citação da PA4) e foram mantidos assim. Há métricas de mesmo sentido já na ontologia: Quantidade PI Geradas e Taxa de PI Geradas (PPSUS) para a PA5; Participação Projetos no Interior (PPSUS) para a PA2.ME3; Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras) para a PA2.ME1; Taxa Crescim. Emprego, Faturamento e Carteira (Desafios.gov) para a PA6.",
    "acao": "Tirar os sublinhados e decidir se reusa os nomes já existentes (regra do projeto: não criar métrica que já existe).",
-   "quem": "Equipe",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -867,7 +867,7 @@
    "onde": "RE.MP1 e PA3; janelas de prazo",
    "problema": "O RE.MP1 e a PA3 falam em MVP, mas o escopo e as métricas da PA3 medem TRL6. E o médio prazo é \"de 1 a 2 anos durante a vigência do projeto\", com vigência de 12 meses (curto prazo); a PA3 e a PA4 repetem a janela.",
    "acao": "Decidir MVP ou TRL6 (e ajustar o resultado ou as métricas); corrigir a janela do médio prazo (seria de 1 a 2 anos após o fim do projeto?).",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -880,7 +880,7 @@
    "onde": "PA6",
    "problema": "A pergunta inclui captação de recursos, mas nenhuma métrica mede captação.",
    "acao": "Incluir a métrica ou tirar a captação da pergunta.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

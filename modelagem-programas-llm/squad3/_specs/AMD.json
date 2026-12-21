@@ -141,10 +141,9 @@
    "texto": "aproximado."
   },
   {
+   "code": "SA48",
    "local": "SA3",
-   "excluir": true,
-   "pend": "P6",
-   "texto": "Estágios de pesquisa concluídos dentro dos prazos: sem saída equivalente na ontologia."
+   "doc": "Estágios de pesquisa concluídos dentro dos prazos regulamentares"
   },
   {
    "code": "SA40",
@@ -464,7 +463,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas ficou sem parceiros (o único, PC3.1, depende da G3) e sem a saída SA3. No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
+  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas ficou sem parceiros (o único, PC3.1, depende da G3). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
  },
  "pendencias": [
   {
@@ -474,9 +473,9 @@
    ],
    "doc": "Canvas e plano",
    "onde": "Documento inteiro",
-   "problema": "Os dois arquivos ainda têm alterações controladas não aceitas (canvas: 22 inserções e 3 exclusões, em SA1 a SA4 e nos resultados de médio e longo prazo; plano: 78 inserções e 55 exclusões) e comentários de revisão em aberto (6 no canvas, 9 no plano).",
-   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários. O .oml foi feito com todas as alterações aceitas; se alguma for rejeitada, o .oml precisa acompanhar.",
-   "quem": "Autoras",
+   "problema": "Os dois arquivos ainda têm alterações controladas não aceitas (canvas: 22 inserções e 3 exclusões, em SA1 a SA4 e nos resultados de médio e longo prazo; plano: 78 inserções e 55 exclusões) e comentários de revisão em aberto (6 no canvas, 9 no plano). No público indireto, o canvas escreve \"Ambientes promotores de Inovação em Gerall\" (PU.IN4.9); a instância ligada é a certa.",
+   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários. O .oml foi feito com todas as alterações aceitas; se alguma for rejeitada, o .oml precisa acompanhar. Corrigir o \"Gerall\" do PU.IN4.9.",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -489,7 +488,7 @@
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE1.AM2, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
    "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -502,7 +501,7 @@
    "onde": "FE5.OP2 e FE5.OP3",
    "problema": "Atração de técnicas e protocolos inéditos (FE5.OP2) e coorientações e coautorias de alto impacto (FE5.OP3) são efeitos do próprio programa, não fatores fora do controle da gestão. O FE5.OP3 coincide com o RE.MP1. Não há item equivalente na tabela de fatores externos.",
    "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -515,7 +514,7 @@
    "onde": "FE4.AM1",
    "problema": "Submissões com antecedência inferior aos 90 dias é regra do próprio programa, ou seja, fator interno.",
    "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -528,7 +527,7 @@
    "onde": "AC1, AC3, AC5, SA1, SA2",
    "problema": "Atividades e saídas sem instância de mesmo sentido na ontologia, ligadas à mais próxima: AC1 Gestão do Fluxo Contínuo → AC1 Gestão do ciclo de vida do edital/concessão (o AMD não tem edital); AC3 Avaliação pelas Câmaras de Assessoramento → AC33 Avaliação de mérito por consultores ad hoc; AC5 Acompanhamento via AgilFAP → AC3 Acompanhamento técnico/financeiro do Programa; SA1 Auxílios concedidos e pagos → SA2 Bolsas/subvenções implementadas e pagas; SA2 Passagens, seguro e cotas pagas → SA37 Recursos financeiros aplicados. As demais batem: AC2 → AC26, AC4 → AC28, AC6 → AC31, SA4 → SA40.",
    "acao": "Confirmar as aproximações ou criar instâncias próprias nos arquivos de atividades e saídas da ontologia.",
-   "quem": "Equipe",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -540,10 +539,10 @@
    "doc": "Canvas × ontologia",
    "onde": "SA3",
    "problema": "Estágios de pesquisa (campo ou laboratório) concluídos dentro dos prazos não tem saída de mesmo sentido na ontologia.",
-   "acao": "Criar a instância no arquivo de saídas da ontologia. Ficou fora do .oml.",
-   "quem": "Ontologia",
+   "acao": "Criar a instância no arquivo de saídas da ontologia. Feito em 21/12/2026: criada a SA48 em saidas.oml, e o .oml do AMD passou a ligar a SA3 a ela.",
+   "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P7",
@@ -554,7 +553,7 @@
    "onde": "RE.LP1",
    "problema": "O texto do resultado saiu da leitura das cores do original (\"permanentes e acordos formais de\" em vermelho). Se \"acordos formais\" sair, a PA7 do plano, que mede MOU, ACT e convênios, perde a ligação.",
    "acao": "Confirmar o texto do RE.LP1.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -567,7 +566,7 @@
    "onde": "Atividades e saídas",
    "problema": "Os outros canvas têm Monitoramento dos indicadores e Avaliação do programa como atividades, com as saídas Infográfico de indicadores e Plano de Avaliação executado. O AMD não tem. AC1 a AC3 também não têm saída correspondente.",
    "acao": "Decidir se inclui. O .oml segue o canvas como está.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -579,8 +578,8 @@
    "doc": "Plano",
    "onde": "PA1",
    "problema": "A PA1 está ligada ao RE.CP1 (Maior intercâmbio científico nacional e internacional), mas mede recursos e pleitos, que são entregas do programa. A pergunta fala em alunos contemplados e as métricas contam pleitos.",
-   "acao": "Incluir métricas de intercâmbio (estágios concluídos por destino, instituições receptoras) ou criar pergunta própria para o RE.CP1.",
-   "quem": "Autoras",
+   "acao": "Incluir métricas de intercâmbio (estágios concluídos por destino, instituições receptoras) ou criar pergunta própria para o RE.CP1. Modelo que já existe na ontologia: \"Taxa Intercâmbio Nacional Bolsistas\" (PBPG).",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -593,7 +592,7 @@
    "onde": "PA1.ME4",
    "problema": "A taxa não tinha fórmula no original. A revisão de padronização incluiu (PA1.ME3 / PA1.ME2) × 100, tirada da própria descrição, e unificou \"Atendidos\" em \"Contemplados\".",
    "acao": "Confirmar a fórmula e o nome.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -606,7 +605,7 @@
    "onde": "PA4",
    "problema": "Faltam escopo, método, custo e risco. A pergunta e as duas métricas entraram no .oml; o resto ficou fora.",
    "acao": "Preencher escopo, método, custo e risco da PA4.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -619,7 +618,7 @@
    "onde": "PA4.ME2",
    "problema": "O título fala em publicações em periódicos; a descrição conta supervisores com publicação. Entrou como está.",
    "acao": "Escolher o que medir e alinhar título e descrição.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -631,8 +630,8 @@
    "doc": "Plano",
    "onde": "PA5",
    "problema": "Sem métrica (a anotação \"Mesma do PA3\" não serve: a PA3 mede egressos e a PA5 é sobre supervisores), sem escopo, método, custo e risco. A janela \"mais de 3 anos\" difere do longo prazo do canvas (a partir de 2 anos). Só a pergunta entrou no .oml.",
-   "acao": "Criar métrica própria (ex.: propriedade intelectual dos supervisores em coautoria com o grupo receptor, fontes FI2.1, FI3.2 e FI4.2) e preencher as demais colunas.",
-   "quem": "Autoras",
+   "acao": "Criar métrica própria (ex.: propriedade intelectual dos supervisores em coautoria com o grupo receptor, fontes FI2.1, FI3.2 e FI4.2) e preencher as demais colunas. Modelo que já existe na ontologia: \"Quantidade PI Coautoria Docentes\" (PBPG).",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -645,7 +644,7 @@
    "onde": "PA6",
    "problema": "Sem métrica, escopo, método, custo e risco. O resultado associado está na mesma célula da PA7; foi assumido RE.LP1. Só a pergunta entrou no .oml.",
    "acao": "Criar as métricas (ex.: projetos financiados em conjunto com o grupo receptor, fontes FI3.2 e FI3.1) e preencher as demais colunas.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -658,7 +657,7 @@
    "onde": "PA7",
    "problema": "A PA7 é uma anotação (\"Fazer outra pergunta colocando apenas instrumentos jurídicos formalizados...\"), na mesma célula da PA6. Ficou fora do .oml.",
    "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -671,7 +670,7 @@
    "onde": "Nomes das métricas",
    "problema": "Os nomes não seguem o padrão da ontologia (ex.: \"Produção Científica Egresso Coautoria\" × \"Quantidade Publicações Coautoria Bolsistas\", do BPP). Não há métrica equivalente já existente: a coautoria com o grupo receptor é própria do AMD. Os nomes do plano foram mantidos.",
    "acao": "Decidir se padroniza os nomes (Quantidade/Taxa + objeto + público).",
-   "quem": "Equipe",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

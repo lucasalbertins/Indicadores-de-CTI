@@ -19,18 +19,18 @@ modelagem-programas-llm/documentos/squad3/   (fora do git)
 
 | Pasta | Programa | PR | Fase | Documentos usados | No repositório |
 |---|---|---|---|---|---|
-| AMD | Auxílio à Mobilidade Discente | PR20 | **1. Gerado, com pendências** (`c084a82`) | canvas v.2, plano v3 | novo em 15/12 (`programasFormacaoFixacaoTalentos/AMD/`) |
+| AMD | Auxílio à Mobilidade Discente | PR20 | **2. Conferido, aguardando o squad** (`c084a82`) | canvas v.2, plano v3 | novo em 15/12 (`programasFormacaoFixacaoTalentos/AMD/`) |
 | BFP | Bolsa de Fixação de Pesquisadores | PR4 | **1. Gerado, com pendências** (`b20b75f`) | canvas v.3, plano v.3 | refeito em 15/12 (`BFP.oml`, `PA_BFP.oml`) |
 | BIA | Programa de Bolsas de Incentivo Acadêmico | **PR16** (era PR50) | **1. Gerado, com pendências** (`be5b33b`) | canvas v.2, plano v2 | refeito em 15/12 como PR16, como dizem os documentos (pendência P25: equipe confirmar). O `PA_BIA.oml` antigo tinha 10 métricas que o plano novo não tem (P35; versão anterior no commit 8433a80) |
 | BPP | Bolsa Pernambucana de Produtividade | PR8 | **1. Gerado, com pendências** (`b9359a3`) | canvas v4, plano v3 | refeito em 15/12 (`BPP.oml`, `PA_BPP.oml`); `metricasBPP/` mantido (bate com o plano novo) |
 | PIBIC | Programa de Bolsas de Iniciação Científica | PR12 | **1. Gerado, com pendências** (`7b769f6`) | canvas v2, plano v2 | refeito em 15/12 (`PIBIC.oml`, `PA_PIBIC.oml`) |
 | TECNOVA | Tecnova | PR28 | **1. Gerado, com pendências** (`76294e5`) | canvas v.03, plano v2 | novo em 15/12 (`programasEmpreendedorismoInovacao/Tecnova/`) |
 
-Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da fase. No painel, a fase 1 aparece como `pendente`. Documentos usados: as versões `[revisão Claude]` que estão em `documentos/squad3/<pasta>/`.
+Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da geração (fase 1) ou da finalização (fase 4). No painel, as fases 1 a 3 aparecem como `pendente`. Documentos usados: as versões `[revisão Claude]` que estão em `documentos/squad3/<pasta>/`.
 
 Categorias: AMD, BFP, BIA, BPP e PIBIC em `programasFormacaoFixacaoTalentos`; Tecnova em `programasEmpreendedorismoInovacao` (pasta e alias `Tecnova`). O PR14 (PPSUS, fora do Squad 3) tem nome e descrição herdados do PBPG (vestígio, não corrigido).
 
-Pendências do Squad 3: P1–P57 (AMD P1–P16; BFP, BIA, BPP, PIBIC e Tecnova P17–P57) + G1–G4. Em 15/12: 61 abertas, 19 impedem, 42 ressalvas.
+Pendências do Squad 3: P1–P57 (AMD P1–P16; BFP, BIA, BPP, PIBIC e Tecnova P17–P57) + G1–G4. Em 15/12: 61 abertas, 19 impedem, 42 ressalvas. Em 21/12, com a G5 (comum a todos os squads) e a P6 resolvida: 61 abertas (18 impedem, 43 ressalvas), 47 para o squad e 14 com a equipe de modelagem.
 
 ## Documentos antigos
 
@@ -46,5 +46,6 @@ Pendências do Squad 3: P1–P57 (AMD P1–P16; BFP, BIA, BPP, PIBIC e Tecnova P
 | 15/12/2026 | **BFP, BIA, BPP, PIBIC e Tecnova** gerados, no bundle, owlReason 48/0 após cada um. Pendências P17–P57 (61 no total com G1–G4; 19 impedem). Painel publicado (versão `1797366470-6acd`). Nada commitado. |
 | 15/12/2026 | Squad 1 entrou. Gerador, painel e `geral.json` movidos para `squads/` (eram `squad3/_gerador`, `squad3/_painel`, `squad3/_specs/geral.json`); método comum movido para `squads/CONTEXTO.md`. Os 12 `.oml` regerados saíram idênticos byte a byte. Painel separado por squad (versão `1797374216-36dc`). |
 | 21/12/2026 | Migração para a branch `padronizacao-squads`: specs, relatórios de fatores externos e este arquivo em `modelagem-programas-llm/squad3/`; documentos em `documentos/squad3/` (fora do git). Os 6 programas entram na **fase 1** (gerado, com pendências), um commit cada: `c084a82` AMD, `b20b75f` BFP, `be5b33b` BIA, `b9359a3` BPP, `7b769f6` PIBIC, `76294e5` Tecnova. No bundle, owlReason 48/0. Branch publicada no GitHub. |
+| 21/12/2026 | Pendências divididas entre squad e equipe de modelagem (`METODO.md`, seção 6). **AMD conferido (fase 2):** documentos extraídos de novo e códigos conferidos pelo texto, sem divergência nova. SA48 criada em `saidas.oml` e ligada à SA3 (P6 resolvida). P1 cita o "Gerall" do PU.IN4.9; P9 e P13 indicam modelos de métrica do PBPG. owlReason 48/0. Painel republicado (versão `1797858370-5605`), com o link `#squad3/AMD` para o representante: 13 pendências para o squad (5 impedem) e 3 com a modelagem (G3, P5, P16). |
 
-Próximo: fase 2 (conferir) de cada programa; depois, a correção dos documentos com o squad (fase 3) e a finalização (fase 4: reextrair, ajustar a spec, regerar e marcar as pendências como resolvidas). Detalhamento OpenMath das fórmulas (`metricas<SIGLA>/`) ainda não decidido.
+Próximo: fase 2 do BFP, BIA, BPP, PIBIC e Tecnova. O AMD aguarda os documentos corrigidos pelo squad (fase 3); depois vem a finalização (fase 4: reextrair, ajustar a spec, regerar e marcar as pendências como resolvidas). As P5 e P16 do AMD (aproximações e nomes de métrica) serão decididas junto com as equivalentes dos outros programas. Detalhamento OpenMath das fórmulas (`metricas<SIGLA>/`) ainda não decidido.

@@ -881,7 +881,7 @@
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
    "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -894,7 +894,7 @@
    "onde": "AC5 e SA5",
    "problema": "\"Compartilhamento de informações com as Plataformas Lattes e Sucupira\" (AC5) e \"Informações dos bolsistas PIBIC compartilhadas com as Plataformas Lattes e Sucupira\" (SA5) não têm atividade nem saída de mesmo sentido na ontologia. O PIBIC.oml antigo ligava o AC5 pelo código, que na ontologia é Gestão de parcerias. Ficaram fora do .oml.",
    "acao": "Criar a atividade e a saída nos arquivos compartilhados da ontologia.",
-   "quem": "Ontologia",
+   "quem": "Modelagem",
    "gravidade": "impede",
    "situacao": "aberta"
   },
@@ -907,7 +907,7 @@
    "onde": "Documento inteiro",
    "problema": "O plano tem 663 inserções e 307 exclusões controladas ainda não aceitas, quase todas da revisão de padronização: métricas simples de base (Bolsistas PIBIC, Egressos PIBIC, Egressos PIBIC Longo Prazo), métricas novas (PA2.ME4 a PA2.ME7, PA3.ME4 a PA3.ME6, PA6.ME3, PA6.ME5), fórmulas reescritas com o bloco \"Onde:\" e a recodificação da PA7. O .oml foi feito com tudo aceito, então inclui essas propostas.",
    "acao": "Revisar e aceitar ou rejeitar as alterações (ver os 11 comentários). O que for rejeitado precisa sair do .oml.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -920,7 +920,7 @@
    "onde": "Nomes das métricas",
    "problema": "A revisão renomeou as métricas para o estilo da fórmula (\"Bolsistas PIBIC Evadidos\", \"Egressos PIBIC Matriculados PPG Acadêmico\"). A ontologia usava os nomes antigos (\"Quantidade Egressos Matriculados PPG Acadêmico\") e o BIA usa \"Quantidade Evasão Bolsistas\" para a mesma ideia. Os nomes do plano novo foram usados.",
    "acao": "Decidir o padrão de nomes entre programas.",
-   "quem": "Equipe",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -933,7 +933,7 @@
    "onde": "PA2.ME7",
    "problema": "O Diferencial Evasão Bolsistas PIBIC é uma diferença entre duas taxas. Hoje a ontologia só usa divisão, multiplicação e identidade nas fórmulas; detalhar esta exige a operação de subtração (arith1#minus).",
    "acao": "Aprovar o uso da subtração quando as fórmulas forem detalhadas.",
-   "quem": "Equipe",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -946,7 +946,7 @@
    "onde": "PA1, PA2, PA3, PA4 a PA6",
    "problema": "Pontos abertos nos comentários: PA4, PA5 e PA6 ainda dizem \"após titulação\" (seria \"após a conclusão da graduação\"); o Propensity Score Matching da PA3.MA2 exige microdados de não bolsistas que as fontes não preveem; as métricas novas da PA2 e da PA3 dependem do Censo do Ensino Superior por curso; a PA6.ME3 depende de acesso à JUCEPE; a análise sugere uma métrica relativa na PA1.",
    "acao": "Decidir cada ponto nos comentários do documento.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

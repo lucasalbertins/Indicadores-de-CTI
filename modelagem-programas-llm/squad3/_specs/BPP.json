@@ -1247,7 +1247,7 @@
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
    "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -1260,7 +1260,7 @@
    "onde": "17 métricas compostas (PA1.ME4, PA1.ME8, PA1.ME12, PA3.ME2, PA4.ME2, PA4.ME3, PA4.ME5, PA5.ME2, PA5.ME4, PA6.ME2, PA7.ME3, PA8.ME2, PA9.ME2, PA9.ME3, PA11.ME2, PA13.ME2, PA13.ME3)",
    "problema": "O numerador ou o denominador da fórmula não é métrica do plano. Os que mais se repetem são o número de bolsistas BPP (PA3.ME2, PA5.ME2, PA5.ME4, PA6.ME2, PA7.ME3, PA11.ME2) e o de respondentes do survey (PA8.ME2, PA9.ME2, PA9.ME3). Sem isso a fórmula não pode apontar para métricas, como no PBPG.",
    "acao": "Criar as métricas simples que faltam, declarando uma vez as que se repetem (ex.: Quantidade Bolsistas BPP; Quantidade Bolsistas BPP Respondentes Survey).",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -1273,7 +1273,7 @@
    "onde": "Fórmulas",
    "problema": "Nenhuma fórmula tem o bloco \"Onde:\". Há índices desencontrados: PA7.ME3 (ano × edital), PA9.ME2 e PA9.ME3 (edital na fórmula, ano na descrição), PA13.ME2 e PA13.ME3 (quad × ano), PA5.ME2 (\"condicao\" não aparece na descrição). A PA1.ME4 não tem o × 100. Na PA11.ME2 o título diz Taxa Permanência e a fórmula, Taxa_Fixacao.",
    "acao": "Incluir o \"Onde:\" e unificar índices e nomes.",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -1286,7 +1286,7 @@
    "onde": "PA1.ME11 e PA4.ME1",
    "problema": "As duas se chamam \"Quantidade Publicações Coautoria Bolsistas\", mas medem coisas diferentes: a PA1.ME11, coautoria com autor atuante em Pernambuco; a PA4.ME1, coautoria com autor de outra organização. Na ontologia o nome identifica a métrica entre programas.",
    "acao": "Dar nomes distintos (ex.: \"Quantidade Publicações Coautoria PE Bolsistas\" e \"Quantidade Publicações Coautoria Outras Organizações Bolsistas\").",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -1299,7 +1299,7 @@
    "onde": "Risco e custo de PA1 a PA5",
    "problema": "O risco (e o custo da PA2) vem com justificativa entre parênteses. O catálogo define só a classe, e o .oml guarda só a classe: a justificativa não entrou.",
    "acao": "Decidir se a justificativa sai ou vira limitação (LI).",
-   "quem": "Autoras",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }
