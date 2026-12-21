@@ -16,6 +16,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	]
 
 	// Perguntas de Avaliação (PA)
+	// RESSALVA (P81): o RE.CP1 inclui a retenção, que nenhuma métrica mede.
 	instance PA1 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Qual a taxa de evasão dos bolsistas BIA em relação à evasão geral?"
 		base:id "PA1 - BIA"

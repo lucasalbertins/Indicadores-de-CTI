@@ -181,10 +181,10 @@
     "formula": "Taxa_Inovacoes_Bolsistas(ano,area,rde) = (Bolsistas_BFP_Com_Inovacoes(ano,area,rde) / Bolsistas_BFP_Respondentes_Survey(ano,area,rde)) × 100"},
    {"code": "PA9.ME1", "nome": "Quantidade Bolsistas Empregados PE", "descricao": "Número de bolsistas BFP formalmente empregados no estado de Pernambuco após 3 anos de egresso, desagregado por ano, grande área de conhecimento FACEPE, seção da Classificação Nacional de Atividades Econômicas (CNAE) e Região de Desenvolvimento do Estado (RDE).", "fontes": ["FI2.1", "FI2.2", "FI5.3"]},
    {"code": "PA9.ME2", "nome": "Taxa Empregabilidade PE Bolsistas", "descricao": "Número de bolsistas BFP formalmente empregados no estado de Pernambuco (PE), após 3 anos de egresso, sobre o número total de egressos em Pernambuco no mesmo ano, região de desenvolvimento do estado e atividade econômica, desagregado por ano, grande área de conhecimento FACEPE, Região de Desenvolvimento do Estado (RDE) e seção da Classificação Nacional de Atividades Econômicas (CNAE).", "fontes": ["FI2.1", "FI2.2", "FI5.3"],
-    "formula": "Taxa_Empregabilidade_PE_Bolsistas(ano,area,rde,cnae) = Bolsistas_BFP_Empregados_PE(ano,area,rde,cnae) / Numero_Total_Egressos_BFP(ano,area,rde,cnae)", "pend": "P18", "texto": "taxa sem × 100."},
+    "formula": "Taxa_Empregabilidade_PE_Bolsistas(ano,area,rde,cnae) = Bolsistas_BFP_Empregados_PE(ano,area,rde,cnae) / Numero_Total_Egressos_BFP(ano,area,rde,cnae)", "pend": [{"id": "P18", "texto": "taxa sem × 100."}, {"id": "P80", "texto": "denominador desagregado por CNAE, que o egresso sem emprego não tem."}]},
    {"code": "PA9.ME3", "nome": "Quantidade CNAE Bolsista", "descricao": "Número de egressos BFP após 3 anos de egresso empregados por seção da Classificação Nacional de Atividades Econômicas (CNAE) e Renda formal (faixas de salários mínimos).", "fontes": ["FI2.1", "FI2.2", "FI5.3"]},
-   {"code": "PA10.ME1", "nome": "Quantidade PI Licenciadas Bolsistas", "descricao": "Número de Propriedade Intelectual (PI) licenciada/comercializada de bolsistas BFP em até 10 anos após o fim da bolsa, desagregado por ano de fim da bolsa e grande área de conhecimento FACEPE.", "fontes": ["FI1.1", "FI2.1", "FI3.1", "FI4.2"]},
-   {"code": "PA11.ME1", "nome": "Produtividade Econômica", "descricao": "Produto por trabalhador (produtividade) nos segmentos econômicos de Pernambuco em que atuam profissionalmente doutores egressos do BFP.", "fontes": ["FI2.1", "FI2.2", "FI5.3"]}
+   {"code": "PA10.ME1", "nome": "Quantidade PI Licenciadas Bolsistas", "descricao": "Número de Propriedade Intelectual (PI) licenciada/comercializada de bolsistas BFP em até 10 anos após o fim da bolsa, desagregado por ano de fim da bolsa e grande área de conhecimento FACEPE.", "fontes": ["FI1.1", "FI2.1", "FI3.1", "FI4.2"], "pend": "P79", "texto": "a janela conta desde o fim da bolsa; o longo prazo do canvas começa após 3 anos de egresso."},
+   {"code": "PA11.ME1", "nome": "Produtividade Econômica", "descricao": "Produto por trabalhador (produtividade) nos segmentos econômicos de Pernambuco em que atuam profissionalmente doutores egressos do BFP.", "fontes": ["FI2.1", "FI2.2", "FI5.3"], "pend": "P78", "texto": "razão sem fórmula nem métricas simples."}
   ]
  },
  "painel": {"situacao": "pendente", "canvas": true, "plano": true,
@@ -225,6 +225,18 @@
   {"id": "P73", "programas": ["BFP"], "doc": "Plano", "onde": "PA9",
    "problema": "A pergunta considera a \"natureza jurídica\" do empregador, além da atividade econômica, mas nenhuma das três métricas desagrega por natureza jurídica: elas desagregam por seção da CNAE, RDE e faixa de renda.",
    "acao": "Incluir a natureza jurídica na desagregação das métricas (a RAIS/CAGED, FI2.2, já registra a do estabelecimento) ou tirá-la da pergunta.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P78", "programas": ["BFP"], "doc": "Plano", "onde": "PA11.ME1",
+   "problema": "“Produto por trabalhador” é uma razão (métrica composta), mas não tem fórmula, bloco \"Onde:\" nem as métricas simples (produto do segmento e trabalhadores do segmento).",
+   "acao": "Escrever a fórmula com o \"Onde:\", declarar as duas métricas simples e indicar a fonte de cada parte (produto, provavelmente do IBGE, FI5.3; trabalhadores, da RAIS/CAGED, FI2.2).",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P79", "programas": ["BFP"], "doc": "Plano", "onde": "PA10.ME1",
+   "problema": "A métrica conta PI licenciada \"em até 10 anos após o fim da bolsa\", mas a PA10 está ligada ao RE.LP2, de longo prazo, que no canvas começa após 3 anos de egresso BFP.",
+   "acao": "Se a intenção é o longo prazo, escrever \"entre 3 e 10 anos após o fim da bolsa\".",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P80", "programas": ["BFP"], "doc": "Plano", "onde": "PA9.ME2",
+   "problema": "A fórmula divide os empregados por CNAE pelo total de egressos também por CNAE, mas quem não está empregado não tem atividade econômica: o denominador não se divide por CNAE.",
+   "acao": "Tirar o cnae da taxa e deixar a distribuição por atividade com a PA9.ME3, ou manter o cnae só no numerador e dizer na descrição que a taxa mede a participação de cada atividade no total de egressos.",
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"}
  ]
 }

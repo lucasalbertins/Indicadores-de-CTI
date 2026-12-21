@@ -530,7 +530,9 @@
     "descricao": "Número de empresas contempladas anteriormente com subvenção à inovação.",
     "fontes": [
      "FI2.1"
-    ]
+    ],
+    "pend": "P86",
+    "texto": "sem desagregação."
    },
    {
     "code": "PA2.ME1",
@@ -913,6 +915,32 @@
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada está sem código no canvas. A equipe criou o EN1.7 Orçamento federal - FNDCT/Finep para ela (P48), e o .oml já a liga a ele.",
    "acao": "Pôr o código EN1.7 na entrada.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P85",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "Tabela do plano",
+   "problema": "A tabela tem duas linhas em branco, depois da PA1.ME5 e depois da PA5.ME3. Não são alterações controladas, então continuam lá depois de aceitar a revisão.",
+   "acao": "Apagar as duas linhas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P86",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME5",
+   "problema": "É a única métrica do plano sem desagregação.",
+   "acao": "Acrescentar \"desagregado por edital e região de desenvolvimento\", como nas demais métricas da PA1.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"

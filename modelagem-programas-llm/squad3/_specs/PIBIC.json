@@ -821,7 +821,9 @@
      "FI2.1",
      "FI3.1",
      "FI3.2"
-    ]
+    ],
+    "pend": "P84",
+    "texto": "localidade \"(nacional ou exterior)\", e a taxa PA7.ME2 usa \"(Pernambuco, outra UF ou exterior)\"."
    },
    {
     "code": "PA7.ME2",
@@ -937,6 +939,19 @@
    "onde": "PA1, PA2, PA3, PA4 a PA6",
    "problema": "Pontos abertos nos comentários: PA4, PA5 e PA6 ainda dizem \"após titulação\" (seria \"após a conclusão da graduação\"); o Propensity Score Matching da PA3.MA2 exige microdados de não bolsistas que as fontes não preveem; as métricas novas da PA2 e da PA3 dependem do Censo do Ensino Superior por curso; a PA6.ME3 depende de acesso à JUCEPE; a análise sugere uma métrica relativa na PA1.",
    "acao": "Decidir cada ponto nos comentários do documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P84",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano",
+   "onde": "PA7.ME1 e PA7.ME2",
+   "problema": "A PA7.ME1 desagrega por localidade \"(nacional ou exterior)\", e a taxa que a usa, PA7.ME2, por \"(Pernambuco, outra UF ou exterior)\". O numerador precisa ter as mesmas categorias da taxa.",
+   "acao": "Usar as mesmas categorias nas duas; sugestão: \"localidade (Pernambuco, outra UF ou exterior)\".",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"

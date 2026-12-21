@@ -309,6 +309,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	]
 
 	// Métricas - PA7
+	// RESSALVA (P84): localidade “(nacional ou exterior)”, e a taxa PA7.ME2 usa “(Pernambuco, outra UF ou exterior)”.
 	instance PA7.ME1 : metricas:metrica [
 		base:nome "Egressos PIBIC Matriculados Doutorado Acadêmico"
 		base:descricao "Número anual de egressos PIBIC, com mais de dois anos de egresso, que estão matriculados em cursos de doutorado acadêmico, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; região de desenvolvimento e localidade (nacional ou exterior)."

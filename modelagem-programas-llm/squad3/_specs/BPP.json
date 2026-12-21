@@ -1114,8 +1114,16 @@
      "FI1.1"
     ],
     "formula": "Taxa_Bolsistas_em_Startups_ano,area,rde =((Bolsistas_BPP_em_Startups(ano,area,rde)) / (Bolsistas_BPP_Respondentes_Survey(ano,area,rde)))×100",
-    "pend": "P37",
-    "texto": "numerador e/ou denominador sem métrica simples no plano."
+    "pend": [
+     {
+      "id": "P37",
+      "texto": "numerador e/ou denominador sem métrica simples no plano."
+     },
+     {
+      "id": "P83",
+      "texto": "o numerador (PA8.ME1) desagrega por edital, e a taxa por ano."
+     }
+    ]
    },
    {
     "code": "PA9.ME1",
@@ -1158,7 +1166,9 @@
      "FI2.1",
      "FI4.2",
      "FI1.1"
-    ]
+    ],
+    "pend": "P82",
+    "texto": "a janela conta desde o fim do edital; o longo prazo do canvas começa após 3 anos de egresso."
    },
    {
     "code": "PA11.ME1",
@@ -1309,6 +1319,32 @@
    "problema": "No detalhamento da fórmula (metricasBPP/PA1.ME4.oml), o numerador da divisão aponta para a própria Taxa Publicações Periódicos Qualificados Bolsistas, o que torna a fórmula circular. O numerador certo é a contagem de publicações Scopus por quartil, que o plano ainda não tem como métrica (P37). O erro já estava na ontologia (julho de 2026); nos outros 30 arquivos de detalhamento não há caso igual. De passagem: a descrição em metricasBPP/PA1.ME3.oml diz \"dos BPP\", e o plano, \"dos bolsistas BPP\".",
    "acao": "Quando o squad criar a métrica das publicações Scopus por quartil (P37), declará-la e apontar o numerador para ela. Corrigir junto a descrição da PA1.ME3.",
    "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P82",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "PA10.ME1",
+   "problema": "A métrica conta PI licenciada \"em até 10 anos após o fim do edital\", mas a PA10 está ligada ao RE.LP1, de longo prazo, que no canvas começa após 3 anos de egresso do edital BPP.",
+   "acao": "Se a intenção é o longo prazo, escrever \"entre 3 e 10 anos após o fim do edital\".",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P83",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "PA8.ME1 e PA8.ME2",
+   "problema": "A PA8.ME1, numerador da taxa, desagrega por edital; a PA8.ME2 e a fórmula dela, por ano.",
+   "acao": "Usar o mesmo recorte (edital ou ano) nas duas métricas e na fórmula.",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

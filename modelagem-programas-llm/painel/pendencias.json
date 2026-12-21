@@ -1202,6 +1202,45 @@
    "situacao": "aberta"
   },
   {
+   "id": "P78",
+   "programas": [
+    "BFP"
+   ],
+   "doc": "Plano",
+   "onde": "PA11.ME1",
+   "problema": "“Produto por trabalhador” é uma razão (métrica composta), mas não tem fórmula, bloco \"Onde:\" nem as métricas simples (produto do segmento e trabalhadores do segmento).",
+   "acao": "Escrever a fórmula com o \"Onde:\", declarar as duas métricas simples e indicar a fonte de cada parte (produto, provavelmente do IBGE, FI5.3; trabalhadores, da RAIS/CAGED, FI2.2).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P79",
+   "programas": [
+    "BFP"
+   ],
+   "doc": "Plano",
+   "onde": "PA10.ME1",
+   "problema": "A métrica conta PI licenciada \"em até 10 anos após o fim da bolsa\", mas a PA10 está ligada ao RE.LP2, de longo prazo, que no canvas começa após 3 anos de egresso BFP.",
+   "acao": "Se a intenção é o longo prazo, escrever \"entre 3 e 10 anos após o fim da bolsa\".",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P80",
+   "programas": [
+    "BFP"
+   ],
+   "doc": "Plano",
+   "onde": "PA9.ME2",
+   "problema": "A fórmula divide os empregados por CNAE pelo total de egressos também por CNAE, mas quem não está empregado não tem atividade econômica: o denominador não se divide por CNAE.",
+   "acao": "Tirar o cnae da taxa e deixar a distribuição por atividade com a PA9.ME3, ou manter o cnae só no numerador e dizer na descrição que a taxa mede a participação de cada atividade no total de egressos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P25",
    "programas": [
     "BIA"
@@ -1358,6 +1397,19 @@
    "situacao": "aberta"
   },
   {
+   "id": "P81",
+   "programas": [
+    "BIA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1 e RE.CP1",
+   "problema": "O RE.CP1 fala em \"redução da evasão e retenção de alunos vulneráveis no primeiro ano de graduação\", mas a PA1 só mede evasão. \"Retenção\" pode ser o aluno que fica atrasado no curso (reprovação), que se quer reduzir, ou o aluno que permanece matriculado.",
+   "acao": "Dizer em que sentido o canvas usa \"retenção\" e incluir uma métrica para ela (ex.: bolsistas reprovados ou atrasados ao fim do primeiro ano; ou bolsistas que seguem matriculados no segundo ano), ou dizer numa limitação que a PA1 cobre só a evasão.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P36",
    "programas": [
     "BPP"
@@ -1436,6 +1488,32 @@
    "situacao": "aberta"
   },
   {
+   "id": "P82",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "PA10.ME1",
+   "problema": "A métrica conta PI licenciada \"em até 10 anos após o fim do edital\", mas a PA10 está ligada ao RE.LP1, de longo prazo, que no canvas começa após 3 anos de egresso do edital BPP.",
+   "acao": "Se a intenção é o longo prazo, escrever \"entre 3 e 10 anos após o fim do edital\".",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P83",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano",
+   "onde": "PA8.ME1 e PA8.ME2",
+   "problema": "A PA8.ME1, numerador da taxa, desagrega por edital; a PA8.ME2 e a fórmula dela, por ano.",
+   "acao": "Usar o mesmo recorte (edital ou ano) nas duas métricas e na fórmula.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P41",
    "programas": [
     "PIBIC"
@@ -1509,6 +1587,19 @@
    "onde": "PA1, PA2, PA3, PA4 a PA6",
    "problema": "Pontos abertos nos comentários: PA4, PA5 e PA6 ainda dizem \"após titulação\" (seria \"após a conclusão da graduação\"); o Propensity Score Matching da PA3.MA2 exige microdados de não bolsistas que as fontes não preveem; as métricas novas da PA2 e da PA3 dependem do Censo do Ensino Superior por curso; a PA6.ME3 depende de acesso à JUCEPE; a análise sugere uma métrica relativa na PA1.",
    "acao": "Decidir cada ponto nos comentários do documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P84",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano",
+   "onde": "PA7.ME1 e PA7.ME2",
+   "problema": "A PA7.ME1 desagrega por localidade \"(nacional ou exterior)\", e a taxa que a usa, PA7.ME2, por \"(Pernambuco, outra UF ou exterior)\". O numerador precisa ter as mesmas categorias da taxa.",
+   "acao": "Usar as mesmas categorias nas duas; sugestão: \"localidade (Pernambuco, outra UF ou exterior)\".",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -1678,6 +1769,32 @@
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada está sem código no canvas. A equipe criou o EN1.7 Orçamento federal - FNDCT/Finep para ela (P48), e o .oml já a liga a ele.",
    "acao": "Pôr o código EN1.7 na entrada.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P85",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "Tabela do plano",
+   "problema": "A tabela tem duas linhas em branco, depois da PA1.ME5 e depois da PA5.ME3. Não são alterações controladas, então continuam lá depois de aceitar a revisão.",
+   "acao": "Apagar as duas linhas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P86",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME5",
+   "problema": "É a única métrica do plano sem desagregação.",
+   "acao": "Acrescentar \"desagregado por edital e região de desenvolvimento\", como nas demais métricas da PA1.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"

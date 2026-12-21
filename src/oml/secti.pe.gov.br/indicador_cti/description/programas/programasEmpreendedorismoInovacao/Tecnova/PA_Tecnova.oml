@@ -122,6 +122,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "PA1.ME4 - TECNOVA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
 	]
+	// RESSALVA (P86): sem desagregação.
 	instance PA1.ME5 : metricas:metrica [
 		base:nome "Empresas Oriundas da Trilha de Fomento"
 		base:descricao "Número de empresas contempladas anteriormente com subvenção à inovação."

@@ -29,7 +29,7 @@ Os demais programas do Squad 1 ainda não chegaram. Ao começar cada um:
 
 1. Conferir se o programa já existe em `src/.../programas/` (hoje: CientistaArretado, LabMultiusuarios, PernambucanasInovadoras, PPSUS, SolanoTrindade, DesafiosGov, RedesInovacao, Tecnova, PBPG, AMD, BFP, BIA, BPP, PIBIC, eCRIA, PortoDigital, PROUPE, REPEPE). Programa que já existe é **refeito** a partir dos documentos novos.
 2. Acrescentar a sigla na `ordem` do Squad 1 em `modelagem-programas-llm/geral.json`.
-3. Numerar as pendências a partir da próxima livre (ver o `METODO.md`; em 21/12 era a **P78**).
+3. Numerar as pendências a partir da próxima livre (ver o `METODO.md`; em 21/12 era a **P87**).
 
 ## O que caracteriza os documentos do Squad 1
 

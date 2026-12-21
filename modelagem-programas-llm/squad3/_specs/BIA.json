@@ -77,7 +77,8 @@
    {"code": "PA1", "nome": "Qual a taxa de evasão dos bolsistas BIA em relação à evasão geral?", "re": ["RE.CP1"],
     "metricas": ["PA1.ME1", "PA1.ME2", "PA1.ME3"],
     "es": "Espera-se identificar a evasão dos bolsistas BIA nos cursos de graduação e comparar com a taxa de evasão geral do curso ao qual o bolsista é vinculado. A comparação será longitudinal (ao longo dos anos).",
-    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Médio", "risco": "Médio"},
+    "ma": [{"code": "MA1", "nome": "Análise Descritiva: Método Longitudinal"}], "custo": "Médio", "risco": "Médio",
+    "pend": [{"id": "P81", "texto": "o RE.CP1 inclui a retenção, que nenhuma métrica mede."}]},
    {"code": "PA2", "nome": "Quantos bolsistas BIA migraram para o PIBIC/FACEPE e outros programas durante a graduação?", "re": ["RE.MP1"],
     "metricas": ["PA2.ME1", "PA2.ME2"],
     "es": "Espera-se identificar a migração de bolsistas BIA para PIBIC/FACEPE. A comparação será longitudinal (ao longo dos anos).",
@@ -149,6 +150,10 @@
   {"id": "P77", "programas": ["BIA"], "doc": "Canvas", "onde": "Público direto: Instituições de Ensino Superior Públicas",
    "problema": "O público está sem código no canvas. A equipe decidiu pelo PU2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco (P28), e o .oml já o liga a ele. O \"PUDI1.2\" está sem o ponto.",
    "acao": "Trocar o texto por PU.DI2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco e corrigir o \"PUDI1.2\" para PU.DI1.2.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P81", "programas": ["BIA"], "doc": "Plano", "onde": "PA1 e RE.CP1",
+   "problema": "O RE.CP1 fala em \"redução da evasão e retenção de alunos vulneráveis no primeiro ano de graduação\", mas a PA1 só mede evasão. \"Retenção\" pode ser o aluno que fica atrasado no curso (reprovação), que se quer reduzir, ou o aluno que permanece matriculado.",
+   "acao": "Dizer em que sentido o canvas usa \"retenção\" e incluir uma métrica para ela (ex.: bolsistas reprovados ou atrasados ao fim do primeiro ano; ou bolsistas que seguem matriculados no segundo ano), ou dizer numa limitação que a PA1 cobre só a evasão.",
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"}
  ]
 }

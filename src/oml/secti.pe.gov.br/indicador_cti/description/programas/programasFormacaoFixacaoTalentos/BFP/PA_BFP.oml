@@ -344,6 +344,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.2, fontesDadosSocioeconomicosTerritoriais:FI5.3
 	]
 	// RESSALVA (P18): taxa sem × 100.
+	// RESSALVA (P80): denominador desagregado por CNAE, que o egresso sem emprego não tem.
 	// Fórmula: Taxa_Empregabilidade_PE_Bolsistas(ano,area,rde,cnae) = Bolsistas_BFP_Empregados_PE(ano,area,rde,cnae) / Numero_Total_Egressos_BFP(ano,area,rde,cnae)
 	instance PA9.ME2 : metricas:metrica [
 		base:nome "Taxa Empregabilidade PE Bolsistas"
@@ -359,6 +360,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	]
 
 	// Métricas - PA10
+	// RESSALVA (P79): a janela conta desde o fim da bolsa; o longo prazo do canvas começa após 3 anos de egresso.
 	instance PA10.ME1 : metricas:metrica [
 		base:nome "Quantidade PI Licenciadas Bolsistas"
 		base:descricao "Número de Propriedade Intelectual (PI) licenciada/comercializada de bolsistas BFP em até 10 anos após o fim da bolsa, desagregado por ano de fim da bolsa e grande área de conhecimento FACEPE."
@@ -367,6 +369,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	]
 
 	// Métricas - PA11
+	// RESSALVA (P78): razão sem fórmula nem métricas simples.
 	instance PA11.ME1 : metricas:metrica [
 		base:nome "Produtividade Econômica"
 		base:descricao "Produto por trabalhador (produtividade) nos segmentos econômicos de Pernambuco em que atuam profissionalmente doutores egressos do BFP."
