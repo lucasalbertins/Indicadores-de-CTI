@@ -540,8 +540,16 @@
     "fontes": [
      "FI2.1"
     ],
-    "pend": "P55",
-    "texto": "título com sublinhados; nome próximo de métrica já existente."
+    "pend": [
+     {
+      "id": "P55",
+      "texto": "título com sublinhados."
+     },
+     {
+      "id": "P75",
+      "texto": "mesmo sentido de Quantidade Total Projetos Aprovados, já na ontologia."
+     }
+    ]
    },
    {
     "code": "PA2.ME2",
@@ -738,7 +746,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR28, em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 parceiro (PC3.1, G3), 1 entrada sem código e 1 oportunidade. O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
+  "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 parceiro (PC3.1, G3), 1 entrada sem código e 1 oportunidade. O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
  },
  "pendencias": [
   {
@@ -748,8 +756,8 @@
    ],
    "doc": "Canvas e plano",
    "onde": "Documento inteiro",
-   "problema": "Os dois arquivos têm alterações controladas não aceitas (canvas: 21 inserções e 18 exclusões, nas janelas de prazo e nos FE; plano: 121 inserções e 105 exclusões, da revisão de padronização) e comentários em aberto (3 no canvas, 25 no plano). O .oml foi feito com tudo aceito. Confirmar também o número PR28, que está no canvas, no plano e no cabeçalho.",
-   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários; confirmar o PR28.",
+   "problema": "Os dois arquivos têm alterações controladas não aceitas (canvas: 21 inserções e 18 exclusões, nas janelas de prazo e nos FE; plano: 121 inserções e 105 exclusões, da revisão de padronização) e comentários em aberto (3 no canvas, 25 no plano). O .oml foi feito com tudo aceito.",
+   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -762,7 +770,7 @@
    "doc": "Canvas × catálogo",
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada não tem código: o catálogo só tem orçamento federal do Ministério da Saúde. Ficou fora do .oml.",
-   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios.",
+   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios. A ontologia para no EN1.5: criar também o EN1.6 do catálogo (Orçamento federal - Ministério da Saúde).",
    "quem": "Modelagem",
    "gravidade": "impede",
    "situacao": "aberta"
@@ -850,10 +858,10 @@
    "programas": [
     "TECNOVA"
    ],
-   "doc": "Plano × ontologia",
-   "onde": "Nomes das métricas",
-   "problema": "Cinco títulos usam sublinhado (PA2.ME1, PA2.ME2, PA2.ME3, PA4.ME2 e a citação da PA4) e foram mantidos assim. Há métricas de mesmo sentido já na ontologia: Quantidade PI Geradas e Taxa de PI Geradas (PPSUS) para a PA5; Participação Projetos no Interior (PPSUS) para a PA2.ME3; Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras) para a PA2.ME1; Taxa Crescim. Emprego, Faturamento e Carteira (Desafios.gov) para a PA6.",
-   "acao": "Tirar os sublinhados e decidir se reusa os nomes já existentes (regra do projeto: não criar métrica que já existe).",
+   "doc": "Plano",
+   "onde": "Títulos das métricas",
+   "problema": "Cinco títulos usam sublinhado (PA2.ME1, PA2.ME2, PA2.ME3, PA4.ME2 e a citação da PA2.ME1 na PA4); os outros 23 usam espaços. Foram mantidos assim no .oml.",
+   "acao": "Trocar os sublinhados por espaços, como nos demais títulos.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -881,6 +889,19 @@
    "problema": "A pergunta inclui captação de recursos, mas nenhuma métrica mede captação.",
    "acao": "Incluir a métrica ou tirar a captação da pergunta.",
    "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P75",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano × ontologia",
+   "onde": "Nomes das métricas",
+   "problema": "Sete métricas do plano têm o mesmo sentido de métricas que já existem na ontologia: PA5.ME1 → Quantidade PI Geradas (PPSUS); PA5.ME3 → Taxa de PI Geradas (PPSUS), se a intenção for a proporção de projetos com PI (P54); PA2.ME3 → Participação Projetos no Interior (PPSUS); PA2.ME1 → Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras); PA6.ME2, PA6.ME5 e PA6.ME6 → Taxa Crescim. Emprego, Taxa Crescim. Faturamento e Taxa Crescim. Carteira (Desafios.gov; \"Crescim.\" é abreviação). O plano passou pela revisão de padronização, então os nomes dele foram mantidos.",
+   "acao": "Decidir o padrão de nomes entre programas, junto com a P16 do AMD, a P44 do PIBIC e os nomes do BIA. O Solano Trindade, que não passou pela revisão, já usa os nomes existentes (P71).",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

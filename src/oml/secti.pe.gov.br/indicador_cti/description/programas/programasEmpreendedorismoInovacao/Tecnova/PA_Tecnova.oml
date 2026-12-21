@@ -130,7 +130,8 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	]
 
 	// Métricas - PA2
-	// RESSALVA (P55): título com sublinhados; nome próximo de métrica já existente.
+	// RESSALVA (P55): título com sublinhados.
+	// RESSALVA (P75): mesmo sentido de Quantidade Total Projetos Aprovados, já na ontologia.
 	instance PA2.ME1 : metricas:metrica [
 		base:nome "Quantidade_Total_Projetos_Fomentados"
 		base:descricao "Número total de projetos fomentados por edital, região de desenvolvimento (RDE) e setor econômico."

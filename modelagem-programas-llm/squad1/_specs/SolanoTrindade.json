@@ -253,7 +253,7 @@
    "acao": "Trocar os códigos no canvas para FE.OP10, FE.OP5, FE.AM13 e FE.AM15.",
    "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
   {"id": "P62", "programas": ["SolanoTrindade"], "doc": "Canvas", "onde": "AC2 Atuação da CEDI/FACEPE",
-   "problema": "A atividade Atuação da Comissão de Equidade, Diversidade e Inclusão (CEDI/FACEPE) não tem atividade-chave equivalente na ontologia (AC1 a AC38).",
+   "problema": "A atividade Atuação da Comissão de Equidade, Diversidade e Inclusão (CEDI/FACEPE) não tem atividade-chave equivalente na ontologia (AC1 a AC39).",
    "acao": "Criar a atividade no arquivo de atividades-chave da ontologia, ou confirmar com as autoras que ela fica fora do canvas.",
    "quem": "Modelagem", "gravidade": "impede", "situacao": "aberta"},
   {"id": "P63", "programas": ["SolanoTrindade"], "doc": "Canvas", "onde": "AC4, AC6 e o primeiro AC7",

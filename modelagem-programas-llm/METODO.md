@@ -127,7 +127,7 @@ Regras:
 
 - **PC, EN, PU, FI, MA:** código do catálogo, **conferindo o texto** com a instância do repositório. Nos prefixos `PU.DI` e `PU.IN`, tire o `DI`/`IN` para achar a instância; direto ou indireto vai no `base:tipo` do `direcionadoA`.
 - **FE:** códigos da tabela final (`FE.OPn`, `FE.AMn`), ligados ao catálogo novo `fatoresExternos/fatoresExternos.oml` (51 fatores). FE com código local, ou da numeração anterior à tabela final, é ligado pelo sentido como **ressalva**. Item que não é fator externo (efeito do próprio programa) fica fora como **impede**. Item de FE sem código ou fora da tabela é pendência.
-- **AC, SA:** a numeração é local de cada canvas. **Mapeie pelo sentido** para `atividadesChave.oml` (AC1–AC38) e `saidas.oml` (SA1–SA47). Sem equivalente, é pendência: criar instância exige editar arquivo compartilhado, o que depende de autorização.
+- **AC, SA:** a numeração é local de cada canvas. **Mapeie pelo sentido** para `atividadesChave.oml` (AC1–AC39) e `saidas.oml` (SA1–SA49). Sem equivalente, é pendência: criar instância exige editar arquivo compartilhado, o que depende de autorização.
 - **OB, RE:** locais do programa, declarados no próprio `.oml`.
 - **Métricas:** reaproveite nome e descrição de métrica equivalente que já exista. Não declare a mesma métrica duas vezes no mesmo plano.
 
