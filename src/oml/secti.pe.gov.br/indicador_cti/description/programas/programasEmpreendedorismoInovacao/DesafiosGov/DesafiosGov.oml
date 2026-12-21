@@ -29,7 +29,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "C-PR7"
 		base:versao "V1-Homologado"
 		base:dataCriacao "2026-06-25T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.12, parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosEmpresas:PC4.11, 
+		canvas:possuiParceiros parceirosGoverno:PC1.17, parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosEmpresas:PC4.11, 
 		parceirosAmbientesInovacao:PC5.9
 		canvas:condicionadoPor fatoresCenarioInstitucionalLegal:FE2.OP1, fatoresCenarioSocialEducacional:FE4.OP1, fatoresDinamicaEcossistema:FE5.OP1, 
 		fatoresDinamicaEcossistema:FE5.OP8, fatoresCenarioEconomico:FE1.AM1, fatoresCenarioInstitucionalLegal:FE2.AM1

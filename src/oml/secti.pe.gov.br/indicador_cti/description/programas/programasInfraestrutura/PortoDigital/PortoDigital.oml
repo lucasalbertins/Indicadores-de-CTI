@@ -27,7 +27,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	instance CanvasPR13 : canvas:canvas [ 
 		base:nome "Programa Estratégico Porto Digital" 		
 		base:id "C-PR13" 
-		canvas:possuiParceiros parceirosGoverno:PC1.10, parceirosGoverno:PC1.11, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.5,
+		canvas:possuiParceiros parceirosGoverno:PC1.10, parceirosGoverno:PC1.16, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.5,
 		parceirosAgenciasFomento:PC2.8, parceirosAcademiaICTs:PC3.2, parceirosAcademiaICTs:PC3.5, parceirosEmpresas:PC4.5, parceirosEmpresas:PC4.7,
 		parceirosAmbientesInovacao:PC5.2, parceirosAmbientesInovacao:PC5.5, parceirosAmbientesInovacao:PC5.6, parceirosAmbientesInovacao:PC5.7,
 		parceirosAmbientesInovacao:PC5.8

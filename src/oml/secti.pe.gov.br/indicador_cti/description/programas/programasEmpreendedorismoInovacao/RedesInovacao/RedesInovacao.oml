@@ -28,7 +28,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "C-PR3"
 		base:versao "V1-Homologado"
 		base:dataCriacao "2026-05-27T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.12, parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosAgenciasFomento:PC2.4
+		canvas:possuiParceiros parceirosGoverno:PC1.17, parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosAgenciasFomento:PC2.4
 		canvas:condicionadoPor fatoresCenarioInstitucionalLegal:FE2.OP1, fatoresCenarioSocialEducacional:FE4.OP1, fatoresDinamicaEcossistema:FE5.OP1, 
 		fatoresDinamicaEcossistema:FE5.OP2, fatoresDinamicaEcossistema:FE5.OP3, fatoresCenarioEconomico:FE1.AM1, fatoresDinamicaEcossistema:FE5.AM1
 		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, 
