@@ -1235,7 +1235,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo. O canvas ficou com 4 dos 6 parceiros (PC1.10 e PC3.1 dependem de G1 e G3). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas."
+  "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo nos nomes, descrições e fontes; a fórmula detalhada da PA1.ME4 tem um erro antigo (P74). O canvas ficou com 4 dos 6 parceiros (PC1.10 e PC3.1 dependem de G1 e G3). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas."
  },
  "pendencias": [
   {
@@ -1271,8 +1271,8 @@
    ],
    "doc": "Plano",
    "onde": "Fórmulas",
-   "problema": "Nenhuma fórmula tem o bloco \"Onde:\". Há índices desencontrados: PA7.ME3 (ano × edital), PA9.ME2 e PA9.ME3 (edital na fórmula, ano na descrição), PA13.ME2 e PA13.ME3 (quad × ano), PA5.ME2 (\"condicao\" não aparece na descrição). A PA1.ME4 não tem o × 100. Na PA11.ME2 o título diz Taxa Permanência e a fórmula, Taxa_Fixacao.",
-   "acao": "Incluir o \"Onde:\" e unificar índices e nomes.",
+   "problema": "As fórmulas não têm o bloco \"Onde:\": a frase depois de cada uma descreve o resultado e os índices, mas não define as variáveis do lado direito (ex.: Publicacoes_Bolsistas_BPP_Scopus, Numero_Bolsistas_BPP). Há índices desencontrados: PA7.ME3 (ano na fórmula, edital na frase); PA9.ME2 (edital na fórmula, ano na descrição; a PA9.ME3 já diz \"ano do fim do edital\"); PA13.ME2 e PA13.ME3 (quad à esquerda e ano à direita da fórmula); PA5.ME2 (\"condicao\" não aparece na descrição). A PA1.ME4 não tem o × 100. Na PA11.ME2 o título diz Taxa Permanência e a fórmula, Taxa_Fixacao.",
+   "acao": "Incluir o \"Onde:\" com as variáveis de cada fórmula e unificar índices e nomes.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -1300,6 +1300,19 @@
    "problema": "O risco (e o custo da PA2) vem com justificativa entre parênteses. O catálogo define só a classe, e o .oml guarda só a classe: a justificativa não entrou.",
    "acao": "Decidir se a justificativa sai ou vira limitação (LI).",
    "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P74",
+   "programas": [
+    "BPP"
+   ],
+   "doc": "Plano × ontologia",
+   "onde": "PA1.ME4 (fórmula detalhada em metricasBPP/)",
+   "problema": "No detalhamento da fórmula (metricasBPP/PA1.ME4.oml), o numerador da divisão aponta para a própria Taxa Publicações Periódicos Qualificados Bolsistas, o que torna a fórmula circular. O numerador certo é a contagem de publicações Scopus por quartil, que o plano ainda não tem como métrica (P37). O erro já estava na ontologia (julho de 2026); nos outros 30 arquivos de detalhamento não há caso igual. De passagem: a descrição em metricasBPP/PA1.ME3.oml diz \"dos BPP\", e o plano, \"dos bolsistas BPP\".",
+   "acao": "Quando o squad criar a métrica das publicações Scopus por quartil (P37), declará-la e apontar o numerador para ela. Corrigir junto a descrição da PA1.ME3.",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }
