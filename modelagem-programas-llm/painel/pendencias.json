@@ -277,7 +277,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Os documentos dizem PR16; a ontologia tinha PR50. Os .oml foram refeitos como PR16 (ver P25). O plano novo está menos completo que o PA_BIA.oml que já existia: PA3 e PA4 vieram sem métricas, e 10 métricas que estavam na ontologia não aparecem no documento (P35).",
+   "nota": "Os .oml foram refeitos como PR16, o número dos documentos (a ontologia tinha PR50; P25, resolvida). O plano novo está menos completo que o PA_BIA.oml que já existia: PA3 e PA4 vieram sem métricas, e 10 métricas que estavam na ontologia não aparecem no documento (P35).",
    "sigla": "BIA",
    "nome": "Programa de Bolsas de Incentivo Acadêmico",
    "pr": "PR16",
@@ -1209,10 +1209,10 @@
    "doc": "Canvas e plano × ontologia",
    "onde": "Número do programa",
    "problema": "O canvas e o plano identificam o BIA como PR16 (título e \"[PR16.RE.CP1]\"); a ontologia o registrava como PR50. Os .oml novos usam PR16, como os documentos.",
-   "acao": "Confirmar o PR16. Se o correto for o PR50, os documentos precisam mudar e o .oml volta ao PR50.",
+   "acao": "Confirmar o PR16. Se o correto for o PR50, os documentos precisam mudar e o .oml volta ao PR50. Feito em 21/12/2026: mantido o PR16. O catálogo não numera os programas; BFP (PR4), BPP (PR8) e PIBIC (PR12) usam nos documentos o mesmo número da ontologia, e o PR50 tinha sido atribuído ao BIA na primeira modelagem.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P26",
@@ -1260,8 +1260,8 @@
    ],
    "doc": "Plano",
    "onde": "PA1.ME2",
-   "problema": "A taxa não tem o × 100; o índice \"af\" não está definido (nos outros planos é \"area\"); o denominador Total_bolsistas_BIA não é métrica do plano; falta o bloco \"Onde:\".",
-   "acao": "Corrigir a fórmula, criar a métrica simples do total de bolsistas e incluir o \"Onde:\".",
+   "problema": "A taxa não tem o × 100; o índice \"af\" não está definido: no PIBIC, de onde a pergunta parece ter vindo, \"af\" é a ação afirmativa, mas a descrição do BIA fala em grande área (nos outros planos, \"area\"); o denominador Total_bolsistas_BIA não é métrica do plano; falta o bloco \"Onde:\".",
+   "acao": "Corrigir a fórmula (incluir o × 100 e trocar \"af\" por \"area\", ou incluir a ação afirmativa na descrição, se for essa a intenção), criar a métrica simples do total de bolsistas e incluir o \"Onde:\".",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -1274,7 +1274,7 @@
    "doc": "Plano",
    "onde": "PA1.ME3",
    "problema": "Compara a taxa de evasão dos bolsistas com a evasão geral do curso, mas não tem fórmula nem a métrica da evasão geral do curso (fonte FI3.5). Entrou com nome, descrição e fontes.",
-   "acao": "Criar a métrica da evasão geral do curso e definir a comparação (diferença ou razão), com o \"Onde:\".",
+   "acao": "Criar a métrica da evasão geral do curso e definir a comparação (diferença ou razão), com o \"Onde:\". Modelo no plano do PIBIC: Taxa Evasão Cursos Graduação (discentes evadidos sobre discentes matriculados, × 100, fonte FI3.5) e Diferencial Evasão Bolsistas PIBIC (diferença, em pontos percentuais, entre a taxa de evasão dos bolsistas e a do curso).",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -1339,7 +1339,7 @@
    "doc": "Plano × ontologia",
    "onde": "PA2, PA3 e PA4",
    "problema": "O PA_BIA.oml que já estava no repositório tinha conteúdo que o plano novo não tem: PA2.ME4 e PA2.ME5 (migração para outros programas), PA3.ME1 a PA3.ME3 (bolsistas empregados), PA4.ME1 a PA4.ME5 (matriculados em PPGs acadêmicos e profissionais) e escopo e método da PA3 e da PA4. Como o .oml segue o documento, esse conteúdo saiu.",
-   "acao": "Recuperar essas métricas no plano (a versão anterior está no git, commit 8433a80, arquivo PA_BIA.oml) ou confirmar que foram retiradas de propósito.",
+   "acao": "Recuperar no plano o que estava na ontologia, ou confirmar que foi retirado de propósito. PA2: Número de Bolsistas Migrados para Outros Programas e Taxa de Bolsistas Migrados para Outros Programas. PA3: Número de Bolsistas Empregados e Taxa de Bolsistas BIA Empregados; escopo \"Espera-se identificar o grau de empregabilidade do bolsista egresso BIA após a conclusão do curso do bolsista vinculado. A comparação será longitudinal (ao longo dos anos).\" PA4: Número de Bolsistas BIA Matriculados em PPGs Acadêmicos, Taxa de Bolsistas BIA Matriculados em PPGs Acadêmicos, Número de Bolsistas BIA Matriculados em PPGs Profissional e Taxa de Bolsistas BIA Matriculados em PPGs Profissional; escopo \"Espera-se identificar a quantidade de bolsistas egressos do BIA que estão matriculados em programas de pós-graduação de nível acadêmico e profissional em IES pernambucanas. A comparação será longitudinal (ao longo dos anos).\" Método das duas: Análise Descritiva. O denominador das taxas, Número Total de Concluintes da Bolsa BIA, já é a PA2.ME2: basta citá-la, sem declará-la de novo.",
    "quem": "Squad",
    "gravidade": "impede",
    "situacao": "aberta"
