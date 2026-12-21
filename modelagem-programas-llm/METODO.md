@@ -133,11 +133,10 @@ Regras:
 
 Pendências gerais entre o catálogo e a ontologia, que afetam qualquer programa que use esses códigos (detalhes em `geral.json`):
 
-- **G1** PC1.10–PC1.18: a ontologia numera os parceiros de governo de outro jeito;
-- **G2** PC2.10: sentido diferente;
-- **G3** PC3.1: "ICT em geral" × "ICT (exceto IES)";
-- **G4** PU1.17 e PU1.18: não existem na ontologia;
-- **G5** EN2.3–EN2.7 e EN5.7: numeração diferente (ressalva).
+- **G1** PC1.10–PC1.18, **G2** PC2.10, **G3** PC3.1 e **G4** PU1.17 e PU1.18: resolvidas em 21/12/2026. A ontologia passou a seguir o catálogo, e os programas que usavam o sentido antigo foram apontados para o código de mesmo sentido;
+- **G5** EN2.3–EN2.7 e EN5.7: numeração diferente (ressalva), ainda aberta.
+
+A ontologia também tem o EN1.7 Orçamento federal - FNDCT/Finep, criado em 21/12/2026 para o Tecnova, que ainda precisa entrar no catálogo.
 
 Ao modelar um programa que use um desses códigos, acrescente a sigla dele em `programas` da pendência, em `geral.json`.
 
