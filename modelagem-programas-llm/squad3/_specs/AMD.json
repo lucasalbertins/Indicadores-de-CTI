@@ -1,0 +1,679 @@
+{
+ "pr": "PR20",
+ "nome": "AMD",
+ "nome_doc": "Auxílio à Mobilidade Discente",
+ "nome_programa": "AMD",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "Auxílio à Mobilidade Discente: cobre as despesas de um estágio de curta duração do estudante de pós-graduação de ICT situada em Pernambuco em centro de pesquisa no país ou no exterior, para realizar parte da dissertação ou tese em cooperação com outro grupo de pesquisa, enriquecendo sua formação e incentivando a colaboração interinstitucional.",
+ "fonte_canvas": "squad3/AMD/Canvas da Estratégia AMD v.2 [consolidado][revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "fonte_plano": "squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "canvas_versao": "V2",
+ "parceiros": [
+  {
+   "local": "PC3.1",
+   "excluir": true,
+   "pend": "G3",
+   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES). O canvas fica sem parceiros até a correção."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP16",
+   "local": "FE5.OP1",
+   "pend": "P2",
+   "doc": "Internacionalização dos Programas de Pós-Graduação de Pernambuco",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "local": "FE5.OP2",
+   "excluir": true,
+   "pend": "P3",
+   "texto": "Atração de técnicas, conhecimentos e protocolos inéditos: efeito do programa, não fator externo."
+  },
+  {
+   "local": "FE5.OP3",
+   "excluir": true,
+   "pend": "P3",
+   "texto": "Coorientações e coautorias de alto impacto: efeito do programa (coincide com o RE.MP1)."
+  },
+  {
+   "code": "FE.AM7",
+   "local": "FE1.AM1",
+   "pend": "P2",
+   "doc": "Variação cambial acentuada ou inflação no custo de passagens e diárias",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE1.AM2",
+   "pend": "P2",
+   "doc": "Restrições orçamentárias ou contingenciamento do Tesouro Estadual",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM17",
+   "local": "FE2.AM1",
+   "pend": "P2",
+   "doc": "Atrasos na emissão de vistos ou exigências sanitárias para estágios no exterior",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM12",
+   "local": "FE4.AM1",
+   "pend": "P4",
+   "doc": "Submissões com antecedência inferior aos 90 dias mínimos",
+   "texto": "regra do próprio programa; ligado por aproximação."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "pend": "P5",
+   "doc": "Gestão do Fluxo Contínuo",
+   "texto": "aproximado: o AMD é de fluxo contínuo, sem edital."
+  },
+  {
+   "code": "AC26",
+   "local": "AC2",
+   "doc": "Análise de Enquadramento Técnico e Elegibilidade"
+  },
+  {
+   "code": "AC33",
+   "local": "AC3",
+   "pend": "P5",
+   "doc": "Avaliação Mérito-Científica pelas Câmaras de Assessoramento",
+   "texto": "aproximado: no AMD quem julga são as Câmaras, não consultores ad hoc."
+  },
+  {
+   "code": "AC28",
+   "local": "AC4",
+   "doc": "Concessão e Liberação de Recursos"
+  },
+  {
+   "code": "AC3",
+   "local": "AC5",
+   "pend": "P5",
+   "doc": "Acompanhamento e Suporte Operacional via AgilFAP",
+   "texto": "aproximado."
+  },
+  {
+   "code": "AC31",
+   "local": "AC6",
+   "doc": "Análise de Prestação de Contas"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA2",
+   "local": "SA1",
+   "pend": "P5",
+   "doc": "Auxílios à mobilidade concedidos e pagos",
+   "texto": "aproximado: auxílio, não bolsa/subvenção."
+  },
+  {
+   "code": "SA37",
+   "local": "SA2",
+   "pend": "P5",
+   "doc": "Passagens emitidas, seguro-saúde ativado e cotas pagas",
+   "texto": "aproximado."
+  },
+  {
+   "local": "SA3",
+   "excluir": true,
+   "pend": "P6",
+   "texto": "Estágios de pesquisa concluídos dentro dos prazos: sem saída equivalente na ontologia."
+  },
+  {
+   "code": "SA40",
+   "local": "SA4",
+   "doc": "Relatórios Técnicos Finais e Prestações de Contas aprovados"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "local": "PU.DI1.12",
+   "doc": "Estudantes de pós-graduação stricto sensu"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "direto",
+   "local": "PU.DI1.15",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU1.6",
+   "tipo": "direto",
+   "local": "PU.DI1.6",
+   "doc": "Professores de pós-graduação"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "indireto",
+   "local": "PU.IN1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "indireto",
+   "local": "PU.IN4.9",
+   "doc": "Ambientes promotores de Inovação em Gerall"
+  }
+ ],
+ "og": "Propiciar ao estudante de pós-graduação de Instituição Científica e Tecnológica (ICT) situada no estado de Pernambuco mediante a cobertura de despesas, um estágio de curta duração em centro de pesquisa sediado no país ou no exterior para realizar parte de seu trabalho de dissertação ou tese em cooperação com grupo de pesquisa diferente daquele ao qual está vinculado, visando enriquecer sua formação e incentivar a colaboração interinstitucional.",
+ "oe": {
+  "OB.ES1": "Incentivar a colaboração interinstitucional e o intercâmbio científico entre grupos de pesquisa pernambucanos e centros de excelência nacionais/internacionais",
+  "OB.ES2": "Elevar a qualidade acadêmica e o impacto científico, tecnológico e de inovação das teses e dissertações defendidas no estado"
+ },
+ "janelas": {
+  "curto": "[da concessão até a defesa da dissertação/tese]",
+  "médio": "[da defesa da dissertação/tese até 2 anos de egresso]",
+  "longo": "[a partir de 2 anos de egresso]"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Maior intercâmbio científico nacional e internacional"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Aumento da produção científica publicada do aluno com coautoria do grupo receptor em eventos, periódicos qualificados e de alto impacto"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Aumento do número de patentes depositadas e programas de software registrados do aluno com coautoria do grupo receptor"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Consolidação de redes, cooperação acadêmica e transferência de tecnologia entre Pernambuco e instituição receptora",
+   "pend": "P7",
+   "texto": "texto depende da leitura das cores no original (acordos formais)."
+  }
+ ],
+ "plano": {
+  "versao": "V3",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução dos recursos empregados, pleitos e alunos contemplados pelo AMD?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4"
+    ],
+    "es": "Espera-se identificar a evolução dos recursos empregados, pleitos e alunos contemplados pelo AMD. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "pend": [
+     {
+      "id": "P9",
+      "texto": "a pergunta mede recursos e pleitos, mas está alinhada ao RE.CP1 (intercâmbio científico)."
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução da produção científica em coautoria com o grupo receptor, dos egressos contemplados pelo AMD, considerando 2 anos após a conclusão do curso de pós-graduação?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Espera-se identificar a evolução da produção científica total, de periódicos e periódicos qualificados dos egressos do AMD. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução da produção tecnológica dos egressos contemplados pelo AMD em coautoria com o grupo receptor considerando 2 anos após a conclusão do curso de pós-graduação?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Espera-se identificar a evolução de egressos AMD com produção tecnológica em coautoria com o grupo receptor. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a evolução da produção científica dos supervisores em coautoria com o grupo receptor, considerando o período de mais de 2 anos do egresso contemplado?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2"
+    ],
+    "pend": [
+     {
+      "id": "P11",
+      "excluir": true,
+      "texto": "faltam escopo, método, custo e risco."
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução da produção tecnológica dos supervisores em coautoria com o grupo receptor, considerando o período de mais de 3 anos de egresso contemplado?",
+    "re": [
+     "RE.LP1"
+    ],
+    "pend": [
+     {
+      "id": "P13",
+      "excluir": true,
+      "texto": "sem métrica, escopo, método, custo e risco."
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução do número de projetos financiados com recursos de editais de fomento, cooperação e convênios em conjunto com grupo receptor?",
+    "re": [
+     "RE.LP1"
+    ],
+    "pend": [
+     {
+      "id": "P14",
+      "excluir": true,
+      "texto": "sem métrica, escopo, método, custo e risco; RE.LP1 assumido (está na célula da PA7)."
+     },
+     {
+      "id": "P15",
+      "excluir": true,
+      "texto": "a PA7 é uma anotação, não uma pergunta; ficou fora."
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Montante Recursos Empregados",
+    "descricao": "Valor dos recursos empregados no AMD por ano.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Pleitos",
+    "descricao": "Número absoluto de pleitos submetidos ao AMD por ano, grande área de conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Quantidade Pleitos Contemplados",
+    "descricao": "Número absoluto de pleitos contemplados por ano, grande área de conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Taxa Pleitos Contemplados",
+    "descricao": "Número de pleitos contemplados em relação ao número total de pleitos por ano, grande área de conhecimento e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "Taxa_Pleitos_Contemplados(ano,area,rde) = (Quantidade_Pleitos_Contemplados(ano,area,rde) / Quantidade_Pleitos(ano,area,rde)) × 100, ou seja, (PA1.ME3 / PA1.ME2) × 100",
+    "pend": "P10",
+    "texto": "fórmula incluída na revisão de padronização, a confirmar."
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Produção Científica Egresso Coautoria",
+    "descricao": "Quantidade de produção científica em geral dos egressos AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Produção Científica Egresso Periódicos Coautoria",
+    "descricao": "Quantidade de publicações em periódicos em geral dos egressos AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Produção Periódicos Scopus Egresso Coautoria",
+    "descricao": "Quantidade de publicações em periódicos indexados na base científica Scopus dos egressos em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Propriedade Intelectual Egressos AMD com Coautoria",
+    "descricao": "Quantidade da Propriedade Intelectual (PI) em até dois anos da titulação dos egressos AMD com coautoria de pelo menos um inventor filiado ao grupo receptor, desagregado por: ano, grande área do conhecimento FACEPE, tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, partituras, etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Produção Científica Supervisor Coautoria",
+    "descricao": "Quantidade de produção científica em geral dos supervisores AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Produção Científica Supervisor Periódicos Coautoria",
+    "descricao": "Número anual de supervisores com publicação em periódicos em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ],
+    "pend": "P12",
+    "texto": "o título fala em publicações; a descrição conta supervisores com publicação."
+   }
+  ],
+  "pas_fora": [
+   "PA7"
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas ficou sem parceiros (o único, PC3.1, depende da G3) e sem a saída SA3. No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
+ },
+ "pendencias": [
+  {
+   "id": "P1",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Documento inteiro",
+   "problema": "Os dois arquivos ainda têm alterações controladas não aceitas (canvas: 22 inserções e 3 exclusões, em SA1 a SA4 e nos resultados de médio e longo prazo; plano: 78 inserções e 55 exclusões) e comentários de revisão em aberto (6 no canvas, 9 no plano).",
+   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários. O .oml foi feito com todas as alterações aceitas; se alguma for rejeitada, o .oml precisa acompanhar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P2",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos",
+   "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE1.AM2, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P3",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "FE5.OP2 e FE5.OP3",
+   "problema": "Atração de técnicas e protocolos inéditos (FE5.OP2) e coorientações e coautorias de alto impacto (FE5.OP3) são efeitos do próprio programa, não fatores fora do controle da gestão. O FE5.OP3 coincide com o RE.MP1. Não há item equivalente na tabela de fatores externos.",
+   "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P4",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "FE4.AM1",
+   "problema": "Submissões com antecedência inferior aos 90 dias é regra do próprio programa, ou seja, fator interno.",
+   "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P5",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "AC1, AC3, AC5, SA1, SA2",
+   "problema": "Atividades e saídas sem instância de mesmo sentido na ontologia, ligadas à mais próxima: AC1 Gestão do Fluxo Contínuo → AC1 Gestão do ciclo de vida do edital/concessão (o AMD não tem edital); AC3 Avaliação pelas Câmaras de Assessoramento → AC33 Avaliação de mérito por consultores ad hoc; AC5 Acompanhamento via AgilFAP → AC3 Acompanhamento técnico/financeiro do Programa; SA1 Auxílios concedidos e pagos → SA2 Bolsas/subvenções implementadas e pagas; SA2 Passagens, seguro e cotas pagas → SA37 Recursos financeiros aplicados. As demais batem: AC2 → AC26, AC4 → AC28, AC6 → AC31, SA4 → SA40.",
+   "acao": "Confirmar as aproximações ou criar instâncias próprias nos arquivos de atividades e saídas da ontologia.",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P6",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas × ontologia",
+   "onde": "SA3",
+   "problema": "Estágios de pesquisa (campo ou laboratório) concluídos dentro dos prazos não tem saída de mesmo sentido na ontologia.",
+   "acao": "Criar a instância no arquivo de saídas da ontologia. Ficou fora do .oml.",
+   "quem": "Ontologia",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P7",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.LP1",
+   "problema": "O texto do resultado saiu da leitura das cores do original (\"permanentes e acordos formais de\" em vermelho). Se \"acordos formais\" sair, a PA7 do plano, que mede MOU, ACT e convênios, perde a ligação.",
+   "acao": "Confirmar o texto do RE.LP1.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P8",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades e saídas",
+   "problema": "Os outros canvas têm Monitoramento dos indicadores e Avaliação do programa como atividades, com as saídas Infográfico de indicadores e Plano de Avaliação executado. O AMD não tem. AC1 a AC3 também não têm saída correspondente.",
+   "acao": "Decidir se inclui. O .oml segue o canvas como está.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P9",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA1",
+   "problema": "A PA1 está ligada ao RE.CP1 (Maior intercâmbio científico nacional e internacional), mas mede recursos e pleitos, que são entregas do programa. A pergunta fala em alunos contemplados e as métricas contam pleitos.",
+   "acao": "Incluir métricas de intercâmbio (estágios concluídos por destino, instituições receptoras) ou criar pergunta própria para o RE.CP1.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P10",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME4",
+   "problema": "A taxa não tinha fórmula no original. A revisão de padronização incluiu (PA1.ME3 / PA1.ME2) × 100, tirada da própria descrição, e unificou \"Atendidos\" em \"Contemplados\".",
+   "acao": "Confirmar a fórmula e o nome.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P11",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA4",
+   "problema": "Faltam escopo, método, custo e risco. A pergunta e as duas métricas entraram no .oml; o resto ficou fora.",
+   "acao": "Preencher escopo, método, custo e risco da PA4.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P12",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA4.ME2",
+   "problema": "O título fala em publicações em periódicos; a descrição conta supervisores com publicação. Entrou como está.",
+   "acao": "Escolher o que medir e alinhar título e descrição.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P13",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA5",
+   "problema": "Sem métrica (a anotação \"Mesma do PA3\" não serve: a PA3 mede egressos e a PA5 é sobre supervisores), sem escopo, método, custo e risco. A janela \"mais de 3 anos\" difere do longo prazo do canvas (a partir de 2 anos). Só a pergunta entrou no .oml.",
+   "acao": "Criar métrica própria (ex.: propriedade intelectual dos supervisores em coautoria com o grupo receptor, fontes FI2.1, FI3.2 e FI4.2) e preencher as demais colunas.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P14",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA6",
+   "problema": "Sem métrica, escopo, método, custo e risco. O resultado associado está na mesma célula da PA7; foi assumido RE.LP1. Só a pergunta entrou no .oml.",
+   "acao": "Criar as métricas (ex.: projetos financiados em conjunto com o grupo receptor, fontes FI3.2 e FI3.1) e preencher as demais colunas.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P15",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "PA7",
+   "problema": "A PA7 é uma anotação (\"Fazer outra pergunta colocando apenas instrumentos jurídicos formalizados...\"), na mesma célula da PA6. Ficou fora do .oml.",
+   "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P16",
+   "programas": [
+    "AMD"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Os nomes não seguem o padrão da ontologia (ex.: \"Produção Científica Egresso Coautoria\" × \"Quantidade Publicações Coautoria Bolsistas\", do BPP). Não há métrica equivalente já existente: a coautoria com o grupo receptor é própria do AMD. Os nomes do plano foram mantidos.",
+   "acao": "Decidir se padroniza os nomes (Quantidade/Taxa + objeto + público).",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

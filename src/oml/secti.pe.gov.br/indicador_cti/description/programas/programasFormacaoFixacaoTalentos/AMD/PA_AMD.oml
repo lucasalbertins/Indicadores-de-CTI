@@ -1,0 +1,168 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/PA_AMD#> as PA_AMD {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesBasesAcademicasCientificasEducacionais#> as fontesBasesAcademicasCientificasEducacionais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesInfraestruturaAtivosCTI#> as fontesInfraestruturaAtivosCTI
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/AMD#> as AMD
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do AMD"
+		base:id "PA-PR20"
+		base:versao "V3"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6
+	]
+
+	// Perguntas de Avaliação (PA)
+	// RESSALVA (P9): a pergunta mede recursos e pleitos, mas está alinhada ao RE.CP1 (intercâmbio científico).
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução dos recursos empregados, pleitos e alunos contemplados pelo AMD?"
+		base:id "PA1 - AMD"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2, PA1.ME3, PA1.ME4
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:alinhaComResultado AMD:RE.CP1
+	]
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da produção científica em coautoria com o grupo receptor, dos egressos contemplados pelo AMD, considerando 2 anos após a conclusão do curso de pós-graduação?"
+		base:id "PA2 - AMD"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2, PA2.ME3
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:alinhaComResultado AMD:RE.MP1
+	]
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da produção tecnológica dos egressos contemplados pelo AMD em coautoria com o grupo receptor considerando 2 anos após a conclusão do curso de pós-graduação?"
+		base:id "PA3 - AMD"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA3.ME1
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:alinhaComResultado AMD:RE.MP2
+	]
+	// PENDENTE (P11): faltam escopo, método, custo e risco.
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da produção científica dos supervisores em coautoria com o grupo receptor, considerando o período de mais de 2 anos do egresso contemplado?"
+		base:id "PA4 - AMD"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2
+		planoAvaliacao:alinhaComResultado AMD:RE.LP1
+	]
+	// PENDENTE (P13): sem métrica, escopo, método, custo e risco.
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da produção tecnológica dos supervisores em coautoria com o grupo receptor, considerando o período de mais de 3 anos de egresso contemplado?"
+		base:id "PA5 - AMD"
+		planoAvaliacao:alinhaComResultado AMD:RE.LP1
+	]
+	// PENDENTE (P14): sem métrica, escopo, método, custo e risco; RE.LP1 assumido (está na célula da PA7).
+	// PENDENTE (P15): a PA7 é uma anotação, não uma pergunta; ficou fora.
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução do número de projetos financiados com recursos de editais de fomento, cooperação e convênios em conjunto com grupo receptor?"
+		base:id "PA6 - AMD"
+		planoAvaliacao:alinhaComResultado AMD:RE.LP1
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Montante Recursos Empregados"
+		base:descricao "Valor dos recursos empregados no AMD por ano."
+		base:id "PA1.ME1 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Quantidade Pleitos"
+		base:descricao "Número absoluto de pleitos submetidos ao AMD por ano, grande área de conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA1.ME2 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA1.ME3 : metricas:metrica [
+		base:nome "Quantidade Pleitos Contemplados"
+		base:descricao "Número absoluto de pleitos contemplados por ano, grande área de conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA1.ME3 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P10): fórmula incluída na revisão de padronização, a confirmar.
+	// Fórmula: Taxa_Pleitos_Contemplados(ano,area,rde) = (Quantidade_Pleitos_Contemplados(ano,area,rde) / Quantidade_Pleitos(ano,area,rde)) × 100, ou seja, (PA1.ME3 / PA1.ME2) × 100
+	instance PA1.ME4 : metricas:metrica [
+		base:nome "Taxa Pleitos Contemplados"
+		base:descricao "Número de pleitos contemplados em relação ao número total de pleitos por ano, grande área de conhecimento e região de desenvolvimento."
+		base:id "PA1.ME4 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Produção Científica Egresso Coautoria"
+		base:descricao "Quantidade de produção científica em geral dos egressos AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA2.ME1 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.3
+	]
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Produção Científica Egresso Periódicos Coautoria"
+		base:descricao "Quantidade de publicações em periódicos em geral dos egressos AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA2.ME2 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.3
+	]
+	instance PA2.ME3 : metricas:metrica [
+		base:nome "Produção Periódicos Scopus Egresso Coautoria"
+		base:descricao "Quantidade de publicações em periódicos indexados na base científica Scopus dos egressos em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA2.ME3 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Propriedade Intelectual Egressos AMD com Coautoria"
+		base:descricao "Quantidade da Propriedade Intelectual (PI) em até dois anos da titulação dos egressos AMD com coautoria de pelo menos um inventor filiado ao grupo receptor, desagregado por: ano, grande área do conhecimento FACEPE, tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, partituras, etc.)."
+		base:id "PA3.ME1 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesInfraestruturaAtivosCTI:FI4.2
+	]
+
+	// Métricas - PA4
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Produção Científica Supervisor Coautoria"
+		base:descricao "Quantidade de produção científica em geral dos supervisores AMD em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA4.ME1 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.3
+	]
+	// RESSALVA (P12): o título fala em publicações; a descrição conta supervisores com publicação.
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Produção Científica Supervisor Periódicos Coautoria"
+		base:descricao "Número anual de supervisores com publicação em periódicos em coautoria com o grupo receptor, por ano, grande área do conhecimento FACEPE e região de desenvolvimento."
+		base:id "PA4.ME2 - AMD"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.3
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a evolução dos recursos empregados, pleitos e alunos contemplados pelo AMD. A comparação será longitudinal (ao longo dos anos)."
+		base:id "PA1.ES - AMD"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - AMD"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a evolução da produção científica total, de periódicos e periódicos qualificados dos egressos do AMD. A comparação será longitudinal (ao longo dos anos)."
+		base:id "PA2.ES - AMD"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - AMD"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a evolução de egressos AMD com produção tecnológica em coautoria com o grupo receptor. A comparação será longitudinal (ao longo dos anos)."
+		base:id "PA3.ES - AMD"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - AMD"
+	]
+}

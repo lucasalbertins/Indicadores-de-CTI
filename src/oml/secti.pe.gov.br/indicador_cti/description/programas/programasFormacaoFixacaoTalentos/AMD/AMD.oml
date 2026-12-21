@@ -1,0 +1,123 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/AMD#> as AMD {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/PA_AMD#> as PA_AMD
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: squad3/AMD/Canvas da Estratégia AMD v.2 [consolidado][revisão Claude].docx, lido com as alterações controladas aceitas.
+	instance CanvasPR20 : canvas:canvas [
+		base:nome "Canvas do AMD"
+		base:id "C-PR20"
+		base:versao "V2"
+		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES). O canvas fica sem parceiros até a correção.
+		// RESSALVA (P2): FE5.OP1 código local; mapeado pelo sentido.
+		// PENDENTE (P3): FE5.OP2 Atração de técnicas, conhecimentos e protocolos inéditos: efeito do programa, não fator externo.
+		// PENDENTE (P3): FE5.OP3 Coorientações e coautorias de alto impacto: efeito do programa (coincide com o RE.MP1).
+		// RESSALVA (P2): FE1.AM1 código local; mapeado pelo sentido.
+		// RESSALVA (P2): FE1.AM2 código local; mapeado pelo sentido.
+		// RESSALVA (P2): FE2.AM1 código local; mapeado pelo sentido.
+		// RESSALVA (P4): FE4.AM1 regra do próprio programa; ligado por aproximação.
+		canvas:condicionadoPor fatoresExternos:FE.OP16, fatoresExternos:FE.AM7, fatoresExternos:FE.AM1, fatoresExternos:FE.AM17, fatoresExternos:FE.AM12
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.1
+		// RESSALVA (P5): AC1 aproximado: o AMD é de fluxo contínuo, sem edital.
+		// RESSALVA (P5): AC3 aproximado: no AMD quem julga são as Câmaras, não consultores ad hoc.
+		// RESSALVA (P5): AC5 aproximado.
+		canvas:executa atividadeChave:AC1, atividadeChave:AC26, atividadeChave:AC33, atividadeChave:AC28, atividadeChave:AC3, atividadeChave:AC31
+		// RESSALVA (P5): SA1 aproximado: auxílio, não bolsa/subvenção.
+		// RESSALVA (P5): SA2 aproximado.
+		// PENDENTE (P6): SA3 Estágios de pesquisa concluídos dentro dos prazos: sem saída equivalente na ontologia.
+		canvas:geraSaidas saida:SA2, saida:SA37, saida:SA40
+		canvas:produzResultados RE.CP1, RE.MP1, RE.MP2, RE.LP1
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2
+	]
+
+	instance PR20 : programa:programaCTI [
+		base:nome "AMD"
+		base:descricao "Auxílio à Mobilidade Discente: cobre as despesas de um estágio de curta duração do estudante de pós-graduação de ICT situada em Pernambuco em centro de pesquisa no país ou no exterior, para realizar parte da dissertação ou tese em cooperação com outro grupo de pesquisa, enriquecendo sua formação e incentivando a colaboração interinstitucional."
+		base:id "PR20"
+		programa:temCanvas CanvasPR20
+		programa:temPlanoAvaliacao PA_AMD:PAV1
+	]
+
+	// Relações AMD --> Público-alvo
+	relation instance PR20.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR20
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	relation instance PR20.direcionadoA.PU1.15 : canvas:direcionadoA [
+		from CanvasPR20
+		to publicosAcademiaICTs:PU1.15
+		base:tipo "direto"
+	]
+	relation instance PR20.direcionadoA.PU1.6 : canvas:direcionadoA [
+		from CanvasPR20
+		to publicosAcademiaICTs:PU1.6
+		base:tipo "direto"
+	]
+	relation instance PR20.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR20
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "indireto"
+	]
+	relation instance PR20.direcionadoA.PU4.9 : canvas:direcionadoA [
+		from CanvasPR20
+		to publicosAmbientesInovacao:PU4.9
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Propiciar ao estudante de pós-graduação de Instituição Científica e Tecnológica (ICT) situada no estado de Pernambuco mediante a cobertura de despesas, um estágio de curta duração em centro de pesquisa sediado no país ou no exterior para realizar parte de seu trabalho de dissertação ou tese em cooperação com grupo de pesquisa diferente daquele ao qual está vinculado, visando enriquecer sua formação e incentivar a colaboração interinstitucional."
+		base:id "OB.GE - AMD"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar a colaboração interinstitucional e o intercâmbio científico entre grupos de pesquisa pernambucanos e centros de excelência nacionais/internacionais"
+		base:id "OB.ES1 - AMD"
+		canvas:buscaAtingir RE.CP1, RE.MP1, RE.MP2, RE.LP1
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Elevar a qualidade acadêmica e o impacto científico, tecnológico e de inovação das teses e dissertações defendidas no estado"
+		base:id "OB.ES2 - AMD"
+		canvas:buscaAtingir RE.MP1, RE.MP2
+	]
+
+	// Resultados Esperados
+	// Curto Prazo [da concessão até a defesa da dissertação/tese]
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Maior intercâmbio científico nacional e internacional"
+		base:id "RE.CP1 - AMD"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo [da defesa da dissertação/tese até 2 anos de egresso]
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Aumento da produção científica publicada do aluno com coautoria do grupo receptor em eventos, periódicos qualificados e de alto impacto"
+		base:id "RE.MP1 - AMD"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Aumento do número de patentes depositadas e programas de software registrados do aluno com coautoria do grupo receptor"
+		base:id "RE.MP2 - AMD"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo [a partir de 2 anos de egresso]
+	// RESSALVA (P7): texto depende da leitura das cores no original (acordos formais).
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Consolidação de redes, cooperação acadêmica e transferência de tecnologia entre Pernambuco e instituição receptora"
+		base:id "RE.LP1 - AMD"
+		canvas:prazo "longo"
+	]
+}
