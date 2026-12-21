@@ -19,9 +19,11 @@ O usuário nomeia as pastas de documentos como `PRnn. Nome` (não pela sigla, co
 
 ## Programas
 
-| Pasta dos documentos | Programa | PR | Sigla da spec / pasta no src | Situação |
-|---|---|---|---|---|
-| `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`) | **criado em 15/12**, no bundle, owlReason 48/0. Pendências P58–P72 + G3 e G5 |
+| Pasta dos documentos | Programa | PR | Sigla da spec / pasta no src | Fase | Documentos usados |
+|---|---|---|---|---|---|
+| `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`), novo em 15/12 | **1. Gerado, com pendências** (`7c6ceff`). Pendências P58–P72 + G3 e G5 | canvas e plano (v2) consolidados |
+
+Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da fase. No painel, a fase 1 aparece como `pendente`.
 
 Os demais programas do Squad 1 ainda não chegaram. Ao começar cada um:
 
@@ -46,3 +48,6 @@ Se os PC3.14/PC3.15, PU1.20/PU1.21 e FI2.14 vierem de um catálogo mais novo que
 |---|---|
 | 15/12/2026 | Pasta `squad1/` criada. Painel passou a ser separado por squad (Squad 1 aparece como "aguardando documentos"). |
 | 15/12/2026 | Primeiro programa recebido: **Solano Trindade** (PR26). `SolanoTrindade.oml` + `PA_SolanoTrindade.oml` criados em `programasApoioAPesquisa/SolanoTrindade/`, no bundle, owlReason 48 testes / 0 falhas. Pendências P58–P72 (5 impedem, 10 ressalvas) + G3 e a nova G5 (EN2.x/EN5.7, catálogo × ontologia). Gerador passou a aceitar várias marcas por métrica e rótulo de exibição no painel. Painel publicado (versão `1797386362-48c2`). Nada commitado. |
+| 21/12/2026 | Migração para a branch `padronizacao-squads`: spec e este arquivo em `modelagem-programas-llm/squad1/`; documentos em `documentos/squad1/` (fora do git). Solano Trindade na **fase 1** (gerado, com pendências), commit `7c6ceff`. No bundle, owlReason 48/0. Branch publicada no GitHub. |
+
+Próximo: fase 2 (conferir) do Solano Trindade; os demais programas do Squad 1 entram pela fase 1 quando os documentos chegarem.

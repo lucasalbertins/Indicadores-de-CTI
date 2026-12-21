@@ -17,14 +17,16 @@ modelagem-programas-llm/documentos/squad3/   (fora do git)
 
 ## Programas
 
-| Pasta | Programa | PR | Situação no repositório |
-|---|---|---|---|
-| AMD | Auxílio à Mobilidade Discente | PR20 | **criado em 15/12** (`programasFormacaoFixacaoTalentos/AMD/`) |
-| BFP | Bolsa de Fixação de Pesquisadores | PR4 | **refeito em 15/12** (`BFP.oml`, `PA_BFP.oml`) |
-| BIA | Programa de Bolsas de Incentivo Acadêmico | **PR16** (era PR50) | **refeito em 15/12** como PR16, como dizem os documentos (pendência P25: equipe confirmar). O `PA_BIA.oml` antigo tinha 10 métricas que o plano novo não tem (P35; versão anterior no commit 8433a80) |
-| BPP | Bolsa Pernambucana de Produtividade | PR8 | **refeito em 15/12** (`BPP.oml`, `PA_BPP.oml`); `metricasBPP/` mantido (bate com o plano novo) |
-| PIBIC | Programa de Bolsas de Iniciação Científica | PR12 | **refeito em 15/12** (`PIBIC.oml`, `PA_PIBIC.oml`) |
-| TECNOVA | Tecnova | PR28 | **criado em 15/12** (`programasEmpreendedorismoInovacao/Tecnova/`) |
+| Pasta | Programa | PR | Fase | Documentos usados | No repositório |
+|---|---|---|---|---|---|
+| AMD | Auxílio à Mobilidade Discente | PR20 | **1. Gerado, com pendências** (`c084a82`) | canvas v.2, plano v3 | novo em 15/12 (`programasFormacaoFixacaoTalentos/AMD/`) |
+| BFP | Bolsa de Fixação de Pesquisadores | PR4 | **1. Gerado, com pendências** (`b20b75f`) | canvas v.3, plano v.3 | refeito em 15/12 (`BFP.oml`, `PA_BFP.oml`) |
+| BIA | Programa de Bolsas de Incentivo Acadêmico | **PR16** (era PR50) | **1. Gerado, com pendências** (`be5b33b`) | canvas v.2, plano v2 | refeito em 15/12 como PR16, como dizem os documentos (pendência P25: equipe confirmar). O `PA_BIA.oml` antigo tinha 10 métricas que o plano novo não tem (P35; versão anterior no commit 8433a80) |
+| BPP | Bolsa Pernambucana de Produtividade | PR8 | **1. Gerado, com pendências** (`b9359a3`) | canvas v4, plano v3 | refeito em 15/12 (`BPP.oml`, `PA_BPP.oml`); `metricasBPP/` mantido (bate com o plano novo) |
+| PIBIC | Programa de Bolsas de Iniciação Científica | PR12 | **1. Gerado, com pendências** (`7b769f6`) | canvas v2, plano v2 | refeito em 15/12 (`PIBIC.oml`, `PA_PIBIC.oml`) |
+| TECNOVA | Tecnova | PR28 | **1. Gerado, com pendências** (`76294e5`) | canvas v.03, plano v2 | novo em 15/12 (`programasEmpreendedorismoInovacao/Tecnova/`) |
+
+Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da fase. No painel, a fase 1 aparece como `pendente`. Documentos usados: as versões `[revisão Claude]` que estão em `documentos/squad3/<pasta>/`.
 
 Categorias: AMD, BFP, BIA, BPP e PIBIC em `programasFormacaoFixacaoTalentos`; Tecnova em `programasEmpreendedorismoInovacao` (pasta e alias `Tecnova`). O PR14 (PPSUS, fora do Squad 3) tem nome e descrição herdados do PBPG (vestígio, não corrigido).
 
@@ -43,5 +45,6 @@ Pendências do Squad 3: P1–P57 (AMD P1–P16; BFP, BIA, BPP, PIBIC e Tecnova P
 | 15/12/2026 | Documentos recebidos (2 por programa, todos `[revisão Claude]`). Gerador e specs criados. **AMD criado** (PR20): `AMD.oml` + `PA_AMD.oml`, no bundle, owlReason 48 testes / 0 falhas. Pendências P1–P16 (AMD) + G3 marcada para o AMD. Painel reestruturado com abas. |
 | 15/12/2026 | **BFP, BIA, BPP, PIBIC e Tecnova** gerados, no bundle, owlReason 48/0 após cada um. Pendências P17–P57 (61 no total com G1–G4; 19 impedem). Painel publicado (versão `1797366470-6acd`). Nada commitado. |
 | 15/12/2026 | Squad 1 entrou. Gerador, painel e `geral.json` movidos para `squads/` (eram `squad3/_gerador`, `squad3/_painel`, `squad3/_specs/geral.json`); método comum movido para `squads/CONTEXTO.md`. Os 12 `.oml` regerados saíram idênticos byte a byte. Painel separado por squad (versão `1797374216-36dc`). |
+| 21/12/2026 | Migração para a branch `padronizacao-squads`: specs, relatórios de fatores externos e este arquivo em `modelagem-programas-llm/squad3/`; documentos em `documentos/squad3/` (fora do git). Os 6 programas entram na **fase 1** (gerado, com pendências), um commit cada: `c084a82` AMD, `b20b75f` BFP, `be5b33b` BIA, `b9359a3` BPP, `7b769f6` PIBIC, `76294e5` Tecnova. No bundle, owlReason 48/0. Branch publicada no GitHub. |
 
-Próximo: o time corrigir os documentos; quando voltarem, reextrair, ajustar a spec, regerar e marcar as pendências como resolvidas. Detalhamento OpenMath das fórmulas (`metricas<SIGLA>/`) ainda não decidido.
+Próximo: fase 2 (conferir) de cada programa; depois, a correção dos documentos com o squad (fase 3) e a finalização (fase 4: reextrair, ajustar a spec, regerar e marcar as pendências como resolvidas). Detalhamento OpenMath das fórmulas (`metricas<SIGLA>/`) ainda não decidido.
