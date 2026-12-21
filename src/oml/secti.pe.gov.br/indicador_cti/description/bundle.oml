@@ -11,6 +11,7 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioSocialEducacional#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioTecnologico#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresDinamicaEcossistema#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#>

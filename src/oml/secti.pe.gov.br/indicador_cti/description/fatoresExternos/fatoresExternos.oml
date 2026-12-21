@@ -1,0 +1,288 @@
+description <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos {
+
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+
+	// Tabela de Fatores Externos (FE), versão final de 27/11/2026: substitui o Quadro 4 do Catálogo de Códigos.
+	// base:nome = descrição abreviada; base:descricao = descrição completa, com oposto e sinônimos.
+	// O grande grupo só organiza a tabela e não faz parte do código.
+
+	// ===== Oportunidades =====
+
+	// Cenário econômico (1)
+	instance FE.OP1 : canvas:Oportunidade [
+		base:nome "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I"
+		base:descricao "Recursos públicos, estaduais ou federais, disponíveis e garantidos para executar o programa, vindos do Tesouro Estadual, da FACEPE, de fundos ou de editais e chamadas de fomento. Oposto: FE.AM1. Sinônimos: disponibilidade orçamentária da FACEPE; Tesouro Estadual; ampliação de editais e chamadas públicas de fomento; disponibilidade de editais e mecanismos de fomento à CT&I."
+		base:id "FE.OP1"
+	]
+	instance FE.OP2 : canvas:Oportunidade [
+		base:nome "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+		base:descricao "Aumento da procura de empresas, governo e outras organizações por soluções tecnológicas, inovação e ganho de competitividade, o que amplia o interesse pelos resultados do programa. Sinônimos: busca por soluções tecnológicas; busca das empresas por competitividade; demanda por soluções de impacto social, econômico e ambiental; novos nichos de mercado; demanda das empresas por desenvolvimento tecnológico, automação, prototipação e hardware."
+		base:id "FE.OP2"
+	]
+
+	// Cenário institucional/legal (2)
+	instance FE.OP3 : canvas:Oportunidade [
+		base:nome "Aprimoramento do arcabouço legal de CT&I"
+		base:descricao "Leis, decretos e normas que facilitam a relação entre ICTs, empresas e governo, o empreendedorismo inovador e a execução do programa, como o Marco Legal de CT&I nacional e estadual, o Marco Legal das Startups e o Inova Simples. Oposto: FE.AM14. Sinônimos: legislação nacional e estadual vigente do Marco Legal de CT&I; facilitação da relação entre ICTs, empresas e governo; Marco Legal das Startups; Inova Simples."
+		base:id "FE.OP3"
+	]
+	instance FE.OP4 : canvas:Oportunidade [
+		base:nome "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"
+		base:descricao "Existência ou fortalecimento de políticas públicas que apoiam o tema do programa, como popularização da ciência, políticas afirmativas, incentivo ao empreendedorismo, neoindustrialização ou fomento a áreas estratégicas. A integração com políticas e agendas nacionais e internacionais é FE.OP5. Oposto: FE.AM15. Sinônimos: fortalecimento de políticas de popularização da ciência; ambiente favorável a políticas afirmativas; políticas de incentivo à inovação e ao empreendedorismo; políticas de neoindustrialização; fomento a ecossistemas de Inteligência Artificial geograficamente distribuídos; integração do fomento a atividades econômicas estratégicas."
+		base:id "FE.OP4"
+	]
+	instance FE.OP5 : canvas:Oportunidade [
+		base:nome "Integração com políticas, estratégias e agendas nacionais e internacionais"
+		base:descricao "Possibilidade de alinhar o programa a políticas, programas, agendas e prioridades nacionais ou internacionais (CT&I, educação, saúde, sustentabilidade, Agenda 2030), somando resultados e recursos. Sinônimos: Agenda Nacional de Prioridades de Pesquisa em Saúde (ANPPS); políticas federais de educação e ciência; políticas nacionais de inovação; políticas globais de pesquisa, inovação e sustentabilidade; articulação nacional do programa e de sua rede de parceiros; adesão a ciclos nacionais do programa."
+		base:id "FE.OP5"
+	]
+
+	// Cenário tecnológico (3)
+	instance FE.OP6 : canvas:Oportunidade [
+		base:nome "Surgimento e difusão de novas tecnologias e suas aplicações"
+		base:descricao "Surgimento e difusão de tecnologias que o programa pode usar para responder a demandas, a desafios estratégicos do estado e a problemas urgentes, ou para mudar a forma de atuar com o público. Sinônimos: novas tecnologias como insumo para soluções aos desafios do estado; avanços tecnológicos que permitem novas formas de interação com o público; avanço da Indústria 4.0 e da transformação digital."
+		base:id "FE.OP6"
+	]
+	instance FE.OP7 : canvas:Oportunidade [
+		base:nome "Expansão da demanda por conectividade de alta velocidade"
+		base:descricao "Aumento da procura por conexão de alta velocidade nas instituições e regiões atendidas."
+		base:id "FE.OP7"
+	]
+	instance FE.OP8 : canvas:Oportunidade [
+		base:nome "Ampliação da infraestrutura de CT&I disponível no estado"
+		base:descricao "Novos laboratórios, equipamentos, data centers, redes ou espaços instalados por outras organizações no estado, que o programa e o seu público podem usar. Oposto: FE.AM21. Sinônimos: entrada em operação de data center que amplia a infraestrutura tecnológica disponível."
+		base:id "FE.OP8"
+	]
+
+	// Cenário social e educacional (4)
+	instance FE.OP9 : canvas:Oportunidade [
+		base:nome "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+		base:descricao "Valorização e interesse crescentes da sociedade, das empresas e do governo pela ciência, tecnologia e inovação e por quem as produz, inclusive a valorização, pelo setor produtivo, da pesquisa feita nas ICTs e por bolsistas. Sinônimos: atividades de PD&I; interesse crescente da sociedade por temas de CT&I; reconhecimento do potencial inovador dos alunos da escola pública; reconhecimento da importância das pesquisas nas atividades produtivas."
+		base:id "FE.OP9"
+	]
+	instance FE.OP10 : canvas:Oportunidade [
+		base:nome "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+		base:descricao "Pesquisadores, competências científicas e profissionais qualificados disponíveis no estado nas áreas do programa. Sinônimos: competências científicas nas áreas temáticas dos editais; competências de CT&I na área da saúde; aumento do número de pessoas qualificadas; massa crítica de pesquisadores nas mais variadas áreas do conhecimento."
+		base:id "FE.OP10"
+	]
+	instance FE.OP11 : canvas:Oportunidade [
+		base:nome "Expansão da demanda por Ensino Superior no interior"
+		base:descricao "Aumento da procura por cursos superiores fora da Região Metropolitana do Recife."
+		base:id "FE.OP11"
+	]
+	instance FE.OP12 : canvas:Oportunidade [
+		base:nome "Crescente valorização das áreas STEM"
+		base:descricao "Maior valorização social e profissional das áreas de ciências, tecnologia, engenharia e matemática."
+		base:id "FE.OP12"
+	]
+	instance FE.OP13 : canvas:Oportunidade [
+		base:nome "Aumento da demanda do mercado de trabalho por profissionais qualificados"
+		base:descricao "Aumento da procura por profissionais qualificados, inclusive de tecnologia, que favorece a empregabilidade de bolsistas e egressos. Oposto: FE.AM4. Sinônimos: crescimento do mercado de trabalho qualificado; demanda crescente por profissionais de tecnologia."
+		base:id "FE.OP13"
+	]
+
+	// Dinâmica do ecossistema (5)
+	instance FE.OP14 : canvas:Oportunidade [
+		base:nome "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
+		base:descricao "Aumento de startups, empresas de base tecnológica e inovadoras, novos negócios e ambientes de inovação no estado, inclusive empresas com capacidade de oferecer soluções para melhorar serviços públicos. Oposto: FE.AM29. Sinônimos: expansão dos espaços do ecossistema de inovação; crescimento de empresas TIC; novos negócios; projeção do nº de empresas pernambucanas de base tecnológica especializadas em serviços públicos; fortalecimento do ecossistema de inovação; atração de novas empresas, startups e projetos de base tecnológica."
+		base:id "FE.OP14"
+	]
+	instance FE.OP15 : canvas:Oportunidade [
+		base:nome "Potencial de articulação para colaborações técnico-científicas e parcerias por pesquisadores vinculados às ICTs do estado"
+		base:descricao "Pessoas nas ICTs com perfil para articular redes, colaborações e parcerias de CT&I. Sinônimos: potencial nº de articuladores de CT&I vinculados a ICTs."
+		base:id "FE.OP15"
+	]
+	instance FE.OP16 : canvas:Oportunidade [
+		base:nome "Internacionalização de redes de pesquisa e programas de pós-graduação"
+		base:descricao "Oportunidades de cooperação internacional para redes de pesquisa e programas de pós-graduação do estado. Sinônimos: projeção de internacionalização das redes; internacionalização dos programas de pós-graduação."
+		base:id "FE.OP16"
+	]
+	instance FE.OP17 : canvas:Oportunidade [
+		base:nome "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+		base:descricao "Interesse e disponibilidade de universidades, empresas, governo e sociedade civil para firmar parcerias com o programa, com ou sem repasse de recursos, inclusive para financiar ou complementar bolsas. Oposto: FE.AM27. Sinônimos: parcerias academia-empresas para os laboratórios multiusuários; parcerias com empresas para imersões e maratonas; parcerias estratégicas com setor privado e sociedade civil; parcerias eventuais com governo e indústria para financiamento ou complemento de bolsas; projetos de P,D&I em parceria com as indústrias."
+		base:id "FE.OP17"
+	]
+	instance FE.OP18 : canvas:Oportunidade [
+		base:nome "Existência de polos de negócios setoriais e regionais no estado"
+		base:descricao "Polos setoriais e regionais consolidados no estado, como o Polo Médico, e posição pioneira na região, que atraem projetos e parceiros. Sinônimos: Polo Médico e pioneirismo de amplitude regional."
+		base:id "FE.OP18"
+	]
+	instance FE.OP19 : canvas:Oportunidade [
+		base:nome "Articulação e formação de redes cooperativas no sistema estadual de CT&I"
+		base:descricao "Aumento da articulação entre ICTs, governo, empresas e ambientes de inovação e formação de redes cooperativas no Sistema Pernambucano de CT&I. Oposto: FE.AM28. Sinônimos: crescente articulação e formação de redes cooperativas; fortalecimento da interação universidade–empresa; Oeste Inovador; rede estadual de incubadoras (INCUBA-REPE)."
+		base:id "FE.OP19"
+	]
+	instance FE.OP20 : canvas:Oportunidade [
+		base:nome "Crescente engajamento de estudantes de nível médio e técnico no ecossistema de CT&I"
+		base:descricao "Oportunidades para estudantes participarem do ecossistema de CT&I: eventos de tecnologia, competições e incubação de negócios. Sinônimos: engajamento em grandes eventos de tecnologia; competições locais, interestaduais e internacionais; modelo de incubação nas ETEs e EREMs."
+		base:id "FE.OP20"
+	]
+
+	// ===== Ameaças =====
+
+	// Cenário econômico (1)
+	instance FE.AM1 : canvas:Ameaca [
+		base:nome "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+		base:descricao "Limitação, corte, contingenciamento ou indisponibilidade de recursos públicos estaduais ou federais que reduz ou interrompe as ações do programa, inclusive pela redução de editais e chamadas de fomento. O Fundo Inovar-PE é FE.AM2. Oposto: FE.OP1. Sinônimos: restrições orçamentárias; contingenciamento do Tesouro Estadual; cortes de recursos estaduais para CT&I; indisponibilidade do orçamento estadual; limitação orçamentária do governo do Estado; redução de editais e programas de fomento; indisponibilidade de recursos federais (FNDCT) ou da contrapartida estadual."
+		base:id "FE.AM1"
+	]
+	instance FE.AM2 : canvas:Ameaca [
+		base:nome "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE"
+		base:descricao "Falta, limitação ou atraso na liberação dos recursos do Fundo de Inovação do Estado de Pernambuco que financiam o programa. O orçamento do Tesouro é FE.AM1. Sinônimos: indisponibilidade financeira do Fundo Inovar-PE; atrasos na liberação de recursos."
+		base:id "FE.AM2"
+	]
+	instance FE.AM3 : canvas:Ameaca [
+		base:nome "Crises e instabilidades político-econômicas nacionais e internacionais"
+		base:descricao "Crises e instabilidade política ou econômica, no país ou no exterior, que reduzem a disponibilidade de recursos, encarecem insumos e importações ou reduzem os investimentos das empresas em P,D&I. Sinônimos: instabilidade econômica nacional e internacional; crises político-econômicas que encarecem insumos importados; redução dos investimentos empresariais em P,D&I em cenários econômicos adversos."
+		base:id "FE.AM3"
+	]
+	instance FE.AM4 : canvas:Ameaca [
+		base:nome "Retração do mercado de trabalho para bolsistas e egressos"
+		base:descricao "Redução das vagas e das oportunidades de inserção profissional de bolsistas e egressos. Oposto: FE.OP13. Sinônimos: mercado de trabalho em recessão."
+		base:id "FE.AM4"
+	]
+	instance FE.AM5 : canvas:Ameaca [
+		base:nome "Baixa atratividade das bolsas de formação e pesquisa"
+		base:descricao "Valor ou condições das bolsas pouco competitivos diante de outras oportunidades, o que reduz a procura e a permanência. Sinônimos: baixa atratividade das bolsas."
+		base:id "FE.AM5"
+	]
+	instance FE.AM6 : canvas:Ameaca [
+		base:nome "Baixa procura por bolsas de formação e pesquisa diante da atratividade do mercado de trabalho"
+		base:descricao "Oferta de empregos atraente que leva candidatos e bolsistas a preferir o mercado à formação ou à pesquisa, reduzindo a procura pelas bolsas e a permanência no programa. O valor e as condições das próprias bolsas são FE.AM5. Sinônimos: mercado de trabalho aquecido; baixa procura pela pós-graduação e pesquisa."
+		base:id "FE.AM6"
+	]
+	instance FE.AM7 : canvas:Ameaca [
+		base:nome "Variação cambial que encarece importações e despesas no exterior"
+		base:descricao "Alta ou oscilação do câmbio que encarece a importação de equipamentos e insumos, passagens e diárias internacionais. Sinônimos: flutuação cambial; variação cambial acentuada."
+		base:id "FE.AM7"
+	]
+
+	// Cenário institucional/legal (2)
+	instance FE.AM8 : canvas:Ameaca [
+		base:nome "Desconhecimento das diretrizes e normas do Marco Legal de CT&I relacionadas às compras públicas de inovação"
+		base:descricao "Gestores e parceiros não conhecem ou não usam os instrumentos do Marco Legal de CT&I e das compras públicas de inovação. Restrições impostas pela própria legislação são FE.AM14. Sinônimos: desconhecimento das oportunidades relacionadas ao Marco Legal de CT&I e às compras públicas de soluções inovadoras."
+		base:id "FE.AM8"
+	]
+	instance FE.AM9 : canvas:Ameaca [
+		base:nome "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+		base:descricao "Demora e excesso de exigências em processos administrativos e jurídicos, como celebração de termos e convênios, contratações, compras, importações, investimento e manutenção de infraestrutura, que atrasam as ações. Sinônimos: morosidade na celebração de TED; excesso de burocracia nos processos jurídicos e contratações; lentidão e burocracia para investir e manter a infraestrutura; burocracia para importar equipamentos; burocracia em processos de aquisição."
+		base:id "FE.AM9"
+	]
+	instance FE.AM10 : canvas:Ameaca [
+		base:nome "Inobservância de requisitos legais levando a riscos de questionamento jurídico e perda de credibilidade do programa de CT&I"
+		base:descricao "Etapas executadas por parceiros sem observar os requisitos legais, como inscrições validadas sem os critérios exigidos, com risco de questionamento jurídico e perda de credibilidade do programa. Sinônimos: validação equivocada das inscrições pelas Autarquias Municipais de Ensino Superior."
+		base:id "FE.AM10"
+	]
+	instance FE.AM11 : canvas:Ameaca [
+		base:nome "Dificuldades no cumprimento da proporção legal de bolsas prevista na Lei nº 17.945/2022"
+		base:descricao "A distribuição de bolsas por faixa de renda exigida pela lei (70% até 1,5 salário-mínimo per capita; 30% entre 1,5 e 4) dificulta priorizar outros critérios, como licenciaturas e cursos STEM."
+		base:id "FE.AM11"
+	]
+	instance FE.AM12 : canvas:Ameaca [
+		base:nome "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I"
+		base:descricao "Beneficiários (bolsistas, proponentes, empresas apoiadas ou instituições parceiras) que não cumprem regras do programa, como contrapartidas obrigatórias, prazos, formalização de empresa ou prestação de contas, o que reduz o retorno ou gera processos administrativos. A evasão e a desistência são FE.AM24. Sinônimos: bolsistas que abandonam, desistem ou trancam o curso sem cumprir a contrapartida; submissões fora do prazo mínimo do regulamento; não formalização da empresa ou da startup pelos aprovados; prestação de contas não aprovada; insuficiência da contrapartida não financeira das ICTs e instituições proponentes."
+		base:id "FE.AM12"
+	]
+	instance FE.AM13 : canvas:Ameaca [
+		base:nome "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+		base:descricao "Equipe, estrutura administrativa ou infraestrutura técnica insuficiente, em número ou qualificação, no órgão que executa o programa (FACEPE, SECTI ou outro), para operar, acompanhar e monitorar as ações. Sinônimos: limitação de recursos humanos da FACEPE; equipe pequena para o volume; estrutura administrativa de suporte ao programa insuficiente; falta de pessoal capacitado; insuficiência de equipes especializadas; dificuldade de contratação e retenção de profissionais técnicos especializados."
+		base:id "FE.AM13"
+	]
+	instance FE.AM14 : canvas:Ameaca [
+		base:nome "Restrições e mudanças desfavoráveis no arcabouço legal e tributário"
+		base:descricao "Leis, normas, exigências legais ou mudanças legais e tributárias que restringem, encarecem ou impedem a execução do programa, como a reforma tributária ou as exigências de regularidade fiscal e jurídica para contratar ou liberar recursos. Oposto: FE.OP3. Sinônimos: reforma tributária; restrições apresentadas pelo arcabouço legal; restrições de regularidade fiscal e jurídica que impedem a contratação ou a liberação de parcelas."
+		base:id "FE.AM14"
+	]
+	instance FE.AM15 : canvas:Ameaca [
+		base:nome "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado"
+		base:descricao "Mudanças de gestão ou de prioridade de governo que enfraquecem ou interrompem as políticas que sustentam o programa. Oposto: FE.OP4. Sinônimos: mudanças nas políticas públicas; falta de perenidade das políticas; falta de priorização em mudanças de gestão."
+		base:id "FE.AM15"
+	]
+	instance FE.AM16 : canvas:Ameaca [
+		base:nome "Limitação da cota de importação nacional de equipamentos e insumos de pesquisa"
+		base:descricao "Teto da cota de importação para pesquisa no país, que limita ou atrasa a compra de equipamentos e insumos importados. Sinônimos: limite da cota de importação para pesquisa do país."
+		base:id "FE.AM16"
+	]
+	instance FE.AM17 : canvas:Ameaca [
+		base:nome "Morosidade na emissão de vistos e outras exigências para missões e estágios no exterior"
+		base:descricao "Demora na emissão de vistos ou exigências de outros países, inclusive sanitárias, que atrasam ou impedem estágios e missões no exterior."
+		base:id "FE.AM17"
+	]
+
+	// Cenário tecnológico (3)
+	instance FE.AM18 : canvas:Ameaca [
+		base:nome "Indisponibilidade, dispersão, divergência e escassez de dados governamentais necessários para projetos de CT&I"
+		base:descricao "Dados públicos indisponíveis, dispersos, divergentes ou escassos que atrasam ou impedem projetos que dependem deles. Sinônimos: problemas estruturais na gestão de dados governamentais."
+		base:id "FE.AM18"
+	]
+	instance FE.AM19 : canvas:Ameaca [
+		base:nome "Riscos tecnológicos e de segurança da informação"
+		base:descricao "Falhas, ataques e vulnerabilidades em sistemas e redes que podem interromper serviços ou expor dados."
+		base:id "FE.AM19"
+	]
+	instance FE.AM20 : canvas:Ameaca [
+		base:nome "Limitações ou falhas nos sistemas de informação de suporte ao programa de CT&I"
+		base:descricao "Limitações ou falhas no sistema usado para gerir o programa (inscrições, acompanhamento, pagamentos), incluindo a dificuldade de manter equipe técnica para ele. Sinônimos: problemas de gestão com o sistema de gerenciamento do PROUPE."
+		base:id "FE.AM20"
+	]
+	instance FE.AM21 : canvas:Ameaca [
+		base:nome "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado"
+		base:descricao "Ausência ou insuficiência de infraestrutura (laboratórios, equipamentos, conectividade, espaços) para desenvolver tecnologia no território. Oposto: FE.OP8. Sinônimos: falta de infraestrutura para desenvolvimento da tecnologia."
+		base:id "FE.AM21"
+	]
+	instance FE.AM22 : canvas:Ameaca [
+		base:nome "Rápida obsolescência de equipamentos e tecnologias"
+		base:descricao "Ritmo da mudança tecnológica que torna equipamentos, sistemas e laboratórios ultrapassados em pouco tempo e exige investimento contínuo em atualização. A falta de infraestrutura no território é FE.AM21. Sinônimos: obsolescência que exige investimentos contínuos na atualização da infraestrutura laboratorial e tecnológica."
+		base:id "FE.AM22"
+	]
+
+	// Cenário social e educacional (4)
+	instance FE.AM23 : canvas:Ameaca [
+		base:nome "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+		base:descricao "Emergências sanitárias, ambientais, climáticas ou sociais que exigem redirecionar esforços ou impedem atividades. Sinônimos: cenário de crises e problemas urgentes; emergências de saúde pública; eventos climáticos extremos; Zika, Covid-19, derramamento de petróleo."
+		base:id "FE.AM23"
+	]
+	instance FE.AM24 : canvas:Ameaca [
+		base:nome "Evasão e desistência de estudantes e participantes"
+		base:descricao "Abandono de cursos, bolsas ou capacitações por estudantes, pesquisadores e participantes, por motivos pessoais, financeiros ou pela descontinuidade das ações. O descumprimento de contrapartida por quem abandona é FE.AM12. Sinônimos: evasão estudantil; evasão dos estudantes dos cursos de graduação; evasão das ICTs fora da RMR; desistência nos programas de capacitação."
+		base:id "FE.AM24"
+	]
+	instance FE.AM25 : canvas:Ameaca [
+		base:nome "Barreiras culturais e desigualdades sociais nos territórios do estado"
+		base:descricao "Barreiras culturais, como a baixa cultura de inovação ou barreiras de gênero, e desigualdades sociais e regionais que limitam o acesso e o alcance do programa. Sinônimos: barreiras culturais para mulheres no empreendedorismo inovador; baixa cultura de inovação; desigualdades regionais."
+		base:id "FE.AM25"
+	]
+	instance FE.AM26 : canvas:Ameaca [
+		base:nome "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I"
+		base:descricao "Pouca inscrição, frequência ou permanência do público-alvo e dos beneficiários nas ações oferecidas, inclusive por falta de transporte ou distância. Sinônimos: perda de adesão do corpo docente às capacitações; inscritos que não comparecem; baixa disponibilidade de transporte escolar."
+		base:id "FE.AM26"
+	]
+
+	// Dinâmica do ecossistema (5)
+	instance FE.AM27 : canvas:Ameaca [
+		base:nome "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa"
+		base:descricao "Baixa participação de empresas, cooperativas, associações, órgãos públicos e terceiro setor nas ações do programa, inclusive no uso da infraestrutura oferecida. Oposto: FE.OP17. Sinônimos: envolvimento tímido do setor empresarial, de cooperativas, associações e terceiro setor; falta de engajamento dos atores do ecossistema; baixa utilização da infraestrutura por empresas."
+		base:id "FE.AM27"
+	]
+	instance FE.AM28 : canvas:Ameaca [
+		base:nome "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado"
+		base:descricao "Dificuldade de articulação entre instituições e falhas no modelo de governança de redes e parcerias. Oposto: FE.OP19. Sinônimos: quebra no modelo de governança entre ICTs e parceiros; baixa articulação institucional em algumas regiões; dificuldades de alinhamento político e institucional com a prefeitura."
+		base:id "FE.AM28"
+	]
+	instance FE.AM29 : canvas:Ameaca [
+		base:nome "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado"
+		base:descricao "Ecossistema de CT&I pouco desenvolvido, com dificuldade de mobilidade entre seus pontos e concorrência de ecossistemas mais consolidados. Oposto: FE.OP14. Sinônimos: baixo nível de maturidade do ecossistema; concorrência com ecossistemas e ambientes de inovação mais consolidados; dificuldade de mobilidade por distância."
+		base:id "FE.AM29"
+	]
+	instance FE.AM30 : canvas:Ameaca [
+		base:nome "Alta taxa de mortalidade de startups e empresas nascentes de base tecnológica"
+		base:descricao "Encerramento precoce de startups e empresas nascentes de base tecnológica, antes de consolidar produto, mercado ou receita, o que reduz os resultados e a continuidade dos empreendimentos apoiados. A baixa maturidade do ecossistema como um todo é FE.AM29. Sinônimos: alta taxa de mortalidade de empresas nascentes de base tecnológica; alta taxa de mortalidade de startups em estágio inicial."
+		base:id "FE.AM30"
+	]
+	instance FE.AM31 : canvas:Ameaca [
+		base:nome "Baixa aderência das pesquisas aos desafios e problemas relevantes do estado"
+		base:descricao "Dissertações, teses e outros trabalhos de pesquisa pouco alinhados aos desafios e problemas relevantes do estado, o que reduz o uso dos resultados por governo, empresas e sociedade. Sinônimos: falta de aderência das dissertações e teses com desafios e problemas relevantes do estado."
+		base:id "FE.AM31"
+	]
+}
