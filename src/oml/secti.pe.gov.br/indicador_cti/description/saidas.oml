@@ -193,4 +193,8 @@ do programa"
 		base:nome "Seminário Marco Zero com apresentação dos projetos aprovados à comunidade científica, equipe técnica da saúde e sociedade civil"
 		base:id "SA47"
 	]
+	instance SA48 : canvas:Saida [
+		base:nome "Estágios de pesquisa (campo ou laboratório) concluídos dentro dos prazos regulamentares"
+		base:id "SA48"
+	]
 }
