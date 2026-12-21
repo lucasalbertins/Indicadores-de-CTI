@@ -1,0 +1,954 @@
+{
+ "pr": "PR12",
+ "nome": "PIBIC",
+ "nome_doc": "Programa de Bolsas de Iniciação Científica",
+ "nome_programa": "PIBIC",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "Programa de Bolsas de Iniciação Científica: apoia atividades de pesquisa científica, tecnológica e de inovação com a concessão de bolsas de iniciação científica a alunos de graduação, visando o avanço do conhecimento científico e tecnológico em todas as áreas do conhecimento.",
+ "fonte_canvas": "squad3/PIBIC/Canvas da Estratégia PIBIC v2. [consolidado][padronizado][revisão Claude].docx",
+ "fonte_plano": "squad3/PIBIC/Plano de Avaliação PIBIC v2. [consolidado versão FACEPE][revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "canvas_versao": "V2",
+ "parceiros": [
+  {
+   "local": "PC1.17",
+   "excluir": true,
+   "pend": "G1",
+   "texto": "Órgãos públicos em geral: o PC1.17 não existe na ontologia."
+  },
+  {
+   "code": "PC2.9",
+   "doc": "Agências internacionais de fomento"
+  },
+  {
+   "local": "PC2.10",
+   "excluir": true,
+   "pend": "G2",
+   "texto": "Fundações de apoio das IES e ICTs: na ontologia o PC2.10 é Agências nacionais de fomento."
+  },
+  {
+   "local": "PC3.1",
+   "excluir": true,
+   "pend": "G3",
+   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+  },
+  {
+   "code": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP17",
+   "local": "FE5.OP1",
+   "pend": "P41",
+   "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE5.OP2",
+   "pend": "P41",
+   "doc": "Reconhecimento da importância das pesquisas nas atividades produtivas",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE1.AM1",
+   "pend": "P41",
+   "doc": "Limitação orçamentária do governo do Estado para continuidade das ações",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM13",
+   "local": "FE2.AM1",
+   "pend": "P41",
+   "doc": "Estrutura administrativa de suporte ao PIBIC insuficiente",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.AM24",
+   "local": "FE4.AM1",
+   "pend": "P41",
+   "doc": "Evasão dos estudantes",
+   "texto": "código local; mapeado pelo sentido."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "code": "EN5.2",
+   "doc": "Marco Legal Nacional de CT&I"
+  },
+  {
+   "code": "EN5.3",
+   "doc": "Marco Legal Estadual de CT&I"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida da concessão, divulgação, julgamento e resultados"
+  },
+  {
+   "code": "AC2",
+   "local": "AC2",
+   "doc": "Gestão das bolsas PIBIC"
+  },
+  {
+   "code": "AC3",
+   "local": "AC3",
+   "doc": "Acompanhamento técnico do PIBIC"
+  },
+  {
+   "code": "AC4",
+   "local": "AC4",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "local": "AC5",
+   "excluir": true,
+   "pend": "P42",
+   "texto": "Compartilhamento de informações com as Plataformas Lattes e Sucupira: sem atividade equivalente na ontologia."
+  },
+  {
+   "code": "AC6",
+   "local": "AC6",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC7",
+   "doc": "Avaliação do PIBIC"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "Edital PIBIC gerenciado com sucesso"
+  },
+  {
+   "code": "SA2",
+   "local": "SA2",
+   "doc": "Bolsas implementadas e pagas"
+  },
+  {
+   "code": "SA3",
+   "local": "SA3",
+   "doc": "Relatórios parciais e final de acompanhamento"
+  },
+  {
+   "code": "SA4",
+   "local": "SA4",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "local": "SA5",
+   "excluir": true,
+   "pend": "P42",
+   "texto": "Informações dos bolsistas compartilhadas com as Plataformas Lattes e Sucupira: sem saída equivalente na ontologia."
+  },
+  {
+   "code": "SA6",
+   "local": "SA6",
+   "doc": "Infográfico atualizado de Indicadores"
+  },
+  {
+   "code": "SA7",
+   "local": "SA7",
+   "doc": "Plano de Avaliação do PIBIC executado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "local": "PU.DI1.2",
+   "doc": "Pesquisadores com doutorado"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "local": "PU.DI1.10",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "local": "PU.DI1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "indireto",
+   "local": "PU.IN1.15",
+   "doc": "PPGs"
+  },
+  {
+   "tipo": "indireto",
+   "local": "PU.IN1.18",
+   "excluir": true,
+   "pend": "G4",
+   "texto": "Cursos de graduação: o PU1.18 não existe na ontologia."
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "local": "PU.IN2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "local": "PU.IN3.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "indireto",
+   "local": "PU.IN4.9",
+   "doc": "Ambientes promotores de inovação em geral"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Apoiar atividades de pesquisa científica, tecnológica e de inovação, mediante a seleção de propostas para concessão de bolsas de iniciação científica a alunos de graduação, visando o avanço do conhecimento científico e tecnológico, em todas as áreas do conhecimento.",
+ "oe": {
+  "OB.ES1": "Despertar a vocação entre estudantes de graduação para os campos da ciência e tecnologia, consolidando a iniciação científica como pilar estratégico",
+  "OB.ES2": "Elevar o padrão formativo de profissionais aptos a atuar em diversos setores da economia/academia e fortalecer o fluxo de talentos para a pós-graduação",
+  "OB.ES3": "Incentivar a adaptação e promover a inserção à vida acadêmica buscando minimizar a evasão universitária",
+  "OB.ES4": "Estimular, por meio de ações afirmativas, incluídas a partir de 2025, a participação, no ambiente de ciência e tecnologia, de estudantes que se declarem negros (pretas e pardas), quilombolas, ciganas, indígenas, mães de crianças de até seis anos de idade incompletos, pessoas trans (transexuais, transgêneros e travestis) ou com deficiência",
+  "OB.ES5": "Estimular a participação de jovens doutores produtivos como orientadores do programa",
+  "OB.ES6": "Estimular, através de critério de priorização, a participação de pesquisadores produtivos fora da RMR como orientadores do programa"
+ },
+ "janelas": {
+  "curto": "[da concessão até o final do curso de graduação]",
+  "médio": "[até 2 anos de egresso da graduação]",
+  "longo": "[após 2 anos de egresso da graduação]"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES4",
+    "OB.ES5",
+    "OB.ES6"
+   ],
+   "nome": "Aumento da produção científica de bolsistas e orientadores publicada em eventos e periódicos"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Redução da evasão nos cursos de graduação nos quais os bolsistas estão vinculados"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Incremento na taxa de conclusão da graduação entre os bolsistas"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Elevação do percentual de egressos matriculados em programas de pós-graduação (Acadêmico ou Profissional)"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Elevação da proporção de bolsistas egressos que migraram para o doutorado"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Aumento do percentual de egressos matriculados em programas de doutorado"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Aumento da empregabilidade de egressos atuantes na indústria, setor público ou empreendedorismo"
+  }
+ ],
+ "plano": {
+  "versao": "V2",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução da produção científica dos bolsistas PIBIC e dos orientadores (Jovens doutores), considerando da concessão até a conclusão do curso de graduação?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4",
+     "PA1.ME5"
+    ],
+    "es": "Espera-se identificar a evolução da quantidade da produção científica dos bolsistas PIBIC, bem como os professores orientadores jovens doutores. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A análise identifica correlação, mas não garante identificar a causalidade entre as cotas PIBIC utilizadas e a evolução da produção científica dos bolsistas e orientadores."
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a taxa de evasão dos bolsistas PIBIC em relação a evasão geral?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3",
+     "PA2.ME4",
+     "PA2.ME5",
+     "PA2.ME6",
+     "PA2.ME7"
+    ],
+    "es": "Espera-se identificar a evasão dos bolsistas PIBIC nos cursos de graduação e comparar com a taxa de evasão geral do curso ao qual o bolsista é vinculado. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "A comparação é descritiva e não isola o efeito da bolsa, pois estudantes selecionados para iniciação científica tendem a apresentar maior engajamento acadêmico prévio (autosseleção)."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a taxa de conclusão dos bolsistas PIBIC em relação à taxa de sucesso do curso ao qual o bolsista é vinculado?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4",
+     "PA3.ME5",
+     "PA3.ME6"
+    ],
+    "es": "Espera-se identificar a taxa de conclusão da graduação dos bolsistas PIBIC e compará-la com a taxa de conclusão dos cursos aos quais estão vinculados. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsistas PIBIC) e o grupo controle (alunos concluintes dos cursos não bolsista).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA2",
+      "nome": "Método Econométrico: Propensity Score Matching (Pareamento por Escore de Propensão)"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "A análise identifica correlação, mas não garante identificar a causalidade entre as cotas PIBIC utilizadas e a titulação do aluno.",
+     "A análise descritiva não isola o efeito da bolsa; o pareamento (MA2) controla apenas características observáveis."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual o percentual de egressos PIBIC matriculados em programas de pós-graduação (acadêmico ou profissional), considerando o período de dois anos após titulação?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4",
+     "PA4.ME5"
+    ],
+    "es": "Espera-se identificar a evolução da quantidade de egressos matriculados em PPGs acadêmico e profissional. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsista matriculado) e o grupo de controle (bolsista concluinte).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução da proporção de bolsistas PIBIC egressos que migraram para cursos de doutorado, considerando o período de dois anos após titulação?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4"
+    ],
+    "es": "Espera-se identificar a evolução do ingresso de egressos PIBIC em cursos de doutorado (inclusive doutorado direto) em até dois anos após a conclusão da graduação. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo tratado (bolsista que migrou) e o grupo de controle (bolsistas matriculados PPG).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução da empregabilidade do bolsista PIBIC em setor público/privado ou empreendedorismo, considerando o período de mais de dois anos após titulação?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3",
+     "PA6.ME4",
+     "PA6.ME5"
+    ],
+    "es": "Espera-se identificar a evolução da inserção profissional dos egressos PIBIC (emprego formal nos setores público e privado e empreendedorismo) após dois anos da conclusão do curso. A comparação será longitudinal (ao longo dos anos) e transversal entre o grupo de bolsistas empregados e os bolsistas concluintes.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A RAIS/CAGED registra apenas vínculos formais; atuação autônoma, informal ou fora do país não é capturada."
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a evolução da participação de bolsistas PIBIC egresso que ingressaram em programas de doutorado?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3",
+     "PA7.ME4"
+    ],
+    "es": "Espera-se identificar a evolução da matrícula de egressos PIBIC em cursos de doutorado acadêmico e profissional após dois anos da conclusão da graduação, no estado, no país e no exterior. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "A Plataforma Sucupira não registra doutorados realizados no exterior; para essa desagregação, a fonte é o currículo Lattes, de atualização autodeclarada."
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Produção Científica Bolsistas",
+    "descricao": "Número anual da produção científica em geral dos bolsistas PIBIC desagregado pela grande área do conhecimento FACEPE, ações afirmativas e região de desenvolvimento (RDE).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Publicações Periódicos Bolsistas",
+    "descricao": "Número anual de publicações em periódicos em geral dos bolsistas PIBIC desagregado pela grande área do conhecimento FACEPE, ações afirmativas e RDE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Quantidade Publicações Eventos Bolsistas",
+    "descricao": "Número anual de publicações em anais de eventos dos bolsistas PIBIC desagregado por grande área de conhecimento FACEPE, ações afirmativas e RDE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Quantidade Produção Científica Docente Jovem",
+    "descricao": "Número anual da produção científica em geral dos docentes orientadores jovens doutores com até oito anos de conclusão do doutorado, desagregado por grande área do conhecimento FACEPE e RDE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA1.ME5",
+    "nome": "Quantidade Publicações Periódicos Docente Jovem",
+    "descricao": "Número anual de publicações em periódicos em geral dos docentes orientadores jovens doutores com até oito anos de conclusão do doutorado, desagregado por grande área do conhecimento FACEPE e RDE.",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Bolsistas PIBIC Evadidos",
+    "descricao": "Quantidade de bolsistas PIBIC que evadiram do curso de graduação ao qual estão vinculados, desagregado por: ano, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Bolsistas PIBIC",
+    "descricao": "Quantidade de bolsistas PIBIC, desagregado por: ano, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa Evasão Bolsistas PIBIC",
+    "descricao": "Bolsistas PIBIC Evadidos sobre Bolsistas PIBIC, desagregado por: ano, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.5"
+    ],
+    "formula": "Taxa_Evasao_Bolsistas_PIBIC_ano,area,curso,af,rde=((Bolsistas_PIBIC_Evadidos_ano,area,curso,af,rde) / (Bolsistas_PIBIC_ano,area,curso,af,rde))×100"
+   },
+   {
+    "code": "PA2.ME4",
+    "nome": "Discentes Evadidos Cursos Graduação",
+    "descricao": "Quantidade de discentes evadidos dos cursos de graduação aos quais os bolsistas PIBIC estão vinculados, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA2.ME5",
+    "nome": "Discentes Matriculados Cursos Graduação",
+    "descricao": "Quantidade de discentes matriculados nos mesmos cursos de graduação, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA2.ME6",
+    "nome": "Taxa Evasão Cursos Graduação",
+    "descricao": "Discentes Evadidos Cursos Graduação sobre Discentes Matriculados Cursos Graduação, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ],
+    "formula": "Taxa_Evasao_Cursos_Graduacao_ano,curso,rde=((Discentes_Evadidos_Cursos_Graduacao_ano,curso,rde) / (Discentes_Matriculados_Cursos_Graduacao_ano,curso,rde))×100"
+   },
+   {
+    "code": "PA2.ME7",
+    "nome": "Diferencial Evasão Bolsistas PIBIC",
+    "descricao": "diferença, em pontos percentuais, entre a Taxa Evasão Bolsistas PIBIC e a Taxa Evasão Cursos Graduação, desagregado por: ano e curso.",
+    "fontes": [
+     "FI2.1",
+     "FI3.5"
+    ],
+    "formula": "Diferencial_Evasao_Bolsistas_PIBIC_ano,curso=Taxa_Evasao_Bolsistas_PIBIC_ano,curso−Taxa_Evasao_Cursos_Graduacao_ano,curso",
+    "pend": "P45",
+    "texto": "diferença entre taxas: o detalhamento OpenMath vai precisar de arith1#minus."
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Bolsistas PIBIC Concluintes",
+    "descricao": "Quantidade de bolsistas PIBIC que concluíram o curso de graduação, desagregado por: ano de conclusão, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Bolsistas PIBIC Coorte",
+    "descricao": "Quantidade de bolsistas PIBIC com conclusão prevista do curso no ano de referência, segundo a duração padrão do curso, desagregado por: ano, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Taxa Conclusão Bolsistas PIBIC",
+    "descricao": "Bolsistas PIBIC Concluintes sobre Bolsistas PIBIC Coorte, desagregado por: ano, grande área do conhecimento FACEPE, curso, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.5"
+    ],
+    "formula": "Taxa_Conclusao_Bolsistas_PIBIC_ano,area,curso,af,rde=((Bolsistas_PIBIC_Concluintes_ano,area,curso,af,rde) / (Bolsistas_PIBIC_Coorte_ano,area,curso,af,rde))×100"
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Discentes Concluintes Cursos Graduação",
+    "descricao": "Quantidade de concluintes dos cursos de graduação aos quais os bolsistas PIBIC estão vinculados, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA3.ME5",
+    "nome": "Discentes Ingressantes Coorte Cursos Graduação",
+    "descricao": "Quantidade de ingressantes nos mesmos cursos no ano correspondente ao ano de referência menos a duração padrão do curso, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA3.ME6",
+    "nome": "Taxa Conclusão Cursos Graduação",
+    "descricao": "Discentes Concluintes Cursos Graduação sobre Discentes Ingressantes Coorte Cursos Graduação, desagregado por: ano, curso e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI3.5"
+    ],
+    "formula": "Taxa_Conclusao_Cursos_Graduacao_ano,curso,rde=((Discentes_Concluintes_Cursos_Graduacao_ano,curso,rde) / (Discentes_Ingressantes_Coorte_Cursos_Graduacao_ano,curso,rde))×100"
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Egressos PIBIC",
+    "descricao": "Quantidade de bolsistas PIBIC concluintes da graduação com até dois anos de egresso, desagregado por: ano de conclusão, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Egressos PIBIC Matriculados PPG Acadêmico",
+    "descricao": "Número anual de egressos PIBIC, com até dois anos de egresso, matriculados em programas de pós-graduação acadêmico, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa Egressos PIBIC Matriculados PPG Acadêmico",
+    "descricao": "Egressos PIBIC Matriculados PPG Acadêmico sobre Egressos PIBIC, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_Egressos_PIBIC_Matriculados_PPG_Academico_ano,area,af,rde=((Egressos_PIBIC_Matriculados_PPG_Academico_ano,area,af,rde) / (Egressos_PIBIC_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Egressos PIBIC Matriculados PPG Profissional",
+    "descricao": "Número anual de egressos PIBIC, com até dois anos de egresso, matriculados em programas de pós-graduação profissional, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA4.ME5",
+    "nome": "Taxa Egressos PIBIC Matriculados PPG Profissional",
+    "descricao": "Egressos PIBIC Matriculados PPG Profissional sobre Egressos PIBIC, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_Egressos_PIBIC_Matriculados_PPG_Profissional_ano,area,af,rde=((Egressos_PIBIC_Matriculados_PPG_Profissional_ano,area,af,rde) / (Egressos_PIBIC_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Quantidade Egressos Migrados Doutorado Acadêmico",
+    "descricao": "Número anual de egressos PIBIC, com até dois anos de egresso, que migraram para cursos de doutorado acadêmico, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa Egressos Migrados Doutorado Acadêmico",
+    "descricao": "Número de bolsistas egressos PIBIC, com até dois anos de egresso, que migraram para cursos de doutorado acadêmico em relação ao número total de matriculados em PPGs acadêmicos, desagregado por: grande área de conhecimento FACEPE, ações afirmativas e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_Egressos_Migrados_Doutorado_Academico_ano,area,af,rde=((Quantidade_Egressos_Migrados_Doutorado_Academico_ano,area,af,rde) / (Egressos_PIBIC_Matriculados_PPG_Academico_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Quantidade Egressos Migrados Doutorado Profissional",
+    "descricao": "Número anual de egressos PIBIC, com até dois anos de egresso, que migraram para cursos de doutorado profissional, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Taxa Egressos Migrados Doutorado Profissional",
+    "descricao": "Número de bolsistas egressos PIBIC, com até dois anos de egresso, que migraram para cursos de doutorado profissional em relação ao número total de egressos PIBIC matriculados em PPGs profissionais, desagregado por: grande área de conhecimento FACEPE, ações afirmativas e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_Egressos_Migrados_Doutorado_Profissional_ano,area,af,rde=((Quantidade_Egressos_Migrados_Doutorado_Profissional_ano,area,af,rde) / (Egressos_PIBIC_Matriculados_PPG_Profissional_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Egressos PIBIC Longo Prazo",
+    "descricao": "Quantidade de bolsistas PIBIC concluintes da graduação há mais de dois anos, desagregado por: ano de conclusão, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Egressos PIBIC Empregados",
+    "descricao": "Quantidade de egressos PIBIC com vínculo formal de emprego há mais de dois anos da conclusão do curso, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa, região de desenvolvimento do estado e setor do vínculo (público ou privado).",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Egressos PIBIC Empreendedores",
+    "descricao": "Quantidade de egressos PIBIC sócios de empresas ativas há mais de dois anos da conclusão do curso, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI2.6"
+    ]
+   },
+   {
+    "code": "PA6.ME4",
+    "nome": "Taxa Egressos PIBIC Empregados",
+    "descricao": "Egressos PIBIC Empregados sobre Egressos PIBIC Longo Prazo, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa, região de desenvolvimento do estado e setor.",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ],
+    "formula": "Taxa_Egressos_PIBIC_Empregados_ano,area,af,rde,setor=((Egressos_PIBIC_Empregados_ano,area,af,rde,setor) / (Egressos_PIBIC_Longo_Prazo_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA6.ME5",
+    "nome": "Taxa Egressos PIBIC Empreendedores",
+    "descricao": "Egressos PIBIC Empreendedores sobre Egressos PIBIC Longo Prazo, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI2.6"
+    ],
+    "formula": "Taxa_Egressos_PIBIC_Empreendedores_ano,area,af,rde=((Egressos_PIBIC_Empreendedores_ano,area,af,rde) / (Egressos_PIBIC_Longo_Prazo_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Egressos PIBIC Matriculados Doutorado Acadêmico",
+    "descricao": "Número anual de egressos PIBIC, com mais de dois anos de egresso, que estão matriculados em cursos de doutorado acadêmico, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; região de desenvolvimento e localidade (nacional ou exterior).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Taxa Egressos Matriculados Doutorado Acadêmico",
+    "descricao": "Egressos PIBIC Matriculados Doutorado Acadêmico sobre Egressos PIBIC Longo Prazo, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa, região de desenvolvimento do estado e localidade (Pernambuco, outra UF ou exterior).",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2"
+    ],
+    "formula": "Taxa_Egressos_Matriculados_Doutorado_Academico_ano,area,af,rde,local=((Egressos_PIBIC_Matriculados_Doutorado_Academico_ano,area,af,rde,local) / (Egressos_PIBIC_Longo_Prazo_ano,area,af,rde))×100"
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Egressos PIBIC Matriculados Doutorado Profissional",
+    "descricao": "Número anual de egressos PIBIC, com mais de dois anos de egresso, que estão matriculados em cursos de doutorado profissional, desagregado por: grande área do conhecimento FACEPE; ações afirmativas; região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA7.ME4",
+    "nome": "Taxa Egressos Matriculados Doutorado Profissional",
+    "descricao": "Egressos PIBIC Matriculados Doutorado Profissional sobre Egressos PIBIC Longo Prazo, desagregado por: ano, grande área do conhecimento FACEPE, ação afirmativa e região de desenvolvimento do estado.",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ],
+    "formula": "Taxa_Egressos_Matriculados_Doutorado_Profissional_ano,area,af,rde=((Egressos_PIBIC_Matriculados_Doutorado_Profissional_ano,area,af,rde) / (Egressos_PIBIC_Longo_Prazo_ano,area,af,rde))×100"
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas ficou com 2 dos 5 parceiros (G1, G2 e G3), sem 1 público (G4) e sem a atividade e a saída de compartilhamento com Lattes e Sucupira. O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43)."
+ },
+ "pendencias": [
+  {
+   "id": "P41",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos",
+   "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P42",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Canvas × ontologia",
+   "onde": "AC5 e SA5",
+   "problema": "\"Compartilhamento de informações com as Plataformas Lattes e Sucupira\" (AC5) e \"Informações dos bolsistas PIBIC compartilhadas com as Plataformas Lattes e Sucupira\" (SA5) não têm atividade nem saída de mesmo sentido na ontologia. O PIBIC.oml antigo ligava o AC5 pelo código, que na ontologia é Gestão de parcerias. Ficaram fora do .oml.",
+   "acao": "Criar a atividade e a saída nos arquivos compartilhados da ontologia.",
+   "quem": "Ontologia",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P43",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano",
+   "onde": "Documento inteiro",
+   "problema": "O plano tem 663 inserções e 307 exclusões controladas ainda não aceitas, quase todas da revisão de padronização: métricas simples de base (Bolsistas PIBIC, Egressos PIBIC, Egressos PIBIC Longo Prazo), métricas novas (PA2.ME4 a PA2.ME7, PA3.ME4 a PA3.ME6, PA6.ME3, PA6.ME5), fórmulas reescritas com o bloco \"Onde:\" e a recodificação da PA7. O .oml foi feito com tudo aceito, então inclui essas propostas.",
+   "acao": "Revisar e aceitar ou rejeitar as alterações (ver os 11 comentários). O que for rejeitado precisa sair do .oml.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P44",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "A revisão renomeou as métricas para o estilo da fórmula (\"Bolsistas PIBIC Evadidos\", \"Egressos PIBIC Matriculados PPG Acadêmico\"). A ontologia usava os nomes antigos (\"Quantidade Egressos Matriculados PPG Acadêmico\") e o BIA usa \"Quantidade Evasão Bolsistas\" para a mesma ideia. Os nomes do plano novo foram usados.",
+   "acao": "Decidir o padrão de nomes entre programas.",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P45",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano × ontologia",
+   "onde": "PA2.ME7",
+   "problema": "O Diferencial Evasão Bolsistas PIBIC é uma diferença entre duas taxas. Hoje a ontologia só usa divisão, multiplicação e identidade nas fórmulas; detalhar esta exige a operação de subtração (arith1#minus).",
+   "acao": "Aprovar o uso da subtração quando as fórmulas forem detalhadas.",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P46",
+   "programas": [
+    "PIBIC"
+   ],
+   "doc": "Plano",
+   "onde": "PA1, PA2, PA3, PA4 a PA6",
+   "problema": "Pontos abertos nos comentários: PA4, PA5 e PA6 ainda dizem \"após titulação\" (seria \"após a conclusão da graduação\"); o Propensity Score Matching da PA3.MA2 exige microdados de não bolsistas que as fontes não preveem; as métricas novas da PA2 e da PA3 dependem do Censo do Ensino Superior por curso; a PA6.ME3 depende de acesso à JUCEPE; a análise sugere uma métrica relativa na PA1.",
+   "acao": "Decidir cada ponto nos comentários do documento.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}
