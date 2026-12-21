@@ -7,7 +7,9 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
@@ -23,9 +25,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:nome "Canvas do BPP"
 		base:id "C-PR8"
 		base:versao "V4"
-		// PENDENTE (G1): PC1.10 Secretarias e órgãos do governo estadual: na ontologia o PC1.10 é Consulados e embaixadas.
-		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES).
-		canvas:possuiParceiros parceirosAgenciasFomento:PC2.5, parceirosAgenciasFomento:PC2.6, parceirosAgenciasFomento:PC2.7, parceirosAgenciasFomento:PC2.9
+		canvas:possuiParceiros parceirosGoverno:PC1.10, parceirosAgenciasFomento:PC2.5, parceirosAgenciasFomento:PC2.6, parceirosAgenciasFomento:PC2.7, parceirosAgenciasFomento:PC2.9, parceirosAcademiaICTs:PC3.1
 		// RESSALVA (P36): FE5.OP1 código local; mapeado pelo sentido.
 		// RESSALVA (P36): FE5.OP2 código local; mapeado pelo sentido.
 		// RESSALVA (P36): FE1.AM1 código local; mapeado pelo sentido.

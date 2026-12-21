@@ -10,10 +10,8 @@
  "canvas_versao": "V2",
  "parceiros": [
   {
-   "local": "PC3.1",
-   "excluir": true,
-   "pend": "G3",
-   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES). O canvas fica sem parceiros até a correção."
+   "code": "PC3.1",
+   "doc": "ICT em geral"
   }
  ],
  "fe": [
@@ -463,7 +461,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas ficou sem parceiros (o único, PC3.1, depende da G3). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
+  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
  },
  "pendencias": [
   {

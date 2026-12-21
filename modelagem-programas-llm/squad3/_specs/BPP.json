@@ -10,10 +10,8 @@
  "canvas_versao": "V4",
  "parceiros": [
   {
-   "local": "PC1.10",
-   "excluir": true,
-   "pend": "G1",
-   "texto": "Secretarias e órgãos do governo estadual: na ontologia o PC1.10 é Consulados e embaixadas."
+   "code": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual"
   },
   {
    "code": "PC2.5",
@@ -32,10 +30,8 @@
    "doc": "Agências internacionais de fomento"
   },
   {
-   "local": "PC3.1",
-   "excluir": true,
-   "pend": "G3",
-   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+   "code": "PC3.1",
+   "doc": "ICT em geral"
   }
  ],
  "fe": [
@@ -1235,7 +1231,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo nos nomes, descrições e fontes; a fórmula detalhada da PA1.ME4 tem um erro antigo (P74). O canvas ficou com 4 dos 6 parceiros (PC1.10 e PC3.1 dependem de G1 e G3). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas."
+  "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo nos nomes, descrições e fontes; a fórmula detalhada da PA1.ME4 tem um erro antigo (P74). Os 6 parceiros do canvas entraram depois do alinhamento da ontologia ao catálogo (G1 e G3, resolvidas). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas."
  },
  "pendencias": [
   {

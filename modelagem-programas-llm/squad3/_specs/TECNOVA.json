@@ -27,10 +27,8 @@
    "doc": "Empresas privadas – MPEs"
   },
   {
-   "local": "PC3.1",
-   "excluir": true,
-   "pend": "G3",
-   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+   "code": "PC3.1",
+   "doc": "ICT em geral"
   },
   {
    "code": "PC2.3",
@@ -111,10 +109,11 @@
    "doc": "Estratégia Estadual CT&I"
   },
   {
+   "code": "EN1.7",
    "local": "sem código",
-   "excluir": true,
-   "pend": "P48",
-   "texto": "Orçamento Federal (FNDCT via Finep): sem código no catálogo."
+   "pend": "P76",
+   "doc": "Orçamento Federal (FNDCT via Finep)",
+   "texto": "Orçamento Federal (FNDCT via Finep): ligado ao EN1.7, criado para ela (P48)."
   },
   {
    "code": "EN1.4",
@@ -746,7 +745,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 parceiro (PC3.1, G3), 1 entrada sem código e 1 oportunidade. O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
+  "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 oportunidade (P50); a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
  },
  "pendencias": [
   {
@@ -770,10 +769,10 @@
    "doc": "Canvas × catálogo",
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada não tem código: o catálogo só tem orçamento federal do Ministério da Saúde. Ficou fora do .oml.",
-   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios. A ontologia para no EN1.5: criar também o EN1.6 do catálogo (Orçamento federal - Ministério da Saúde).",
+   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios. A ontologia para no EN1.5: criar também o EN1.6 do catálogo (Orçamento federal - Ministério da Saúde). Feito em 21/12/2026: criados o EN1.6 e o EN1.7 Orçamento federal - FNDCT/Finep em entradasOrcamentoFinanciamento.oml, e o .oml do Tecnova passou a ligar a entrada ao EN1.7. O EN1.7 ainda precisa entrar no catálogo, e o squad, pôr o código no canvas (P76).",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P49",
@@ -902,6 +901,19 @@
    "problema": "Sete métricas do plano têm o mesmo sentido de métricas que já existem na ontologia: PA5.ME1 → Quantidade PI Geradas (PPSUS); PA5.ME3 → Taxa de PI Geradas (PPSUS), se a intenção for a proporção de projetos com PI (P54); PA2.ME3 → Participação Projetos no Interior (PPSUS); PA2.ME1 → Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras); PA6.ME2, PA6.ME5 e PA6.ME6 → Taxa Crescim. Emprego, Taxa Crescim. Faturamento e Taxa Crescim. Carteira (Desafios.gov; \"Crescim.\" é abreviação). O plano passou pela revisão de padronização, então os nomes dele foram mantidos.",
    "acao": "Decidir o padrão de nomes entre programas, junto com a P16 do AMD, a P44 do PIBIC e os nomes do BIA. O Solano Trindade, que não passou pela revisão, já usa os nomes existentes (P71).",
    "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P76",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas",
+   "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
+   "problema": "A entrada está sem código no canvas. A equipe criou o EN1.7 Orçamento federal - FNDCT/Finep para ela (P48), e o .oml já a liga a ele.",
+   "acao": "Pôr o código EN1.7 na entrada.",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

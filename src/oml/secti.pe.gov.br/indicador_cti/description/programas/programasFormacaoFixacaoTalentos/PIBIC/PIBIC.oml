@@ -7,8 +7,10 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
@@ -24,10 +26,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:nome "Canvas do PIBIC"
 		base:id "C-PR12"
 		base:versao "V2"
-		// PENDENTE (G1): PC1.17 Órgãos públicos em geral: o PC1.17 não existe na ontologia.
-		// PENDENTE (G2): PC2.10 Fundações de apoio das IES e ICTs: na ontologia o PC2.10 é Agências nacionais de fomento.
-		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES).
-		canvas:possuiParceiros parceirosAgenciasFomento:PC2.9, parceirosEmpresas:PC4.2
+		canvas:possuiParceiros parceirosGoverno:PC1.17, parceirosAgenciasFomento:PC2.9, parceirosAgenciasFomento:PC2.10, parceirosAcademiaICTs:PC3.1, parceirosEmpresas:PC4.2
 		// RESSALVA (P41): FE5.OP1 código local; mapeado pelo sentido.
 		// RESSALVA (P41): FE5.OP2 código local; mapeado pelo sentido.
 		// RESSALVA (P41): FE1.AM1 código local; mapeado pelo sentido.
@@ -71,7 +70,11 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		to publicosAcademiaICTs:PU1.15
 		base:tipo "indireto"
 	]
-	// PENDENTE (G4): PU.IN1.18 Cursos de graduação: o PU1.18 não existe na ontologia.
+	relation instance PR12.direcionadoA.PU1.18 : canvas:direcionadoA [
+		from CanvasPR12
+		to publicosAcademiaICTs:PU1.18
+		base:tipo "indireto"
+	]
 	relation instance PR12.direcionadoA.PU2.2 : canvas:direcionadoA [
 		from CanvasPR12
 		to publicosGovernoInstituicoesPublicas:PU2.2

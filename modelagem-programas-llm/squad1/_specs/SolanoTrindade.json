@@ -12,7 +12,7 @@
  "parceiros": [
   {"code": "PC1.1", "doc": "SECTI-PE"},
   {"code": "PC2.1", "doc": "FACEPE"},
-  {"local": "PC3.1", "excluir": true, "pend": "G3", "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."},
+  {"code": "PC3.1", "doc": "ICT em geral"},
   {"code": "PC4.6", "doc": "Cooperativas, associações e outras organizações sociais afins"},
   {"local": "PC3.14", "excluir": true, "pend": "P58", "texto": "FORPROEX (Fórum de Pró-Reitores de Extensão das Instituições Públicas de Educação Superior Brasileiras): não existe no catálogo nem na ontologia."},
   {"local": "PC3.15", "excluir": true, "pend": "P58", "texto": "Associação Brasileira de Pesquisadores Negros (ABPN): não existe no catálogo nem na ontologia."}
@@ -233,7 +233,7 @@
   "canvas": true,
   "plano": true,
   "rotulo": "Solano Trindade",
-  "nota": "Novo na ontologia: PR26, em programasApoioAPesquisa/SolanoTrindade. O canvas ficou sem 3 dos 6 parceiros (PC3.1, FORPROEX e ABPN), sem a Estratégia Nacional de CT&I, sem a atividade da CEDI e sem os 2 públicos diretos que são o foco do programa (pesquisadoras negras, indígenas, quilombolas e ciganas; pesquisadoras trans). O plano entrou inteiro (11 perguntas, 25 métricas), sem a fonte FI2.14. Os documentos não passaram pela revisão de padronização: 4 fatores externos estão com código antigo e há vários códigos trocados no plano."
+  "nota": "Novo na ontologia: PR26, em programasApoioAPesquisa/SolanoTrindade. O canvas ficou sem 2 dos 6 parceiros (FORPROEX e ABPN), sem a Estratégia Nacional de CT&I, sem a atividade da CEDI e sem os 2 públicos diretos que são o foco do programa (pesquisadoras negras, indígenas, quilombolas e ciganas; pesquisadoras trans). O plano entrou inteiro (11 perguntas, 25 métricas), sem a fonte FI2.14. Os documentos não passaram pela revisão de padronização: 4 fatores externos estão com código antigo e há vários códigos trocados no plano."
  },
  "pendencias": [
   {"id": "P58", "programas": ["SolanoTrindade"], "doc": "Canvas", "onde": "PC3.14 e PC3.15",

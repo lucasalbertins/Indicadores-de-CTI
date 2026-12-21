@@ -31,7 +31,7 @@
    "canvas": true,
    "plano": true,
    "rotulo": "Solano Trindade",
-   "nota": "Novo na ontologia: PR26, em programasApoioAPesquisa/SolanoTrindade. O canvas ficou sem 3 dos 6 parceiros (PC3.1, FORPROEX e ABPN), sem a Estratégia Nacional de CT&I, sem a atividade da CEDI e sem os 2 públicos diretos que são o foco do programa (pesquisadoras negras, indígenas, quilombolas e ciganas; pesquisadoras trans). O plano entrou inteiro (11 perguntas, 25 métricas), sem a fonte FI2.14. Os documentos não passaram pela revisão de padronização: 4 fatores externos estão com código antigo e há vários códigos trocados no plano.",
+   "nota": "Novo na ontologia: PR26, em programasApoioAPesquisa/SolanoTrindade. O canvas ficou sem 2 dos 6 parceiros (FORPROEX e ABPN), sem a Estratégia Nacional de CT&I, sem a atividade da CEDI e sem os 2 públicos diretos que são o foco do programa (pesquisadoras negras, indígenas, quilombolas e ciganas; pesquisadoras trans). O plano entrou inteiro (11 perguntas, 25 métricas), sem a fonte FI2.14. Os documentos não passaram pela revisão de padronização: 4 fatores externos estão com código antigo e há vários códigos trocados no plano.",
    "sigla": "SolanoTrindade",
    "nome": "Programa de Apoio a Estudos Étnico-raciais Solano Trindade",
    "pr": "PR26",
@@ -39,7 +39,7 @@
     {
      "secao": "Parceiros",
      "doc": 6,
-     "oml": 3,
+     "oml": 4,
      "grupo": "Canvas"
     },
     {
@@ -113,7 +113,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas ficou sem parceiros (o único, PC3.1, depende da G3). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora.",
+   "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora.",
    "sigla": "AMD",
    "nome": "Auxílio à Mobilidade Discente",
    "pr": "PR20",
@@ -121,7 +121,7 @@
     {
      "secao": "Parceiros",
      "doc": 1,
-     "oml": 0,
+     "oml": 1,
      "grupo": "Canvas"
     },
     {
@@ -195,7 +195,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Já existia na ontologia (PR4); BFP.oml e PA_BFP.oml refeitos a partir dos documentos novos. O canvas ficou só com 1 dos 4 parceiros (os outros 3 dependem de G1, G2 e G3). O plano entrou inteiro: 11 perguntas e 33 métricas; os problemas estão nas fórmulas das métricas compostas.",
+   "nota": "Já existia na ontologia (PR4); BFP.oml e PA_BFP.oml refeitos a partir dos documentos novos. Os 4 parceiros do canvas entraram depois do alinhamento da ontologia ao catálogo (G1, G2 e G3, resolvidas). O plano entrou inteiro: 11 perguntas e 33 métricas; os problemas estão nas fórmulas das métricas compostas.",
    "sigla": "BFP",
    "nome": "Bolsa de Fixação de Pesquisadores",
    "pr": "PR4",
@@ -203,7 +203,7 @@
     {
      "secao": "Parceiros",
      "doc": 4,
-     "oml": 1,
+     "oml": 4,
      "grupo": "Canvas"
     },
     {
@@ -315,7 +315,7 @@
     {
      "secao": "Públicos-alvo",
      "doc": 7,
-     "oml": 6,
+     "oml": 7,
      "grupo": "Canvas"
     },
     {
@@ -359,7 +359,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo nos nomes, descrições e fontes; a fórmula detalhada da PA1.ME4 tem um erro antigo (P74). O canvas ficou com 4 dos 6 parceiros (PC1.10 e PC3.1 dependem de G1 e G3). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas.",
+   "nota": "Já existia na ontologia (PR8); BPP.oml e PA_BPP.oml refeitos a partir dos documentos novos. O detalhamento de fórmulas que já existia (metricasBPP/: PA1.ME1, PA1.ME3, PA1.ME4) continua e bate com o plano novo nos nomes, descrições e fontes; a fórmula detalhada da PA1.ME4 tem um erro antigo (P74). Os 6 parceiros do canvas entraram depois do alinhamento da ontologia ao catálogo (G1 e G3, resolvidas). O plano entrou inteiro: 13 perguntas e 45 métricas; os problemas estão nas fórmulas.",
    "sigla": "BPP",
    "nome": "Bolsa Pernambucana de Produtividade",
    "pr": "PR8",
@@ -367,7 +367,7 @@
     {
      "secao": "Parceiros",
      "doc": 6,
-     "oml": 4,
+     "oml": 6,
      "grupo": "Canvas"
     },
     {
@@ -441,7 +441,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas ficou com 2 dos 5 parceiros (G1, G2 e G3) e sem 1 público (G4); o compartilhamento com Lattes e Sucupira entrou como AC39 e SA49, criadas para ele (P42, resolvida). O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43).",
+   "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas entrou inteiro: os 5 parceiros e o PU1.18 dependiam do alinhamento da ontologia ao catálogo (G1 a G4, resolvidas), e o compartilhamento com Lattes e Sucupira entrou como AC39 e SA49, criadas para ele (P42, resolvida). O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43).",
    "sigla": "PIBIC",
    "nome": "Programa de Bolsas de Iniciação Científica",
    "pr": "PR12",
@@ -449,7 +449,7 @@
     {
      "secao": "Parceiros",
      "doc": 5,
-     "oml": 2,
+     "oml": 5,
      "grupo": "Canvas"
     },
     {
@@ -479,7 +479,7 @@
     {
      "secao": "Públicos-alvo",
      "doc": 9,
-     "oml": 8,
+     "oml": 9,
      "grupo": "Canvas"
     },
     {
@@ -523,7 +523,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 parceiro (PC3.1, G3), 1 entrada sem código e 1 oportunidade. O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
+   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 oportunidade (P50); a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
    "sigla": "TECNOVA",
    "nome": "Tecnova",
    "pr": "PR28",
@@ -531,7 +531,7 @@
     {
      "secao": "Parceiros",
      "doc": 9,
-     "oml": 8,
+     "oml": 9,
      "grupo": "Canvas"
     },
     {
@@ -543,7 +543,7 @@
     {
      "secao": "Entradas",
      "doc": 9,
-     "oml": 8,
+     "oml": 9,
      "grupo": "Canvas"
     },
     {
@@ -614,10 +614,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC1.10 a PC1.18",
    "problema": "A ontologia numera os parceiros de governo de outro jeito. No catálogo, PC1.10 é Secretarias e órgãos do governo estadual, PC1.11 Prefeituras, secretarias e órgãos municipais, PC1.12 Ministério da CTI, PC1.13 Ministério da Educação, PC1.15 Outros ministérios e órgãos do governo federal, PC1.16 Consulados e embaixadas, PC1.17 Órgão públicos em geral e PC1.18 Agências públicas de regulação e controle. Na ontologia, PC1.10 é Consulados e embaixadas, PC1.11 Órgãos da administração pública direta do Estado, PC1.12 Órgãos públicos integrantes apoiadores, PC1.13 Órgãos privados integrantes apoiadores, e PC1.15 a PC1.18 não existem.",
-   "acao": "Alinhar o arquivo de parceiros de governo da ontologia ao catálogo e revisar os programas já modelados que usam PC1.10 a PC1.13. Até lá, nenhum canvas pode ser ligado a esses códigos.",
+   "acao": "Alinhar o arquivo de parceiros de governo da ontologia ao catálogo e revisar os programas já modelados que usam PC1.10 a PC1.13. Até lá, nenhum canvas pode ser ligado a esses códigos. Feito em 21/12/2026: em parceirosGoverno.oml, PC1.10 a PC1.18 passaram a ter os textos do catálogo (PC1.15 a PC1.18 criados; \"Órgão públicos\" grafado \"Órgãos públicos\"). Os programas que usavam o sentido antigo foram apontados para o código de mesmo sentido: Porto Digital (Consulados, de PC1.10 para PC1.16; órgãos do Estado, de PC1.11 para PC1.10), Cientista Arretado e Lab. Multiusuários (PC1.11 para PC1.10), Desafios.gov, Redes de Inovação e PBPG (órgãos públicos apoiadores, PC1.12 para PC1.17). O PC1.13 do PBPG (órgãos privados apoiadores), sem equivalente no grupo de governo, passou ao PC4.2 Empresas privadas em geral. BFP, BPP e PIBIC passaram a ligar o PC1.10 e o PC1.17.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G2",
@@ -629,10 +629,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC2.10",
    "problema": "No catálogo é Fundações de apoio das IES e ICTs. Na ontologia é Agências nacionais de fomento de forma geral.",
-   "acao": "Corrigir a instância na ontologia (e decidir o que fazer com os programas que usam o sentido antigo).",
+   "acao": "Corrigir a instância na ontologia (e decidir o que fazer com os programas que usam o sentido antigo). Feito em 21/12/2026: o PC2.10 passou a Fundações de apoio das IES e ICTs. O PBPG, que o usava como agências nacionais de fomento, passou ao PC2.6 CAPES e ao PC2.7 CNPq. BFP e PIBIC passaram a ligar o PC2.10.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G3",
@@ -648,10 +648,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC3.1",
    "problema": "No catálogo é ICT em geral. Na ontologia é ICT (exceto IES), que exclui as instituições de ensino superior.",
-   "acao": "Corrigir o texto da instância na ontologia. De passagem, a ontologia grafa PC3.2 como IEs em geral; o catálogo diz IES em geral.",
+   "acao": "Corrigir o texto da instância na ontologia. De passagem, a ontologia grafa PC3.2 como IEs em geral; o catálogo diz IES em geral. Feito em 21/12/2026: em parceirosAcademiaICTs.oml, o PC3.1 passou a ICT em geral e o PC3.2 a IES em geral, como no catálogo. AMD, BFP, BPP, PIBIC, Tecnova e Solano Trindade passaram a ligar o PC3.1; PPSUS e Pernambucanas Inovadoras, que já o usavam, ficam com o sentido do catálogo.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G4",
@@ -662,10 +662,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PU1.17 e PU1.18",
    "problema": "O catálogo tem PU1.17 Fundações de apoio vinculadas às ICTs e PU1.18 Cursos de graduação. A ontologia para no PU1.16.",
-   "acao": "Criar as duas instâncias no arquivo de públicos da academia na ontologia.",
+   "acao": "Criar as duas instâncias no arquivo de públicos da academia na ontologia. Feito em 21/12/2026: criados o PU1.17 e o PU1.18 em publicosAcademiaICTs.oml; o PIBIC passou a ligar o PU1.18.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G5",
@@ -1248,10 +1248,10 @@
    "doc": "Canvas",
    "onde": "Público direto: Instituições de Ensino Superior Públicas",
    "problema": "O item não tem código. A autora pediu para manter o texto original (\"o BIA impacta as IES públicas\"). As opções do catálogo são PU2.5 Instituições de Ensino Públicas ou Privadas e PU1.14 ICTs em geral; nenhuma diz IES públicas. Ficou fora do .oml. De passagem: \"PUDI1.2\" está sem o ponto (PU.DI1.2).",
-   "acao": "Decidir se o catálogo ganha um público próprio para IES públicas, como a autora pediu (com a instância na ontologia), ou se vale o PU2.5. Depois, passar o código ao squad, que também corrige o \"PUDI1.2\".",
+   "acao": "Decidir se o catálogo ganha um público próprio para IES públicas, como a autora pediu (com a instância na ontologia), ou se vale o PU2.5. Depois, passar o código ao squad, que também corrige o \"PUDI1.2\". Feito em 21/12/2026: decidido o PU2.5, com o texto da ontologia alinhado ao do catálogo (Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco). O .oml do BIA passou a ligar o público a ele, como direto. Falta o squad pôr o código no canvas (P77).",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P29",
@@ -1342,6 +1342,19 @@
    "acao": "Recuperar no plano o que estava na ontologia, ou confirmar que foi retirado de propósito. PA2: Número de Bolsistas Migrados para Outros Programas e Taxa de Bolsistas Migrados para Outros Programas. PA3: Número de Bolsistas Empregados e Taxa de Bolsistas BIA Empregados; escopo \"Espera-se identificar o grau de empregabilidade do bolsista egresso BIA após a conclusão do curso do bolsista vinculado. A comparação será longitudinal (ao longo dos anos).\" PA4: Número de Bolsistas BIA Matriculados em PPGs Acadêmicos, Taxa de Bolsistas BIA Matriculados em PPGs Acadêmicos, Número de Bolsistas BIA Matriculados em PPGs Profissional e Taxa de Bolsistas BIA Matriculados em PPGs Profissional; escopo \"Espera-se identificar a quantidade de bolsistas egressos do BIA que estão matriculados em programas de pós-graduação de nível acadêmico e profissional em IES pernambucanas. A comparação será longitudinal (ao longo dos anos).\" Método das duas: Análise Descritiva. O denominador das taxas, Número Total de Concluintes da Bolsa BIA, já é a PA2.ME2: basta citá-la, sem declará-la de novo.",
    "quem": "Squad",
    "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P77",
+   "programas": [
+    "BIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Público direto: Instituições de Ensino Superior Públicas",
+   "problema": "O público está sem código no canvas. A equipe decidiu pelo PU2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco (P28), e o .oml já o liga a ele. O \"PUDI1.2\" está sem o ponto.",
+   "acao": "Trocar o texto por PU.DI2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco e corrigir o \"PUDI1.2\" para PU.DI1.2.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
    "situacao": "aberta"
   },
   {
@@ -1521,10 +1534,10 @@
    "doc": "Canvas × catálogo",
    "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
    "problema": "A entrada não tem código: o catálogo só tem orçamento federal do Ministério da Saúde. Ficou fora do .oml.",
-   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios. A ontologia para no EN1.5: criar também o EN1.6 do catálogo (Orçamento federal - Ministério da Saúde).",
+   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios. A ontologia para no EN1.5: criar também o EN1.6 do catálogo (Orçamento federal - Ministério da Saúde). Feito em 21/12/2026: criados o EN1.6 e o EN1.7 Orçamento federal - FNDCT/Finep em entradasOrcamentoFinanciamento.oml, e o .oml do Tecnova passou a ligar a entrada ao EN1.7. O EN1.7 ainda precisa entrar no catálogo, e o squad, pôr o código no canvas (P76).",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P49",
@@ -1653,6 +1666,19 @@
    "problema": "Sete métricas do plano têm o mesmo sentido de métricas que já existem na ontologia: PA5.ME1 → Quantidade PI Geradas (PPSUS); PA5.ME3 → Taxa de PI Geradas (PPSUS), se a intenção for a proporção de projetos com PI (P54); PA2.ME3 → Participação Projetos no Interior (PPSUS); PA2.ME1 → Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras); PA6.ME2, PA6.ME5 e PA6.ME6 → Taxa Crescim. Emprego, Taxa Crescim. Faturamento e Taxa Crescim. Carteira (Desafios.gov; \"Crescim.\" é abreviação). O plano passou pela revisão de padronização, então os nomes dele foram mantidos.",
    "acao": "Decidir o padrão de nomes entre programas, junto com a P16 do AMD, a P44 do PIBIC e os nomes do BIA. O Solano Trindade, que não passou pela revisão, já usa os nomes existentes (P71).",
    "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P76",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas",
+   "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
+   "problema": "A entrada está sem código no canvas. A equipe criou o EN1.7 Orçamento federal - FNDCT/Finep para ela (P48), e o .oml já a liga a ele.",
+   "acao": "Pôr o código EN1.7 na entrada.",
+   "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
   }

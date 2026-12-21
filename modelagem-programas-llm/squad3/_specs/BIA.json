@@ -46,7 +46,7 @@
  "publicos": [
   {"code": "PU1.10", "tipo": "direto", "local": "PU.DI1.10", "doc": "Estudantes de graduação"},
   {"code": "PU1.2", "tipo": "direto", "local": "PUDI1.2", "doc": "Pesquisadores com doutorado"},
-  {"tipo": "direto", "local": "sem código", "excluir": true, "pend": "P28", "texto": "Instituições de Ensino Superior Públicas: item sem código."},
+  {"code": "PU2.5", "tipo": "direto", "local": "sem código", "pend": "P77", "doc": "Instituições de Ensino Superior Públicas", "texto": "Instituições de Ensino Superior Públicas: ligado ao PU2.5 (P28)."},
   {"code": "PU2.6", "tipo": "indireto", "local": "PU.IN2.6", "doc": "Escolas de ensino médio"},
   {"code": "PU2.2", "tipo": "indireto", "local": "PU.IN2.2", "doc": "Órgãos do governo estadual"},
   {"code": "PU2.3", "tipo": "indireto", "local": "PU.IN2.3", "doc": "Órgãos do governo municipal"},
@@ -116,8 +116,8 @@
    "quem": "Squad", "gravidade": "impede", "situacao": "aberta"},
   {"id": "P28", "programas": ["BIA"], "doc": "Canvas", "onde": "Público direto: Instituições de Ensino Superior Públicas",
    "problema": "O item não tem código. A autora pediu para manter o texto original (\"o BIA impacta as IES públicas\"). As opções do catálogo são PU2.5 Instituições de Ensino Públicas ou Privadas e PU1.14 ICTs em geral; nenhuma diz IES públicas. Ficou fora do .oml. De passagem: \"PUDI1.2\" está sem o ponto (PU.DI1.2).",
-   "acao": "Decidir se o catálogo ganha um público próprio para IES públicas, como a autora pediu (com a instância na ontologia), ou se vale o PU2.5. Depois, passar o código ao squad, que também corrige o \"PUDI1.2\".",
-   "quem": "Modelagem", "gravidade": "impede", "situacao": "aberta"},
+   "acao": "Decidir se o catálogo ganha um público próprio para IES públicas, como a autora pediu (com a instância na ontologia), ou se vale o PU2.5. Depois, passar o código ao squad, que também corrige o \"PUDI1.2\". Feito em 21/12/2026: decidido o PU2.5, com o texto da ontologia alinhado ao do catálogo (Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco). O .oml do BIA passou a ligar o público a ele, como direto. Falta o squad pôr o código no canvas (P77).",
+   "quem": "Modelagem", "gravidade": "impede", "situacao": "resolvida"},
   {"id": "P29", "programas": ["BIA"], "doc": "Plano", "onde": "PA1.ME2",
    "problema": "A taxa não tem o × 100; o índice \"af\" não está definido: no PIBIC, de onde a pergunta parece ter vindo, \"af\" é a ação afirmativa, mas a descrição do BIA fala em grande área (nos outros planos, \"area\"); o denominador Total_bolsistas_BIA não é métrica do plano; falta o bloco \"Onde:\".",
    "acao": "Corrigir a fórmula (incluir o × 100 e trocar \"af\" por \"area\", ou incluir a ação afirmativa na descrição, se for essa a intenção), criar a métrica simples do total de bolsistas e incluir o \"Onde:\".",
@@ -145,6 +145,10 @@
   {"id": "P35", "programas": ["BIA"], "doc": "Plano × ontologia", "onde": "PA2, PA3 e PA4",
    "problema": "O PA_BIA.oml que já estava no repositório tinha conteúdo que o plano novo não tem: PA2.ME4 e PA2.ME5 (migração para outros programas), PA3.ME1 a PA3.ME3 (bolsistas empregados), PA4.ME1 a PA4.ME5 (matriculados em PPGs acadêmicos e profissionais) e escopo e método da PA3 e da PA4. Como o .oml segue o documento, esse conteúdo saiu.",
    "acao": "Recuperar no plano o que estava na ontologia, ou confirmar que foi retirado de propósito. PA2: Número de Bolsistas Migrados para Outros Programas e Taxa de Bolsistas Migrados para Outros Programas. PA3: Número de Bolsistas Empregados e Taxa de Bolsistas BIA Empregados; escopo \"Espera-se identificar o grau de empregabilidade do bolsista egresso BIA após a conclusão do curso do bolsista vinculado. A comparação será longitudinal (ao longo dos anos).\" PA4: Número de Bolsistas BIA Matriculados em PPGs Acadêmicos, Taxa de Bolsistas BIA Matriculados em PPGs Acadêmicos, Número de Bolsistas BIA Matriculados em PPGs Profissional e Taxa de Bolsistas BIA Matriculados em PPGs Profissional; escopo \"Espera-se identificar a quantidade de bolsistas egressos do BIA que estão matriculados em programas de pós-graduação de nível acadêmico e profissional em IES pernambucanas. A comparação será longitudinal (ao longo dos anos).\" Método das duas: Análise Descritiva. O denominador das taxas, Número Total de Concluintes da Bolsa BIA, já é a PA2.ME2: basta citá-la, sem declará-la de novo.",
-   "quem": "Squad", "gravidade": "impede", "situacao": "aberta"}
+   "quem": "Squad", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P77", "programas": ["BIA"], "doc": "Canvas", "onde": "Público direto: Instituições de Ensino Superior Públicas",
+   "problema": "O público está sem código no canvas. A equipe decidiu pelo PU2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco (P28), e o .oml já o liga a ele. O \"PUDI1.2\" está sem o ponto.",
+   "acao": "Trocar o texto por PU.DI2.5 Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco e corrigir o \"PUDI1.2\" para PU.DI1.2.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"}
  ]
 }

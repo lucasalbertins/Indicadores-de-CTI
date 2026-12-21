@@ -93,10 +93,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC1.10 a PC1.18",
    "problema": "A ontologia numera os parceiros de governo de outro jeito. No catálogo, PC1.10 é Secretarias e órgãos do governo estadual, PC1.11 Prefeituras, secretarias e órgãos municipais, PC1.12 Ministério da CTI, PC1.13 Ministério da Educação, PC1.15 Outros ministérios e órgãos do governo federal, PC1.16 Consulados e embaixadas, PC1.17 Órgão públicos em geral e PC1.18 Agências públicas de regulação e controle. Na ontologia, PC1.10 é Consulados e embaixadas, PC1.11 Órgãos da administração pública direta do Estado, PC1.12 Órgãos públicos integrantes apoiadores, PC1.13 Órgãos privados integrantes apoiadores, e PC1.15 a PC1.18 não existem.",
-   "acao": "Alinhar o arquivo de parceiros de governo da ontologia ao catálogo e revisar os programas já modelados que usam PC1.10 a PC1.13. Até lá, nenhum canvas pode ser ligado a esses códigos.",
+   "acao": "Alinhar o arquivo de parceiros de governo da ontologia ao catálogo e revisar os programas já modelados que usam PC1.10 a PC1.13. Até lá, nenhum canvas pode ser ligado a esses códigos. Feito em 21/12/2026: em parceirosGoverno.oml, PC1.10 a PC1.18 passaram a ter os textos do catálogo (PC1.15 a PC1.18 criados; \"Órgão públicos\" grafado \"Órgãos públicos\"). Os programas que usavam o sentido antigo foram apontados para o código de mesmo sentido: Porto Digital (Consulados, de PC1.10 para PC1.16; órgãos do Estado, de PC1.11 para PC1.10), Cientista Arretado e Lab. Multiusuários (PC1.11 para PC1.10), Desafios.gov, Redes de Inovação e PBPG (órgãos públicos apoiadores, PC1.12 para PC1.17). O PC1.13 do PBPG (órgãos privados apoiadores), sem equivalente no grupo de governo, passou ao PC4.2 Empresas privadas em geral. BFP, BPP e PIBIC passaram a ligar o PC1.10 e o PC1.17.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G2",
@@ -108,10 +108,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC2.10",
    "problema": "No catálogo é Fundações de apoio das IES e ICTs. Na ontologia é Agências nacionais de fomento de forma geral.",
-   "acao": "Corrigir a instância na ontologia (e decidir o que fazer com os programas que usam o sentido antigo).",
+   "acao": "Corrigir a instância na ontologia (e decidir o que fazer com os programas que usam o sentido antigo). Feito em 21/12/2026: o PC2.10 passou a Fundações de apoio das IES e ICTs. O PBPG, que o usava como agências nacionais de fomento, passou ao PC2.6 CAPES e ao PC2.7 CNPq. BFP e PIBIC passaram a ligar o PC2.10.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G3",
@@ -127,10 +127,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PC3.1",
    "problema": "No catálogo é ICT em geral. Na ontologia é ICT (exceto IES), que exclui as instituições de ensino superior.",
-   "acao": "Corrigir o texto da instância na ontologia. De passagem, a ontologia grafa PC3.2 como IEs em geral; o catálogo diz IES em geral.",
+   "acao": "Corrigir o texto da instância na ontologia. De passagem, a ontologia grafa PC3.2 como IEs em geral; o catálogo diz IES em geral. Feito em 21/12/2026: em parceirosAcademiaICTs.oml, o PC3.1 passou a ICT em geral e o PC3.2 a IES em geral, como no catálogo. AMD, BFP, BPP, PIBIC, Tecnova e Solano Trindade passaram a ligar o PC3.1; PPSUS e Pernambucanas Inovadoras, que já o usavam, ficam com o sentido do catálogo.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G4",
@@ -141,10 +141,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "PU1.17 e PU1.18",
    "problema": "O catálogo tem PU1.17 Fundações de apoio vinculadas às ICTs e PU1.18 Cursos de graduação. A ontologia para no PU1.16.",
-   "acao": "Criar as duas instâncias no arquivo de públicos da academia na ontologia.",
+   "acao": "Criar as duas instâncias no arquivo de públicos da academia na ontologia. Feito em 21/12/2026: criados o PU1.17 e o PU1.18 em publicosAcademiaICTs.oml; o PIBIC passou a ligar o PU1.18.",
    "quem": "Modelagem",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G5",

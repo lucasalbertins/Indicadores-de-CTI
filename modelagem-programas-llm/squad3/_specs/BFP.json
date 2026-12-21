@@ -9,10 +9,10 @@
  "fonte_plano": "squad3/BFP/Plano de Avaliação do BFP v.3 [padronizado][revisão Claude].docx",
  "canvas_versao": "V3",
  "parceiros": [
-  {"local": "PC3.1", "excluir": true, "pend": "G3", "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."},
-  {"local": "PC1.17", "excluir": true, "pend": "G1", "texto": "Órgãos públicos em geral: o PC1.17 não existe na ontologia."},
+  {"code": "PC3.1", "doc": "ICT em geral"},
+  {"code": "PC1.17", "doc": "Órgãos públicos em geral"},
   {"code": "PC2.9", "doc": "Agências internacionais de fomento"},
-  {"local": "PC2.10", "excluir": true, "pend": "G2", "texto": "Fundações de apoio das IES e ICTs: na ontologia o PC2.10 é Agências nacionais de fomento."}
+  {"code": "PC2.10", "doc": "Fundações de apoio das IES e ICTs"}
  ],
  "fe": [
   {"code": "FE.OP17", "local": "FE5.OP6", "pend": "P17", "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa", "texto": "código local; mapeado pelo sentido."},
@@ -188,7 +188,7 @@
   ]
  },
  "painel": {"situacao": "pendente", "canvas": true, "plano": true,
-  "nota": "Já existia na ontologia (PR4); BFP.oml e PA_BFP.oml refeitos a partir dos documentos novos. O canvas ficou só com 1 dos 4 parceiros (os outros 3 dependem de G1, G2 e G3). O plano entrou inteiro: 11 perguntas e 33 métricas; os problemas estão nas fórmulas das métricas compostas."},
+  "nota": "Já existia na ontologia (PR4); BFP.oml e PA_BFP.oml refeitos a partir dos documentos novos. Os 4 parceiros do canvas entraram depois do alinhamento da ontologia ao catálogo (G1, G2 e G3, resolvidas). O plano entrou inteiro: 11 perguntas e 33 métricas; os problemas estão nas fórmulas das métricas compostas."},
  "pendencias": [
   {"id": "P17", "programas": ["BFP"], "doc": "Canvas", "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP6, FE5.OP7, FE1.AM2, FE1.AM4, FE1.AM5, FE2.AM2), não os da tabela final de 27/11/2026.",

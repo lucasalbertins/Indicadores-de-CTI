@@ -8,6 +8,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
@@ -24,10 +25,9 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:nome "Canvas do Programa de Apoio a Estudos Étnico-raciais Solano Trindade"
 		base:id "C-PR26"
 		base:versao "v2 (18/11/2026)"
-		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES).
 		// PENDENTE (P58): PC3.14 FORPROEX (Fórum de Pró-Reitores de Extensão das Instituições Públicas de Educação Superior Brasileiras): não existe no catálogo nem na ontologia.
 		// PENDENTE (P58): PC3.15 Associação Brasileira de Pesquisadores Negros (ABPN): não existe no catálogo nem na ontologia.
-		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosEmpresas:PC4.6
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosAcademiaICTs:PC3.1, parceirosEmpresas:PC4.6
 		// RESSALVA (P61): FE.OP8 código de numeração anterior; o texto é o do FE.OP10 na tabela final.
 		// RESSALVA (P61): FE.OP16 código de numeração anterior; o texto é o do FE.OP5 na tabela final.
 		// RESSALVA (P61): FE.AM12 código de numeração anterior; o texto é o do FE.AM13 na tabela final.

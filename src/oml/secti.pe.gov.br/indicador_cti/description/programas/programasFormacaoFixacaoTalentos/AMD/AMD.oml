@@ -7,6 +7,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
 	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
@@ -19,7 +20,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:nome "Canvas do AMD"
 		base:id "C-PR20"
 		base:versao "V2"
-		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES). O canvas fica sem parceiros até a correção.
+		canvas:possuiParceiros parceirosAcademiaICTs:PC3.1
 		// RESSALVA (P2): FE5.OP1 código local; mapeado pelo sentido.
 		// PENDENTE (P3): FE5.OP2 Atração de técnicas, conhecimentos e protocolos inéditos: efeito do programa, não fator externo.
 		// PENDENTE (P3): FE5.OP3 Coorientações e coautorias de alto impacto: efeito do programa (coincide com o RE.MP1).

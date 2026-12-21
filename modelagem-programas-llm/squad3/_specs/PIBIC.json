@@ -10,26 +10,20 @@
  "canvas_versao": "V2",
  "parceiros": [
   {
-   "local": "PC1.17",
-   "excluir": true,
-   "pend": "G1",
-   "texto": "Órgãos públicos em geral: o PC1.17 não existe na ontologia."
+   "code": "PC1.17",
+   "doc": "Órgãos públicos em geral"
   },
   {
    "code": "PC2.9",
    "doc": "Agências internacionais de fomento"
   },
   {
-   "local": "PC2.10",
-   "excluir": true,
-   "pend": "G2",
-   "texto": "Fundações de apoio das IES e ICTs: na ontologia o PC2.10 é Agências nacionais de fomento."
+   "code": "PC2.10",
+   "doc": "Fundações de apoio das IES e ICTs"
   },
   {
-   "local": "PC3.1",
-   "excluir": true,
-   "pend": "G3",
-   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+   "code": "PC3.1",
+   "doc": "ICT em geral"
   },
   {
    "code": "PC4.2",
@@ -207,11 +201,10 @@
    "doc": "PPGs"
   },
   {
+   "code": "PU1.18",
    "tipo": "indireto",
    "local": "PU.IN1.18",
-   "excluir": true,
-   "pend": "G4",
-   "texto": "Cursos de graduação: o PU1.18 não existe na ontologia."
+   "doc": "Cursos de graduação"
   },
   {
    "code": "PU2.2",
@@ -867,7 +860,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas ficou com 2 dos 5 parceiros (G1, G2 e G3) e sem 1 público (G4); o compartilhamento com Lattes e Sucupira entrou como AC39 e SA49, criadas para ele (P42, resolvida). O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43)."
+  "nota": "Já existia na ontologia (PR12); PIBIC.oml e PA_PIBIC.oml refeitos a partir dos documentos novos. O canvas entrou inteiro: os 5 parceiros e o PU1.18 dependiam do alinhamento da ontologia ao catálogo (G1 a G4, resolvidas), e o compartilhamento com Lattes e Sucupira entrou como AC39 e SA49, criadas para ele (P42, resolvida). O plano entrou inteiro (7 perguntas, 36 métricas), mas na versão com as alterações da revisão de padronização aceitas, que as autoras ainda não validaram (P43)."
  },
  "pendencias": [
   {

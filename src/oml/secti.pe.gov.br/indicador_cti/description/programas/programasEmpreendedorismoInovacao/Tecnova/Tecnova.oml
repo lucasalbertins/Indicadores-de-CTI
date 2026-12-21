@@ -7,6 +7,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
 	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
@@ -24,16 +25,15 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:nome "Canvas do Tecnova"
 		base:id "C-PR28"
 		base:versao "V3"
-		// PENDENTE (G3): PC3.1 ICT em geral: na ontologia o PC3.1 é ICT (exceto IES).
-		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.5, parceirosEmpresas:PC4.3, parceirosAgenciasFomento:PC2.3, parceirosAmbientesInovacao:PC5.9, parceirosEmpresas:PC4.7, parceirosAmbientesInovacao:PC5.2
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.5, parceirosEmpresas:PC4.3, parceirosAcademiaICTs:PC3.1, parceirosAgenciasFomento:PC2.3, parceirosAmbientesInovacao:PC5.9, parceirosEmpresas:PC4.7, parceirosAmbientesInovacao:PC5.2
 		// RESSALVA (P49): FE2.OP1 código local; mapeado pelo sentido.
 		// RESSALVA (P49): FE2.OP2 código local; mapeado por aproximação.
 		// RESSALVA (P49): FE5.OP1 código local; mapeado pelo sentido.
 		// PENDENTE (P50): FE5.OP2 Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade: sem item claro na tabela.
 		// RESSALVA (P49): FE1.AM1 código local; mapeado pelo sentido.
 		canvas:condicionadoPor fatoresExternos:FE.OP3, fatoresExternos:FE.OP5, fatoresExternos:FE.OP14, fatoresExternos:FE.AM2
-		// PENDENTE (P48): sem código Orçamento Federal (FNDCT via Finep): sem código no catálogo.
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasCapitalHumano:EN3.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5
+		// RESSALVA (P76): sem código Orçamento Federal (FNDCT via Finep): ligado ao EN1.7, criado para ela (P48).
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasCapitalHumano:EN3.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.7, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5
 		// RESSALVA (P51): AC1 aproximado: Gestão de parcerias com entes públicos e privados.
 		canvas:executa atividadeChave:AC5, atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
 		// RESSALVA (P51): SA6 aproximado: Bolsas/subvenções implementadas e pagas.

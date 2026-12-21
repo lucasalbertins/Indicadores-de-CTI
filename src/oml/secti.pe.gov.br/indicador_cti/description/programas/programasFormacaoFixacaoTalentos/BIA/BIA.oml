@@ -55,7 +55,12 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		to publicosAcademiaICTs:PU1.2
 		base:tipo "direto"
 	]
-	// PENDENTE (P28): sem código Instituições de Ensino Superior Públicas: item sem código.
+	// RESSALVA (P77): sem código Instituições de Ensino Superior Públicas: ligado ao PU2.5 (P28).
+	relation instance PR16.direcionadoA.PU2.5 : canvas:direcionadoA [
+		from CanvasPR16
+		to publicosGovernoInstituicoesPublicas:PU2.5
+		base:tipo "direto"
+	]
 	relation instance PR16.direcionadoA.PU2.6 : canvas:direcionadoA [
 		from CanvasPR16
 		to publicosGovernoInstituicoesPublicas:PU2.6
