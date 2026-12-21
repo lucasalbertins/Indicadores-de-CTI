@@ -1,0 +1,888 @@
+{
+ "pr": "PR28",
+ "nome": "Tecnova",
+ "nome_doc": "Tecnova",
+ "nome_programa": "Tecnova",
+ "pasta": "Tecnova",
+ "categoria": "programasEmpreendedorismoInovacao",
+ "descricao": "Tecnova: fomenta o desenvolvimento de produtos (bens ou serviços) e processos inovadores por micro, pequenas e médias empresas estabelecidas em Pernambuco, atuantes em setores econômicos estratégicos nas políticas públicas federais e aderentes à política de inovação do estado, com recursos não reembolsáveis.",
+ "fonte_canvas": "squad3/TECNOVA/Canvas da Estratégia Tecnova [homologado] v.03 [revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "fonte_plano": "squad3/TECNOVA/Plano de Avaliação Tecnova v2. [homologado][revisão Claude] (1).docx, lido com as alterações controladas aceitas.",
+ "canvas_versao": "V3",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC2.5",
+   "doc": "FINEP"
+  },
+  {
+   "code": "PC4.3",
+   "doc": "Empresas privadas – MPEs"
+  },
+  {
+   "local": "PC3.1",
+   "excluir": true,
+   "pend": "G3",
+   "texto": "ICT em geral: na ontologia o PC3.1 é ICT (exceto IES)."
+  },
+  {
+   "code": "PC2.3",
+   "doc": "AGE"
+  },
+  {
+   "code": "PC5.9",
+   "doc": "Ambientes Promotores de Inovação em geral"
+  },
+  {
+   "code": "PC4.7",
+   "doc": "Sistema S"
+  },
+  {
+   "code": "PC5.2",
+   "doc": "Porto Digital"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP3",
+   "local": "FE2.OP1",
+   "pend": "P49",
+   "doc": "Aprimoramento do arcabouço legal de inovação",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "code": "FE.OP5",
+   "local": "FE2.OP2",
+   "pend": "P49",
+   "doc": "Proximidade e amadurecimento institucional para adesão a ciclos futuros nacionais do Programa",
+   "texto": "código local; mapeado por aproximação."
+  },
+  {
+   "code": "FE.OP14",
+   "local": "FE5.OP1",
+   "pend": "P49",
+   "doc": "Crescimento do número de empresas inovadoras em ambientes de inovação no estado",
+   "texto": "código local; mapeado pelo sentido."
+  },
+  {
+   "local": "FE5.OP2",
+   "excluir": true,
+   "pend": "P50",
+   "texto": "Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade: sem item claro na tabela."
+  },
+  {
+   "code": "FE.AM2",
+   "local": "FE1.AM1",
+   "pend": "P49",
+   "doc": "Indisponibilidade financeira do Fundo Inovar-PE",
+   "texto": "código local; mapeado pelo sentido."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "local": "sem código",
+   "excluir": true,
+   "pend": "P48",
+   "texto": "Orçamento Federal (FNDCT via Finep): sem código no catálogo."
+  },
+  {
+   "code": "EN1.4",
+   "doc": "Orçamento Estadual - Fundo Inovar-PE"
+  },
+  {
+   "code": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceira e proponentes"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC5",
+   "local": "AC1",
+   "pend": "P51",
+   "doc": "Descentralização e gestão do convênio",
+   "texto": "aproximado: Gestão de parcerias com entes públicos e privados."
+  },
+  {
+   "code": "AC1",
+   "local": "AC2",
+   "doc": "Gestão do ciclo de vida do Edital Tecnova"
+  },
+  {
+   "code": "AC3",
+   "local": "AC3",
+   "doc": "Acompanhamento técnico e financeiro"
+  },
+  {
+   "code": "AC4",
+   "local": "AC4",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "code": "AC6",
+   "local": "AC5",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC6",
+   "doc": "Avaliação do Tecnova"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "Edital Tecnova gerenciado com sucesso"
+  },
+  {
+   "code": "SA3",
+   "local": "SA2",
+   "doc": "Relatórios de acompanhamento das empresas beneficiárias"
+  },
+  {
+   "code": "SA4",
+   "local": "SA3",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "code": "SA6",
+   "local": "SA4",
+   "doc": "Infográfico atualizado de indicadores"
+  },
+  {
+   "code": "SA7",
+   "local": "SA5",
+   "doc": "Plano de Avaliação do Tecnova executado"
+  },
+  {
+   "code": "SA2",
+   "local": "SA6",
+   "pend": "P51",
+   "doc": "Concessão de recursos não reembolsáveis para as empresas",
+   "texto": "aproximado: Bolsas/subvenções implementadas e pagas."
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU3.3",
+   "tipo": "direto",
+   "local": "PU.DI3.3",
+   "doc": "Empresas privadas – MPEs"
+  },
+  {
+   "code": "PU3.4",
+   "tipo": "direto",
+   "local": "PU.DI3.4",
+   "doc": "Empresas privadas – Médias e Grandes"
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "direto",
+   "local": "PU.DI3.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "indireto",
+   "local": "PU.IN1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "local": "PU.IN3.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "indireto",
+   "local": "PU.IN4.9",
+   "doc": "Ambientes promotores de inovação em geral"
+  }
+ ],
+ "og": "Fomentar o desenvolvimento de produtos (bens ou serviços) e/ou processos inovadores por micro, pequenas e médias empresas estabelecidas no estado de Pernambuco, atuantes em setores econômicos considerados estratégicos nas políticas públicas federais e aderentes à política de inovação do estado.",
+ "oe": {
+  "OB.ES1": "Impulsionar a inserção direta de inovações de TRL intermediário/avançado em etapas de produção, certificação e comercialização",
+  "OB.ES2": "Contribuir para a aceleração de empresas e a internacionalização de negócios inovadores globais",
+  "OB.ES3": "Descentralizar o investimento e promover a interiorização da inovação por meio de bônus em projetos fora da Região Metropolitana do Recife (RMR)"
+ },
+ "janelas": {
+  "curto": "[durante a vigência de 12 meses do projeto]",
+  "médio": "[de 1 a 2 anos durante a vigência do projeto]",
+  "longo": "[após o fim do ciclo do projeto]"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Avanço nos níveis de maturidade das invenções"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Ampliação de empreendimentos inovadores fomentados no interior do estado"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Desenvolvimento de novos MVPs enquanto produtos minimamente viáveis para testes reais com usuários",
+   "pend": "P56",
+   "texto": "o plano mede TRL6 para este resultado."
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Avanços nos processos de internacionalização e aceleração"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação e geração direta de ativos intangíveis, resultando no aumento dos depósitos de patentes e registros processados no INPI"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Ampliação do número de empregos, do portfólio e do faturamento obtido por empreendimentos inovadores, inclusive no interior do estado"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Ampliação do número de empresas beneficiárias que internacionalizaram seus negócios"
+  }
+ ],
+ "plano": {
+  "versao": "V2",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução da maturidade das invenções da empresa considerando o período de 12 meses de vigência do projeto?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4",
+     "PA1.ME5"
+    ],
+    "es": "Espera-se avaliar o grau de maturidade  pelas empresas inovadoras durante a vigência do projeto. A comparação será longitudinal (ao longo dos anos - edital).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Empresas que não receberam subvenção prévia da FACEPE não estão no AgilFAP."
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução da quantidade de empreendimentos inovadores fomentados no interior do estado?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Espera-se identificar a evolução da quantidade de empreendimentos inovadores que estão localizados fora da RMR. A comparação será longitudinal (ao longo dos anos – editais).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução de projetos com MVPs desenvolvidos viáveis para testes reais com usuários, considerando o período de 1 a 2 anos de vigência do projeto?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA3.ME2",
+     "PA3.ME3"
+    ],
+    "es": "Espera-se identificar ao longo dos editais os projetos fomentados com TRL6. A comparação será longitudinal (ao longo dos anos – editais).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "pend": [
+     {
+      "id": "P56",
+      "texto": "a pergunta fala em MVP; escopo e métricas medem TRL6."
+     }
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Quantas empresas fomentadas estão em processo de internacionalização e aceleração considerando o período de 1 a 2 anos de vigência do projeto?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4",
+     "PA4.ME5"
+    ],
+    "es": "Espera-se identificar a evolução da quantidade de projetos em processo avançado de internacionalização e aceleração. A comparação será longitudinal (ao longo dos anos - edital).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "pend": [
+     {
+      "id": "P54",
+      "texto": "a pergunta fala em empresas; as métricas contam projetos."
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução da Propriedade Intelectual dos projetos no médio prazo?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA2.ME1",
+     "PA5.ME3"
+    ],
+    "es": "Espera-se identificar a evolução da quantidade de projetos com propriedade intelectual registrada no INPI. A comparação será longitudinal (ao longo dos anos - edital).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução do número de empregos gerados, portfólio, faturamento e captação de recursos dos empreendimentos inovadores, inclusive fora da RMR, após a vigência do projeto?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3",
+     "PA6.ME4",
+     "PA6.ME5",
+     "PA6.ME6"
+    ],
+    "es": "Espera-se identificar o panorama do empreendimento no tocante ao número de empregados, faturamento e portfólio após o fim da vigência do projeto. A comparação será longitudinal (ao longo dos anos).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "pend": [
+     {
+      "id": "P57",
+      "texto": "a pergunta inclui captação de recursos; nenhuma métrica mede captação."
+     }
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Quantas empresas beneficiárias consolidaram o processo de internacionalização após o fim da vigência do projeto?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA7.ME2",
+     "PA7.ME3"
+    ],
+    "es": "Espera-se identificar a evolução de empresas que consolidaram o processo de internacionalização. A comparação será longitudinal (ao longo dos anos - edital).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "TRL Invenções Empresa",
+    "descricao": "Número médio da maturidade da solução que a empresa está desenvolvendo, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "média sem fórmula."
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Total Projetos Fomentados",
+    "descricao": "Número total de empresas participantes, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": "P52",
+    "texto": "mesmo título da PA2.ME1, mas conta empresas participantes."
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Quantidade Empresas TRL5",
+    "descricao": "Número total de empresas que atingiram no mínimo TRL5, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Taxa Empresas TRL5",
+    "descricao": "Número de empresas que atingiram no mínimo TRL5 em relação ao número total de empresas, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Empresas_TRL5_edt,rde=(Quantidade_Empresas_TRL5(edt,rde)) / (Quantidade_Total_Projetos_Fomentados(edt,rde))×100",
+    "pend": "P54",
+    "texto": "divide empresas por projetos."
+   },
+   {
+    "code": "PA1.ME5",
+    "nome": "Empresas Oriundas da Trilha de Fomento",
+    "descricao": "Número de empresas contempladas anteriormente com subvenção à inovação.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Quantidade_Total_Projetos_Fomentados",
+    "descricao": "Número total de projetos fomentados por edital, região de desenvolvimento (RDE) e setor econômico.",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": "P55",
+    "texto": "título com sublinhados; nome próximo de métrica já existente."
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Quantidade_Projetos_Fomentados_Interior",
+    "descricao": "Número total de projetos fomentados que estão sendo executados fora da Região Metropolitana, desagregado por edital, região de desenvolvimento (RD) e setor econômico.",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa_Projetos_Fomentados_Interior",
+    "descricao": "Proporção de projetos contemplados executados fora da RMR em relação ao total de projetos fomentados, desagregados por edital, região de desenvolvimento e setor econômico.",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "Taxa_Projetos_Fomentados_Interior_edt,rde=(Quantidade_Projetos_Fomentados_Interior(edt,rde) ) / (Quantidade_Total_Projetos_Fomentados(edt))×100",
+    "pend": "P54",
+    "texto": "numerador (edt,rde) e denominador (edt); setor econômico fora da fórmula."
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Quantidade Empresas TRL6",
+    "descricao": "Número total de empresas que atingiram no mínimo TRL6, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Taxa Empresas TRL6",
+    "descricao": "Proporção de empresas com TRL6 em relação ao total de projetos fomentados, desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Empresas_TRL6_edt,rde=(Quantidade_Empresas_TRL6(edt,rde)) / (Quantidade_Total_Projetos_Fomentados(edt,rde))×100",
+    "pend": "P54",
+    "texto": "divide empresas por projetos."
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Quantidade_Projetos_Internacionalização",
+    "descricao": "Número absoluto de projetos fomentados que avançaram com processo de internacionalização (missões, eventos, parcerias etc), desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa Projetos Internacionalização",
+    "descricao": "Proporção de projetos contemplados que avançaram no processo de internacionalização em relação ao total de projetos fomentados, desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Projetos_Internacionalizacao_edt,rde=(Quantidade_Projetos_Internacionalizacao(edt,rde)) / (Quantidade_Total_Projetos_Fomentados(edt,rde))×100"
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Quantidade Projetos Aceleração",
+    "descricao": "Número absoluto de projetos que avançaram no processo de aceleração (escalonamento de produto, usuários etc), atingindo no mínimo TRL7, desagregado por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA4.ME5",
+    "nome": "Taxa Projetos Aceleração",
+    "descricao": "Proporção de projetos contemplados que avançaram no processo de aceleração em relação ao total de projetos fomentados, desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Projetos_Aceleracao_edt,rde=(Quantidade_Projetos_Aceleracao(edt,rde)) / (Quantidade_Total_Projetos_Fomentados(edt,rde))×100"
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Propriedade Intelectual Projetos",
+    "descricao": "Quantidade da Propriedade Intelectual (PI) dos projetos fomentados, desagregado por: edital, região de desenvolvimento, e tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI4.2",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa Projetos Propriedade Intelectual",
+    "descricao": "Proporção de projetos contemplados com Propriedade Intelectual (PI) em relação ao total de projetos fomentados, desagregados por edital, região de desenvolvimento e tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI4.2",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Projetos_Propriedade_Intelectual_edt,rde,tpi=(Propriedade_Intelectual_Projetos(edt,rde,tpi)) / (Quantidade_Total_Projetos_Fomentados(edt,tpi))×100",
+    "pend": "P54",
+    "texto": "numerador conta PIs, não projetos; denominador (edt,tpi) em vez de (edt,rde)."
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Crescimento Total Empresa",
+    "descricao": "Média das taxas de crescimento dos empregados, clientes e faturamento da empresa, desagregado pelo segmento da empresa, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "crescimento sem fórmula (em relação a quê?)."
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Crescimento Empregados Empresa",
+    "descricao": "Crescimento médio de empregados atuantes no empreendimento inovador, desagregado pelo segmento da empresa, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI2.2",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "crescimento sem fórmula (em relação a quê?)."
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Crescimento Clientes Empresa",
+    "descricao": "Crescimento médio de clientes relacionados ao empreendimento inovador, desagregado pelo segmento da empresa, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "crescimento sem fórmula (em relação a quê?)."
+   },
+   {
+    "code": "PA6.ME4",
+    "nome": "Faturamento Empresa",
+    "descricao": "Faturamento médio declarado pela empresa após o fim da vigência do projeto, desagregado por segmento, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME5",
+    "nome": "Crescimento Faturamento Empresa",
+    "descricao": "Crescimento médio do faturamento declarado pela empresa após o fim da vigência do projeto, desagregado por segmento, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "crescimento sem fórmula (em relação a quê?)."
+   },
+   {
+    "code": "PA6.ME6",
+    "nome": "Crescimento Produtos Empresa",
+    "descricao": "Crescimento médio de produtos (bens/serviços) que passaram a ser ofertados pela empresa beneficiária em decorrência do projeto, desagregado por segmento, ano do edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": "P53",
+    "texto": "crescimento sem fórmula (em relação a quê?)."
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Quantidade Empresas Internacionalização Consolidado",
+    "descricao": "Número absoluto de projetos fomentados que consolidaram o processo de internacionalização (contratos firmados com parceiros externos, exportações, captação de recursos externos, filial no exterior etc), desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Taxa Empresas Internacionalização Consolidado",
+    "descricao": "Proporção de projetos contemplados que consolidaram o processo de internacionalização em relação ao total de empresas fomentadas, desagregados por edital e região de desenvolvimento.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "Taxa_Empresas_Internacionalizacao_Consolidado_edt,rde=(Quantidade_Empresas_Internacionalizacao_Consolidado(edt,rde)) / (Quantidade_Total_Projetos_Fomentados(edt,rde))×100",
+    "pend": "P54",
+    "texto": "compara projetos com total de empresas."
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "nota": "Novo na ontologia: PR28, em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 parceiro (PC3.1, G3), 1 entrada sem código e 1 oportunidade. O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
+ },
+ "pendencias": [
+  {
+   "id": "P47",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Documento inteiro",
+   "problema": "Os dois arquivos têm alterações controladas não aceitas (canvas: 21 inserções e 18 exclusões, nas janelas de prazo e nos FE; plano: 121 inserções e 105 exclusões, da revisão de padronização) e comentários em aberto (3 no canvas, 25 no plano). O .oml foi feito com tudo aceito. Confirmar também o número PR28, que está no canvas, no plano e no cabeçalho.",
+   "acao": "Aceitar ou rejeitar as alterações e responder aos comentários; confirmar o PR28.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P48",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas × catálogo",
+   "onde": "Entrada Orçamento Federal (FNDCT via Finep)",
+   "problema": "A entrada não tem código: o catálogo só tem orçamento federal do Ministério da Saúde. Ficou fora do .oml.",
+   "acao": "Criar o código no catálogo e a instância na ontologia (ex.: EN1.7 Orçamento federal - FNDCT/Finep). De passagem, a AC1 gira em torno do convênio com a Finep: avaliar incluir EN5.6 Convênios.",
+   "quem": "Catálogo",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P49",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos",
+   "problema": "Os fatores externos usam códigos locais (FE2.OP1, FE2.OP2, FE5.OP1, FE5.OP2, FE1.AM1), não os da tabela final de 27/11/2026.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P50",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas",
+   "onde": "FE5.OP2",
+   "problema": "\"Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade\" não tem item claro na tabela de fatores externos. Ficou fora do .oml.",
+   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar.",
+   "quem": "Autoras",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P51",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas",
+   "onde": "AC1 e SA6",
+   "problema": "Ligadas à instância mais próxima: AC1 Descentralização e gestão do convênio → AC5 Gestão de parcerias com entes públicos e privados; SA6 Concessão de recursos não reembolsáveis → SA2 Bolsas/subvenções implementadas e pagas. As demais batem (AC2 → AC1, AC3 → AC3, AC4 → AC4, AC5 → AC6, AC6 → AC7; SA1 → SA1, SA2 → SA3, SA3 → SA4, SA4 → SA6, SA5 → SA7).",
+   "acao": "Confirmar as aproximações ou criar instâncias próprias.",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P52",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME2 e PA2.ME1",
+   "problema": "As duas têm o título \"Quantidade Total Projetos Fomentados\", mas a PA1.ME2 conta empresas participantes e a PA2.ME1, projetos. Entraram como duas métricas.",
+   "acao": "Se for a mesma medida, a PA1 passa a citar a PA2.ME1; se a PA1 conta empresas, dar título próprio (ex.: Quantidade Total Empresas Fomentadas).",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P53",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME1 e PA6.ME1 a PA6.ME6",
+   "problema": "Métricas compostas sem fórmula: a média de TRL (PA1.ME1; medir avanço pede TRL inicial e final) e as de crescimento da PA6 (crescimento em relação a quê? com que pesos na PA6.ME1?). A PA6.ME3 (clientes) não aparece no RE.LP1.",
+   "acao": "Escrever as fórmulas com o \"Onde:\". O Desafios.gov já tem Taxa Crescim. Emprego, Faturamento e Carteira, definidas sobre o ano anterior: avaliar reusar.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P54",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA1.ME4, PA2.ME3, PA3.ME3, PA4, PA5.ME3, PA7.ME3",
+   "problema": "Unidade e índices desencontrados: as taxas dividem empresas por projetos (PA1.ME4, PA3.ME3, PA7.ME3) e a PA4 pergunta por empresas mas conta projetos; na PA2.ME3 o denominador só tem (edt) e o setor econômico da descrição não está na fórmula; na PA5.ME3 o numerador conta PIs (dá PI por projeto, não proporção) e o denominador usa (edt,tpi) no lugar de (edt,rde).",
+   "acao": "Decidir a unidade (empresa ou projeto) e alinhar fórmulas, índices e descrições.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P55",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano × ontologia",
+   "onde": "Nomes das métricas",
+   "problema": "Cinco títulos usam sublinhado (PA2.ME1, PA2.ME2, PA2.ME3, PA4.ME2 e a citação da PA4) e foram mantidos assim. Há métricas de mesmo sentido já na ontologia: Quantidade PI Geradas e Taxa de PI Geradas (PPSUS) para a PA5; Participação Projetos no Interior (PPSUS) para a PA2.ME3; Quantidade Total Projetos Aprovados (Pernambucanas Inovadoras) para a PA2.ME1; Taxa Crescim. Emprego, Faturamento e Carteira (Desafios.gov) para a PA6.",
+   "acao": "Tirar os sublinhados e decidir se reusa os nomes já existentes (regra do projeto: não criar métrica que já existe).",
+   "quem": "Equipe",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P56",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "RE.MP1 e PA3; janelas de prazo",
+   "problema": "O RE.MP1 e a PA3 falam em MVP, mas o escopo e as métricas da PA3 medem TRL6. E o médio prazo é \"de 1 a 2 anos durante a vigência do projeto\", com vigência de 12 meses (curto prazo); a PA3 e a PA4 repetem a janela.",
+   "acao": "Decidir MVP ou TRL6 (e ajustar o resultado ou as métricas); corrigir a janela do médio prazo (seria de 1 a 2 anos após o fim do projeto?).",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P57",
+   "programas": [
+    "TECNOVA"
+   ],
+   "doc": "Plano",
+   "onde": "PA6",
+   "problema": "A pergunta inclui captação de recursos, mas nenhuma métrica mede captação.",
+   "acao": "Incluir a métrica ou tirar a captação da pergunta.",
+   "quem": "Autoras",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

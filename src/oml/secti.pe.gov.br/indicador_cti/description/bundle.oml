@@ -37,6 +37,8 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/RedesInovacao/RedesInovacao#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/DesafiosGov/PA_DesafiosGov#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/DesafiosGov/DesafiosGov#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Tecnova/Tecnova#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Tecnova/PA_Tecnova#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/AMD#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/PA_AMD#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/BFP/PA_BFP#>
