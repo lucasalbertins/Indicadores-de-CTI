@@ -10,6 +10,8 @@ A especificação de cada programa é escrita à mão a partir do canvas e do pl
 e fica na pasta do squad dele (squad1/_specs/, squad3/_specs/...). A sigla não pode se repetir entre squads.
 O script confere cada código contra as instâncias que existem em description/ e para se algo não bate.
 Os .oml são gravados com LF; se o arquivo já existe com CRLF (como o BFP e o BPP no repositório), o CRLF é mantido.
+Spec sem "plano" e com "plano_existente": true: o <SIGLA>.oml continua ligado ao PA_<pasta>.oml que já existe
+(extends e temPlanoAvaliacao), sem regerá-lo; serve para refazer só o canvas de um programa que tem plano antigo.
 """
 import json, pathlib, re, sys, datetime
 
@@ -125,8 +127,11 @@ def gerar(sig, idx, g):
 
     tem_plano = bool(sp.get('plano'))
     pa_alias = f'PA_{pasta}'
+    plano_antigo = not tem_plano and sp.get('plano_existente')
+    if plano_antigo and not (DESC / 'programas' / cat / pasta / f'{pa_alias}.oml').exists():
+        erros.append(f'plano_existente: {pa_alias}.oml não existe em programas/{cat}/{pasta}/')
     L = [f'description <{base_iri}/{pasta}#> as {pasta} {{', '']
-    if tem_plano:
+    if tem_plano or plano_antigo:
         L.append(f'\textends <{base_iri}/{pa_alias}#> as {pa_alias}')
     corpo = []
     corpo.append(f"\t// Fonte: {sp['fonte_canvas']}")
@@ -145,7 +150,9 @@ def gerar(sig, idx, g):
     corpo.append(f'\t\tbase:descricao "{s(sp["descricao"])}"')
     corpo.append(f'\t\tbase:id "{pr}"')
     corpo.append(f'\t\tprograma:temCanvas Canvas{pr}')
-    if tem_plano:
+    if plano_antigo:
+        corpo.append('\t\t// plano antigo, mantido até o plano novo ser modelado')
+    if tem_plano or plano_antigo:
         corpo.append(f'\t\tprograma:temPlanoAvaliacao {pa_alias}:PAV1')
     corpo.append('\t]')
     corpo.append('')
@@ -287,7 +294,7 @@ def gerar(sig, idx, g):
     if pa_txt:
         escrever(destino / f'{pa_alias}.oml', pa_txt)
         print(f'{sig}: escrito {destino / (pa_alias + ".oml")}')
-    for f in (f'{pasta}', pa_alias if pa_txt else None):
+    for f in (f'{pasta}', pa_alias if (pa_txt or plano_antigo) else None):
         if f:
             inc = f'includes <{base_iri}/{f}#>'
             if inc not in (DESC / 'bundle.oml').read_text(encoding='utf-8'):
@@ -339,7 +346,7 @@ def painel(g):
                 p = sp['painel']
                 pasta = sp.get('pasta', sig)
                 arqs = [f"programas/{sp['categoria']}/{pasta}/{pasta}.oml"]
-                if sp.get('plano'):
+                if sp.get('plano') or sp.get('plano_existente'):
                     arqs.append(f"programas/{sp['categoria']}/{pasta}/PA_{pasta}.oml")
                 p.update({'sigla': sig, 'nome': sp['nome_doc'] if sp.get('nome_doc') else sp['nome'], 'pr': sp['pr'],
                           'cobertura': cobertura(sp), 'arquivos': arqs})
