@@ -1,0 +1,102 @@
+{
+ "programa": "Tecnova",
+ "squad": "Squad 3",
+ "documento": "Canvas da Estratégia",
+ "secao": "Fatores externos",
+ "versao_antes": "Canvas da Estratégia Tecnova [homologado] v.03 [revisão Claude], com os comentários do squad de 21/12",
+ "versao_depois": "tabela final de fatores externos (27/11/2026), com código e descrição abreviada da tabela",
+ "referencia": "tabela final",
+ "arquivo": "Canvas da Estratégia Tecnova [homologado] v.03 [revisão Claude][comentários do squad 21-12][FE da tabela final].docx",
+ "rotulos": {
+  "item": [
+   "fator",
+   "fatores"
+  ],
+  "mesmo item": "mesmo fator"
+ },
+ "grupos": [
+  {
+   "nome": "Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP2",
+   "texto_antigo": "Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade.",
+   "codigo_novo": "FE.OP2",
+   "texto_novo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Decisão de 21/12: pela explicação dada na call (fomento à inovação e à competitividade das empresas), o fator é a demanda do mercado por inovação."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE2.OP1",
+   "texto_antigo": "Aprimoramento do arcabouço legal de inovação;",
+   "codigo_novo": "FE.OP3",
+   "texto_novo": "Aprimoramento do arcabouço legal de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Mesmo fator: \"de inovação\" vira \"de CT&I\"."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE2.OP2",
+   "texto_antigo": "Proximidade e amadurecimento institucional para adesão do estado a ciclos futuros nacionais do Programa;",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Adesão do estado a ciclos futuros do programa nacional = integração com agendas nacionais; está nos sinônimos."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP1",
+   "texto_antigo": "Crescimento do número de empresas inovadoras em ambientes de inovação no estado;",
+   "codigo_novo": "FE.OP14",
+   "texto_novo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "categoria": "Grupo 5 · Dinâmica do ecossistema",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Empresas inovadoras em ambientes de inovação = crescimento do ecossistema de startups e empresas de base tecnológica."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM1",
+   "texto_antigo": "Indisponibilidade financeira do Fundo Inovar-PE.",
+   "codigo_novo": "FE.AM2",
+   "texto_novo": "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Mesmo fator; a tabela inclui também a limitação e o atraso dos recursos do fundo."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "As revisões pendentes da revisão de 19/11 dentro da seção (o \"(AM)\" do título, a pontuação da FE2.OP2 e o código da FE1.AM1) foram aceitas; as linhas antigas aparecem com essas revisões aceitas. O resto do documento mantém as revisões como estavam.",
+  "comentarios_mantidos": "Os 5 comentários (entrada FNDCT/Finep, janela do médio prazo e MVP) ficaram; nenhum era da seção de fatores externos."
+ },
+ "notas": [
+  "No .docx, as linhas antigas estão em vermelho (saem) e as novas em verde (entram), na convenção do squad. Para fechar a versão, apaguem as vermelhas e passem as verdes para a cor do restante do texto.",
+  "Grupo: grande grupo da tabela, só para localizar o fator (não faz parte do código)."
+ ]
+}

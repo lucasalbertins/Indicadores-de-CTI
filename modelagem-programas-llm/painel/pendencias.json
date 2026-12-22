@@ -113,7 +113,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora.",
+   "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). Os fatores externos seguem a versão [FE da tabela final] do canvas: a FE5.OP3 e a regra dos 90 dias saíram, e a FE5.OP2 passou ao FE.OP6 (P3, a confirmar). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 sai do plano (P15, resolvida).",
    "sigla": "AMD",
    "nome": "Auxílio à Mobilidade Discente",
    "pr": "PR20",
@@ -126,7 +126,7 @@
     },
     {
      "secao": "Fatores externos",
-     "doc": 7,
+     "doc": 5,
      "oml": 5,
      "grupo": "Canvas"
     },
@@ -291,7 +291,7 @@
     {
      "secao": "Fatores externos",
      "doc": 4,
-     "oml": 3,
+     "oml": 4,
      "grupo": "Canvas"
     },
     {
@@ -523,7 +523,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 oportunidade (P50); a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
+   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas entrou inteiro: a FE5.OP2 passou ao FE.OP2 (P50, resolvida), e a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
    "sigla": "TECNOVA",
    "nome": "Tecnova",
    "pr": "PR28",
@@ -537,7 +537,7 @@
     {
      "secao": "Fatores externos",
      "doc": 5,
-     "oml": 4,
+     "oml": 5,
      "grupo": "Canvas"
     },
     {
@@ -897,10 +897,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE1.AM2, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\"). O FE4.AM1 saiu (P4).",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P3",
@@ -910,9 +910,9 @@
    "doc": "Canvas",
    "onde": "FE5.OP2 e FE5.OP3",
    "problema": "Atração de técnicas e protocolos inéditos (FE5.OP2) e coorientações e coautorias de alto impacto (FE5.OP3) são efeitos do próprio programa, não fatores fora do controle da gestão. O FE5.OP3 coincide com o RE.MP1. Não há item equivalente na tabela de fatores externos.",
-   "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml.",
+   "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml. Decidido em 21/12/2026: a FE5.OP3 sai, e a FE5.OP2 passa ao FE.OP6 Surgimento e difusão de novas tecnologias e suas aplicações, lida como técnicas e protocolos inéditos surgidos fora do estado. As duas mudanças já estão na versão [FE da tabela final] do canvas e no .oml. Falta o squad confirmar o FE.OP6.",
    "quem": "Squad",
-   "gravidade": "impede",
+   "gravidade": "ressalva",
    "situacao": "aberta"
   },
   {
@@ -923,10 +923,10 @@
    "doc": "Canvas",
    "onde": "FE4.AM1",
    "problema": "Submissões com antecedência inferior aos 90 dias é regra do próprio programa, ou seja, fator interno.",
-   "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa.",
+   "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa. Decidido em 21/12/2026: é fator interno e saiu dos fatores externos na versão [FE da tabela final] do canvas; o .oml deixou de ligá-lo ao FE.AM12.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P5",
@@ -962,10 +962,10 @@
    "doc": "Canvas",
    "onde": "RE.LP1",
    "problema": "O texto do resultado saiu da leitura das cores do original (\"permanentes e acordos formais de\" em vermelho). Se \"acordos formais\" sair, a PA7 do plano, que mede MOU, ACT e convênios, perde a ligação.",
-   "acao": "Confirmar o texto do RE.LP1.",
+   "acao": "Confirmar o texto do RE.LP1. Decidido em 21/12/2026: o RE.LP1 fica sem \"acordos formais\", como no .oml, e a PA7 sai do plano (P15).",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P8",
@@ -975,10 +975,10 @@
    "doc": "Canvas",
    "onde": "Atividades e saídas",
    "problema": "Os outros canvas têm Monitoramento dos indicadores e Avaliação do programa como atividades, com as saídas Infográfico de indicadores e Plano de Avaliação executado. O AMD não tem. AC1 a AC3 também não têm saída correspondente.",
-   "acao": "Decidir se inclui. O .oml segue o canvas como está.",
+   "acao": "Decidir se inclui. O .oml segue o canvas como está. Decidido em 21/12/2026: o canvas não ganha itens novos e fica como está.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P9",
@@ -1066,10 +1066,10 @@
    "doc": "Plano",
    "onde": "PA7",
    "problema": "A PA7 é uma anotação (\"Fazer outra pergunta colocando apenas instrumentos jurídicos formalizados...\"), na mesma célula da PA6. Ficou fora do .oml.",
-   "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas.",
+   "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas. Decidido em 21/12/2026: a PA7 sai do plano; falta só apagá-la do documento.",
    "quem": "Squad",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P16",
@@ -1092,10 +1092,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP6, FE5.OP7, FE1.AM2, FE1.AM4, FE1.AM5, FE2.AM2), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP6 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP7 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE1.AM4 → FE.AM4 Retração do mercado de trabalho; FE1.AM5 → FE.AM5 Baixa atratividade das bolsas; FE2.AM2 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP6 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP7 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE1.AM4 → FE.AM4 Retração do mercado de trabalho; FE1.AM5 → FE.AM5 Baixa atratividade das bolsas; FE2.AM2 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P18",
@@ -1261,10 +1261,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE4.AM1, FE2.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P27",
@@ -1274,10 +1274,10 @@
    "doc": "Canvas",
    "onde": "FE5.OP1",
    "problema": "\"Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas\" é uma ação do próprio programa, não um fator fora do controle da gestão. Não há item equivalente na tabela. Ficou fora do .oml.",
-   "acao": "Tirar dos fatores externos ou trocar por uma oportunidade da tabela.",
+   "acao": "Tirar dos fatores externos ou trocar por uma oportunidade da tabela. Decidido em 21/12/2026: a linha sai, e no lugar entra o FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I, lido como as políticas de acesso e permanência no ensino superior público (o FE.OP20 trata do nível médio e técnico). Já está na versão [FE da tabela final] do canvas e no .oml.",
    "quem": "Squad",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P28",
@@ -1417,10 +1417,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\"). O FE.AM24 ficou por aproximação: o detalhe \"ICTs fora da RMR\" sai da linha.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P37",
@@ -1521,10 +1521,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P42",
@@ -1638,10 +1638,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE2.OP1, FE2.OP2, FE5.OP1, FE5.OP2, FE1.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P50",
@@ -1651,10 +1651,10 @@
    "doc": "Canvas",
    "onde": "FE5.OP2",
    "problema": "\"Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade\" não tem item claro na tabela de fatores externos. Ficou fora do .oml.",
-   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar.",
+   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar. Decidido em 21/12/2026: pela explicação dada na call (fomento à inovação e à competitividade das empresas), o fator é o FE.OP2 Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade. Já está na versão [FE da tabela final] do canvas e no .oml.",
    "quem": "Squad",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P51",

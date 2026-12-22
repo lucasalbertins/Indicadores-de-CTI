@@ -6,8 +6,8 @@
  "pasta": "Tecnova",
  "categoria": "programasEmpreendedorismoInovacao",
  "descricao": "Tecnova: fomenta o desenvolvimento de produtos (bens ou serviços) e processos inovadores por micro, pequenas e médias empresas estabelecidas em Pernambuco, atuantes em setores econômicos estratégicos nas políticas públicas federais e aderentes à política de inovação do estado, com recursos não reembolsáveis.",
- "fonte_canvas": "squad3/TECNOVA/Canvas da Estratégia Tecnova [homologado] v.03 [revisão Claude].docx, lido com as alterações controladas aceitas.",
- "fonte_plano": "squad3/TECNOVA/Plano de Avaliação Tecnova v2. [homologado][revisão Claude] (1).docx, lido com as alterações controladas aceitas.",
+ "fonte_canvas": "documentos/squad3/TECNOVA/Canvas da Estratégia Tecnova [homologado] v.03 [revisão Claude][comentários do squad 21-12][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/TECNOVA/Plano de Avaliação Tecnova v2. [homologado][revisão Claude] (1).docx, lido com as alterações controladas aceitas.",
  "canvas_versao": "V3",
  "parceiros": [
   {
@@ -49,38 +49,24 @@
  ],
  "fe": [
   {
+   "code": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
    "code": "FE.OP3",
-   "local": "FE2.OP1",
-   "pend": "P49",
-   "doc": "Aprimoramento do arcabouço legal de inovação",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
   },
   {
    "code": "FE.OP5",
-   "local": "FE2.OP2",
-   "pend": "P49",
-   "doc": "Proximidade e amadurecimento institucional para adesão a ciclos futuros nacionais do Programa",
-   "texto": "código local; mapeado por aproximação."
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"
   },
   {
    "code": "FE.OP14",
-   "local": "FE5.OP1",
-   "pend": "P49",
-   "doc": "Crescimento do número de empresas inovadoras em ambientes de inovação no estado",
-   "texto": "código local; mapeado pelo sentido."
-  },
-  {
-   "local": "FE5.OP2",
-   "excluir": true,
-   "pend": "P50",
-   "texto": "Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade: sem item claro na tabela."
+   "doc": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
   },
   {
    "code": "FE.AM2",
-   "local": "FE1.AM1",
-   "pend": "P49",
-   "doc": "Indisponibilidade financeira do Fundo Inovar-PE",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE"
   }
  ],
  "entradas": [
@@ -747,7 +733,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas ficou sem 1 oportunidade (P50); a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
+  "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas entrou inteiro: a FE5.OP2 passou ao FE.OP2 (P50, resolvida), e a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula."
  },
  "pendencias": [
   {
@@ -784,10 +770,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE2.OP1, FE2.OP2, FE5.OP1, FE5.OP2, FE1.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE2.OP1 → FE.OP3 Aprimoramento do arcabouço legal; FE2.OP2 → FE.OP5 Integração com políticas e agendas nacionais (aproximado); FE5.OP1 → FE.OP14 Crescimento do ecossistema de startups e ambientes de inovação; FE1.AM1 → FE.AM2 Indisponibilidade dos recursos do Fundo Inovar-PE. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P50",
@@ -797,10 +783,10 @@
    "doc": "Canvas",
    "onde": "FE5.OP2",
    "problema": "\"Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade\" não tem item claro na tabela de fatores externos. Ficou fora do .oml.",
-   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar.",
+   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar. Decidido em 21/12/2026: pela explicação dada na call (fomento à inovação e à competitividade das empresas), o fator é o FE.OP2 Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade. Já está na versão [FE da tabela final] do canvas e no .oml.",
    "quem": "Squad",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P51",

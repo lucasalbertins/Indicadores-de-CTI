@@ -5,8 +5,8 @@
  "nome_programa": "BPP",
  "categoria": "programasFormacaoFixacaoTalentos",
  "descricao": "Bolsa Pernambucana de Produtividade: apoia pesquisadores residentes e atuantes fora da Região Metropolitana do Recife (RMR) que contribuam para o incremento da produção científica, tecnológica e inovadora de qualidade.",
- "fonte_canvas": "squad3/BPP/Canvas da Estratégia BPP v4. [Padronizado][revisão Claude].docx",
- "fonte_plano": "squad3/BPP/Plano de Avaliação BPP v3. [padronizado][revisão Claude].docx",
+ "fonte_canvas": "documentos/squad3/BPP/Canvas da Estratégia BPP v4. [Padronizado][revisão Claude][comentários do squad 21-12][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/BPP/Plano de Avaliação BPP v3. [padronizado][revisão Claude].docx",
  "canvas_versao": "V4",
  "parceiros": [
   {
@@ -36,39 +36,24 @@
  ],
  "fe": [
   {
-   "code": "FE.OP17",
-   "local": "FE5.OP1",
-   "pend": "P36",
-   "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa",
-   "texto": "código local; mapeado pelo sentido."
+   "code": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
   },
   {
-   "code": "FE.OP9",
-   "local": "FE5.OP2",
-   "pend": "P36",
-   "doc": "Reconhecimento da importância das pesquisas nas atividades produtivas",
-   "texto": "código local; mapeado pelo sentido."
+   "code": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
   },
   {
    "code": "FE.AM1",
-   "local": "FE1.AM1",
-   "pend": "P36",
-   "doc": "Cortes e contingenciamento de recursos estaduais para CT&I",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
   },
   {
    "code": "FE.AM13",
-   "local": "FE2.AM1",
-   "pend": "P36",
-   "doc": "Estrutura administrativa de suporte ao BPP insuficiente",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
   },
   {
    "code": "FE.AM24",
-   "local": "FE4.AM1",
-   "pend": "P36",
-   "doc": "Evasão das ICTs fora da RMR",
-   "texto": "código local; mapeado por aproximação (a tabela fala em estudantes e participantes)."
+   "doc": "Evasão e desistência de estudantes e participantes"
   }
  ],
  "entradas": [
@@ -1252,10 +1237,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 Evasão das ICTs fora da RMR → FE.AM24 Evasão e desistência de estudantes e participantes (aproximado). Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\"). O FE.AM24 ficou por aproximação: o detalhe \"ICTs fora da RMR\" sai da linha.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P37",

@@ -9,7 +9,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
 
-	// Fonte: squad3/BPP/Plano de Avaliação BPP v3. [padronizado][revisão Claude].docx
+	// Fonte: documentos/squad3/BPP/Plano de Avaliação BPP v3. [padronizado][revisão Claude].docx
 	instance PAV1 : planoAvaliacao:planoAvaliacao [
 		base:nome "Plano de Avaliação do BPP"
 		base:id "PA-PR8"

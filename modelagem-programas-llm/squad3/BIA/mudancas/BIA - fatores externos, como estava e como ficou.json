@@ -1,0 +1,97 @@
+{
+ "programa": "BIA",
+ "squad": "Squad 3",
+ "documento": "Canvas da Estratégia",
+ "secao": "Fatores externos",
+ "versao_antes": "Canvas da Estratégia BIA v.2 [padronizado][revisão Claude], com os comentários do squad de 21/12",
+ "versao_depois": "tabela final de fatores externos (27/11/2026), com código e descrição abreviada da tabela",
+ "referencia": "tabela final",
+ "arquivo": "Canvas da Estratégia BIA v.2 [padronizado][revisão Claude][comentários do squad 21-12][FE da tabela final].docx",
+ "rotulos": {
+  "item": [
+   "fator",
+   "fatores"
+  ],
+  "mesmo item": "mesmo fator"
+ },
+ "grupos": [
+  {
+   "nome": "Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Decisão de 21/12: políticas de acesso e permanência no ensino superior público; o FE.OP20 trata do nível médio e técnico."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM1",
+   "texto_antigo": "Cortes e contingenciamento de recursos estaduais para CT&I;",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Cortes e contingenciamento de recursos estaduais: mesmo fator."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE2.AM1",
+   "texto_antigo": "Estrutura administrativa de suporte ao Programa BIA insuficiente.",
+   "codigo_novo": "FE.AM13",
+   "texto_novo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Estrutura administrativa insuficiente = limitação do órgão executor; está nos sinônimos."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE4.AM1",
+   "texto_antigo": "Evasão dos estudantes dos cursos de graduação;",
+   "codigo_novo": "FE.AM24",
+   "texto_novo": "Evasão e desistência de estudantes e participantes",
+   "categoria": "Grupo 4 · Cenário social e educacional",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Evasão dos estudantes: mesmo fator."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP1",
+   "texto_antigo": "Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas.",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Decisão de 21/12: o uso dos indicadores para estimular contrapartidas é ação do próprio programa; no lugar entra o FE.OP4."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento não tinha revisões pendentes.",
+  "comentarios_mantidos": "Saiu a conversa sobre a linha das contrapartidas (comentário da revisão anterior e resposta do squad), decidida em 21/12. Ficaram os 2 sobre \"IES Públicas\", no público-alvo."
+ },
+ "notas": [
+  "No .docx, as linhas antigas estão em vermelho (saem) e as novas em verde (entram), na convenção do squad. Para fechar a versão, apaguem as vermelhas e passem as verdes para a cor do restante do texto.",
+  "Grupo: grande grupo da tabela, só para localizar o fator (não faz parte do código)."
+ ]
+}

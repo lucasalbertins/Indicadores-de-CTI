@@ -5,8 +5,8 @@
  "nome_programa": "PIBIC",
  "categoria": "programasFormacaoFixacaoTalentos",
  "descricao": "Programa de Bolsas de Iniciação Científica: apoia atividades de pesquisa científica, tecnológica e de inovação com a concessão de bolsas de iniciação científica a alunos de graduação, visando o avanço do conhecimento científico e tecnológico em todas as áreas do conhecimento.",
- "fonte_canvas": "squad3/PIBIC/Canvas da Estratégia PIBIC v2. [consolidado][padronizado][revisão Claude].docx",
- "fonte_plano": "squad3/PIBIC/Plano de Avaliação PIBIC v2. [consolidado versão FACEPE][revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "fonte_canvas": "documentos/squad3/PIBIC/Canvas da Estratégia PIBIC v2. [consolidado][padronizado][revisão Claude][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/PIBIC/Plano de Avaliação PIBIC v2. [consolidado versão FACEPE][revisão Claude].docx, lido com as alterações controladas aceitas.",
  "canvas_versao": "V2",
  "parceiros": [
   {
@@ -32,39 +32,24 @@
  ],
  "fe": [
   {
-   "code": "FE.OP17",
-   "local": "FE5.OP1",
-   "pend": "P41",
-   "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa",
-   "texto": "código local; mapeado pelo sentido."
+   "code": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
   },
   {
-   "code": "FE.OP9",
-   "local": "FE5.OP2",
-   "pend": "P41",
-   "doc": "Reconhecimento da importância das pesquisas nas atividades produtivas",
-   "texto": "código local; mapeado pelo sentido."
+   "code": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
   },
   {
    "code": "FE.AM1",
-   "local": "FE1.AM1",
-   "pend": "P41",
-   "doc": "Limitação orçamentária do governo do Estado para continuidade das ações",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
   },
   {
    "code": "FE.AM13",
-   "local": "FE2.AM1",
-   "pend": "P41",
-   "doc": "Estrutura administrativa de suporte ao PIBIC insuficiente",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
   },
   {
    "code": "FE.AM24",
-   "local": "FE4.AM1",
-   "pend": "P41",
-   "doc": "Evasão dos estudantes",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Evasão e desistência de estudantes e participantes"
   }
  ],
  "entradas": [
@@ -873,10 +858,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE5.OP2, FE1.AM1, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP2 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P42",

@@ -1,0 +1,122 @@
+{
+ "programa": "AMD",
+ "squad": "Squad 3",
+ "documento": "Canvas da Estratégia",
+ "secao": "Fatores externos",
+ "versao_antes": "Canvas da Estratégia AMD v.2 [consolidado][revisão Claude]",
+ "versao_depois": "tabela final de fatores externos (27/11/2026), com código e descrição abreviada da tabela",
+ "referencia": "tabela final",
+ "arquivo": "Canvas da Estratégia AMD v.2 [consolidado][revisão Claude][FE da tabela final].docx",
+ "rotulos": {
+  "item": [
+   "fator",
+   "fatores"
+  ],
+  "mesmo item": "mesmo fator"
+ },
+ "grupos": [
+  {
+   "nome": "Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP2",
+   "texto_antigo": "Atração de técnicas, conhecimentos e protocolos científicos inéditos para os laboratórios locais;",
+   "codigo_novo": "FE.OP6",
+   "texto_novo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "categoria": "Grupo 3 · Cenário tecnológico",
+   "marcas": [
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Decisão de 21/12: a atração de técnicas é efeito do intercâmbio; o fator externo é o surgimento de técnicas e protocolos inéditos fora do estado, que o intercâmbio permite trazer.",
+   "pendencia": "P3"
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP1",
+   "texto_antigo": "Internacionalização dos Programas de Pós-Graduação de Pernambuco;",
+   "codigo_novo": "FE.OP16",
+   "texto_novo": "Internacionalização de redes de pesquisa e programas de pós-graduação",
+   "categoria": "Grupo 5 · Dinâmica do ecossistema",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Internacionalização dos programas de pós-graduação: mesmo fator."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM2",
+   "texto_antigo": "Restrições orçamentárias ou contingenciamento do Tesouro Estadual;",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Restrições ou contingenciamento do Tesouro Estadual = corte ou contingenciamento; está nos sinônimos."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM1",
+   "texto_antigo": "Variação cambial acentuada ou inflação no custo de passagens aéreas e diárias internacionais;",
+   "codigo_novo": "FE.AM7",
+   "texto_novo": "Variação cambial que encarece importações e despesas no exterior",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Variação cambial que encarece despesas no exterior; o detalhe (passagens e diárias) sai da linha."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE2.AM1",
+   "texto_antigo": "Atrasos na emissão de vistos ou exigências sanitárias para estágios no exterior;",
+   "codigo_novo": "FE.AM17",
+   "texto_novo": "Morosidade na emissão de vistos e outras exigências para missões e estágios no exterior",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Atrasos de vistos e exigências para estágios no exterior: mesmo fator."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP3",
+   "texto_antigo": "Coorientações e coautorias em artigos de alto impacto decorrentes do intercâmbio.",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Decisão de 21/12: coorientações e coautorias são resultado do próprio programa (coincidem com o RE.MP1)."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE4.AM1",
+   "texto_antigo": "Submissões com antecedência inferior aos 90 dias mínimos exigidos pelo regulamento.",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Decisão de 21/12: a antecedência de 90 dias é regra do próprio programa, ou seja, fator interno."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 3,
+  "paginas_depois": 3,
+  "revisoes_pendentes": "As revisões pendentes da revisão de 19/11 dentro da seção (o \"(OP)\" do título e o código da FE5.OP1) foram aceitas; as linhas antigas aparecem com essas revisões aceitas. O resto do documento mantém as revisões como estavam.",
+  "comentarios_mantidos": "Saíram os 5 comentários da revisão anterior cujos pontos a call de 21/12 decidiu: numeração dos fatores, OP2 e OP3, 90 dias, atividades de monitoramento e cor do RE.LP1. Ficou 1, sobre as atividades AC1 a AC3 sem saída correspondente."
+ },
+ "notas": [
+  "No .docx, as linhas antigas estão em vermelho (saem) e as novas em verde (entram), na convenção do squad. Para fechar a versão, apaguem as vermelhas e passem as verdes para a cor do restante do texto.",
+  "Grupo: grande grupo da tabela, só para localizar o fator (não faz parte do código)."
+ ]
+}

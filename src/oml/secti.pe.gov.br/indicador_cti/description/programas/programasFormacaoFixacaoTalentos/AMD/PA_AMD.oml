@@ -8,7 +8,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
 
-	// Fonte: squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.
+	// Fonte: documentos/squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.
 	instance PAV1 : planoAvaliacao:planoAvaliacao [
 		base:nome "Plano de Avaliação do AMD"
 		base:id "PA-PR20"
@@ -62,7 +62,6 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		planoAvaliacao:alinhaComResultado AMD:RE.LP1
 	]
 	// PENDENTE (P14): sem métrica, escopo, método, custo e risco; RE.LP1 assumido (está na célula da PA7).
-	// PENDENTE (P15): a PA7 é uma anotação, não uma pergunta; ficou fora.
 	instance PA6 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Qual a evolução do número de projetos financiados com recursos de editais de fomento, cooperação e convênios em conjunto com grupo receptor?"
 		base:id "PA6 - AMD"

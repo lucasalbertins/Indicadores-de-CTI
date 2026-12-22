@@ -5,8 +5,8 @@
  "nome_programa": "BIA",
  "categoria": "programasFormacaoFixacaoTalentos",
  "descricao": "Programa de Bolsas de Incentivo Acadêmico: incentiva a adaptação à vida acadêmica e a inserção em atividades de ensino, pesquisa e extensão de alunos egressos da rede pública de ensino com as melhores classificações no ENEM nas instituições públicas de ensino superior de Pernambuco, para evitar que abandonem o curso no primeiro ano por carência de recursos financeiros.",
- "fonte_canvas": "squad3/BIA/Canvas da Estratégia BIA v.2 [padronizado][revisão Claude].docx",
- "fonte_plano": "squad3/BIA/Plano de Avaliação BIA v2. [consolidado][revisão Claude].docx",
+ "fonte_canvas": "documentos/squad3/BIA/Canvas da Estratégia BIA v.2 [padronizado][revisão Claude][comentários do squad 21-12][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/BIA/Plano de Avaliação BIA v2. [consolidado][revisão Claude].docx",
  "canvas_versao": "V2",
  "parceiros": [
   {"code": "PC3.3", "doc": "ICT / IES – Federais e Estaduais"},
@@ -14,10 +14,10 @@
   {"code": "PC1.1", "doc": "SECTI-PE"}
  ],
  "fe": [
-  {"local": "FE5.OP1", "excluir": true, "pend": "P27", "texto": "Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas: ação do próprio programa, sem item na tabela."},
-  {"code": "FE.AM1", "local": "FE1.AM1", "pend": "P26", "doc": "Cortes e contingenciamento de recursos estaduais para CT&I", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM24", "local": "FE4.AM1", "pend": "P26", "doc": "Evasão dos estudantes dos cursos de graduação", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM13", "local": "FE2.AM1", "pend": "P26", "doc": "Estrutura administrativa de suporte ao Programa BIA insuficiente", "texto": "código local; mapeado pelo sentido."}
+  {"code": "FE.OP4", "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"},
+  {"code": "FE.AM1", "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"},
+  {"code": "FE.AM13", "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"},
+  {"code": "FE.AM24", "doc": "Evasão e desistência de estudantes e participantes"}
  ],
  "entradas": [
   {"code": "EN1.1", "doc": "Orçamento estadual - FACEPE"},
@@ -109,12 +109,12 @@
    "quem": "Modelagem", "gravidade": "ressalva", "situacao": "resolvida"},
   {"id": "P26", "programas": ["BIA"], "doc": "Canvas", "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE4.AM1, FE2.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar.",
-   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE1.AM1 → FE.AM1 Corte ou contingenciamento orçamentário; FE4.AM1 → FE.AM24 Evasão e desistência de estudantes; FE2.AM1 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "resolvida"},
   {"id": "P27", "programas": ["BIA"], "doc": "Canvas", "onde": "FE5.OP1",
    "problema": "\"Uso dos indicadores do Programa BIA para estimular o aumento das contrapartidas das IES Públicas\" é uma ação do próprio programa, não um fator fora do controle da gestão. Não há item equivalente na tabela. Ficou fora do .oml.",
-   "acao": "Tirar dos fatores externos ou trocar por uma oportunidade da tabela.",
-   "quem": "Squad", "gravidade": "impede", "situacao": "aberta"},
+   "acao": "Tirar dos fatores externos ou trocar por uma oportunidade da tabela. Decidido em 21/12/2026: a linha sai, e no lugar entra o FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I, lido como as políticas de acesso e permanência no ensino superior público (o FE.OP20 trata do nível médio e técnico). Já está na versão [FE da tabela final] do canvas e no .oml.",
+   "quem": "Squad", "gravidade": "impede", "situacao": "resolvida"},
   {"id": "P28", "programas": ["BIA"], "doc": "Canvas", "onde": "Público direto: Instituições de Ensino Superior Públicas",
    "problema": "O item não tem código. A autora pediu para manter o texto original (\"o BIA impacta as IES públicas\"). As opções do catálogo são PU2.5 Instituições de Ensino Públicas ou Privadas e PU1.14 ICTs em geral; nenhuma diz IES públicas. Ficou fora do .oml. De passagem: \"PUDI1.2\" está sem o ponto (PU.DI1.2).",
    "acao": "Decidir se o catálogo ganha um público próprio para IES públicas, como a autora pediu (com a instância na ontologia), ou se vale o PU2.5. Depois, passar o código ao squad, que também corrige o \"PUDI1.2\". Feito em 21/12/2026: decidido o PU2.5, com o texto da ontologia alinhado ao do catálogo (Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco). O .oml do BIA passou a ligar o público a ele, como direto. Falta o squad pôr o código no canvas (P77).",

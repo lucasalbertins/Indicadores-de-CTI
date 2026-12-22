@@ -1,0 +1,114 @@
+{
+ "programa": "BFP",
+ "squad": "Squad 3",
+ "documento": "Canvas da Estratégia",
+ "secao": "Fatores externos",
+ "versao_antes": "Canvas da Estratégia do BFP v.3 [padronizado][revisão Claude]",
+ "versao_depois": "tabela final de fatores externos (27/11/2026), com código e descrição abreviada da tabela",
+ "referencia": "tabela final",
+ "arquivo": "Canvas da Estratégia do BFP v.3 [padronizado][revisão Claude][FE da tabela final].docx",
+ "rotulos": {
+  "item": [
+   "fator",
+   "fatores"
+  ],
+  "mesmo item": "mesmo fator"
+ },
+ "grupos": [
+  {
+   "nome": "Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP7",
+   "texto_antigo": "Reconhecimento da importância das pesquisas nas atividades produtivas.",
+   "codigo_novo": "FE.OP9",
+   "texto_novo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "categoria": "Grupo 4 · Cenário social e educacional",
+   "marcas": [
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Reconhecimento da importância das pesquisas nas atividades produtivas; está nos sinônimos do fator."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP6",
+   "texto_antigo": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa BFP;",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "categoria": "Grupo 5 · Dinâmica do ecossistema",
+   "marcas": [
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Parcerias com governo e indústria para financiar ou complementar a bolsa = interesse em parcerias; a finalidade sai da linha."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM2",
+   "texto_antigo": "Limitação orçamentária do governo do Estado para continuidade das ações;",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação orçamentária do estado = corte ou contingenciamento."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM4",
+   "texto_antigo": "Mercado de trabalho em recessão;",
+   "codigo_novo": "FE.AM4",
+   "texto_novo": "Retração do mercado de trabalho para bolsistas e egressos",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Mercado de trabalho em recessão = retração do mercado de trabalho para bolsistas e egressos."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE1.AM5",
+   "texto_antigo": "Baixa atratividade das bolsas;",
+   "codigo_novo": "FE.AM5",
+   "texto_novo": "Baixa atratividade das bolsas de formação e pesquisa",
+   "categoria": "Grupo 1 · Cenário econômico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Baixa atratividade das bolsas: mesmo fator."
+  },
+  {
+   "grupo": "Ameaças (AM)",
+   "codigo_antigo": "FE2.AM2",
+   "texto_antigo": "Estrutura administrativa de suporte ao BFP insuficiente.",
+   "codigo_novo": "FE.AM13",
+   "texto_novo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Estrutura administrativa insuficiente = limitação do órgão executor; está nos sinônimos."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento não tinha revisões pendentes.",
+  "comentarios_mantidos": "O documento não tinha comentários."
+ },
+ "notas": [
+  "No .docx, as linhas antigas estão em vermelho (saem) e as novas em verde (entram), na convenção do squad. Para fechar a versão, apaguem as vermelhas e passem as verdes para a cor do restante do texto.",
+  "Grupo: grande grupo da tabela, só para localizar o fator (não faz parte do código)."
+ ]
+}

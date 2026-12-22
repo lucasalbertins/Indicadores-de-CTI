@@ -5,8 +5,8 @@
  "nome_programa": "BFP",
  "categoria": "programasFormacaoFixacaoTalentos",
  "descricao": "Bolsa de Fixação de Pesquisadores: incentiva a fixação de doutores em Pernambuco em instituições de ensino superior e pesquisa, institutos de pesquisa e empresas públicas de pesquisa e desenvolvimento que atuem em investigação científica, tecnológica e/ou inovação.",
- "fonte_canvas": "squad3/BFP/Canvas da Estratégia do BFP v.3 [padronizado][revisão Claude].docx",
- "fonte_plano": "squad3/BFP/Plano de Avaliação do BFP v.3 [padronizado][revisão Claude].docx",
+ "fonte_canvas": "documentos/squad3/BFP/Canvas da Estratégia do BFP v.3 [padronizado][revisão Claude][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/BFP/Plano de Avaliação do BFP v.3 [padronizado][revisão Claude].docx",
  "canvas_versao": "V3",
  "parceiros": [
   {"code": "PC3.1", "doc": "ICT em geral"},
@@ -15,12 +15,12 @@
   {"code": "PC2.10", "doc": "Fundações de apoio das IES e ICTs"}
  ],
  "fe": [
-  {"code": "FE.OP17", "local": "FE5.OP6", "pend": "P17", "doc": "Parcerias eventuais com Governo e Indústria para financiamento ou complemento da bolsa", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.OP9", "local": "FE5.OP7", "pend": "P17", "doc": "Reconhecimento da importância das pesquisas nas atividades produtivas", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM1", "local": "FE1.AM2", "pend": "P17", "doc": "Limitação orçamentária do governo do Estado para continuidade das ações", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM4", "local": "FE1.AM4", "pend": "P17", "doc": "Mercado de trabalho em recessão", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM5", "local": "FE1.AM5", "pend": "P17", "doc": "Baixa atratividade das bolsas", "texto": "código local; mapeado pelo sentido."},
-  {"code": "FE.AM13", "local": "FE2.AM2", "pend": "P17", "doc": "Estrutura administrativa de suporte ao BFP insuficiente", "texto": "código local; mapeado pelo sentido."}
+  {"code": "FE.OP9", "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"},
+  {"code": "FE.OP17", "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"},
+  {"code": "FE.AM1", "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"},
+  {"code": "FE.AM4", "doc": "Retração do mercado de trabalho para bolsistas e egressos"},
+  {"code": "FE.AM5", "doc": "Baixa atratividade das bolsas de formação e pesquisa"},
+  {"code": "FE.AM13", "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"}
  ],
  "entradas": [
   {"code": "EN1.1", "doc": "Orçamento estadual - FACEPE"},
@@ -192,8 +192,8 @@
  "pendencias": [
   {"id": "P17", "programas": ["BFP"], "doc": "Canvas", "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP6, FE5.OP7, FE1.AM2, FE1.AM4, FE1.AM5, FE2.AM2), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP6 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP7 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE1.AM4 → FE.AM4 Retração do mercado de trabalho; FE1.AM5 → FE.AM5 Baixa atratividade das bolsas; FE2.AM2 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar.",
-   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP6 → FE.OP17 Interesse em parcerias academia-governo-indústria; FE5.OP7 → FE.OP9 Reconhecimento da importância da CT&I; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE1.AM4 → FE.AM4 Retração do mercado de trabalho; FE1.AM5 → FE.AM5 Baixa atratividade das bolsas; FE2.AM2 → FE.AM13 Limitações da infraestrutura técnica e de RH do órgão executor. Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\").",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "resolvida"},
   {"id": "P18", "programas": ["BFP"], "doc": "Plano", "onde": "PA1.ME1, PA5.ME2, PA5.ME4, PA9.ME2",
    "problema": "São taxas, mas a fórmula não tem o × 100. A PA1.ME1 também fala em \"separadas pela mesma modalidade\", e o BFP não desagrega por modalidade (resto de outro programa).",
    "acao": "Incluir o × 100 nas quatro fórmulas e tirar \"modalidade\" da PA1.ME1. No .oml a fórmula ficou como comentário, igual ao documento.",

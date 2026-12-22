@@ -7,7 +7,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
 
-	// Fonte: squad3/PIBIC/Plano de Avaliação PIBIC v2. [consolidado versão FACEPE][revisão Claude].docx, lido com as alterações controladas aceitas.
+	// Fonte: documentos/squad3/PIBIC/Plano de Avaliação PIBIC v2. [consolidado versão FACEPE][revisão Claude].docx, lido com as alterações controladas aceitas.
 	instance PAV1 : planoAvaliacao:planoAvaliacao [
 		base:nome "Plano de Avaliação do PIBIC"
 		base:id "PA-PR12"

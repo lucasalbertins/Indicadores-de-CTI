@@ -5,8 +5,8 @@
  "nome_programa": "AMD",
  "categoria": "programasFormacaoFixacaoTalentos",
  "descricao": "Auxílio à Mobilidade Discente: cobre as despesas de um estágio de curta duração do estudante de pós-graduação de ICT situada em Pernambuco em centro de pesquisa no país ou no exterior, para realizar parte da dissertação ou tese em cooperação com outro grupo de pesquisa, enriquecendo sua formação e incentivando a colaboração interinstitucional.",
- "fonte_canvas": "squad3/AMD/Canvas da Estratégia AMD v.2 [consolidado][revisão Claude].docx, lido com as alterações controladas aceitas.",
- "fonte_plano": "squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.",
+ "fonte_canvas": "documentos/squad3/AMD/Canvas da Estratégia AMD v.2 [consolidado][revisão Claude][FE da tabela final].docx, lido com as alterações controladas aceitas e, nos fatores externos, com as linhas verdes no lugar das vermelhas.",
+ "fonte_plano": "documentos/squad3/AMD/Plano de Avaliação AMD v3. [homologado][revisão Claude].docx, lido com as alterações controladas aceitas.",
  "canvas_versao": "V2",
  "parceiros": [
   {
@@ -16,51 +16,27 @@
  ],
  "fe": [
   {
+   "code": "FE.OP6",
+   "local": "antiga FE5.OP2",
+   "pend": "P3",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "texto": "passou ao FE.OP6 por decisão de 21/12 (técnicas e protocolos inéditos surgidos fora do estado); falta o squad confirmar."
+  },
+  {
    "code": "FE.OP16",
-   "local": "FE5.OP1",
-   "pend": "P2",
-   "doc": "Internacionalização dos Programas de Pós-Graduação de Pernambuco",
-   "texto": "código local; mapeado pelo sentido."
-  },
-  {
-   "local": "FE5.OP2",
-   "excluir": true,
-   "pend": "P3",
-   "texto": "Atração de técnicas, conhecimentos e protocolos inéditos: efeito do programa, não fator externo."
-  },
-  {
-   "local": "FE5.OP3",
-   "excluir": true,
-   "pend": "P3",
-   "texto": "Coorientações e coautorias de alto impacto: efeito do programa (coincide com o RE.MP1)."
-  },
-  {
-   "code": "FE.AM7",
-   "local": "FE1.AM1",
-   "pend": "P2",
-   "doc": "Variação cambial acentuada ou inflação no custo de passagens e diárias",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Internacionalização de redes de pesquisa e programas de pós-graduação"
   },
   {
    "code": "FE.AM1",
-   "local": "FE1.AM2",
-   "pend": "P2",
-   "doc": "Restrições orçamentárias ou contingenciamento do Tesouro Estadual",
-   "texto": "código local; mapeado pelo sentido."
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM7",
+   "doc": "Variação cambial que encarece importações e despesas no exterior"
   },
   {
    "code": "FE.AM17",
-   "local": "FE2.AM1",
-   "pend": "P2",
-   "doc": "Atrasos na emissão de vistos ou exigências sanitárias para estágios no exterior",
-   "texto": "código local; mapeado pelo sentido."
-  },
-  {
-   "code": "FE.AM12",
-   "local": "FE4.AM1",
-   "pend": "P4",
-   "doc": "Submissões com antecedência inferior aos 90 dias mínimos",
-   "texto": "regra do próprio programa; ligado por aproximação."
+   "doc": "Morosidade na emissão de vistos e outras exigências para missões e estágios no exterior"
   }
  ],
  "entradas": [
@@ -224,9 +200,7 @@
    "ob": [
     "OB.ES1"
    ],
-   "nome": "Consolidação de redes, cooperação acadêmica e transferência de tecnologia entre Pernambuco e instituição receptora",
-   "pend": "P7",
-   "texto": "texto depende da leitura das cores no original (acordos formais)."
+   "nome": "Consolidação de redes, cooperação acadêmica e transferência de tecnologia entre Pernambuco e instituição receptora"
   }
  ],
  "plano": {
@@ -343,11 +317,6 @@
       "id": "P14",
       "excluir": true,
       "texto": "sem métrica, escopo, método, custo e risco; RE.LP1 assumido (está na célula da PA7)."
-     },
-     {
-      "id": "P15",
-      "excluir": true,
-      "texto": "a PA7 é uma anotação, não uma pergunta; ficou fora."
      }
     ]
    }
@@ -461,7 +430,7 @@
   "situacao": "pendente",
   "canvas": true,
   "plano": true,
-  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 ficou fora."
+  "nota": "Novo na ontologia: PR20, em programasFormacaoFixacaoTalentos. O canvas tem um só parceiro, o PC3.1 (G3, resolvida). Os fatores externos seguem a versão [FE da tabela final] do canvas: a FE5.OP3 e a regra dos 90 dias saíram, e a FE5.OP2 passou ao FE.OP6 (P3, a confirmar). No plano, 3 perguntas estão completas; a PA4 não tem escopo, método, custo e risco; PA5 e PA6 entraram só com a pergunta; a PA7 sai do plano (P15, resolvida)."
  },
  "pendencias": [
   {
@@ -485,10 +454,10 @@
    "doc": "Canvas",
    "onde": "Fatores externos",
    "problema": "Os fatores externos usam códigos locais (FE5.OP1, FE1.AM1, FE1.AM2, FE2.AM1, FE4.AM1), não os da tabela final de 27/11/2026.",
-   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar.",
+   "acao": "Trocar pelos códigos da tabela. No .oml foram ligados pelo sentido: FE5.OP1 → FE.OP16 Internacionalização de redes de pesquisa e programas de pós-graduação; FE1.AM1 → FE.AM7 Variação cambial; FE1.AM2 → FE.AM1 Corte ou contingenciamento orçamentário; FE2.AM1 → FE.AM17 Morosidade na emissão de vistos; FE4.AM1 → FE.AM12 (ver P4). Confirmar. Feito em 21/12/2026: na versão [FE da tabela final] do canvas, os fatores externos têm os códigos e textos da tabela (relatório \"como estava e como ficou\"). O FE4.AM1 saiu (P4).",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P3",
@@ -498,9 +467,9 @@
    "doc": "Canvas",
    "onde": "FE5.OP2 e FE5.OP3",
    "problema": "Atração de técnicas e protocolos inéditos (FE5.OP2) e coorientações e coautorias de alto impacto (FE5.OP3) são efeitos do próprio programa, não fatores fora do controle da gestão. O FE5.OP3 coincide com o RE.MP1. Não há item equivalente na tabela de fatores externos.",
-   "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml.",
+   "acao": "Tirar dos fatores externos e, se for o caso, levar a um resultado. Ficaram fora do .oml. Decidido em 21/12/2026: a FE5.OP3 sai, e a FE5.OP2 passa ao FE.OP6 Surgimento e difusão de novas tecnologias e suas aplicações, lida como técnicas e protocolos inéditos surgidos fora do estado. As duas mudanças já estão na versão [FE da tabela final] do canvas e no .oml. Falta o squad confirmar o FE.OP6.",
    "quem": "Squad",
-   "gravidade": "impede",
+   "gravidade": "ressalva",
    "situacao": "aberta"
   },
   {
@@ -511,10 +480,10 @@
    "doc": "Canvas",
    "onde": "FE4.AM1",
    "problema": "Submissões com antecedência inferior aos 90 dias é regra do próprio programa, ou seja, fator interno.",
-   "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa.",
+   "acao": "Decidir se fica. No .oml foi ligado, por aproximação, a FE.AM12 Descumprimento de regras e contrapartidas pelos beneficiários do programa. Decidido em 21/12/2026: é fator interno e saiu dos fatores externos na versão [FE da tabela final] do canvas; o .oml deixou de ligá-lo ao FE.AM12.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P5",
@@ -550,10 +519,10 @@
    "doc": "Canvas",
    "onde": "RE.LP1",
    "problema": "O texto do resultado saiu da leitura das cores do original (\"permanentes e acordos formais de\" em vermelho). Se \"acordos formais\" sair, a PA7 do plano, que mede MOU, ACT e convênios, perde a ligação.",
-   "acao": "Confirmar o texto do RE.LP1.",
+   "acao": "Confirmar o texto do RE.LP1. Decidido em 21/12/2026: o RE.LP1 fica sem \"acordos formais\", como no .oml, e a PA7 sai do plano (P15).",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P8",
@@ -563,10 +532,10 @@
    "doc": "Canvas",
    "onde": "Atividades e saídas",
    "problema": "Os outros canvas têm Monitoramento dos indicadores e Avaliação do programa como atividades, com as saídas Infográfico de indicadores e Plano de Avaliação executado. O AMD não tem. AC1 a AC3 também não têm saída correspondente.",
-   "acao": "Decidir se inclui. O .oml segue o canvas como está.",
+   "acao": "Decidir se inclui. O .oml segue o canvas como está. Decidido em 21/12/2026: o canvas não ganha itens novos e fica como está.",
    "quem": "Squad",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P9",
@@ -654,10 +623,10 @@
    "doc": "Plano",
    "onde": "PA7",
    "problema": "A PA7 é uma anotação (\"Fazer outra pergunta colocando apenas instrumentos jurídicos formalizados...\"), na mesma célula da PA6. Ficou fora do .oml.",
-   "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas.",
+   "acao": "Escrever a pergunta em linha própria, com métricas (instrumentos formalizados: MOU, ACT, convênios; fonte FI1.1 Levantamento primário) e demais colunas. Decidido em 21/12/2026: a PA7 sai do plano; falta só apagá-la do documento.",
    "quem": "Squad",
    "gravidade": "impede",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P16",

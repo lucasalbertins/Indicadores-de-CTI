@@ -9,7 +9,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
 
-	// Fonte: squad3/TECNOVA/Plano de Avaliação Tecnova v2. [homologado][revisão Claude] (1).docx, lido com as alterações controladas aceitas.
+	// Fonte: documentos/squad3/TECNOVA/Plano de Avaliação Tecnova v2. [homologado][revisão Claude] (1).docx, lido com as alterações controladas aceitas.
 	instance PAV1 : planoAvaliacao:planoAvaliacao [
 		base:nome "Plano de Avaliação do Tecnova"
 		base:id "PA-PR28"
