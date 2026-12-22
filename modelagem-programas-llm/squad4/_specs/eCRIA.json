@@ -7,8 +7,8 @@
  "categoria": "programasInfraestrutura",
  "descricao": "Foi criado para fomentar a cultura da inovação e do empreendedorismo criativo entre estudantes da rede pública estadual de ensino médio e técnico de Pernambuco, através da criação de ambientes de aprendizagem colaborativos e inovadores",
  "fonte_canvas": "documentos/squad4/Espaço ECRIA/Canvas da Estratégia dos espaços_consolidado [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados] foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/Espaço ECRIA/Plano de Avaliação do ECRIA_final_ajustado [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "consolidado",
- "plano_existente": true,
  "parceiros": [
   {
    "code": "PC1.1",
@@ -381,6 +381,788 @@
    "nome": "Promoção da modernização das escolas e práticas para atividades curriculares"
   }
  ],
+ "plano": {
+  "versao": "final ajustado",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Quantos Espaços Cria foram implantados, com distribuição por região de desenvolvimento (RD), tipo de escola e faixa de IDHM?",
+    "re": [
+     "RE.CP1",
+     "RE.LP5"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3"
+    ],
+    "es": "Espera-se identificar a progressão no processo de implantação de ECRIA por RD, tipo de escola e por faixa de IDHM.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Consolidar dados de implantação estratificados por IDHM e RD a partir de fontes administrativas e socioeconômicas, utilizando análise de regressão para comparação transversal."
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Dificuldades com entregas por fornecedores vencedores de licitações"
+    ],
+    "pend": [
+     {
+      "id": "P132",
+      "texto": "títulos, fontes, custo e risco propostos pela modelagem; o mesmo nas demais perguntas.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual o nível de utilização dos equipamentos (impressoras 3D, kits IoT, etc.) por alunos e professores e tipo de utilização (capacitação)?",
+    "re": [
+     "RE.CP1",
+     "RE.LP5"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3",
+     "PA2.ME4"
+    ],
+    "es": "Espera-se identificar se os ECRIAs e os equipamentos estão sendo usados com frequência e por um número diverso de pessoas",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Analisar relatórios de operação para quantificar a carga horária de uso e o alcance de usuários, aplicando regressão em painel para avaliar a frequência de utilização dos ativos."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA.",
+     "Alguns ECRIAs podem ter restrições de horário e ou de disponibilidade de pessoas"
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Quais as principais barreiras para a operação dos espaços (manutenção, capacitação, conectividade)?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4",
+     "PA3.ME5"
+    ],
+    "es": "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Mapear problemas de manutenção e déficit de recursos humanos por meio de dados operacionais e orçamentários, realizando análise transversal das barreiras reportadas."
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA.",
+     "Falta de acompanhamento adequado dos problemas operacionais do ECRIA",
+     "Orçamento limitado e falta de planejamento para manutenção e atualização",
+     "Falta de acesso à fonte FI2.4 para obtenção de informações de despesas de capital para manutenção do ECRIA.",
+     "Morosidade no processo de aquisição e contratação do estado."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Como evoluiu o indicador da taxa de evasão escolar nas instituições com Espaços CRIA vs. escolas sem o programa por RD?",
+    "re": [
+     "RE.CP3",
+     "RE.MP4",
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3"
+    ],
+    "es": "Espera-se identificar o impacto dos ECRIA na retenção de alunos nas escolas",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Avaliar o impacto na retenção estudantil comparando indicadores acadêmicos internos e do INEP entre escolas participantes e grupos de controle."
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Alto",
+    "li": [
+     "Não conseguir dados detalhados de escolas que não estão no Programa ECRIA",
+     "Imprecisão no conceito de evasão escolar, podendo incluir alunos que estão matriculados mas não frequentam a escola ou não se dedicam às atividades."
+    ],
+    "pend": [
+     {
+      "id": "P134",
+      "texto": "conferir a ligação com o RE.LP3.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual o aumento no interesse dos alunos nas áreas de conhecimento relacionadas com STEM+C mediante participação no programa?",
+    "re": [
+     "RE.CP4",
+     "RE.MP2",
+     "RE.MP3",
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4"
+    ],
+    "es": "Espera-se identificar como o interesse nas áreas STEM+C está evoluindo ao longo do tempo",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Mensurar o engajamento em áreas tecnológicas através de pesquisas de satisfação e acompanhamento de egressos em cursos superiores via SISU/ENEM."
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA.",
+     "Dificuldade na implementação da pesquisa periódica de satisfação FI1.1",
+     "Dificuldade em mapear todas as matrículas em nível superior"
+    ],
+    "pend": [
+     {
+      "id": "P134",
+      "texto": "conferir a ligação com o RE.MP3.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Como o programa impactou os indicadores educacionais (IDEB, SAEPE) das escolas participantes?",
+    "re": [
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA6.ME1"
+    ],
+    "es": "Espera-se identificar o percentual de variação nas notas antes/depois (benchmark com grupo de controle).",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Comparar a evolução do desempenho no IDEB e SAEPE das escolas contempladas frente a grupos de controle utilizando métodos estatísticos de regressão."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Alto",
+    "li": [
+     "Não conseguir dados detalhados de escolas que não estão no Programa ECRIA",
+     "Dificuldade em definir de forma justa o grupo de controle"
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Quantos professores foram capacitados em tecnologias 4.0 e metodologias ativas por RD?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3"
+    ],
+    "es": "Espera-se identificar como os professores estão sendo capacitados",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Quantificar o progresso da formação de professores em tecnologias 4.0 e metodologias ativas com base em relatórios técnicos de capacitação"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Limitação de mapeamento fora de capacitação específica para ECRIA ou providas pela EGAPE"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual o percentual de alunos que desenvolveram soft skills (trabalho em equipe, criatividade)?",
+    "re": [
+     "RE.CP4",
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA8.ME1"
+    ],
+    "es": "Espera-se identificar a evolução no desenvolvimento de softskills dos alunos envolvidos nos espaços ECRIA",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal. Monitorar o desenvolvimento de competências socioemocionais nos alunos mediante aplicação de instrumentos de avaliação inspirados em padrões internacionais como o PISA."
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Baixa adesão no processo de avaliação ou preenchimento do instrumento com pouca atenção por parte dos alunos",
+     "Necessidade de especialistas para delinear e acompanhar FI1.1."
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Quantos protótipos/ produtos novos foram criados pelos alunos, com potencial de comercialização?",
+    "re": [
+     "RE.CP2",
+     "RE.MP5"
+    ],
+    "metricas": [
+     "PA9.ME1"
+    ],
+    "es": "Espera-se identificar quais produtos estão sendo desenvolvidos nos ECRIAs",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Identificar a produção de soluções inovadoras através do rastreamento de parcerias firmadas e registros de propriedade intelectual gerados nos espaços."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Compreensão limitada do que é um protótipo/produto inovador."
+    ],
+    "pend": [
+     {
+      "id": "P134",
+      "texto": "conferir a ligação com o RE.MP5 (startups, que é da PA10).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Quantas startups ou iniciativas empreendedoras foram criadas por egressos do programa?",
+    "re": [
+     "RE.MP5",
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2"
+    ],
+    "es": "Espera-se identificar startups criadas nos ECRIAs e que se mantém em um período de 5 anos",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Rastrear a criação e a taxa de sobrevivência de startups e iniciativas empreendedoras criadas por egressos em um horizonte de até cinco anos."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Alto",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Dificuldade em manter informações de startups criadas ao longo dos anos."
+    ]
+   },
+   {
+    "code": "PA11",
+    "nome": "Como o programa beneficiou comunidades em situação de vulnerabilidade?",
+    "re": [
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA11.ME1",
+     "PA11.ME2",
+     "PA11.ME3",
+     "PA11.ME4"
+    ],
+    "es": "Espera-se identificar como os ECRIAs estão impactando em comunidades sob situação de vulnerabilidade;",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Analisar o alcance social do programa monitorando o envolvimento de comunidades vulneráveis em projetos e atividades de inovação."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Dificuldade em mapear todas as pessoas beneficiadas em situação de vulnerabilidade por ser uma questão relacionada com autodeclaração."
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Participação de mulheres em atividades STEM+C nos espaços?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA12.ME1",
+     "PA12.ME2"
+    ],
+    "es": "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Avaliar a disparidade de gênero monitorando o percentual de participação feminina em atividades operacionais e projetos de PD&I."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Dificuldades com entregas por fornecedores vencedores de licitações",
+     "Falta de registro de gênero em projetos inovadores"
+    ],
+    "pend": [
+     {
+      "id": "P134",
+      "texto": "conferir a ligação com o RE.MP3 (empregabilidade); o escopo repete o da PA3, e uma limitação fala de fornecedores.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13",
+    "nome": "Como evoluiu a empregabilidade de egressos em áreas tecnológicas prioritárias para o Estado?",
+    "re": [
+     "RE.MP3",
+     "RE.LP2",
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA13.ME1"
+    ],
+    "es": "Espera-se identificar se a política está direcionando alunos para carreiras STEM+C de forma efetiva, comparando participantes do ECRIA e do grupo de controle (não participantes).",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Verificar a inserção profissional em áreas tecnológicas prioritárias comparando a trajetória de egressos participantes e não participantes via bases do RAIS/CAGED."
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Dificuldade em acessar dados de alunos não participantes do ECRIA",
+     "Não incluir pessoas empreendedoras ou que não estão nestas bases de dados mas atuam em carreiras STEM+C."
+    ]
+   },
+   {
+    "code": "PA14",
+    "nome": "Existem evidências de impacto do programa na competitividade empresarial regional?",
+    "re": [
+     "RE.LP2",
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA14.ME1",
+     "PA14.ME2"
+    ],
+    "es": "Espera-se identificar como a participação nos ECRIA está impactando o aumento da competitividade de empresas regionais.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel. Evidenciar o impacto na economia regional através do mapeamento de colaborações escola-empresa e projetos finalizados com parceiros externos."
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA.",
+     "Algumas das colaborações com empresas podem não ser formalizadas."
+    ],
+    "pend": [
+     {
+      "id": "P134",
+      "texto": "as métricas contam colaborações e projetos, sem medir a competitividade da pergunta.",
+      "excluir": false
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Espaços Planejados",
+    "descricao": "Número de espaços planejados estratificados por IDHM e RD",
+    "fontes": [
+     "FI2.9",
+     "FI5.1",
+     "FI5.2"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Espaços em Implantação",
+    "descricao": "Número de espaços em processo de implantação estratificados por IDHM e RD",
+    "fontes": [
+     "FI2.9",
+     "FI5.1",
+     "FI5.2"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Quantidade Espaços Implantados Operacionais",
+    "descricao": "Número de espaços implantados e operacionais estratificados por IDHM e RD",
+    "fontes": [
+     "FI2.9",
+     "FI5.1",
+     "FI5.2"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Carga Horária Semanal Uso ECRIA",
+    "descricao": "Carga horária semanal de uso do espaço CRIA",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Taxa Ocupação Mensal ECRIA",
+    "descricao": "Taxa mensal de ocupação média de pessoas",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "Taxa de ocupação = Pessoas_Usuárias_Mês / Capacidade_Mensal_Atendimento × 100"
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Quantidade Alunos Usuários ECRIA",
+    "descricao": "Número de alunos diferentes que utilizam o espaço CRIA por mês",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME4",
+    "nome": "Quantidade Colaborações Parceiros Externos",
+    "descricao": "Número de colaborações com parceiros externos participando de atividades nos espaços CRIA por semestre",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Taxa Espaços com Problemas Operacionais",
+    "descricao": "Percentual de espaços com problemas reportados",
+    "fontes": [
+     "FI2.9",
+     "FI2.4"
+    ],
+    "formula": "Percentual de problemas = Espaços_Com_Problemas / Espaços_Operacionais × 100"
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Déficit RH Atividades Fim",
+    "descricao": "Valor do déficit de recursos humanos para atividades fins",
+    "fontes": [
+     "FI2.9",
+     "FI2.4"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Déficit RH Suporte Administrativo Infraestrutura",
+    "descricao": "Valor do déficit de recursos humanos para suporte administrativo e de infraestrutura",
+    "fontes": [
+     "FI2.9",
+     "FI2.4"
+    ]
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Taxa Equipamentos Atividade Fim em Manutenção",
+    "descricao": "Percentual de equipamentos de atividade fim necessitando de manutenção",
+    "fontes": [
+     "FI2.9",
+     "FI2.4"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME5",
+    "nome": "Quantidade Equipamentos Infraestrutura em Manutenção",
+    "descricao": "Número de equipamentos de infraestrutura básica necessitando de manutenção (por tipo, e.g. ar condicionado, mobiliário)",
+    "fontes": [
+     "FI2.9",
+     "FI2.4"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Taxa Retenção Alunos Participantes ECRIA",
+    "descricao": "Taxa de retenção de alunos que participaram de programas no ECRIA",
+    "fontes": [
+     "FI2.8"
+    ],
+    "formula": "Taxa de retenção = Alunos_Participantes_Retidos / Total_Alunos_Participantes × 100"
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Taxa Alunos Não Participantes ECRIA",
+    "descricao": "Taxa de alunos que não participaram de programas no ECRIA",
+    "fontes": [
+     "FI2.8"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa Redução Evasão Escolas ECRIA",
+    "descricao": "Taxa de redução na evasão das escolas em geral usando dados do INEP considerando presença ou não do ECRIA",
+    "fontes": [
+     "FI2.8"
+    ],
+    "formula": "Taxa de redução na evasão = (Taxa_Evasão_Sem_ECRIA − Taxa_Evasão_Com_ECRIA) / Taxa_Evasão_Sem_ECRIA × 100",
+    "pend": [
+     {
+      "id": "P135",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Base de dados do INEP sobre evasão na educação básica.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Quantidade Alunos Projetos STEM+C",
+    "descricao": "Número de alunos envolvidos no desenvolvimento de projetos STEM+C no ECRIA",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Quantidade Projetos Aprovados Agências de Fomento",
+    "descricao": "Número de projetos aprovados por agências de fomento",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa Satisfação Colaboradores",
+    "descricao": "Percentual de colaboradores satisfeitos com o programa na pesquisa periódica de satisfação",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "Percentual de satisfação = Colaboradores_Satisfeitos / Total_Colaboradores_Respondentes × 100"
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Taxa Ingresso Egressos Cursos STEM+C",
+    "descricao": "Percentual de egressos que ingressaram em cursos superiores na área de STEM+C usando dados do SISU/ENEM",
+    "fontes": [
+     "FI2.9",
+     "FI3.6"
+    ],
+    "formula": "Percentual de ingresso = Egressos_Ingressantes_STEMC / Total_Egressos_Acompanhados × 100",
+    "pend": [
+     {
+      "id": "P135",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Dados de matrículas no SSA/UPE.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Variação Notas Avaliações Educacionais",
+    "descricao": "Variação nas notas antes/depois (benchmark contrafactual com grupo de controle).",
+    "fontes": [
+     "FI2.8"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Quantidade Docentes Capacitados",
+    "descricao": "Número de docentes capacitados por ano por escola com ECRIA",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Taxa Docentes Capacitados",
+    "descricao": "Percentual de docentes capacitados por ano por escola com ECRIA",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "Percentual de docentes capacitados = Docentes_Capacitados / Total_Docentes × 100"
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Quantidade Competências por Docente Capacitado",
+    "descricao": "Número de competências por docente capacitado por ECRIA.",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Índice Soft Skills Alunos",
+    "descricao": "Índice de avaliação de softskills via instrumento de avaliação com questões específicas (inspirado no PISA).",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Quantidade Protótipos Produtos com Parceria ou PI",
+    "descricao": "Número de protótipos/produtos por ECRIA com formação de parceria ou com registro de propriedade intelectual.",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Quantidade Startups Criadas Egressos",
+    "descricao": "Número de startups criadas com CNPJ até dois anos de formação do estudante",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Quantidade Startups Ativas Cinco Anos",
+    "descricao": "Número de startups que continuam em operação até cinco anos de formação do estudante",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA11.ME1",
+    "nome": "Quantidade ECRIA Áreas Vulnerabilidade",
+    "descricao": "Número de ECRIA em áreas de vulnerabilidade",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA11.ME2",
+    "nome": "Quantidade Projetos Sociais Comunidades Vulneráveis",
+    "descricao": "Número de projetos sociais gerados focados em comunidades em vulnerabilidade",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA11.ME3",
+    "nome": "Quantidade Alunos Vulnerabilidade Atividades ECRIA",
+    "descricao": "Número de alunos de comunidades em vulnerabilidade envolvidos em atividades no ECRIA",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA11.ME4",
+    "nome": "Quantidade Alunos Vulnerabilidade Projetos Inovadores",
+    "descricao": "Número de alunos de comunidades em vulnerabilidade envolvidos em projetos inovadores no ECRIA.",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Taxa Mulheres Atividades ECRIA",
+    "descricao": "Percentual de mulheres envolvidas em atividades no ECRIA",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA12.ME2",
+    "nome": "Taxa Mulheres Projetos Inovadores",
+    "descricao": "Percentual de mulheres envolvidas em projetos inovadores no ECRIA",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P133",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Taxa Empregabilidade Egressos STEM+C",
+    "descricao": "Percentual de egressos empregados em STEM+C ao longo dos anos",
+    "fontes": [
+     "FI1.1",
+     "FI2.2"
+    ],
+    "formula": "Percentual de empregabilidade = Egressos_Empregados_STEMC / Total_Egressos_Acompanhados × 100",
+    "pend": [
+     {
+      "id": "P132",
+      "texto": "o FI2.2 (RAIS/CAGED) entrou como segunda fonte na padronização.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA14.ME1",
+    "nome": "Quantidade Colaborações Escolas Empresas",
+    "descricao": "Número de colaborações escolas-empresas por ECRIA",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA14.ME2",
+    "nome": "Quantidade Projetos Finalizados Empresas Parceiras",
+    "descricao": "Número de projetos finalizados com empresa parceira por ECRIA.",
+    "fontes": [
+     "FI2.9"
+    ]
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P101",
@@ -389,8 +1171,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5, e as análises de padronização o dão como \"a confirmar\".",
-   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR5, a equipe de modelagem troca no .oml.",
+   "problema": "O título do canvas não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5; o plano de avaliação do squad usa o PR11, mantido na padronização, e as análises de padronização dão o número como \"a confirmar\".",
+   "acao": "Confirmar o número na lista do projeto e pô-lo no título do canvas e do plano. Se for o PR11, a equipe de modelagem troca no .oml; se for o PR5, o squad troca nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -420,13 +1202,65 @@
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
+  },
+  {
+   "id": "P132",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; as fontes agrupadas passaram a uma por métrica, com os códigos antigos ligados pelo sentido (FI4 → FI2.9, FI6 → FI2.8); o FI2.2 (RAIS/CAGED) entrou na PA13.ME1; o custo foi recalculado pelo Quadro 10 («Moderado» não é classe), e a classe de risco de cada pergunta foi proposta pelo Quadro 11. Se o relatório mensal do coordenador for coleta primária (FI1.1), o custo dessas perguntas é Alto.",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P133",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas compostas sem fórmula",
+   "problema": "Seis percentuais não têm fórmula: PA3.ME4, PA4.ME2, PA6.ME1, PA8.ME1, PA12.ME1 e PA12.ME2.",
+   "acao": "Incluir a fórmula e o «Onde:».",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P134",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Ligações com os resultados; PA12 e PA14",
+   "problema": "Algumas ligações entre pergunta e resultado parecem trocadas: PA4 com o RE.LP3, PA5 com o RE.MP3, PA9 com o RE.MP5 (startups, que é da PA10) e PA12 com o RE.MP3 (empregabilidade). O escopo da PA12 repete o da PA3 (problemas operacionais), e uma limitação dela fala de fornecedores. As métricas da PA14 contam colaborações e projetos, sem medir a competitividade das empresas que a pergunta cita.",
+   "acao": "Conferir as ligações, ajustar o escopo e as limitações da PA12 e rever as métricas da PA14.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P135",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes sem código",
+   "problema": "Três fontes do plano não têm código no catálogo: a base do INEP sobre evasão na educação básica (o FI3.5 é o Censo do Ensino Superior), os dados de matrícula do SSA/UPE e as notas do IDEB e do SAEPE. No .oml, as métricas ficam só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir essas fontes no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ],
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "Espaços CRIA",
-  "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+  "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Plano novo modelado a partir da versão final do squad (PR11 nos documentos; P101), padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, fontes, custo e risco foram propostos pela modelagem (P132); seis métricas compostas estão sem fórmula (P133)."
  }
 }

@@ -1,5 +1,6 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PortoDigital/PortoDigital#> as PortoDigital {
 
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PortoDigital/PA_PortoDigital#> as PA_PortoDigital
 	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
@@ -66,6 +67,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:descricao "Programa voltado ao fortalecimento do ecossistema de inovação e empreendedorismo inovador em Pernambuco."
 		base:id "PR13"
 		programa:temCanvas CanvasPR13
+		programa:temPlanoAvaliacao PA_PortoDigital:PAV1
 	]
 
 	// Relações PortoDigital --> Público-alvo

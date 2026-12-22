@@ -1,0 +1,670 @@
+{
+ "programa": "Porto Digital",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Porto Digital Empreendedorismo",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Porto Digital Empreendedorismo [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[OB.Ge]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[OB.Ge]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "OB.Ge é objetivo, não resultado; a PA1 fica sem resultado associado até o squad indicar os RE.",
+   "pendencia": "P128"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Taxa de conformidade de relatórios e metas do Comitê.",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Taxa Conformidade Relatórios CMA: Taxa de conformidade de relatórios e metas do Comitê.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. PA1.ME2: Índice de realização dos indicadores do Contrato Gestão.",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Índice Realização Indicadores Contrato de Gestão: Índice de realização dos indicadores do Contrato Gestão.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; código repetido sai.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR21.FI1. Relatórios de Gestão e Atas da Comissão de Monitoramento e Avaliação (CMA). | PR21.FI1",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.9 Relatórios Técnicos do Programa | PA1.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "PR21.FI1 a PR21.FI10 são fontes próprias, não códigos do catálogo: ligadas pelo sentido ao código do catálogo, com a descrição abreviada dele.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA4. Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "«Análise estatística descritiva longitudinal» é o MA1 do Quadro 9 (Análise Descritiva: Método Longitudinal), e não o MA4 (dados em painel)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR21.RI1. Atrasos na consolidação das atas/relatórios e pareceres por parte da CMA.[Baixo] | PA1.LIM1. Dependência da disponibilidade e da capacidade operacional dos membros da CMA para realizar as reuniões, analisar os documentos e consolidar as atas, os relatórios e os pareceres dentro dos prazos estabelecidos.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Baixo | PA1.LI1. Atrasos na consolidação das atas/relatórios e pareceres por parte da CMA. | PA1.LI2. Dependência da disponibilidade e da capacidade operacional dos membros da CMA para realizar as reuniões, analisar os documentos e consolidar as atas, os relatórios e os pareceres dentro dos prazos estabelecidos.",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Baixo): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[OB.ES1, RE.CP5, RE.LP4,RE.CP6]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR21.RE.CP5; PR21.RE.LP4; PR21.RE.CP6]",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Número do programa (PR21, o dos documentos do squad) acrescentado; separador «;»; OB.ES1 sai (é objetivo, não resultado).",
+   "pendencia": "P116"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. ME1: Percentual de entregas dos estudos de inteligência de mercado realizadas. [RE.CP6]",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Taxa Entrega Estudos Inteligência de Mercado: Percentual de entregas dos estudos de inteligência de mercado realizadas. [PR21.RE.CP6]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; código repetido sai.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Volume de ações de integração de stakeholders em ações de inteligência de mercado. [RE.CP5]",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Taxa Execução Ações Integração Stakeholders: Volume de ações de integração de stakeholders em ações de inteligência de mercado. [PR21.RE.CP5]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.ME2. Taxa de atualização e aprimoramento dos processos de atores mapeados no ecossistema. [RE.CP5]",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa Atualização Atores Mapeados: Taxa de atualização e aprimoramento dos processos de atores mapeados no ecossistema. [PR21.RE.CP5]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido para PA2.ME3; título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR21.FI2. Relatórios técnicos da equipe de Inteligência de Mercado. | PR21.FI2 | PR21.FI2",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.9 Relatórios Técnicos do Programa | PA2.ME2.FI2.9 Relatórios Técnicos do Programa | PA2.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "PR21.FI1 a PR21.FI10 são fontes próprias, não códigos do catálogo: ligadas pelo sentido ao código do catálogo, com a descrição abreviada dele.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.MA1.  Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR21.RI2. Baixa taxa de engajamento ou preenchimento de dados cadastrais espontâneos pelas empresas e startups na plataforma. [Alto] | PA2.LIM1. O mapeamento depende da autodeclaração das empresas ou do esforço ativo de busca, podendo gerar subnotificação.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Alto | PA2.LI1. Baixa taxa de engajamento ou preenchimento de dados cadastrais espontâneos pelas empresas e startups na plataforma. | PA2.LI2. O mapeamento depende da autodeclaração das empresas ou do esforço ativo de busca, podendo gerar subnotificação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[OB.ES2, RE.CP1, RE.CP2, RE.MP1, RE.LP1]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR21.RE.CP1; PR21.RE.CP2; PR21.RE.MP1; PR21.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Número do programa (PR21) acrescentado; separador «;»; OB.ES2 sai (é objetivo, não resultado).",
+   "pendencia": "P116"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Índice de eventos e atividades ligadas ao ecossistema. [RE.CP1]",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Índice Execução Eventos Ecossistema: Índice de eventos e atividades ligadas ao ecossistema. [PR21.RE.CP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Taxa de Descentralização Presencial de Eventos. [RE.LP1]",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Taxa Descentralização Presencial Eventos: Taxa de Descentralização Presencial de Eventos. [PR21.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Índice de Satisfação (NPS) e capacitação de gestores de hubs locais. [RE.LP2]",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Índice Satisfação NPS Gestores Hubs Locais: Índice de Satisfação (NPS) e capacitação de gestores de hubs locais. [PR21.RE.LP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Número total de participações institucionais em eventos nacionais e internacionais relacionados ao ecossistema de inovação, no período analisado. [RE.CP2]",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Quantidade Participações Institucionais Eventos: Número total de participações institucionais em eventos nacionais e internacionais relacionados ao ecossistema de inovação, no período analisado. [PR21.RE.CP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR21.FI3. Sistema de controle de eventos e inscrições do Porto Digital. | PR21.FI4. Pesquisas de satisfação pós-evento (Surveys). | PR21.FI3, PR21.FI4 | PR21.FI3, PR21.FI4 | PR21.FI3, PR21.FI4",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA3.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA3.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA3.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME4.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA3.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "PR21.FI1 a PR21.FI10 são fontes próprias, não códigos do catálogo: ligadas pelo sentido ao código do catálogo, com a descrição abreviada dele.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.MA4. Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "«Análise estatística descritiva longitudinal» é o MA1 do Quadro 9 (Análise Descritiva: Método Longitudinal), e não o MA4 (dados em painel)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR21.RI3. Inscrições orgânicas que não se convertem em presença real (no-show elevado) . [Alto] | PA3.LIM1. Dificuldades logísticas e de mobilidade regional podem distorcer os índices de presença física.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Alto | PA3.LI1. Inscrições orgânicas que não se convertem em presença real (no-show elevado) . | PA3.LI2. Dificuldades logísticas e de mobilidade regional podem distorcer os índices de presença física.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[OB.ES3, RE.CP1, RE.CP3, RE.MP2, RE.LP2]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR21.RE.CP1; PR21.RE.CP3; PR21.RE.MP2; PR21.RE.LP2]",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Número do programa (PR21) acrescentado; separador «;»; OB.ES3 sai (é objetivo, não resultado).",
+   "pendencia": "P116"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1.Índice de execução de eventos focado na em talentos [RE.CP1]",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Índice Execução Eventos Talentos: Índice de execução de eventos focado em talentos [PR21.RE.CP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; digitação («focado na em»).",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Índice de Conclusão de Maratonas e Capacitações (Retenção). [RE.CP3]",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Taxa Conclusão Maratonas Capacitações: Índice de Conclusão de Maratonas e Capacitações (Retenção). [PR21.RE.CP3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME3",
+   "texto_antigo": "PA4.ME3. Volume de soluções gerados em maratonas (Hackathons e Ideathons).[RE.MP2]",
+   "codigo_novo": "PA4.ME3",
+   "texto_novo": "PA4.ME3. Quantidade Soluções Maratonas: Volume de soluções gerados em maratonas (Hackathons e Ideathons).[PR21.RE.MP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME4",
+   "texto_antigo": "PA4.ME4. NPS Geral dos programas de formação de talentos. [RE.LP2]",
+   "codigo_novo": "PA4.ME4",
+   "texto_novo": "PA4.ME4. Índice Satisfação NPS Formação Talentos: NPS Geral dos programas de formação de talentos. [PR21.RE.LP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR21.FI1 | PR21.FI5. Relatórios de execução pedagógica e planilhas das maratonas de inovação. | PR21.FI1, PR21.FI5 | PR21.FI1, PR21.FI5 | PR21.FI1, PR21.FI5",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.9 Relatórios Técnicos do Programa | PA4.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME2.FI2.9 Relatórios Técnicos do Programa | PA4.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME3.FI2.9 Relatórios Técnicos do Programa | PA4.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME4.FI2.9 Relatórios Técnicos do Programa | PA4.ME4.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "PR21.FI1 a PR21.FI10 são fontes próprias, não códigos do catálogo: ligadas pelo sentido ao código do catálogo, com a descrição abreviada dele.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.MA4. Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "«Análise estatística descritiva longitudinal» é o MA1 do Quadro 9 (Análise Descritiva: Método Longitudinal), e não o MA4 (dados em painel)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR21.RI4. Baixa adesão ou desistência dos participantes ao longo das atividades focadas em talentos. [Baixo] | PR21.RI5. Atrasos ou alterações no cronograma das capacitações e maratonas.[Baixo] | PR21.RI6. Preenchimento insuficiente dos formulários de avaliação, comprometendo o cálculo do NPS.[Alto] | PA4.LIM1. A avaliação depende da qualidade e da completude dos registros, relatórios e formulários disponibilizados. | PA4.LIM2. Avaliações de curto prazo medem a percepção de aprendizado, mas não a proficiência técnica de longo prazo no mercado de TIC.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Alto | PA4.LI1. Baixa adesão ou desistência dos participantes ao longo das atividades focadas em talentos. | PA4.LI2. Atrasos ou alterações no cronograma das capacitações e maratonas. | PA4.LI3. Preenchimento insuficiente dos formulários de avaliação, comprometendo o cálculo do NPS. | PA4.LI4. A avaliação depende da qualidade e da completude dos registros, relatórios e formulários disponibilizados. | PA4.LI5. Avaliações de curto prazo medem a percepção de aprendizado, mas não a proficiência técnica de longo prazo no mercado de TIC.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[OB.ES4, RE.CP1, RE.CP4, RE.MP3, RE.LP6]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR21.RE.CP1; PR21.RE.CP4; PR21.RE.MP3; PR21.RE.LP6]",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Número do programa (PR21) acrescentado; separador «;»; OB.ES4 sai (é objetivo, não resultado).",
+   "pendencia": "P116"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Índice de execução de eventos focado na em desenvolvimento de negócios [RE.CP1]",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Índice Execução Eventos Desenvolvimento Negócios: Índice de execução de eventos focado em desenvolvimento de negócios [PR21.RE.CP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; digitação («focado na em»).",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Taxa de Natalidade de Novos Negócios. [RE.MP3]",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Taxa Natalidade Novos Negócios: Taxa de Natalidade de Novos Negócios. [PR21.RE.MP3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PA5.ME3. Taxa de atendimento de Startups por ano.  [RE.CP4]",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Taxa Atendimento Startups: Taxa de atendimento de Startups por ano.  [PR21.RE.CP4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME4",
+   "texto_antigo": "PA5.ME4. Volume Total de Aportes Financeiros e Editais Captados. [RE.LP6]",
+   "codigo_novo": "PA5.ME4",
+   "texto_novo": "PA5.ME4. Valor Aportes Financeiros Captados: Volume Total de Aportes Financeiros e Editais Captados. [PR21.RE.LP6]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME5",
+   "texto_antigo": "PA5.ME5. Índice de evolução da maturidade das startups.  [RE.CP4]",
+   "codigo_novo": "PA5.ME5",
+   "texto_novo": "PA5.ME5. Índice Evolução Maturidade Startups: Índice de evolução da maturidade das startups.  [PR21.RE.CP4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad; correção no texto.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR21.FI6 Dados e documentos comprobatórios informados pelas startups durante o acompanhamento, como contratos de investimento, termos de outorga e resultados de editais. | PR21.FI7 Plataformas de monitoramento de investimentos ou dados informados. | PR21.FI8 Diagnósticos internos de maturidade aplicados antes e depois das trilhas. | PR21.FI6, PR21.FI7, PR21.FI8 | PR21.FI6, PR21.FI7, PR21.FI8 | PR21.FI6, PR21.FI7, PR21.FI8 | PR21.FI6, PR21.FI7, PR21.FI8",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | Fonte sem código no catálogo: Plataformas de monitoramento de investimentos ou dados informados | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | Fonte sem código no catálogo: Plataformas de monitoramento de investimentos ou dados informados | PA5.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | Fonte sem código no catálogo: Plataformas de monitoramento de investimentos ou dados informados | PA5.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | Fonte sem código no catálogo: Plataformas de monitoramento de investimentos ou dados informados | PA5.ME5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | Fonte sem código no catálogo: Plataformas de monitoramento de investimentos ou dados informados",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fontes próprias ligadas pelo sentido ao catálogo; PR21.FI6 e PR21.FI8 são levantamento primário (FI1.1) e ficam numa linha; PR21.FI7 (plataformas de monitoramento de investimentos) não tem código no catálogo; a linha de fonte repetida sai.",
+   "pendencia": "P131"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA4. Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "«Análise estatística descritiva longitudinal» é o MA1 do Quadro 9 (Análise Descritiva: Método Longitudinal), e não o MA4 (dados em painel)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR21.RI7. Ausência ou desatualização das informações fornecidas pelas startups após a conclusão do programa. [Alto] | PR21.RI8. Dificuldade de comprovar os investimentos e recursos captados.[Alto] | PA5.LIM1. A formalização, a sobrevivência e a captação de recursos também são influenciadas por fatores externos ao programa, como condições econômicas, mercado e perfil das startups.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Alto | PA5.LI1. Ausência ou desatualização das informações fornecidas pelas startups após a conclusão do programa. | PA5.LI2. Dificuldade de comprovar os investimentos e recursos captados. | PA5.LI3. A formalização, a sobrevivência e a captação de recursos também são influenciadas por fatores externos ao programa, como condições econômicas, mercado e perfil das startups.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6. PA6.",
+   "texto_antigo": "PA6. PA6. A plataforma de softlanding na Europa facilitou o acesso a novos mercados, a geração de receita externa e a consolidação de filiais operacionais fora do país?",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6. A plataforma de softlanding na Europa facilitou o acesso a novos mercados, a geração de receita externa e a consolidação de filiais operacionais fora do país?",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código da pergunta corrigido."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[OB.ES5, RE.CP4, RE.MP4, RE.LP3]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR21.RE.CP4; PR21.RE.MP4; PR21.RE.LP3]",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Número do programa (PR21) acrescentado; separador «;»; OB.ES5 sai (é objetivo, não resultado).",
+   "pendencia": "P116"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Taxa de utilização do Hub/Plataforma de Softlanding pelas empresas apoiadas",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Taxa Utilização Plataforma Softlanding: Taxa de utilização do Hub/Plataforma de Softlanding pelas empresas apoiadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "Fórmula: nº de empresas que utilizaram efetivamente o Hub / nº de empresas habilitadas ao softlanding) × 100",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "Fórmula: (nº de empresas que utilizaram efetivamente o Hub / nº de empresas habilitadas ao softlanding) × 100",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Parêntese que faltava na fórmula."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. Número de oportunidades internacionais qualificadas geradas",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Quantidade Oportunidades Internacionais Qualificadas: Número de oportunidades internacionais qualificadas geradas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME3",
+   "texto_antigo": "PA6.ME3. Número de empresas apoiadas que iniciaram presença ou operação comercial no mercado-alvo com constituição de NIF e NIPC",
+   "codigo_novo": "PA6.ME3",
+   "texto_novo": "PA6.ME3. Quantidade Empresas Operação Mercado-Alvo: Número de empresas apoiadas que iniciaram presença ou operação comercial no mercado-alvo com constituição de NIF e NIPC",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR21.FI9. Relatórios operacionais e registros de utilização da Plataforma de Softlanding | PR21.FI10. Registros documentais de evolução das empresas no processo de internacionalização | PR21.FI9, PR21.FI10 | PR21.FI9, PR21.FI10.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.9 Relatórios Técnicos do Programa | PA6.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME2.FI2.9 Relatórios Técnicos do Programa | PA6.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME3.FI2.9 Relatórios Técnicos do Programa | PA6.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "PR21.FI1 a PR21.FI10 são fontes próprias, não códigos do catálogo: ligadas pelo sentido ao código do catálogo, com a descrição abreviada dele.",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA5.MA4. Análise estatística descritiva longitudinal.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do método corrigido (vinha PA5.MA4) e, pelo texto (análise descritiva longitudinal), MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "P6.CE. Alto",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI2.9, FI2.8). Código corrigido (P6.CE).",
+   "pendencia": "P127"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR21.RI9. Registros incompletos ou desatualizados de utilização da plataforma e da evolução das empresas. [Alto] | PA6.LIM1. O estabelecimento de filiais exige tempo de maturação que frequentemente extrapola as janelas contratuais de avaliação de curto/médio prazo.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Alto | PA6.LI1. Registros incompletos ou desatualizados de utilização da plataforma e da evolução das empresas. | PA6.LI2. O estabelecimento de filiais exige tempo de maturação que frequentemente extrapola as janelas contratuais de avaliação de curto/médio prazo.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): a maior das classes que o squad deu aos riscos; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 6,
+  "paginas_depois": 6,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 226 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 12, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "Os colchetes dos resultados passaram a citar o PR21, o número dos documentos do squad (P116), e perderam os OB.ES, que são objetivos. A PA1, que só citava o OB.Ge, ficou sem resultado associado (P128); RE.MP5, RE.MP6 e RE.LP5 não têm pergunta (P130).",
+  "As métricas ganharam título em itálico proposto pela modelagem (P127). Códigos corrigidos: «PA6. PA6.», o segundo PA2.ME2 (passou a PA2.ME3) e P6.CE.",
+  "As fontes próprias PR21.FI1 a PR21.FI10 foram ligadas pelo sentido ao catálogo: FI1, FI2 e FI9 → FI2.9; FI3, FI5 e FI10 → FI2.8; FI4, FI6 e FI8 → FI1.1 (P127). O FI7 (plataformas de monitoramento de investimentos) ficou como fonte sem código (P131).",
+  "O método das perguntas descritivas passou de MA4 (dados em painel) a MA1 (análise descritiva longitudinal) (P127).",
+  "Custos do squad mantidos, menos o da PA6, recalculado para Médio; na PA4, o Alto vale se o NPS vier de formulários (P127). Risco: a maior das classes que o squad deu; os riscos passaram a limitações (LI).",
+  "Fórmulas sem «Onde:», métricas de execução de meta, uma fórmula que parece invertida (PA5.ME3) e a PA6.ME3 (número ou percentual) pedem revisão do squad (P129)."
+ ]
+}

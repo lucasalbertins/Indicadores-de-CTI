@@ -7,6 +7,7 @@
  "categoria": "programasInfraestrutura",
  "descricao": "Programa do C.A.T. Parqtel: promove o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica e laboratorial.",
  "fonte_canvas": "documentos/squad4/Parqtel/Canvas Parqtel [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/Parqtel/Plano de Avaliação do C.A.T. PARQTEL - Padronizado [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "FE atualizados",
  "parceiros": [
   {
@@ -774,6 +775,693 @@
    "nome": "Contribuição para o desenvolvimento econômico de Pernambuco baseado em inovação, conhecimento e aumento da competitividade industrial"
   }
  ],
+ "plano": {
+  "versao": "Padronizado",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução da taxa de ocupação e prestação de serviços tecnológicos dos laboratórios multiusuários e do Data Center do C.A.T. PARQTEL?",
+    "re": [
+     "RE.CP1",
+     "RE.CP5",
+     "RE.CP8"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4"
+    ],
+    "es": "Espera-se identificar a evolução do grau de utilização e eficiência operacional da infraestrutura física, laboratorial e do Data Center disponibilizados pelo C.A.T. PARQTEL ao ecossistema de inovação.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Possível subnotificação ou ausência de padronização nos registros de horas operacionais dos equipamentos antes da implantação integral dos softwares de gestão laboratorial."
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução do atendimento e da atração de empresas, indústrias, startups e pesquisadores pelo C.A.T. PARQTEL?",
+    "re": [
+     "RE.CP2",
+     "RE.MP1",
+     "RE.MP6"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3",
+     "PA2.ME4"
+    ],
+    "es": "Espera-se identificar a capacidade de prospecção, atendimento e atração de empresas, startups e pesquisadores para o ecossistema do C.A.T. PARQTEL.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Baixo",
+    "li": [
+     "A análise descritiva monitora a expansão do atendimento e atração física/virtual, mas não isola o efeito de fatores econômicos externos na decisão de instalação das empresas."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a taxa de execução e sucesso de projetos de P,D&I e o grau de cooperação entre academia (ICTs/universidades) e o setor produtivo no âmbito do C.A.T. PARQTEL?",
+    "re": [
+     "RE.CP3",
+     "RE.CP6",
+     "RE.CP7",
+     "RE.MP2",
+     "RE.MP7"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4",
+     "PA3.ME5"
+    ],
+    "es": "Espera-se identificar a efetividade do C.A.T. PARQTEL na articulação da tríplice hélice (governo, academia e indústria) e na viabilização de projetos colaborativos de P,D&I.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Baixo",
+    "li": [
+     "Acordos de cooperação guarda-chuva podem não refletir imediatamente projetos de P,D&I ativos sem o cruzamento detalhado dos planos de trabalho nos relatórios técnicos."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a eficácia das ações de capacitação, cursos e eventos promovidos pelo C.A.T. PARQTEL na formação e qualificação de recursos humanos em tecnologias estratégicas?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4"
+    ],
+    "es": "Espera-se identificar a contribuição direta do C.A.T. PARQTEL para a formação técnica e qualificação de capital humano em áreas tecnológicas estratégicas para Pernambuco.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "A métrica mensura o volume e a eficiência terminal das capacitações (certificação), mas não captura isoladamente a absorção imediata das competências no ambiente produtivo."
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a capacidade de captação e alavancagem de recursos externos (fomento e contrapartidas) para manutenção, modernização da infraestrutura e execução de projetos de CT&I no PARQTEL?",
+    "re": [
+     "RE.CP9"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3"
+    ],
+    "es": "Espera-se identificar a capacidade do programa em atrair investimentos externos e gerar sustentabilidade financeira para expansão e atualização tecnológica contínua dos laboratórios do PARQTEL.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Baixo",
+    "li": [
+     "Defasagens temporais entre a aprovação do recurso em editais de fomento (regime de competência) e o efetivo desembolso financeiro (regime de caixa) podem gerar oscilações anuais no índice."
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução da geração de propriedade intelectual, do desenvolvimento de novos produtos/processos e da transferência tecnológica para o setor produtivo a partir das ações do C.A.T. PARQTEL?",
+    "re": [
+     "RE.MP3",
+     "RE.MP4",
+     "RE.LP5"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3",
+     "PA6.ME4"
+    ],
+    "es": "Espera-se identificar a capacidade do programa em converter esforços de P,D&I e prototipagem em ativos de propriedade intelectual e inovações efetivamente absorvidas pela indústria.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A mensuração da adoção comercial e de contratos de transferência de know-how não averbados no INPI depende de levantamento primário junto às empresas beneficiadas, estando sujeita a viés de resposta e cláusulas de sigilo industrial."
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a taxa de sobrevivência, graduação e crescimento das startups e empresas de base tecnológica incubadas ou apoiadas pelo C.A.T. PARQTEL?",
+    "re": [
+     "RE.MP5",
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3",
+     "PA7.ME4"
+    ],
+    "es": "Espera-se avaliar o amadurecimento, a consolidação no mercado e a capacidade de escalabilidade dos empreendimentos de base tecnológica fomentados pelo C.A.T. PARQTEL, comparando-os com empresas nascentes similares não incubadas.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA2",
+      "nome": "Método Econométrico: Propensity Score Matching (Pareamento por Escore de Propensão)"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Startups em estágio inicial frequentemente contratam colaboradores via pessoa jurídica (PJ) ou bolsas de fomento, o que pode subestimar o crescimento do quadro de pessoal quando medido exclusivamente via vínculos celetistas na RAIS/CAGED."
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a taxa de retenção e consolidação da equipe técnica especializada responsável pela sustentabilidade operacional do C.A.T. PARQTEL?",
+    "re": [
+     "RE.MP9"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2",
+     "PA8.ME3"
+    ],
+    "es": "Espera-se identificar a estabilidade e a sustentabilidade operacional do C.A.T. PARQTEL por meio da fixação de seu quadro técnico qualificado, mitigando a ameaça de evasão de talentos.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Baixo",
+    "li": [
+     "A rotatividade decorrente do encerramento natural de vigência de bolsas temporárias deve ser isolada da evasão precoce para o mercado privado na interpretação do indicador."
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Qual a evolução da produção científica e tecnológica colaborativa e da inserção do C.A.T. PARQTEL em redes nacionais e internacionais de CT&I?",
+    "re": [
+     "RE.LP1",
+     "RE.LP2",
+     "RE.LP6"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2",
+     "PA9.ME3",
+     "PA9.ME4"
+    ],
+    "es": "Espera-se identificar a projeção científica e tecnológica do C.A.T. PARQTEL e sua consolidação como nó estratégico em redes estaduais, nacionais e internacionais de inovação.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Pesquisadores usuários de laboratórios multiusuários podem omitir o agradecimento formal (acknowledgment) ao C.A.T. PARQTEL no texto dos artigos, exigindo cruzamento nominal de CPFs dos usuários cadastrados com a Plataforma Lattes e Scopus."
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual o impacto do C.A.T. PARQTEL na geração de empregos qualificados, na massa salarial e na competitividade e diversificação da indústria pernambucana no longo prazo (acima de 5 anos)?",
+    "re": [
+     "RE.MP8",
+     "RE.LP3",
+     "RE.LP7",
+     "RE.LP8",
+     "RE.LP9"
+    ],
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2",
+     "PA10.ME3",
+     "PA10.ME4"
+    ],
+    "es": "Espera-se estimar o impacto causal de longo prazo do C.A.T. PARQTEL na geração de emprego e renda qualificados, na intensificação tecnológica da mão de obra industrial e no fortalecimento da competitividade do setor produtivo de Pernambuco.",
+    "ma": [
+     {
+      "code": "MA2",
+      "nome": "Método Econométrico: Propensity Score Matching (Pareamento por Escore de Propensão)"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "O pareamento econométrico (PSM com Dados em Painel) controla características observáveis (CNAE, porte, localização prévia), mas choques macroeconômicos setoriais ou políticas fiscais simultâneas podem influenciar o desempenho das indústrias tratadas."
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Serviços Tecnológicos e Laboratoriais Realizados",
+    "descricao": "Quantidade absoluta de serviços tecnológicos, ensaios e atendimentos de prototipagem de hardware realizados pela infraestrutura do C.A.T. PARQTEL, desagregado por: ano, laboratório/infraestrutura (incluindo Data Center) e tipo de usuário/demandante.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Horas Utilização Infraestrutura",
+    "descricao": "Quantidade total de horas efetivamente utilizadas em equipamentos, laboratórios multiusuários e processamento do Data Center do C.A.T. PARQTEL, desagregado por: ano, laboratório/infraestrutura e tipo de usuário/demandante.",
+    "fontes": [
+     "FI2.8",
+     "FI4.1"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Horas Disponíveis Infraestrutura",
+    "descricao": "Quantidade total de horas operacionais disponíveis nos equipamentos, laboratórios multiusuários e Data Center do C.A.T. PARQTEL, desagregado por: ano e laboratório/infraestrutura.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Taxa Ocupação Infraestrutura PARQTEL",
+    "descricao": "Horas Utilização Infraestrutura sobre Horas Disponíveis Infraestrutura, desagregado por: ano e laboratório/infraestrutura.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9",
+     "FI4.1"
+    ],
+    "formula": "Taxa_Ocupacao_Infraestrutura_{ano,lab} = ( Horas_Utilizacao_Infraestrutura_{ano,lab} / Horas_Disponiveis_Infraestrutura_{ano,lab} ) × 100"
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Organizações e Atores Prospecção Demandas",
+    "descricao": "Quantidade de empresas, indústrias, startups e grupos de pesquisa prospectados ou que submeteram demandas tecnológicas ao C.A.T. PARQTEL, desagregado por: ano, porte/tipo de ator e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Organizações e Atores Atendidos",
+    "descricao": "Quantidade de empresas, indústrias, startups e pesquisadores efetivamente atendidos por serviços, projetos ou infraestrutura do C.A.T. PARQTEL, desagregado por: ano, porte/tipo de ator e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Empresas e Startups Atraídas Parque",
+    "descricao": "Quantidade de novas empresas de base tecnológica, indústrias e centros de P,D&I instalados ou residentes no ambiente do PARQTEL, desagregado por: ano, porte empresarial e seção da CNAE.",
+    "fontes": [
+     "FI2.6",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME4",
+    "nome": "Taxa Conversão Atendimento Demandas",
+    "descricao": "Organizações e Atores Atendidos sobre Organizações e Atores Prospecção Demandas, desagregado por: ano, tipo de ator e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Conversao_Atendimento_{ano,tipo,rde} = ( Organizacoes_Atores_Atendidos_{ano,tipo,rde} / Organizacoes_Atores_Prospeccao_Demandas_{ano,tipo,rde} ) × 100"
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Projetos PDI Elaborados Submetidos",
+    "descricao": "Quantidade de projetos de P,D&I elaborados ou prospectados com apoio do C.A.T. PARQTEL, desagregado por: ano, área tecnológica prioritária e presença de parceria ICT-Empresa.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Projetos PDI Executados",
+    "descricao": "Quantidade de projetos de P,D&I efetivamente contratados e executados no âmbito do C.A.T. PARQTEL, desagregado por: ano, área tecnológica prioritária e fonte de financiamento.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Projetos PDI Cooperação ICT Empresa",
+    "descricao": "Quantidade de projetos de P,D&I executados em cooperação formal entre empresas/indústrias e universidades/ICTs (incluindo atores do Oeste Inovador e redes nacionais/internacionais), desagregado por: ano, área tecnológica prioritária e abrangência da parceria (estadual, nacional ou internacional).",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Parcerias e Acordos Cooperação",
+    "descricao": "Quantidade de parcerias institucionais, convênios e acordos de cooperação técnica firmados pelo PARQTEL com ICTs, indústrias e instituições nacionais e internacionais, desagregado por: ano, tipo de parceiro e abrangência geográfica.",
+    "fontes": [
+     "FI2.3",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME5",
+    "nome": "Taxa Projetos PDI Cooperação ICT Empresa",
+    "descricao": "Projetos PDI Cooperação ICT Empresa sobre Projetos PDI Executados, desagregado por: ano, área tecnológica e abrangência da parceria.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Projetos_Cooperacao_{ano,area,abr} = ( Projetos_PDI_Cooperacao_ICT_Empresa_{ano,area,abr} / Projetos_PDI_Executados_{ano,area,abr} ) × 100"
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Ações Capacitação Eventos Realizados",
+    "descricao": "Quantidade de cursos, capacitações, workshops e eventos de difusão tecnológica realizados pelo C.A.T. PARQTEL, desagregado por: ano, modalidade (presencial, híbrido ou remoto) e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Participantes Inscritos Capacitações",
+    "descricao": "Quantidade de pessoas inscritas nas capacitações, cursos e workshops em tecnologias avançadas promovidos pelo PARQTEL, desagregado por: ano, perfil do participante (estudante, pesquisador, técnico, profissional da indústria) e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Pessoas Qualificadas Concluintes",
+    "descricao": "Quantidade de pessoas formadas/certificadas que concluíram com êxito as capacitações e treinamentos em tecnologias avançadas no PARQTEL, desagregado por: ano, perfil do participante e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Taxa Conclusão Qualificação Tecnológica",
+    "descricao": "Pessoas Qualificadas Concluintes sobre Participantes Inscritos Capacitações, desagregado por: ano, perfil do participante e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Conclusao_Qualificacao_{ano,perf,area} = ( Pessoas_Qualificadas_Concluintes_{ano,perf,area} / Participantes_Inscritos_Capacitacoes_{ano,perf,area} ) × 100"
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Recursos Orçamentários Tesouro Estadual",
+    "descricao": "Valor monetário total (em R$) investido diretamente pelo orçamento estadual (LOA/SECTI-PE) no C.A.T. PARQTEL, desagregado por: ano e finalidade (custeio operacional, infraestrutura laboratorial ou projetos de CT&I).",
+    "fontes": [
+     "FI2.4",
+     "FI2.7"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Recursos Captados Fontes Externas",
+    "descricao": "Valor monetário total (em R$) captado junto a agências de fomento (FACEPE, FINEP, CNPq, MCTI), convênios e contrapartidas financeiras de empresas parceiras para projetos de CT&I e melhoria de infraestrutura laboratorial do PARQTEL, desagregado por: ano, origem do recurso (fomento público estadual/federal, internacional ou setor privado) e finalidade.",
+    "fontes": [
+     "FI2.1",
+     "FI2.5",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Índice Alavancagem Financeira PARQTEL",
+    "descricao": "Somatória dos Recursos Captados Fontes Externas sobre Recursos Orçamentários Tesouro Estadual, desagregado por: ano e finalidade da aplicação.",
+    "fontes": [
+     "FI2.1",
+     "FI2.4",
+     "FI2.5",
+     "FI2.7",
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Indice_Alavancagem_Financeira_{ano,fin} = ( Σ_{k ∈ Origens} Recursos_Captados_Fontes_Externas_{ano,fin,k} ) / Recursos_Orcamentarios_Tesouro_Estadual_{ano,fin}"
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Protótipos Produtos Processos Desenvolvidos",
+    "descricao": "Quantidade de protótipos validados, novos produtos, hardwares e processos tecnológicos desenvolvidos ou aperfeiçoados com suporte do C.A.T. PARQTEL, desagregado por: ano, área tecnológica e nível de maturidade tecnológica (TRL).",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Propriedade Intelectual Depositada Registrada",
+    "descricao": "Quantidade de ativos de Propriedade Intelectual (patentes de invenção, modelos de utilidade, programas de computador, desenhos industriais, topografias de circuitos integrados) depositados ou registrados oriundos de projetos apoiados pelo PARQTEL, desagregado por: ano do depósito/registro, tipo de PI e cotitularidade (ICT, empresa, startup).",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Tecnologias Transferidas Licenciadas Setor Produtivo",
+    "descricao": "Quantidade de tecnologias, ativos de propriedade intelectual licenciados ou soluções tecnológicas efetivamente transferidas e introduzidas no mercado/setor produtivo em até 5 anos após o desenvolvimento no PARQTEL, desagregado por: ano, tipo de tecnologia, modalidade de transferência e porte da empresa receptora.",
+    "fontes": [
+     "FI1.1",
+     "FI2.9",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA6.ME4",
+    "nome": "Taxa Transferência Adoção Tecnológica",
+    "descricao": "Tecnologias Transferidas Licenciadas Setor Produtivo sobre o somatório de Protótipos Produtos Processos Desenvolvidos e Propriedade Intelectual Depositada Registrada, desagregado por: ano e área tecnológica.",
+    "fontes": [
+     "FI1.1",
+     "FI2.8",
+     "FI2.9",
+     "FI4.2"
+    ],
+    "formula": "Taxa_Transferencia_Tecnologica_{ano,area} = [ Tecnologias_Transferidas_Licenciadas_Setor_Produtivo_{ano,area} / ( Prototipos_Produtos_Processos_{ano,area} + Propriedade_Intelectual_{ano,area} ) ] × 100"
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Startups Projetos Incubados Apoiados",
+    "descricao": "Quantidade total de startups e empresas nascentes de base tecnológica incubadas ou aceleradas no C.A.T. PARQTEL, desagregado por: ano de ingresso, ciclo de incubação e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Startups Graduadas Ativas Mercado",
+    "descricao": "Quantidade de startups graduadas/apoiadas pelo C.A.T. PARQTEL que permanecem com cadastro ativo e operação comercial no estado de Pernambuco após 2 e 5 anos do início do apoio, desagregado por: ano de ingresso, área tecnológica e porte/faixa de faturamento.",
+    "fontes": [
+     "FI2.2",
+     "FI2.6",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Taxa Sobrevivência Startups Apoiadas",
+    "descricao": "Startups Graduadas Ativas Mercado sobre Startups Projetos Incubados Apoiados, desagregado por: coorte (ano de ingresso) e área tecnológica.",
+    "fontes": [
+     "FI2.2",
+     "FI2.6",
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Sobrevivencia_Startups_{coorte,area} = ( Startups_Graduadas_Ativas_Mercado_{coorte,area} / Startups_Projetos_Incubados_Apoiados_{coorte,area} ) × 100"
+   },
+   {
+    "code": "PA7.ME4",
+    "nome": "Taxa Crescimento Empregos Startups Apoiadas",
+    "descricao": "Variação percentual do número de vínculos formais de trabalho nas startups apoiadas entre o ano de ingresso (t0) e t anos após o apoio, desagregado por: coorte e área tecnológica.",
+    "fontes": [
+     "FI2.2",
+     "FI2.6",
+     "FI2.8"
+    ],
+    "formula": "Taxa_Crescimento_Empregos_Startups_{coorte,area,t} = [ ( Empregos_Startups_{coorte,area,t} − Empregos_Startups_{coorte,area,t0} ) / Empregos_Startups_{coorte,area,t0} ] × 100"
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Profissionais Equipe Técnica PARQTEL",
+    "descricao": "Quantidade total de profissionais técnicos e especialistas em operação nos laboratórios e na gestão de serviços tecnológicos do C.A.T. PARQTEL, desagregado por: ano, nível de titulação, vínculo institucional (servidor efetivo, contrato temporário, bolsista de apoio técnico/fixação) e laboratório.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Profissionais Equipe Técnica Retidos",
+    "descricao": "Quantidade de profissionais técnicos especializados que permaneceram em atuação contínua no C.A.T. PARQTEL por período igual ou superior a 24 meses, desagregado por: ano, nível de titulação, vínculo institucional e laboratório.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA8.ME3",
+    "nome": "Taxa Retenção Equipe Técnica PARQTEL",
+    "descricao": "Profissionais Equipe Técnica Retidos sobre Profissionais Equipe Técnica PARQTEL do período base anterior, desagregado por: ano, vínculo institucional e laboratório.",
+    "fontes": [
+     "FI2.1",
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Retencao_Equipe_Tecnica_{ano,vinc,lab} = ( Profissionais_Equipe_Tecnica_Retidos_{ano,vinc,lab} / Profissionais_Equipe_Tecnica_PARQTEL_{ano-1,vinc,lab} ) × 100"
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Publicações Científicas Projetos PARQTEL",
+    "descricao": "Quantidade total de artigos científicos e trabalhos técnicos publicados em periódicos e anais de congressos resultantes de pesquisas que utilizaram a infraestrutura ou o fomento do C.A.T. PARQTEL, desagregado por: ano de publicação e área tecnológica.",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI3.3",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Publicações Coautoria Redes Nacionais Internacionais",
+    "descricao": "Quantidade de publicações indexadas oriundas de projetos apoiados pelo PARQTEL realizadas em coautoria entre pesquisadores locais, indústrias e instituições de redes nacionais ou internacionais de CT&I, desagregado por: ano de publicação, área tecnológica e abrangência da rede (nacional ou internacional).",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA9.ME3",
+    "nome": "Projetos Redes Nacionais Internacionais CTI",
+    "descricao": "Quantidade de projetos multicêntricos e redes de pesquisa e inovação nacionais e internacionais dos quais o C.A.T. PARQTEL participa formalmente como instituição executora ou parceira associada, desagregado por: ano, abrangência (nacional ou internacional) e área tecnológica.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "G6",
+      "texto": "o FI3.8 (DGP, CNPq/MCTI) do plano fica fora do temFonte até a instância existir na ontologia.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9.ME4",
+    "nome": "Taxa Coautoria Redes Nacionais Internacionais",
+    "descricao": "Publicações Coautoria Redes Nacionais Internacionais sobre Publicações Científicas Projetos PARQTEL, desagregado por: ano, área tecnológica e abrangência da rede.",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI3.4"
+    ],
+    "formula": "Taxa_Coautoria_Redes_{ano,area,abr} = ( Publicacoes_Coautoria_Redes_Nacionais_Internacionais_{ano,area,abr} / Publicacoes_Cientificas_Projetos_PARQTEL_{ano,area} ) × 100"
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Empregos Qualificados Empresas Apoiadas",
+    "descricao": "Quantidade de vínculos formais de emprego em ocupações técnicas e de nível superior (engenharia, P&D, TI, técnicos industriais) nas empresas e indústrias atendidas ou instaladas no C.A.T. PARQTEL, desagregado por: ano, seção/divisão da CNAE, porte da empresa e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.2",
+     "FI2.8",
+     "FI5.2",
+     "FI5.3"
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Total Empregos Empresas Apoiadas",
+    "descricao": "Quantidade total de vínculos formais de emprego nas empresas e indústrias atendidas ou instaladas no C.A.T. PARQTEL, desagregado por: ano, seção/divisão da CNAE, porte da empresa e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.2",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA10.ME3",
+    "nome": "Taxa Ocupações Técnicas Científicas Empresas Apoiadas",
+    "descricao": "Empregos Qualificados Empresas Apoiadas sobre Total Empregos Empresas Apoiadas, desagregado por: ano, seção da CNAE, porte empresarial e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.2",
+     "FI2.8",
+     "FI5.3"
+    ],
+    "formula": "Taxa_Ocupacoes_Tecnicas_Cientificas_{ano,cnae,porte,rde} = ( Empregos_Qualificados_Empresas_Apoiadas_{ano,cnae,porte,rde} / Total_Empregos_Empresas_Apoiadas_{ano,cnae,porte,rde} ) × 100"
+   },
+   {
+    "code": "PA10.ME4",
+    "nome": "Média Remuneração Empregos Qualificados Empresas Apoiadas",
+    "descricao": "Somatória da remuneração mensal dos trabalhadores em Empregos Qualificados Empresas Apoiadas sobre a quantidade de Empregos Qualificados Empresas Apoiadas, desagregado por: ano, seção da CNAE, porte empresarial e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.2",
+     "FI2.8",
+     "FI5.2",
+     "FI5.3"
+    ],
+    "formula": "Media_Remuneracao_Qualificados_{ano,cnae,porte,rde} = ( Σ_{i ∈ Empregos_Qualificados(ano,cnae,porte,rde)} Remuneracao_{i} ) / Empregos_Qualificados_Empresas_Apoiadas_{ano,cnae,porte,rde}"
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P110",
@@ -782,8 +1470,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos.",
-   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml.",
+   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos. O plano de avaliação usava o PR1, que na ontologia é o PBPG; a padronização trocou pelo PR32 nos colchetes dos resultados.",
+   "acao": "Pôr no título do canvas e do plano o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml e nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -857,8 +1545,8 @@
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "Parqtel",
-  "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115)."
+  "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano ainda não tem instância na ontologia (G6)."
  }
 }

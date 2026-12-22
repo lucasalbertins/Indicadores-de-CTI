@@ -1,0 +1,414 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/PA_EspacoCiencia#> as PA_EspacoCiencia {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosSocioeconomicosTerritoriais#> as fontesDadosSocioeconomicosTerritoriais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia#> as EspacoCiencia
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad4/Espaço Ciência/Plano de Avaliação Programa CT&I [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Espaço Ciência"
+		base:id "PA-PR31"
+		base:versao "1"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9, PA10
+	]
+
+	// Perguntas de Avaliação (PA)
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução do alcance e participação do público nas ações do Espaço Ciência e Observatório?"
+		base:id "PA1 - EspacoCiencia"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP3
+	]
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o nível de capilaridade e expansão territorial das ações itinerantes e de divulgação em Pernambuco?"
+		base:id "PA2 - EspacoCiencia"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2, PA2.ME3, PA2.ME4
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP3
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP1
+	]
+	// RESSALVA (P120): custo recalculado pelo Quadro 10 (Alto); o mesmo em PA6 e PA7 (Médio) e PA9 (Alto).
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a eficácia na captação de recursos complementares para a sustentabilidade institucional e financeira do programa?"
+		base:id "PA3 - EspacoCiencia"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA3.ME1, PA3.ME2
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP7
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP7
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP5
+	]
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução das condições de acessibilidade e da participação de públicos com deficiência (PCD)?"
+		base:id "PA4 - EspacoCiencia"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3, PA4.ME4
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP6
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP6
+	]
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o impacto das ações de engajamento científico (feiras, mostras e imersões) no desempenho educacional de longo prazo?"
+		base:id "PA5 - EspacoCiencia"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1, PA5.MA4
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP2
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP6
+	]
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da oferta e diversificação das atividades educativas, experiências museais e exposições?"
+		base:id "PA6 - EspacoCiencia"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA6.ME1, PA6.ME2, PA6.ME3
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP2
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP4
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP3
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP4
+	]
+	instance PA7 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o avanço nos processos de pesquisa, documentação e transformação digital do acervo do museu?"
+		base:id "PA7 - EspacoCiencia"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA7.ME1, PA7.ME2, PA7.ME3
+		planoAvaliacao:temEscopo PA7.ES
+		planoAvaliacao:temMetodologia PA7.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP5
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP5
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP8
+	]
+	instance PA8 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o grau de fortalecimento e expansão das redes de cooperação e parcerias institucionais?"
+		base:id "PA8 - EspacoCiencia"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA8.ME1, PA8.ME2
+		planoAvaliacao:temEscopo PA8.ES
+		planoAvaliacao:temMetodologia PA8.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.MP2
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP3
+	]
+	instance PA9 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o nível de adequação da infraestrutura, gestão institucional e monitoramento de resultados do programa?"
+		base:id "PA9 - EspacoCiencia"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA9.ME1, PA9.ME2
+		planoAvaliacao:temEscopo PA9.ES
+		planoAvaliacao:temMetodologia PA9.MA1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.CP8
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP4
+	]
+	instance PA10 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o grau de consolidação e reconhecimento social do Espaço Ciência como instituição de referência em Pernambuco?"
+		base:id "PA10 - EspacoCiencia"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA10.ME1
+		planoAvaliacao:temEscopo PA10.ES
+		planoAvaliacao:temMetodologia PA10.MA1
+		planoAvaliacao:temLimitacao PA10.LI1
+		planoAvaliacao:alinhaComResultado EspacoCiencia:RE.LP1
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Visitantes Atendidos"
+		base:descricao "Quantidade absoluta de visitantes e participantes atendidos, desagregado por: ano, perfil (estudante, professor, público geral), e município de origem."
+		base:id "PA1.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+	// Fórmula: Taxa_Crescimento_Visitantes = ((Visitantes_Atendidos_{ano} - Visitantes_Atendidos_{ano-1}) / Visitantes_Atendidos_{ano-1}) * 100
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Taxa de Crescimento de Visitantes"
+		base:descricao "Percentual de variação do número de visitantes em relação ao ano anterior, desagregado por ano e perfil."
+		base:id "PA1.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Municípios Atendidos"
+		base:descricao "Quantidade de municípios distintos do estado de Pernambuco alcançados pelas ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE)."
+		base:id "PA2.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: Taxa_Cobertura_Territorial = (Municipios_Atendidos_{ano,rde} / Total_Municipios_{rde}) * 100
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Taxa de Cobertura Territorial"
+		base:descricao "Proporção de municípios atendidos em relação ao total de municípios do estado, desagregado por ano e RDE."
+		base:id "PA2.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosSocioeconomicosTerritoriais:FI5.2
+	]
+	instance PA2.ME3 : metricas:metrica [
+		base:nome "Quantidade de pessoas Atendidas em ações itinerantes"
+		base:descricao "Quantidade de pessoas atendidas pelas ações ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE)."
+		base:id "PA2.ME3 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA2.ME4 : metricas:metrica [
+		base:nome "Quantidade de Escolas Atendidas em Ações Itinerantes"
+		base:descricao "Quantidade de escolas atendidas pelas ações ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE)."
+		base:id "PA2.ME4 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Recursos Captados"
+		base:descricao "Valor total (em Reais) de recursos financeiros captados via editais, chamadas públicas e parcerias, desagregado por ano e fonte financiadora (FACEPE, CNPq, emendas, etc.)."
+		base:id "PA3.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.4, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: Grau_Diversificacao = (Recursos_Externos_{ano} / (Orcamento_Base_{ano} + Recursos_Externos_{ano})) * 100
+	instance PA3.ME2 : metricas:metrica [
+		base:nome "Grau de Diversificação Financeira"
+		base:descricao "Percentual do orçamento total do programa oriundo de fontes de captação externa complementar (editais e parcerias) em relação ao orçamento base estadual, desagregado por ano."
+		base:id "PA3.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.4
+	]
+
+	// Métricas - PA4
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Visitantes PCD Atendidos"
+		base:descricao "Quantidade de visitantes com deficiência que participaram das atividades, desagregado por ano e tipo de deficiência declarada."
+		base:id "PA4.ME1 - EspacoCiencia"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: Taxa_Inclusao = (Visitantes_PCD_Atendidos_{ano} / Visitantes_Atendidos_{ano}) * 100
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Taxa de Inclusão de Visitantes PCD"
+		base:descricao "Proporção de visitantes PCD atendidos sobre o total de visitantes gerais, desagregado por ano."
+		base:id "PA4.ME2 - EspacoCiencia"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA4.ME3 : metricas:metrica [
+		base:nome "Quantidade de equipamentos com acessibilidade"
+		base:descricao "Total de equipamentos (incluindo experiências) disponíveis com mecanismos de acessibilidade desagregado por ano."
+		base:id "PA4.ME3 - EspacoCiencia"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P121): a métrica não diz o que mede (nota média, percentual de satisfeitos).
+	instance PA4.ME4 : metricas:metrica [
+		base:nome "Avaliação de satisfação sobre acessibilidade"
+		base:descricao "Levantamento de satisfação sobre elementos de acessibilidade do espaço ciência."
+		base:id "PA4.ME4 - EspacoCiencia"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Escolas Participantes Frequentes"
+		base:descricao "Quantidade de escolas públicas engajadas em ações de popularização (ex: Ciência Jovem) em pelo menos 2 anos consecutivos, desagregado por município."
+		base:id "PA5.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// RESSALVA (P122): fonte sem código no catálogo, fora do temFonte: Relatório da Secretaria de Educação/PE.
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Efeito Médio no Desempenho Educacional (IDEB)"
+		base:descricao "Avaliação da taxa de crescimento na nota do IDEB das escolas participantes engajadas ao longo de anos."
+		base:id "PA5.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA6
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Atividades Educativas Ofertadas"
+		base:descricao "Quantidade absoluta de oficinas, monitorias e ações formativas realizadas, desagregado por ano e modalidade."
+		base:id "PA6.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA6.ME2 : metricas:metrica [
+		base:nome "Exposições e Experimentos Renovados"
+		base:descricao "Quantidade absoluta de exposições, áreas do museu e itens interativos desagregado pelo tipo de intervenção (criado, recuperado, e renovados) e por ano."
+		base:id "PA6.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: Taxa_Cresc_Atividades_{ano} = ((Atividades_{ano} - Atividades_{ano-1}) / Atividades_{ano-1}) * 100
+	instance PA6.ME3 : metricas:metrica [
+		base:nome "Taxa de Crescimento de Atividades Ofertadas"
+		base:descricao "Percentual de variação do número de atividades em relação ao ano anterior."
+		base:id "PA6.ME3 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA7
+	instance PA7.ME1 : metricas:metrica [
+		base:nome "Itens de Acervo Catalogados"
+		base:descricao "Quantidade absoluta de peças e documentos do acervo devidamente catalogados e pesquisados, desagregado por ano e tipologia."
+		base:id "PA7.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA7.ME2 : metricas:metrica [
+		base:nome "Itens de Acervo Catalogados Digitalizados"
+		base:descricao "Quantidade absoluta de peças e documentos do acervo devidamente catalogados que estão digitalizados, desagregado por ano e tipologia."
+		base:id "PA7.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: Taxa_Digitalizacao_{ano} = (Acervo_Digitalizado_{ano} / Acervo_Catalogado_{ano}) * 100
+	instance PA7.ME3 : metricas:metrica [
+		base:nome "Taxa de Digitalização do Acervo"
+		base:descricao "Proporção de itens do acervo que estão digitalizados e integrados a sistemas on-line sobre o total de itens catalogados."
+		base:id "PA7.ME3 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA8
+	instance PA8.ME1 : metricas:metrica [
+		base:nome "Parcerias Institucionais Formalizadas"
+		base:descricao "Quantidade absoluta de Acordos de Cooperação Técnica, Convênios e Termos firmados ou vigentes no ano, desagregado por tipo de parceiro (Governo, Academia, Empresas, Terceiro Setor)."
+		base:id "PA8.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.3, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: Taxa_Cresc_Parcerias_{ano} = ((Parcerias_Ativas_{ano} - Parcerias_Ativas_{ano-1}) / Parcerias_Ativas_{ano-1}) * 100
+	instance PA8.ME2 : metricas:metrica [
+		base:nome "Taxa de Crescimento de Parcerias"
+		base:descricao "Percentual de variação do número de parceiros institucionais ativos em relação ao ano anterior."
+		base:id "PA8.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.3, fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA9
+	instance PA9.ME1 : metricas:metrica [
+		base:nome "Indicadores Institucionais Monitorados"
+		base:descricao "Quantidade de indicadores de desempenho, atendimento e gestão monitorados sistematicamente através de sistemas ou relatórios, desagregado por ano."
+		base:id "PA9.ME1 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA9.ME2 : metricas:metrica [
+		base:nome "Investimento em Infraestrutura"
+		base:descricao "Volume financeiro (em Reais) executado para manutenção preventiva, adequação e aquisição de equipamentos para o Espaço Ciência e Observatório, desagregado por ano."
+		base:id "PA9.ME2 - EspacoCiencia"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.4, fontesSistemasBasesGovernamentais:FI2.7
+	]
+
+	// Métricas - PA10
+	// RESSALVA (P121): percentual sem fórmula.
+	instance PA10.ME1 : metricas:metrica [
+		base:nome "Percepção de Referência Institucional"
+		base:descricao "Percentual de respondentes do público-alvo e parceiros que consideram o Espaço Ciência uma instituição “Referência” ou “Alta Referência” em divulgação científica, desagregado por ano e perfil."
+		base:id "PA10.ME1 - EspacoCiencia"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a ampliação do acesso da sociedade ao conhecimento científico e o aumento do engajamento do público-alvo nas ações promovidas."
+		base:id "PA1.ES - EspacoCiencia"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - EspacoCiencia"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se mensurar a interiorização e a presença do programa nas diferentes regiões de Pernambuco, avaliando a democratização do acesso."
+		base:id "PA2.ES - EspacoCiencia"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - EspacoCiencia"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a consolidação da sustentabilidade institucional através da atração de recursos externos e diversificação de fomento."
+		base:id "PA3.ES - EspacoCiencia"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - EspacoCiencia"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar a efetividade da incorporação de novos recursos de acessibilidade na garantia da participação autônoma e qualificada de públicos diversos."
+		base:id "PA4.ES - EspacoCiencia"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - EspacoCiencia"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se mensurar o efeito causal das atividades de divulgação científica no letramento e desempenho educacional de escolas públicas."
+		base:id "PA5.ES - EspacoCiencia"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - EspacoCiencia"
+	]
+	instance PA5.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método Econométrico: Dados em Painel"
+		base:id "PA5.MA4 - EspacoCiencia"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar o crescimento das oportunidades educacionais oferecidas e a contínua atualização das narrativas expositivas (expografia)."
+		base:id "PA6.ES - EspacoCiencia"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - EspacoCiencia"
+	]
+	instance PA7.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se mensurar a eficiência na organização, difusão digital e democratização do Patrimônio Cultural de C&T da instituição."
+		base:id "PA7.ES - EspacoCiencia"
+	]
+	instance PA7.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA7.MA1 - EspacoCiencia"
+	]
+	instance PA8.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar a capacidade do programa em construir e sustentar parcerias estratégicas que possibilitem a execução territorial contínua."
+		base:id "PA8.ES - EspacoCiencia"
+	]
+	instance PA8.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA8.MA1 - EspacoCiencia"
+	]
+	instance PA9.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se medir o nível de maturidade da gestão e as condições estruturais propiciadas para o funcionamento eficiente do museu e observatório."
+		base:id "PA9.ES - EspacoCiencia"
+	]
+	instance PA9.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA9.MA1 - EspacoCiencia"
+	]
+	instance PA10.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se aferir subjetiva e objetivamente o reconhecimento de longo prazo do programa na popularização da ciência no estado."
+		base:id "PA10.ES - EspacoCiencia"
+	]
+	instance PA10.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA10.MA1 - EspacoCiencia"
+	]
+
+	// Limitações
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Dependência da transparência e atualização contínua dos fluxos de caixa registrados pelas instituições parceiras."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Risco expressivo de subnotificação devido à ausência de autodeclaração por parte dos visitantes espontâneos."
+	]
+	instance PA10.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Alto custo para realizar um survey com significância estatística que represente todo o estado de Pernambuco."
+	]
+}

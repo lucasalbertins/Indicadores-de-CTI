@@ -1,0 +1,1423 @@
+{
+ "programa": "PROUPE",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação do PROUPE vfinal",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação do PROUPE vfinal [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PR9.RE.CP1, PR9.RE.MP1, PR9.RE.LP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR9.RE.CP1; PR9.RE.MP1; PR9.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Número total de beneficiários do PROUPE por semestre;",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Beneficiários PROUPE: Número total de beneficiários do PROUPE por semestre;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. Número total de bolsas mensais pagas do PROUPE por semestre;",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Quantidade Bolsas Mensais Pagas: Número total de bolsas mensais pagas do PROUPE por semestre;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME3",
+   "texto_antigo": "PA1.ME3. Percentual de beneficiários atendidos até 1,5 salários mínimos",
+   "codigo_novo": "PA1.ME3",
+   "texto_novo": "PA1.ME3. Taxa Beneficiários Renda até 1,5 SM: Percentual de beneficiários atendidos até 1,5 salários mínimos",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME4",
+   "texto_antigo": "PA1.ME4. Percentual de beneficiários atendidos entre 1,5 e 2 salários mínimos",
+   "codigo_novo": "PA1.ME4",
+   "texto_novo": "PA1.ME4. Taxa Beneficiários Renda 1,5 a 2 SM: Percentual de beneficiários atendidos entre 1,5 e 2 salários mínimos",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME5",
+   "texto_antigo": "PA1.ME5. Percentual de beneficiários atendidos entre 2 e 4 salários mínimos",
+   "codigo_novo": "PA1.ME5",
+   "texto_novo": "PA1.ME5. Taxa Beneficiários Renda 2 a 4 SM: Percentual de beneficiários atendidos entre 2 e 4 salários mínimos",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR9.FI3.7 Sistema de informação do PROUPE [SECTI] | PR9.FI3.7 | PA1.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA1.ME4.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA1.ME5.FI3.7 Plataforma PROUPE | PR9.FI3.7",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI3.7 Plataforma PROUPE | PA1.ME2.FI3.7 Plataforma PROUPE | PA1.ME3.FI3.7 Plataforma PROUPE | PA1.ME4.FI3.7 Plataforma PROUPE | PA1.ME5.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes: cada uma fica com o código da métrica e a descrição abreviada do catálogo; as linhas de fonte repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE. Moderado",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR9.RI1. Falta de acesso à fonte PR9.FI3.7 para obtenção de informações atualizadas do PROUPE. | PR9.RI2. Informações incompletas, desatualizadas ou inverídicas na fonte PA1.ME5.FI1 sobre renda familiar mensal. | PA1.LIM1. No atual sistema de informação da fonte PR9.F1 não existe todas as estratificações de renda",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Médio | PA1.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA1.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI3.7 sobre renda familiar mensal. | PA1.LI3. No atual sistema de informação da fonte FI3.7 não existe todas as estratificações de renda",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso e de informações incompletas sobre renda: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PR9.RE.CP1, PR9.RE.CP3, PR9.RE.MP1, PR9.RE.LP1]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR9.RE.CP1; PR9.RE.CP3; PR9.RE.MP1; PR9.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Total de beneficiários do PROUPE por autarquia",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Beneficiários por Autarquia: Total de beneficiários do PROUPE por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Total de matriculados na autarquia",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Quantidade Matriculados Autarquia: Total de matriculados na autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.ME3. Percentual das matrículas de beneficiários do PROUPE em relação ao total de matriculados por autarquia",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa Matrículas Beneficiários por Autarquia: Percentual das matrículas de beneficiários do PROUPE em relação ao total de matriculados por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME4",
+   "texto_antigo": "PA2.ME4. Percentual de vagas não ocupadas por autarquia considerando os ingressantes por edital",
+   "codigo_novo": "PA2.ME4",
+   "texto_novo": "PA2.ME4. Taxa Vagas Não Ocupadas por Autarquia: Percentual de vagas não ocupadas por autarquia considerando os ingressantes por edital",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME5",
+   "texto_antigo": "PA1.ME5. Total de beneficiários ingressantes do PROUPE por autarquia",
+   "codigo_novo": "PA2.ME5",
+   "texto_novo": "PA2.ME5. Quantidade Beneficiários Ingressantes por Autarquia: Total de beneficiários ingressantes do PROUPE por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido para PA2.ME5; título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR9.FI3.7 | PR9.FI3.7 | PA2.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA2.ME4.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PR9.FI3.7",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI3.7 Plataforma PROUPE | PA2.ME2.FI3.7 Plataforma PROUPE | PA2.ME3.FI3.7 Plataforma PROUPE | PA2.ME4.FI3.7 Plataforma PROUPE | PA2.ME5.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes; as fontes da antiga PA1.ME5 (na PA2) passam à PA2.ME5; as linhas repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.MA4.  Regressão de Dados em Painel",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE. Moderado",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR9.RI3. Informações incompletas ou desatualizadas na fonte FI1 sobre autarquias | PA2.LIM1. Número de bolsas limitadas pelo orçamento do estado | PA2.LIM2. Atualmente não consta no sistema de informação do PROUPE o número total de matriculados e de ingressantes.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Médio | PA2.LI1. Informações incompletas ou desatualizadas na fonte FI3.7 sobre autarquias | PA2.LI2. Número de bolsas limitadas pelo orçamento do estado | PA2.LI3. Atualmente não consta no sistema de informação do PROUPE o número total de matriculados e de ingressantes.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): o sistema não traz o total de matriculados e de ingressantes: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Número de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Matriculados Graduação por RD: Número de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Percentual de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Taxa Matriculados Graduação por RD: Percentual de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Percentual de beneficiários na região de desenvolvimento da autarquia",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Taxa Beneficiários na RD da Autarquia: Percentual de beneficiários na região de desenvolvimento da autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Número de municípios atendidos pelo PROUPE por autarquia na RD",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Quantidade Municípios Atendidos por Autarquia: Número de municípios atendidos pelo PROUPE por autarquia na RD",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME5",
+   "texto_antigo": "PA3.ME5. Número total de municípios atendidos pelo PROUPE",
+   "codigo_novo": "PA3.ME5",
+   "texto_novo": "PA3.ME5. Quantidade Municípios Atendidos PROUPE: Número total de municípios atendidos pelo PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR9.FI3.5 Microdados do Censo da Educação Superior (Inep) | PR9.FI3.5 - FI3.7 | PR9.FI3.5 - FI3.7 | PR9.FI3.5 - FI3.7 | PR9.FI3.5 - FI3.7",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI3.5 Censo do Ensino Superior (INEP/MEC) | PA3.ME2.FI3.5 Censo do Ensino Superior (INEP/MEC) | PA3.ME2.FI3.7 Plataforma PROUPE | PA3.ME3.FI3.5 Censo do Ensino Superior (INEP/MEC) | PA3.ME3.FI3.7 Plataforma PROUPE | PA3.ME4.FI3.5 Censo do Ensino Superior (INEP/MEC) | PA3.ME4.FI3.7 Plataforma PROUPE | PA3.ME5.FI3.5 Censo do Ensino Superior (INEP/MEC) | PA3.ME5.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O prefixo do programa sai; «PR9.FI3.5 - FI3.7» são duas fontes, uma por linha."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.MA1. Análise Descritiva verificando se as vagas estão sendo ocupadas por diferentes municípios nas regiões de desenvolvimento do estado",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.MA1. Análise Descritiva: Método Longitudinal, verificando se as vagas estão sendo ocupadas por diferentes municípios nas regiões de desenvolvimento do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE. Alto",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI3.5, FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR9.RI3. | PR9.RI4.  Dificuldade em obter dados estratificados sobre as matrículas de forma atualizada de PR9.F2. | PA2.LIM2.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Médio | PA3.LI1. Informações incompletas ou desatualizadas na fonte FI3.7 sobre autarquias | PA3.LI2. Dificuldade em obter dados estratificados sobre as matrículas de forma atualizada de FI3.5. | PA3.LI3. Atualmente não consta no sistema de informação do PROUPE o número total de matriculados e de ingressantes.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de informações desatualizadas e de acesso aos dados do Censo: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PR9.RE.CP1, PR9.RE.MP2]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR9.RE.CP1; PR9.RE.MP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Percentual de ocupação das vagas para pessoas com deficiência no PROUPE",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Taxa Ocupação Vagas PCD: Percentual de ocupação das vagas para pessoas com deficiência no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Percentual de ocupação das vagas para pessoas com deficiência por autarquia",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Taxa Ocupação Vagas PCD por Autarquia: Percentual de ocupação das vagas para pessoas com deficiência por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "nde: o numerador é o número de vagas reservadas ocupadas pelo grupo prioritário correspondente; o denominador é o total de vagas reservadas para esse grupo, no PROUPE ou na autarquia, conforme a métrica.",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "Onde: o numerador é o número de vagas reservadas ocupadas pelo grupo prioritário correspondente; o denominador é o total de vagas reservadas para esse grupo, no PROUPE ou na autarquia, conforme a métrica.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Digitação («nde:»)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME3",
+   "texto_antigo": "PA4.ME3. Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica no PROUPE",
+   "codigo_novo": "PA4.ME3",
+   "texto_novo": "PA4.ME3. Taxa Ocupação Vagas Mulheres Vulnerabilidade Socioeconômica: Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME4",
+   "texto_antigo": "PA4.ME4. Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica por autarquia",
+   "codigo_novo": "PA4.ME4",
+   "texto_novo": "PA4.ME4. Taxa Ocupação Vagas Mulheres Vulnerabilidade Socioeconômica por Autarquia: Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME5",
+   "texto_antigo": "PA4.ME5. Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar no PROUPE",
+   "codigo_novo": "PA4.ME5",
+   "texto_novo": "PA4.ME5. Taxa Ocupação Vagas Mulheres Vítimas de Violência: Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME6",
+   "texto_antigo": "PA4.ME6. Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar por autarquia",
+   "codigo_novo": "PA4.ME6",
+   "texto_novo": "PA4.ME6. Taxa Ocupação Vagas Mulheres Vítimas de Violência por Autarquia: Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME7",
+   "texto_antigo": "PA4.ME7. Percentual de ocupação das vagas para professores em segunda licenciatura no PROUPE",
+   "codigo_novo": "PA4.ME7",
+   "texto_novo": "PA4.ME7. Taxa Ocupação Vagas Professores Segunda Licenciatura: Percentual de ocupação das vagas para professores em segunda licenciatura no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME8",
+   "texto_antigo": "PA4.ME8. Percentual de ocupação das vagas para professores em segunda licenciatura por autarquia",
+   "codigo_novo": "PA4.ME8",
+   "texto_novo": "PA4.ME8. Taxa Ocupação Vagas Professores Segunda Licenciatura por Autarquia: Percentual de ocupação das vagas para professores em segunda licenciatura por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME9",
+   "texto_antigo": "PA4.ME9. Percentual de ocupação das vagas para grupos prioritários no PROUPE",
+   "codigo_novo": "PA4.ME9",
+   "texto_novo": "PA4.ME9. Taxa Ocupação Vagas Grupos Prioritários: Percentual de ocupação das vagas para grupos prioritários no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME10",
+   "texto_antigo": "PA4.ME10. Percentual de ocupação das vagas para grupos prioritários por autarquia",
+   "codigo_novo": "PA4.ME10",
+   "texto_novo": "PA4.ME10. Taxa Ocupação Vagas Grupos Prioritários por Autarquia: Percentual de ocupação das vagas para grupos prioritários por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME2.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME4.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME5.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME6.FI3.7 Plataforma PROUPE | PR9.FI3.7. | PA4.ME7.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME8.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME9.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA4.ME10.FI3.7 Plataforma PROUPE | PR9.FI3.7",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI3.7 Plataforma PROUPE | PA4.ME2.FI3.7 Plataforma PROUPE | PA4.ME3.FI3.7 Plataforma PROUPE | PA4.ME4.FI3.7 Plataforma PROUPE | PA4.ME5.FI3.7 Plataforma PROUPE | PA4.ME6.FI3.7 Plataforma PROUPE | PA4.ME7.FI3.7 Plataforma PROUPE | PA4.ME8.FI3.7 Plataforma PROUPE | PA4.ME9.FI3.7 Plataforma PROUPE | PA4.ME10.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes: cada uma fica com o código da métrica e a descrição abreviada do catálogo; as linhas de fonte repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.MA1. Análise Descritiva buscando verificar se os percentuais de 20% previstos em lei para grupos prioritários estão sendo atendidos. | PA4.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA1. Análise Descritiva: Método Longitudinal, buscando verificar se os percentuais de 20% previstos em lei para grupos prioritários estão sendo atendidos. | PA4.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE. Moderado",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR9.RI1. | PR9.R5. Informações incompletas ou desatualizadas na fonte PR9.F1 sobre grupos prioritários. | PA4.LIM1. Atualmente o sistema de informação do PROUPE não prevê outros possíveis grupos prioritários.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Médio | PA4.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA4.LI2. Informações incompletas ou desatualizadas na fonte FI3.7 sobre grupos prioritários. | PA4.LI3. Atualmente o sistema de informação do PROUPE não prevê outros possíveis grupos prioritários.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso e de informações incompletas sobre grupos prioritários; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "P5.",
+   "texto_antigo": "P5. Qual a evolução da matrícula em cursos STEM e licenciaturas?",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5. Qual a evolução da matrícula em cursos STEM e licenciaturas?",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código da pergunta corrigido."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PR9.RE.CP2, PR9.RE.MP3, PR9.RE.MP5, PR9.RE.LP3, PR9.RE.LP4]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR9.RE.CP2; PR9.RE.MP3; PR9.RE.MP5; PR9.RE.LP3; PR9.RE.LP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número de bolsistas em cursos STEM por semestre no PROUPE",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Bolsistas STEM: Número de bolsistas em cursos STEM por semestre no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Número de bolsistas em cursos STEM por semestre por autarquia",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Quantidade Bolsistas STEM por Autarquia: Número de bolsistas em cursos STEM por semestre por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PA5.ME3. Percentual de bolsistas em cursos STEM por semestre no PROUPE",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Taxa Bolsistas STEM: Percentual de bolsistas em cursos STEM por semestre no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME4",
+   "texto_antigo": "PA5.ME4. Percentual de bolsistas em cursos STEM por semestre por autarquia",
+   "codigo_novo": "PA5.ME4",
+   "texto_novo": "PA5.ME4. Taxa Bolsistas STEM por Autarquia: Percentual de bolsistas em cursos STEM por semestre por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME5",
+   "texto_antigo": "PA5.ME5. Número de bolsistas em licenciaturas por semestre no PROUPE",
+   "codigo_novo": "PA5.ME5",
+   "texto_novo": "PA5.ME5. Quantidade Bolsistas Licenciaturas: Número de bolsistas em licenciaturas por semestre no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME6",
+   "texto_antigo": "PA5.ME6. Número de bolsistas em licenciaturas por semestre por autarquia",
+   "codigo_novo": "PA5.ME6",
+   "texto_novo": "PA5.ME6. Quantidade Bolsistas Licenciaturas por Autarquia: Número de bolsistas em licenciaturas por semestre por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME7",
+   "texto_antigo": "PA5.ME7. Percentual de bolsistas em licenciaturas por semestre no PROUPE",
+   "codigo_novo": "PA5.ME7",
+   "texto_novo": "PA5.ME7. Taxa Bolsistas Licenciaturas: Percentual de bolsistas em licenciaturas por semestre no PROUPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME8",
+   "texto_antigo": "PA5.ME8. Percentual de bolsistas em licenciaturas por semestre por autarquia",
+   "codigo_novo": "PA5.ME8",
+   "texto_novo": "PA5.ME8. Taxa Bolsistas Licenciaturas por Autarquia: Percentual de bolsistas em licenciaturas por semestre por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME9",
+   "texto_antigo": "PA5.ME9. Número de bolsistas por curso por autarquia por semestre",
+   "codigo_novo": "PA5.ME9",
+   "texto_novo": "PA5.ME9. Quantidade Bolsistas por Curso e Autarquia: Número de bolsistas por curso por autarquia por semestre",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME10",
+   "texto_antigo": "PA5.ME10. Percentual de bolsistas por curso por autarquia por semestre",
+   "codigo_novo": "PA5.ME10",
+   "texto_novo": "PA5.ME10. Taxa Bolsistas por Curso e Autarquia: Percentual de bolsistas por curso por autarquia por semestre",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME11",
+   "texto_antigo": "PA5.ME11. Proporção de bolsistas STEM e licenciatura no total do bolsista por semestre",
+   "codigo_novo": "PA5.ME11",
+   "texto_novo": "PA5.ME11. Taxa Bolsistas STEM e Licenciaturas: Proporção de bolsistas STEM e licenciatura no total do bolsista por semestre",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR9.FI3.7 | PR9.FI3.7 | PA5.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA5.ME4.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PR9.FI3.7 | PR9.FI3.7. | PA5.ME7.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA5.ME8.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PR9.FI3.7 | PA5.ME10.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA5.ME11.FI3.7 Plataforma PROUPE | PR9.FI3.7",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI3.7 Plataforma PROUPE | PA5.ME2.FI3.7 Plataforma PROUPE | PA5.ME3.FI3.7 Plataforma PROUPE | PA5.ME4.FI3.7 Plataforma PROUPE | PA5.ME5.FI3.7 Plataforma PROUPE | PA5.ME6.FI3.7 Plataforma PROUPE | PA5.ME7.FI3.7 Plataforma PROUPE | PA5.ME8.FI3.7 Plataforma PROUPE | PA5.ME9.FI3.7 Plataforma PROUPE | PA5.ME10.FI3.7 Plataforma PROUPE | PA5.ME11.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes: cada uma fica com o código da métrica e a descrição abreviada do catálogo; as linhas de fonte repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA1. Análise Descritiva verificando se o alvo de 70% das vagas para STEM estão sendo atendidos | PA5.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA1. Análise Descritiva: Método Longitudinal, verificando se o alvo de 70% das vagas para STEM estão sendo atendidos | PA5.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE. Moderado",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.RI1",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Médio | PA5.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso à Plataforma PROUPE: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PR9.RE.MP4, PR9.RE.MP5, PR9.RE.LP3, PR9.RE.LP4]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR9.RE.MP4; PR9.RE.MP5; PR9.RE.LP3; PR9.RE.LP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Taxa de conclusão de bolsistas em cursos STEM por autarquia",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Taxa Conclusão Bolsistas STEM por Autarquia: Taxa de conclusão de bolsistas em cursos STEM por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. Taxa de conclusão de não bolsistas em cursos STEM por autarquia",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Taxa Conclusão Não Bolsistas STEM por Autarquia: Taxa de conclusão de não bolsistas em cursos STEM por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME3",
+   "texto_antigo": "PA6.ME3. Taxa de conclusão de bolsistas em licenciaturas por autarquia",
+   "codigo_novo": "PA6.ME3",
+   "texto_novo": "PA6.ME3. Taxa Conclusão Bolsistas Licenciaturas por Autarquia: Taxa de conclusão de bolsistas em licenciaturas por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME4",
+   "texto_antigo": "PA6.ME4. Taxa de conclusão de não bolsistas em licenciaturas por autarquia",
+   "codigo_novo": "PA6.ME4",
+   "texto_novo": "PA6.ME4. Taxa Conclusão Não Bolsistas Licenciaturas por Autarquia: Taxa de conclusão de não bolsistas em licenciaturas por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME5",
+   "texto_antigo": "PA6.ME5. Número de professores concluindo segunda graduação em licenciaturas",
+   "codigo_novo": "PA6.ME5",
+   "texto_novo": "PA6.ME5. Quantidade Professores Concluintes Segunda Licenciatura: Número de professores concluindo segunda graduação em licenciaturas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA6.ME2.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA6.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PR6.FI1 | PR9.FI3.7",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI3.7 Plataforma PROUPE | PA6.ME2.FI3.7 Plataforma PROUPE | PA6.ME3.FI3.7 Plataforma PROUPE | PA6.ME4.FI3.7 Plataforma PROUPE | PA6.ME5.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O prefixo do programa sai; o PR6.FI1 da PA6.ME4 é código de outro programa e ficou FI3.7, como na PA6.ME2; a linha de fonte repetida sai.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE. Moderado",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR9.RI1 | PA6.LIM1. Atualmente o sistema de informação do PROUPE não contém informação sobre os alunos não bolsistas.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Alto | PA6.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA6.LI2. Atualmente o sistema de informação do PROUPE não contém informação sobre os alunos não bolsistas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): o sistema não tem dados dos alunos não bolsistas, base de metade das métricas; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PR9.RE.CP4, PR9.RE.MP4, PR9.RE.LP1]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR9.RE.CP4; PR9.RE.MP4; PR9.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Número de bolsistas concluintes por cursos por autarquia",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Bolsistas Concluintes: Número de bolsistas concluintes por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA7.ME2. Número de não bolsistas concluintes por cursos por autarquia",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Quantidade Não Bolsistas Concluintes: Número de não bolsistas concluintes por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME3",
+   "texto_antigo": "PA7.ME3. Tempo médio de conclusão de bolsistas por cursos por autarquia",
+   "codigo_novo": "PA7.ME3",
+   "texto_novo": "PA7.ME3. Média Tempo Conclusão Bolsistas: Tempo médio de conclusão de bolsistas por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME4",
+   "texto_antigo": "PA7.ME4. Tempo médio de conclusão de não bolsistas por cursos por autarquia",
+   "codigo_novo": "PA7.ME4",
+   "texto_novo": "PA7.ME4. Média Tempo Conclusão Não Bolsistas: Tempo médio de conclusão de não bolsistas por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME5",
+   "texto_antigo": "PA7.ME5. Taxa de conclusão de bolsistas por cursos por autarquia",
+   "codigo_novo": "PA7.ME5",
+   "texto_novo": "PA7.ME5. Taxa Conclusão Bolsistas: Taxa de conclusão de bolsistas por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME6",
+   "texto_antigo": "PA7.ME6. Taxa de conclusão de não bolsistas por curso por autarquia",
+   "codigo_novo": "PA7.ME6",
+   "texto_novo": "PA7.ME6. Taxa Conclusão Não Bolsistas: Taxa de conclusão de não bolsistas por curso por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME7",
+   "texto_antigo": "PA7.ME7. Taxa de evasão semestral de bolsistas por cursos por autarquia",
+   "codigo_novo": "PA7.ME7",
+   "texto_novo": "PA7.ME7. Taxa Evasão Bolsistas: Taxa de evasão semestral de bolsistas por cursos por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME8",
+   "texto_antigo": "PA7.ME8. Taxa de evasão semestral de não bolsistas por curso por autarquia",
+   "codigo_novo": "PA7.ME8",
+   "texto_novo": "PA7.ME8. Taxa Evasão Não Bolsistas: Taxa de evasão semestral de não bolsistas por curso por autarquia",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME9",
+   "texto_antigo": "PA7.ME9. Número de bolsistas desvinculados por semestre segundo o tipo de desvinculação (baixo desempenho acadêmico: coeficiente de aproveitamento e frequência escolar; trancamento e não cumprimento da contrapartida acadêmica)",
+   "codigo_novo": "PA7.ME9",
+   "texto_novo": "PA7.ME9. Quantidade Bolsistas Desvinculados por Tipo: Número de bolsistas desvinculados por semestre segundo o tipo de desvinculação (baixo desempenho acadêmico: coeficiente de aproveitamento e frequência escolar; trancamento e não cumprimento da contrapartida acadêmica)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PR9.FI3.7 | PR9.FI3.7 | PR9.FI3.7 | PR9.FI3.7 | PA7.ME5.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA7.ME6.FI3.7 Plataforma PROUPE | PR9.FI3.7. | PA7.ME7.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PA7.ME8.FI3.7 Plataforma PROUPE | PR9.FI3.7 | PR9.FI3.7",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI3.7 Plataforma PROUPE | PA7.ME2.FI3.7 Plataforma PROUPE | PA7.ME3.FI3.7 Plataforma PROUPE | PA7.ME4.FI3.7 Plataforma PROUPE | PA7.ME5.FI3.7 Plataforma PROUPE | PA7.ME6.FI3.7 Plataforma PROUPE | PA7.ME7.FI3.7 Plataforma PROUPE | PA7.ME8.FI3.7 Plataforma PROUPE | PA7.ME9.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes: cada uma fica com o código da métrica e a descrição abreviada do catálogo; as linhas de fonte repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE. Moderado",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PR9.RI1 | PA7.LIM1. Atualmente o sistema de informação do PROUPE não contém relatório semestral das autarquias com dos alunos, egressos e evadidos.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Alto | PA7.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA7.LI2. Atualmente o sistema de informação do PROUPE não contém relatório semestral das autarquias com dos alunos, egressos e evadidos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): o sistema não tem os dados dos não bolsistas nem o relatório semestral das autarquias; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Percentual de egressos bolsistas trabalhando na mesma região de desenvolvimento após 1 ano da formatura",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Taxa Egressos Trabalhando na Mesma RD: Percentual de egressos bolsistas trabalhando na mesma região de desenvolvimento após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Percentual de egressos bolsistas trabalhando fora da região de desenvolvimento após 1 ano da formatura",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Taxa Egressos Trabalhando Fora da RD: Percentual de egressos bolsistas trabalhando fora da região de desenvolvimento após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME3",
+   "texto_antigo": "PA8.ME3. Percentual de egressos bolsistas trabalhando na área de formação do curso após 1 ano da formatura",
+   "codigo_novo": "PA8.ME3",
+   "texto_novo": "PA8.ME3. Taxa Egressos Trabalhando na Área de Formação: Percentual de egressos bolsistas trabalhando na área de formação do curso após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME4",
+   "texto_antigo": "PA8.ME4. Renda média dos egressos trabalhando após 1 ano da formatura",
+   "codigo_novo": "PA8.ME4",
+   "texto_novo": "PA8.ME4. Média Renda Egressos: Renda média dos egressos trabalhando após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME5",
+   "texto_antigo": "PA8.ME5. Percentual de egressos bolsistas empreendendo na mesma região de desenvolvimento após 1 ano da formatura",
+   "codigo_novo": "PA8.ME5",
+   "texto_novo": "PA8.ME5. Taxa Egressos Empreendendo na Mesma RD: Percentual de egressos bolsistas empreendendo na mesma região de desenvolvimento após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME6",
+   "texto_antigo": "PA8.ME6. Percentual de egressos bolsistas emigrantes para grandes centros urbanos, outra RD ou outros estados após 1 ano da formatura",
+   "codigo_novo": "PA8.ME6",
+   "texto_novo": "PA8.ME6. Taxa Egressos Emigrantes: Percentual de egressos bolsistas emigrantes para grandes centros urbanos, outra RD ou outros estados após 1 ano da formatura",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI3.7 Plataforma PROUPE | PR9.FI1.1 Pesquisa direcionada com os egressos | PA8.ME2.FI3.7 Plataforma PROUPE | PR9.FI3.7 - FI1.1 | PA8.ME3.FI3.7 Plataforma PROUPE | PR9.FI3.7 - FI1.1 | PA8.ME4.FI3.7 Plataforma PROUPE | PR9.FI3.7 - FI1.1 | PA8.ME5.FI3.7 Plataforma PROUPE | PR9.FI3.7 - FI1.1 | PA8.ME6.FI3.7 Plataforma PROUPE | PR9.FI3.7 - FI1.1",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI3.7 Plataforma PROUPE | PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME2.FI3.7 Plataforma PROUPE | PA8.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME3.FI3.7 Plataforma PROUPE | PA8.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME4.FI3.7 Plataforma PROUPE | PA8.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME5.FI3.7 Plataforma PROUPE | PA8.ME5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME6.FI3.7 Plataforma PROUPE | PA8.ME6.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O prefixo do programa sai; «PR9.FI3.7 - FI1.1» são duas fontes, uma por linha (o FI1.1 é a pesquisa com os egressos)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.MA1. Análise Descritiva | PA8.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.MA1. Análise Descritiva: Método Longitudinal | PA8.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PR9. RI7. Dificuldade na atualização dos dados dos egressos para realizar a pesquisa | PA8.LIM1. Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Alto | PA8.LI1. Dificuldade na atualização dos dados dos egressos para realizar a pesquisa | PA8.LI2. Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): depende de pesquisa com egressos ainda sem desenho (levantamento primário); os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Número de atividades educativas, extensão ou científicas e tecnológicas realizadas",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Atividades de Contrapartida: Número de atividades educativas, extensão ou científicas e tecnológicas realizadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2.Número de pessoas beneficiadas pelas atividades educativas, extensão ou científicas e tecnológicas",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Quantidade Pessoas Beneficiadas Contrapartida: Número de pessoas beneficiadas pelas atividades educativas, extensão ou científicas e tecnológicas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME3",
+   "texto_antigo": "PA9.ME3. Número de Projetos científicos, tecnológicos e de inovação desenvolvidos para a comunidade pelos bolsistas.",
+   "codigo_novo": "PA9.ME3",
+   "texto_novo": "PA9.ME3. Quantidade Projetos CT&I para a Comunidade: Número de Projetos científicos, tecnológicos e de inovação desenvolvidos para a comunidade pelos bolsistas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PR9.FI3.7 | PR9.FI3.7 | PR9.FI3.7",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI3.7 Plataforma PROUPE | PA9.ME2.FI3.7 Plataforma PROUPE | PA9.ME3.FI3.7 Plataforma PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O prefixo do programa (PR9.) sai das fontes: cada uma fica com o código da métrica e a descrição abreviada do catálogo; as linhas de fonte repetidas saem."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE. Moderado",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI3.7).",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PR9.RI1 | PA9.LIM1. Pode ser não ser possível identificar outras externalidades destas contrapartidas | PA9.LIM2. Atualmente não está sendo medido o Número de Projetos científicos, tecnológicos e de inovação",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Médio | PA9.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA9.LI2. Pode não ser possível identificar outras externalidades destas contrapartidas | PA9.LI3. Atualmente não está sendo medido o Número de Projetos científicos, tecnológicos e de inovação",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): parte das métricas (projetos para a comunidade) ainda não é medida; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de egressos bolsistas trabalhando em setores econômicos estratégicos na RD da autarquia de formação",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Egressos Setores Estratégicos na RD: Número de egressos bolsistas trabalhando em setores econômicos estratégicos na RD da autarquia de formação",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PR9.FI3.7 - FI1.1",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI3.7 Plataforma PROUPE | PA10.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O prefixo do programa sai; «PR9.FI3.7 - FI1.1» são duas fontes, uma por linha."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ES. EEspera-se identificar como o PROUPE pode apoiar no fortalecimento de cadeias produtivas relevantes nas diversas regiões de Pernambuco | PA10.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ES. Espera-se identificar como o PROUPE pode apoiar no fortalecimento de cadeias produtivas relevantes nas diversas regiões de Pernambuco | PA10.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "P10.CE. Alto",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.RI{1,7} | PA10.LIM1. Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Alto | PA10.LI1. Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE. | PA10.LI2. Dificuldade na atualização dos dados dos egressos para realizar a pesquisa | PA10.LI3. Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): depende de pesquisa com egressos ainda sem desenho (levantamento primário); os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P136"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[PR9.RE.MP1]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PR9.RE.MP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Associação a conferir: a PA8 parece medir RE.MP6/RE.LP6; PA9 e PA10 também (RE.LP5; RE.LP2 ou RE.MP6), que estão sem pergunta.",
+   "pendencia": "P137"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 19,
+  "paginas_depois": 20,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 343 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido tinha 6 comentários do squad, mantidos. O documento novo tem mais 7, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "As métricas ganharam título em itálico proposto pela modelagem (P136). Códigos corrigidos: a PA1.ME5 que estava na PA2 passou a PA2.ME5, P5 a PA5 e P10.CE a PA10.CE.",
+  "O prefixo PR9. saiu das fontes, que ficaram uma por linha, com a descrição do catálogo; as linhas repetidas saíram. O PR6.FI1 da PA6.ME4, código de outro programa, ficou FI3.7 (P136).",
+  "Métodos com o código e o nome do Quadro 9; nos MA1 com explicação, o texto do squad segue o nome.",
+  "Custos pelo Quadro 10 («Moderado» não é classe): Baixo onde só há a Plataforma PROUPE, Médio na PA3, Alto na PA8 e na PA10. Risco pelo Quadro 11: Alto na PA6, PA7, PA8 e PA10, Médio nas demais (P136).",
+  "Os riscos (PR9.RI1...) passaram a limitações (LI), com as referências escritas por extenso.",
+  "As associações da PA8, PA9 e PA10 e os resultados sem pergunta (RE.MP6, RE.LP2, RE.LP5, RE.LP6) ficam para o squad (P137), assim como as fórmulas genéricas da PA4 e da PA5 e as médias sem fórmula (P138).",
+  "Os seis comentários do squad ficaram."
+ ]
+}

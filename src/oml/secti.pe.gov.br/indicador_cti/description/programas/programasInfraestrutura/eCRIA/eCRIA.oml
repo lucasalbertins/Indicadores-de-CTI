@@ -39,7 +39,6 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:descricao "Foi criado para fomentar a cultura da inovação e do empreendedorismo criativo entre estudantes da rede pública estadual de ensino médio e técnico de Pernambuco, através da criação de ambientes de aprendizagem colaborativos e inovadores"
 		base:id "PR5"
 		programa:temCanvas CanvasPR5
-		// plano antigo, mantido até o plano novo ser modelado
 		programa:temPlanoAvaliacao PA_eCRIA:PAV1
 	]
 

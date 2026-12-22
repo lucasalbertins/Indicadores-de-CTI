@@ -1,0 +1,291 @@
+{
+ "programa": "Parqtel",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação do C.A.T. PARQTEL - Padronizado",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação do C.A.T. PARQTEL - Padronizado [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PR1.RE.CP1; PR1.RE.CP5; PR1.RE.CP8]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR32.RE.CP1; PR32.RE.CP5; PR32.RE.CP8]",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.LI. Possível subnotificação ou ausência de padronização nos registros de horas operacionais dos equipamentos antes da implantação integral dos softwares de gestão laboratorial.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.LI1. Possível subnotificação ou ausência de padronização nos registros de horas operacionais dos equipamentos antes da implantação integral dos softwares de gestão laboratorial.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PR1.RE.CP2; PR1.RE.MP1; PR1.RE.MP6]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR32.RE.CP2; PR32.RE.MP1; PR32.RE.MP6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.LI. A análise descritiva monitora a expansão do atendimento e atração física/virtual, mas não isola o efeito de fatores econômicos externos na decisão de instalação das empresas.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.LI1. A análise descritiva monitora a expansão do atendimento e atração física/virtual, mas não isola o efeito de fatores econômicos externos na decisão de instalação das empresas.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PR1.RE.CP3; PR1.RE.CP6; PR1.RE.CP7; PR1.RE.MP2; PR1.RE.MP7]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR32.RE.CP3; PR32.RE.CP6; PR32.RE.CP7; PR32.RE.MP2; PR32.RE.MP7]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.LI. Acordos de cooperação guarda-chuva podem não refletir imediatamente projetos de P,D&I ativos sem o cruzamento detalhado dos planos de trabalho nos relatórios técnicos.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.LI1. Acordos de cooperação guarda-chuva podem não refletir imediatamente projetos de P,D&I ativos sem o cruzamento detalhado dos planos de trabalho nos relatórios técnicos.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PR1.RE.CP4]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR32.RE.CP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.LI. A métrica mensura o volume e a eficiência terminal das capacitações (certificação), mas não captura isoladamente a absorção imediata das competências no ambiente produtivo.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.LI1. A métrica mensura o volume e a eficiência terminal das capacitações (certificação), mas não captura isoladamente a absorção imediata das competências no ambiente produtivo.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PR1.RE.CP9]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR32.RE.CP9]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.LI. Defasagens temporais entre a aprovação do recurso em editais de fomento (regime de competência) e o efetivo desembolso financeiro (regime de caixa) podem gerar oscilações anuais no índice.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.LI1. Defasagens temporais entre a aprovação do recurso em editais de fomento (regime de competência) e o efetivo desembolso financeiro (regime de caixa) podem gerar oscilações anuais no índice.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PR1.RE.MP3; PR1.RE.MP4; PR1.RE.LP5]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR32.RE.MP3; PR32.RE.MP4; PR32.RE.LP5]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.LI. A mensuração da adoção comercial e de contratos de transferência de know-how não averbados no INPI depende de levantamento primário junto às empresas beneficiadas, estando sujeita a viés de resposta e cláusulas de sigilo industrial.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.LI1. A mensuração da adoção comercial e de contratos de transferência de know-how não averbados no INPI depende de levantamento primário junto às empresas beneficiadas, estando sujeita a viés de resposta e cláusulas de sigilo industrial.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PR1.RE.MP5; PR1.RE.LP4]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR32.RE.MP5; PR32.RE.LP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.LI. Startups em estágio inicial frequentemente contratam colaboradores via pessoa jurídica (PJ) ou bolsas de fomento, o que pode subestimar o crescimento do quadro de pessoal quando medido exclusivamente via vínculos celetistas na RAIS/CAGED.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.LI1. Startups em estágio inicial frequentemente contratam colaboradores via pessoa jurídica (PJ) ou bolsas de fomento, o que pode subestimar o crescimento do quadro de pessoal quando medido exclusivamente via vínculos celetistas na RAIS/CAGED.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[PR1.RE.MP9]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PR32.RE.MP9]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.LI. A rotatividade decorrente do encerramento natural de vigência de bolsas temporárias deve ser isolada da evasão precoce para o mercado privado na interpretação do indicador.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.LI1. A rotatividade decorrente do encerramento natural de vigência de bolsas temporárias deve ser isolada da evasão precoce para o mercado privado na interpretação do indicador.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "[PR1.RE.LP1; PR1.RE.LP2; PR1.RE.LP6]",
+   "codigo_novo": "PA9",
+   "texto_novo": "[PR32.RE.LP1; PR32.RE.LP2; PR32.RE.LP6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.LI. Pesquisadores usuários de laboratórios multiusuários podem omitir o agradecimento formal (acknowledgment) ao C.A.T. PARQTEL no texto dos artigos, exigindo cruzamento nominal de CPFs dos usuários cadastrados com a Plataforma Lattes e Scopus.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.LI1. Pesquisadores usuários de laboratórios multiusuários podem omitir o agradecimento formal (acknowledgment) ao C.A.T. PARQTEL no texto dos artigos, exigindo cruzamento nominal de CPFs dos usuários cadastrados com a Plataforma Lattes e Scopus.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "[PR1.RE.MP8; PR1.RE.LP3; PR1.RE.LP7; PR1.RE.LP8; PR1.RE.LP9]",
+   "codigo_novo": "PA10",
+   "texto_novo": "[PR32.RE.MP8; PR32.RE.LP3; PR32.RE.LP7; PR32.RE.LP8; PR32.RE.LP9]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa trocado por PR32.",
+   "pendencia": "P110"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.LI. O pareamento econométrico (PSM com Dados em Painel) controla características observáveis (CNAE, porte, localização prévia), mas choques macroeconômicos setoriais ou políticas fiscais simultâneas podem influenciar o desempenho das indústrias tratadas.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.LI1. O pareamento econométrico (PSM com Dados em Painel) controla características observáveis (CNAE, porte, localização prévia), mas choques macroeconômicos setoriais ou políticas fiscais simultâneas podem influenciar o desempenho das indústrias tratadas.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9.ME3",
+   "texto_antigo": "PA9.ME3.FI3.8 DGP (CNPq/MCTI)",
+   "codigo_novo": "PA9.ME3",
+   "texto_novo": "PA9.ME3.FI3.8 DGP (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "O FI3.8 está no catálogo de 07/07/2026, mas não tem instância na ontologia; entra quando a modelagem incluir o DGP.",
+   "pendencia": "G6"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 26,
+  "paginas_depois": 26,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 74 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 2, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "O plano usava o PR1, que na ontologia é o PBPG; os colchetes dos resultados passaram ao PR32, número provisório do Parqtel (P110).",
+  "As limitações passaram ao padrão PAn.LIk.",
+  "O FI3.8 (DGP, CNPq/MCTI) está no catálogo, mas ainda não tem instância na ontologia; o documento fica como está, e a inclusão é a pendência G6.",
+  "O restante já seguia o catálogo: títulos, fontes, métodos, custos e riscos não mudaram."
+ ]
+}

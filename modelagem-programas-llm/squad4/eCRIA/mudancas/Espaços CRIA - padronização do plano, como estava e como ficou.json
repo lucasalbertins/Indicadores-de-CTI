@@ -1,0 +1,1199 @@
+{
+ "programa": "Espaços CRIA",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação do ECRIA_final_ajustado",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação do ECRIA_final_ajustado [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Número de espaços planejados estratificados por IDHM e RD;",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Espaços Planejados: Número de espaços planejados estratificados por IDHM e RD;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. Número de espaços em processo de implantação estratificados por IDHM e RD;",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Quantidade Espaços em Implantação: Número de espaços em processo de implantação estratificados por IDHM e RD;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME3",
+   "texto_antigo": "PA1.ME3. Número de espaços implantados e operacionais estratificados por IDHM e RD;",
+   "codigo_novo": "PA1.ME3",
+   "texto_novo": "PA1.ME3. Quantidade Espaços Implantados Operacionais: Número de espaços implantados e operacionais estratificados por IDHM e RD;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME{1,2,3}.FI2.9 Relatório de atividade de acompanhamento da plataforma de CT&I de acompanhamento de implantação dos ECRIA; | PA1.ME{1,2,3}.FI5.1 Painel do IDHM por município no Atlas do Desenvolvimento Humano no Brasil; | PA1.ME{1,2,3}.FI5.2 Base de dados de município do estado de Pernambuco (http://www.bde.pe.gov.br/)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.9 Relatórios Técnicos do Programa | PA1.ME2.FI2.9 Relatórios Técnicos do Programa | PA1.ME3.FI2.9 Relatórios Técnicos do Programa | PA1.ME1.FI5.1 Painel do IDHM | PA1.ME2.FI5.1 Painel do IDHM | PA1.ME3.FI5.1 Painel do IDHM | PA1.ME1.FI5.2 Base de Dados do Estado de Pernambuco (BDE) | PA1.ME2.FI5.2 Base de Dados do Estado de Pernambuco (BDE) | PA1.ME3.FI5.2 Base de Dados do Estado de Pernambuco (BDE)",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA4. MÉTODO DE AVALIAÇÃO:",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE. Moderado",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 3 fontes secundárias (FI2.9, FI5.1, FI5.2).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.R1. Falta de acesso à fonte FI1 para obtenção de informações atualizadas de cada ECRIA. | PA1.R2. Dificuldades com entregas por fornecedores vencedores de licitações",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Médio | PA1.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA1.LI2. Dificuldades com entregas por fornecedores vencedores de licitações",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso à fonte e de atraso de fornecedores: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Carga horária semanal de uso do espaço CRIA;",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Carga Horária Semanal Uso ECRIA: Carga horária semanal de uso do espaço CRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Taxa mensal de ocupação média de pessoas;",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Taxa Ocupação Mensal ECRIA: Taxa mensal de ocupação média de pessoas;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.M3. Número de alunos diferentes que utilizam o espaço CRIA por mês;",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Quantidade Alunos Usuários ECRIA: Número de alunos diferentes que utilizam o espaço CRIA por mês;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido para PA2.ME3; título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME4",
+   "texto_antigo": "PA2.ME4. Número de colaborações com parceiros externos participando de atividades nos espaços CRIA por semestre;",
+   "codigo_novo": "PA2.ME4",
+   "texto_novo": "PA2.ME4. Quantidade Colaborações Parceiros Externos: Número de colaborações com parceiros externos participando de atividades nos espaços CRIA por semestre;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME{1,2,3,4}.FI2.9 Relatório de acompanhamento mensal de operação dos ECRIAs gerado pelo coordenador responsável (dados primários)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.9 Relatórios Técnicos do Programa | PA2.ME2.FI2.9 Relatórios Técnicos do Programa | PA2.ME3.FI2.9 Relatórios Técnicos do Programa | PA2.ME4.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES. ESCOPO: Espera-se identificar se os ECRIAs e os equipamentos (GL: Ativos tangíveis) estão sendo usados com frequência e por um número diverso de pessoas | PA2.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI4 para obter informações sobre uso do ECRIA; | (2) Analisar relatórios de operação para quantificar a carga horária de uso e o alcance de usuários, aplicando regressão em painel para avaliar a frequência de utilização dos ativos.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar se os ECRIAs e os equipamentos estão sendo usados com frequência e por um número diverso de pessoas | PA2.MA4. Método Econométrico: Dados em Painel | Analisar relatórios de operação para quantificar a carga horária de uso e o alcance de usuários, aplicando regressão em painel para avaliar a frequência de utilização dos ativos.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE. Alto",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.R3. Falta de acesso à fonte FI4 para obtenção de informações mensais atualizadas de cada ECRIA. | PA2.LI1. Alguns ECRIAs podem ter restrições de horário e ou de disponibilidade de pessoas",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Médio | PA2.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA. | PA2.LI2. Alguns ECRIAs podem ter restrições de horário e ou de disponibilidade de pessoas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso ao relatório mensal: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Percentual de espaços com problemas reportados:",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Taxa Espaços com Problemas Operacionais: Percentual de espaços com problemas reportados:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Valor do déficit de recursos humanos para atividades fins;",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Déficit RH Atividades Fim: Valor do déficit de recursos humanos para atividades fins;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Valor do déficit de recursos humanos para suporte administrativo e de infraestrutura;",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Déficit RH Suporte Administrativo Infraestrutura: Valor do déficit de recursos humanos para suporte administrativo e de infraestrutura;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Percentual de equipamentos de atividade fim necessitando de manutenção;",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Taxa Equipamentos Atividade Fim em Manutenção: Percentual de equipamentos de atividade fim necessitando de manutenção;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME5",
+   "texto_antigo": "PA3.ME5. Número de equipamentos de infraestrutura básica necessitando de manutenção (por tipo, e.g. ar condicionado, mobiliário);",
+   "codigo_novo": "PA3.ME5",
+   "texto_novo": "PA3.ME5. Quantidade Equipamentos Infraestrutura em Manutenção: Número de equipamentos de infraestrutura básica necessitando de manutenção (por tipo, e.g. ar condicionado, mobiliário);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME{1,2,3,4,5}.FI2.9 | PA3.ME{1,2,3,4,5}.FI2.4",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.9 Relatórios Técnicos do Programa | PA3.ME2.FI2.9 Relatórios Técnicos do Programa | PA3.ME3.FI2.9 Relatórios Técnicos do Programa | PA3.ME4.FI2.9 Relatórios Técnicos do Programa | PA3.ME5.FI2.9 Relatórios Técnicos do Programa | PA3.ME1.FI2.4 Portal da Transparência de Pernambuco | PA3.ME2.FI2.4 Portal da Transparência de Pernambuco | PA3.ME3.FI2.4 Portal da Transparência de Pernambuco | PA3.ME4.FI2.4 Portal da Transparência de Pernambuco | PA3.ME5.FI2.4 Portal da Transparência de Pernambuco",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES ESCOPO: Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços. | PA3.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI4, FI5 para obter informações sobre uso do ECRIA; | (2 ) Mapear problemas de manutenção e déficit de recursos humanos por meio de dados operacionais e orçamentários, realizando análise transversal das barreiras reportadas.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços. | PA3.MA4. Método Econométrico: Dados em Painel | Mapear problemas de manutenção e déficit de recursos humanos por meio de dados operacionais e orçamentários, realizando análise transversal das barreiras reportadas.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE. Alto",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI2.9, FI2.4).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.R3. | PA3.R4. Falta de acompanhamento adequado dos problemas operacionais do ECRIA | PA3.R5. Orçamento limitado e falta de planejamento para manutenção e atualização | PA3.R6. Falta de acesso à fonte FI5 para obtenção de informações de despesas de capital para manutenção do ECRIA. | PA3.LI1. Morosidade no processo de aquisição e contratação do estado.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Médio | PA3.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA. | PA3.LI2. Falta de acompanhamento adequado dos problemas operacionais do ECRIA | PA3.LI3. Orçamento limitado e falta de planejamento para manutenção e atualização | PA3.LI4. Falta de acesso à fonte FI2.4 para obtenção de informações de despesas de capital para manutenção do ECRIA. | PA3.LI5. Morosidade no processo de aquisição e contratação do estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acompanhamento dos problemas e de acesso às fontes: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Taxa de retenção de alunos que participaram de programas no ECRIA:",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Taxa Retenção Alunos Participantes ECRIA: Taxa de retenção de alunos que participaram de programas no ECRIA:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2 Taxa de alunos que não participaram de programas no ECRIA;",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Taxa Alunos Não Participantes ECRIA: Taxa de alunos que não participaram de programas no ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME3",
+   "texto_antigo": "PA4.ME3. Taxa de redução na evasão das escolas em geral usando dados do INEP considerando presença ou não do ECRIA:",
+   "codigo_novo": "PA4.ME3",
+   "texto_novo": "PA4.ME3. Taxa Redução Evasão Escolas ECRIA: Taxa de redução na evasão das escolas em geral usando dados do INEP considerando presença ou não do ECRIA:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.8 Base de dados de acompanhamento acadêmico da escola | PA4.ME2.FI6. | PA4.ME3.FI6. | PA4.ME3.FI3.5 Base de dados INEP",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | Fonte sem código no catálogo: Base de dados do INEP sobre evasão na educação básica",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Uma fonte por linha; o FI6 (base da escola, nos passos do método) é o FI2.8. O FI3.5 é o Censo do Ensino Superior: a base do INEP sobre evasão escolar não tem código no catálogo e fica como fonte sem código.",
+   "pendencia": "P135"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES ESCOPO: Espera-se identificar o impacto dos ECRIA na retenção de alunos nas escolas | PA4.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI6 e FI7 para obter informações sobre evasão; | (2)Avaliar o impacto na retenção estudantil comparando indicadores acadêmicos internos e do INEP entre escolas participantes e grupos de controle.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se identificar o impacto dos ECRIA na retenção de alunos nas escolas | PA4.MA4. Método Econométrico: Dados em Painel | Avaliar o impacto na retenção estudantil comparando indicadores acadêmicos internos e do INEP entre escolas participantes e grupos de controle.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE. Moderado",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "«Moderado» não é classe do Quadro 10; pelo quadro: 2 fontes secundárias (FI2.8, fonte sem código).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.R7. Não conseguir dados detalhados de escolas que não estão no Programa ECRIA | PA4.LI1. Imprecisão no conceito de evasão escolar, podendo incluir alunos que estão matriculados mas não frequentam a escola ou não se dedicam às atividades.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Alto | PA4.LI1. Não conseguir dados detalhados de escolas que não estão no Programa ECRIA | PA4.LI2. Imprecisão no conceito de evasão escolar, podendo incluir alunos que estão matriculados mas não frequentam a escola ou não se dedicam às atividades.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): os dados das escolas sem o programa (grupo de comparação) podem não estar disponíveis; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número de alunos envolvidos no desenvolvimento de projetos STEM+C no ECRIA;",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Alunos Projetos STEM+C: Número de alunos envolvidos no desenvolvimento de projetos STEM+C no ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Número de projetos aprovados por agências de fomento;",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Quantidade Projetos Aprovados Agências de Fomento: Número de projetos aprovados por agências de fomento;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PA5.ME3. Percentual de colaboradores satisfeitos com o programa na pesquisa periódica de satisfação:",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Taxa Satisfação Colaboradores: Percentual de colaboradores satisfeitos com o programa na pesquisa periódica de satisfação:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME4",
+   "texto_antigo": "PA5.ME4. Percentual de egressos que ingressaram em cursos superiores na área de STEM+C usando dados do SISU/ENEM:",
+   "codigo_novo": "PA5.ME4",
+   "texto_novo": "PA5.ME4. Taxa Ingresso Egressos Cursos STEM+C: Percentual de egressos que ingressaram em cursos superiores na área de STEM+C usando dados do SISU/ENEM:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI4 | PA5.ME2.FI4 | PA5.ME3.FI1.1 Pesquisa de satisfação semestral | PA5.ME4.FI4. | PA5.ME4.FI3.6 Dados de matrículas no SISU/ENEM e SSA/UPE",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.9 Relatórios Técnicos do Programa | PA5.ME2.FI2.9 Relatórios Técnicos do Programa | PA5.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME4.FI2.9 Relatórios Técnicos do Programa | PA5.ME4.FI3.6 SISU/ENEM (INEP/MEC) | Fonte sem código no catálogo: Dados de matrículas no SSA/UPE",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Uma fonte por linha; o FI4 (relatório de operação, nos passos do método) é o FI2.9. O SSA/UPE não tem código no catálogo e fica como fonte sem código.",
+   "pendencia": "P135"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES ESCOPO: Espera-se identificar como o interesse nas áreas STEM+C está evoluindo ao longo do tempo | PA5.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI4, FI8 e FI9 para obter informações sobre interesse nas áreas de STEM+C; | (2) Mensurar o engajamento em áreas tecnológicas através de pesquisas de satisfação e acompanhamento de egressos em cursos superiores via SISU/ENEM.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se identificar como o interesse nas áreas STEM+C está evoluindo ao longo do tempo | PA5.MA4. Método Econométrico: Dados em Painel | Mensurar o engajamento em áreas tecnológicas através de pesquisas de satisfação e acompanhamento de egressos em cursos superiores via SISU/ENEM.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.R3 | PA5.R8. Dificuldade na implementação da pesquisa periódica de satisfação FI8 | PA5.LI1. Dificuldade em mapear todas as matrículas em nível superior",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Alto | PA5.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA. | PA5.LI2. Dificuldade na implementação da pesquisa periódica de satisfação FI1.1 | PA5.LI3. Dificuldade em mapear todas as matrículas em nível superior",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): depende de pesquisa de satisfação ainda a implantar (levantamento primário); os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Variação nas notas antes/depois (benchmark contrafactual com grupo de controle).",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Variação Notas Avaliações Educacionais: Variação nas notas antes/depois (benchmark contrafactual com grupo de controle).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.8",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES ESCOPO: Espera-se identificar o percentual de variação nas notas antes/depois (benchmark com grupo de controle). | PA6.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI6 para obter informações sobre evolução das notas de avaliação; | (2) Comparar a evolução do desempenho no IDEB e SAEPE das escolas contempladas frente a grupos de controle utilizando métodos estatísticos de regressão.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se identificar o percentual de variação nas notas antes/depois (benchmark com grupo de controle). | PA6.MA4. Método Econométrico: Dados em Painel | Comparar a evolução do desempenho no IDEB e SAEPE das escolas contempladas frente a grupos de controle utilizando métodos estatísticos de regressão.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.R7 | PA6.LI1. Dificuldade em definir de forma justa o grupo de controle",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Alto | PA6.LI1. Não conseguir dados detalhados de escolas que não estão no Programa ECRIA | PA6.LI2. Dificuldade em definir de forma justa o grupo de controle",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): os dados das escolas sem o programa (grupo de comparação) podem não estar disponíveis; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Número de docentes capacitados por ano por escola com ECRIA;",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Docentes Capacitados: Número de docentes capacitados por ano por escola com ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA7.ME2. Percentual de docentes capacitados por ano por escola com ECRIA:",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Taxa Docentes Capacitados: Percentual de docentes capacitados por ano por escola com ECRIA:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME3",
+   "texto_antigo": "PA7.ME3. Número de competências por docente capacitado por ECRIA.",
+   "codigo_novo": "PA7.ME3",
+   "texto_novo": "PA7.ME3. Quantidade Competências por Docente Capacitado: Número de competências por docente capacitado por ECRIA.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME{1,2,3}.FI2.9  Relatório de capacitação de docentes (GL: treinamento de funcionários) do ECRIA, incluindo capacitações específicas ou providas pela EGAPE",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.9 Relatórios Técnicos do Programa | PA7.ME2.FI2.9 Relatórios Técnicos do Programa | PA7.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES ESCOPO: Espera-se identificar como os professores estão sendo capacitados | PA7.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI10 para obter informações sobre capacitação dos docentes envolvidos nos ECRIA; | (2) Quantificar o progresso da formação de professores em tecnologias 4.0 e metodologias ativas com base em relatórios técnicos de capacitação",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Espera-se identificar como os professores estão sendo capacitados | PA7.MA4. Método Econométrico: Dados em Painel | Quantificar o progresso da formação de professores em tecnologias 4.0 e metodologias ativas com base em relatórios técnicos de capacitação",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE. Alto",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.R9. Falta de acesso à fonte FI10 para obtenção de informações atualizadas de cada ECRIA. | PA7.LI1. Limitação de mapeamento fora de capacitação específica para ECRIA ou providas pela EGAPE",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Médio | PA7.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA7.LI2. Limitação de mapeamento fora de capacitação específica para ECRIA ou providas pela EGAPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso ao relatório de capacitação: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Índice de avaliação de softskills via instrumento de avaliação com questões específicas (inspirado no PISA).",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Índice Soft Skills Alunos: Índice de avaliação de softskills via instrumento de avaliação com questões específicas (inspirado no PISA).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI1.1. Instrumento de avaliação com questões específicas",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES. ESCOPO: Espera-se identificar a evolução no desenvolvimento de softskills dos alunos envolvidos nos espaços ECRIA | PA8.MA1. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI11 para obter informações sobre desenvolvimento de softskills; | (2) Monitorar o desenvolvimento de competências socioemocionais nos alunos mediante aplicação de instrumentos de avaliação inspirados em padrões internacionais como o PISA.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se identificar a evolução no desenvolvimento de softskills dos alunos envolvidos nos espaços ECRIA | PA8.MA1. Análise Descritiva: Método Longitudinal | Monitorar o desenvolvimento de competências socioemocionais nos alunos mediante aplicação de instrumentos de avaliação inspirados em padrões internacionais como o PISA.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.R10. Baixa adesão no processo de avaliação ou preenchimento do instrumento com pouca atenção por parte dos alunos | PA8.LI1. Necessidade de especialistas para delinear e acompanhar FI11.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Alto | PA8.LI1. Baixa adesão no processo de avaliação ou preenchimento do instrumento com pouca atenção por parte dos alunos | PA8.LI2. Necessidade de especialistas para delinear e acompanhar FI1.1.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): depende de instrumento de avaliação aplicado aos alunos (levantamento primário); os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Número de protótipos/produtos por ECRIA com formação de parceria ou com registro de propriedade intelectual.",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Protótipos Produtos com Parceria ou PI: Número de protótipos/produtos por ECRIA com formação de parceria ou com registro de propriedade intelectual.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI2.9 Relatório de empreendedorismo dos ECRIA (dados primários)",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ES. ESCOPO: Espera-se identificar quais produtos estão sendo desenvolvidos nos ECRIAs | PA9.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI12 para obter informações sobre protótipos/produtos; | (2) Identificar a produção de soluções inovadoras através do rastreamento de parcerias firmadas e registros de propriedade intelectual gerados nos espaços.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ES. Espera-se identificar quais produtos estão sendo desenvolvidos nos ECRIAs | PA9.MA4. Método Econométrico: Dados em Painel | Identificar a produção de soluções inovadoras através do rastreamento de parcerias firmadas e registros de propriedade intelectual gerados nos espaços.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE. Alto",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.R11. Falta de acesso à fonte FI12 para obtenção de informações atualizadas de cada ECRIA. | PA9.LI1. Compreensão limitada do que é um protótipo/produto inovador.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Médio | PA9.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA9.LI2. Compreensão limitada do que é um protótipo/produto inovador.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso ao relatório de empreendedorismo: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de startups criadas com CNPJ até dois anos de formação do estudante;",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Startups Criadas Egressos: Número de startups criadas com CNPJ até dois anos de formação do estudante;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME2",
+   "texto_antigo": "PA10.ME2. Número de startups que continuam em operação até cinco anos de formação do estudante;",
+   "codigo_novo": "PA10.ME2",
+   "texto_novo": "PA10.ME2. Quantidade Startups Ativas Cinco Anos: Número de startups que continuam em operação até cinco anos de formação do estudante;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ME{1,2}.FI2.9",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI2.9 Relatórios Técnicos do Programa | PA10.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ES. ESCOPO: Espera-se identificar startups criadas nos ECRIAs e que se mantém em um período de 5 anos | PA10.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI12 para obter informações sobre protótipos/produtos; | (2) Rastrear a criação e a taxa de sobrevivência de startups e iniciativas empreendedoras criadas por egressos em um horizonte de até cinco anos.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ES. Espera-se identificar startups criadas nos ECRIAs e que se mantém em um período de 5 anos | PA10.MA4. Método Econométrico: Dados em Painel | Rastrear a criação e a taxa de sobrevivência de startups e iniciativas empreendedoras criadas por egressos em um horizonte de até cinco anos.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.CE. Alto",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.R11. | PA10.LI1. Dificuldade em manter informações de startups criadas ao longo dos anos.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Alto | PA10.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA10.LI2. Dificuldade em manter informações de startups criadas ao longo dos anos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): exige acompanhar egressos por até cinco anos, dado que ainda não é coletado; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME1",
+   "texto_antigo": "PA11.ME1. Número de ECRIA em áreas de vulnerabilidade;",
+   "codigo_novo": "PA11.ME1",
+   "texto_novo": "PA11.ME1. Quantidade ECRIA Áreas Vulnerabilidade: Número de ECRIA em áreas de vulnerabilidade;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME2",
+   "texto_antigo": "PA11.ME2. Número de projetos sociais gerados focados em comunidades em vulnerabilidade;",
+   "codigo_novo": "PA11.ME2",
+   "texto_novo": "PA11.ME2. Quantidade Projetos Sociais Comunidades Vulneráveis: Número de projetos sociais gerados focados em comunidades em vulnerabilidade;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME3",
+   "texto_antigo": "PA11.ME3. Número de alunos de comunidades em vulnerabilidade envolvidos em atividades no ECRIA;",
+   "codigo_novo": "PA11.ME3",
+   "texto_novo": "PA11.ME3. Quantidade Alunos Vulnerabilidade Atividades ECRIA: Número de alunos de comunidades em vulnerabilidade envolvidos em atividades no ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME4",
+   "texto_antigo": "PA11.ME4. Número de alunos de comunidades em vulnerabilidade envolvidos em projetos inovadores no ECRIA.",
+   "codigo_novo": "PA11.ME4",
+   "texto_novo": "PA11.ME4. Quantidade Alunos Vulnerabilidade Projetos Inovadores: Número de alunos de comunidades em vulnerabilidade envolvidos em projetos inovadores no ECRIA.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ME{1,2,3,4}.FI2.9",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ME1.FI2.9 Relatórios Técnicos do Programa | PA11.ME2.FI2.9 Relatórios Técnicos do Programa | PA11.ME3.FI2.9 Relatórios Técnicos do Programa | PA11.ME4.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ES. ESCOPO: Espera-se identificar como os ECRIAs estão impactando em comunidades sob situação de vulnerabilidade; | PA11.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI4 e FI12 para obter informações sobre as ações de vulnerabilidade; | (2) Analisar o alcance social do programa monitorando o envolvimento de comunidades vulneráveis em projetos e atividades de inovação.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ES. Espera-se identificar como os ECRIAs estão impactando em comunidades sob situação de vulnerabilidade; | PA11.MA4. Método Econométrico: Dados em Painel | Analisar o alcance social do programa monitorando o envolvimento de comunidades vulneráveis em projetos e atividades de inovação.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.CE. Alto",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.R11. | PA11.LI1. Dificuldade em mapear todas as pessoas beneficiadas em situação de vulnerabilidade por ser uma questão relacionada com autodeclaração.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.RI. Médio | PA11.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA11.LI2. Dificuldade em mapear todas as pessoas beneficiadas em situação de vulnerabilidade por ser uma questão relacionada com autodeclaração.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso ao relatório: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "[[PR11.RE.MP3]",
+   "codigo_novo": "PA12",
+   "texto_novo": "[PR11.RE.MP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Colchete duplicado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME1",
+   "texto_antigo": "PA12.ME1. Percentual de mulheres envolvidas em atividades no ECRIA;",
+   "codigo_novo": "PA12.ME1",
+   "texto_novo": "PA12.ME1. Taxa Mulheres Atividades ECRIA: Percentual de mulheres envolvidas em atividades no ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME2",
+   "texto_antigo": "PA12.ME2. Percentual de mulheres envolvidas em projetos inovadores no ECRIA;",
+   "codigo_novo": "PA12.ME2",
+   "texto_novo": "PA12.ME2. Taxa Mulheres Projetos Inovadores: Percentual de mulheres envolvidas em projetos inovadores no ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ME{1,2}.FI2.9",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ME1.FI2.9 Relatórios Técnicos do Programa | PA12.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI4 para obter informações sobre gênero no uso do ECRIA; | (2) Avaliar a disparidade de gênero monitorando o percentual de participação feminina em atividades operacionais e projetos de PD&I.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.MA4. Método Econométrico: Dados em Painel | Avaliar a disparidade de gênero monitorando o percentual de participação feminina em atividades operacionais e projetos de PD&I.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.CE. Alto",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.R2 | PA12.LI1. Falta de registro de gênero em projetos inovadores",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.RI. Médio | PA12.LI1. Dificuldades com entregas por fornecedores vencedores de licitações | PA12.LI2. Falta de registro de gênero em projetos inovadores",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): o gênero não é registrado em todos os projetos: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME1",
+   "texto_antigo": "PA13.ME1. Percentual de egressos empregados em STEM+C ao longo dos anos:",
+   "codigo_novo": "PA13.ME1",
+   "texto_novo": "PA13.ME1. Taxa Empregabilidade Egressos STEM+C: Percentual de egressos empregados em STEM+C ao longo dos anos:",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ME1.FI1.1 Pesquisa baseada em amostras com consulta no RAIS/CAGED",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA13.ME1.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "A pesquisa por amostra é o FI1.1; a consulta à RAIS/CAGED é o FI2.2, que entrou como segunda fonte.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ES. ESCOPO: Espera-se identificar se a política está direcionando alunos para carreiras STEM+C de forma efetiva, comparando participantes do ECRIA e do grupo de controle (não participantes). | PA13.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI13 semestralmente com amostras de ex-bolsistas e ex-alunos não bolsistas; | (2) Verificar a inserção profissional em áreas tecnológicas prioritárias comparando a trajetória de egressos participantes e não participantes via bases do RAIS/CAGED.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ES. Espera-se identificar se a política está direcionando alunos para carreiras STEM+C de forma efetiva, comparando participantes do ECRIA e do grupo de controle (não participantes). | PA13.MA4. Método Econométrico: Dados em Painel | Verificar a inserção profissional em áreas tecnológicas prioritárias comparando a trajetória de egressos participantes e não participantes via bases do RAIS/CAGED.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.R12. Dificuldade em acessar dados de alunos não participantes do ECRIA | PA13.LI1. Não incluir pessoas empreendedoras ou que não estão nestas bases de dados mas atuam em carreiras STEM+C.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.RI. Alto | PA13.LI1. Dificuldade em acessar dados de alunos não participantes do ECRIA | PA13.LI2. Não incluir pessoas empreendedoras ou que não estão nestas bases de dados mas atuam em carreiras STEM+C.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Alto): depende de pesquisa por amostra e de dados de alunos não participantes; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA14.ME1",
+   "texto_antigo": "PA14.ME1. Número de colaborações escolas-empresas por ECRIA;",
+   "codigo_novo": "PA14.ME1",
+   "texto_novo": "PA14.ME1. Quantidade Colaborações Escolas Empresas: Número de colaborações escolas-empresas por ECRIA;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA14.ME2",
+   "texto_antigo": "PA14.ME2. Número de projetos finalizados com empresa parceira por ECRIA.",
+   "codigo_novo": "PA14.ME2",
+   "texto_novo": "PA14.ME2. Quantidade Projetos Finalizados Empresas Parceiras: Número de projetos finalizados com empresa parceira por ECRIA.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem; a descrição é a do squad.",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ME{1,2}.FI2.9",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ME1.FI2.9 Relatórios Técnicos do Programa | PA14.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Fontes agrupadas com chaves passam a uma por métrica, logo depois dela, com o código e a descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ES. ESCOPO: Espera-se identificar como a participação nos ECRIA está impactando o aumento da competitividade de empresas regionais. | PA14.MA4. MÉTODO DE AVALIAÇÃO: | (1) Acessar FI12 para obter informações sobre número de colaborações escolas-empresa e números de projetos finalizados com empresas parceiras | (2) Evidenciar o impacto na economia regional através do mapeamento de colaborações escola-empresa e projetos finalizados com parceiros externos.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ES. Espera-se identificar como a participação nos ECRIA está impactando o aumento da competitividade de empresas regionais.  | PA14.MA4. Método Econométrico: Dados em Painel | Evidenciar o impacto na economia regional através do mapeamento de colaborações escola-empresa e projetos finalizados com parceiros externos.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "«MÉTODO DE AVALIAÇÃO:» trocado pelo nome do Quadro 9; «ESCOPO:» e o glossário (GL) saem do escopo; o passo (1) «Acessar FIx» sai, porque as fontes estão em cada métrica, e o passo (2) fica sem a numeração."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.CE. Alto",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P132"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.R11 | PA14.LI1. Algumas das colaborações com empresas podem não ser formalizadas.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.RI. Médio | PA14.LI1. Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA. | PA14.LI2. Algumas das colaborações com empresas podem não ser formalizadas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): risco de falta de acesso ao relatório: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P132"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 9,
+  "paginas_depois": 10,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 277 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 11, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "O plano mantém o PR11 dos documentos do squad; na ontologia, o Espaços CRIA é o PR5 (P101).",
+  "As métricas ganharam título em itálico proposto pela modelagem (P132); o cabeçalho «MÉTRICA (M)» passou a «(ME)» e o PA2.M3 a PA2.ME3.",
+  "As fontes agrupadas com chaves passaram a uma por métrica, com o código e a descrição do catálogo; os códigos antigos foram ligados pelo sentido (FI4 → FI2.9, FI6 → FI2.8). A RAIS/CAGED (FI2.2) entrou como segunda fonte na PA13 (P132).",
+  "A base do INEP sobre evasão escolar, o SSA/UPE e o IDEB/SAEPE não têm código no catálogo e ficaram como fontes sem código (P135).",
+  "No escopo e método, saíram «ESCOPO:», o glossário (GL) e o passo «(1) Acessar FIx»; «MÉTODO DE AVALIAÇÃO:» passou ao nome do Quadro 9.",
+  "Custos recalculados pelo Quadro 10 («Moderado» não é classe) e risco por pergunta pelo Quadro 11; os riscos (R1, R2...) passaram a limitações (LI) (P132).",
+  "Seis métricas compostas sem fórmula (P133), associações a resultados a conferir e o escopo da PA12 copiado da PA3 (P134) ficam para o squad."
+ ]
+}

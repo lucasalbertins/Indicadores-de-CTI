@@ -7,8 +7,8 @@
  "categoria": "programasInfraestrutura",
  "descricao": "O Proupe (Programa Universidade para Todos em Pernambuco) é um programa de bolsas de estudo para alunos de instituições de ensino superior públicas estaduais, principalmente de autarquias municipais de Pernambuco",
  "fonte_canvas": "documentos/squad4/PROUPE/Canvas Estratégia Programa CT&I PROUPE Vfinal_Rastreabilidade [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/PROUPE/Plano de Avaliação do PROUPE vfinal [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "Vfinal_Rastreabilidade",
- "plano_existente": true,
  "parceiros": [
   {
    "code": "PC1.1",
@@ -395,6 +395,916 @@
    "nome": "Retenção do talento na região de desenvolvimento onde realizou a graduação"
   }
  ],
+ "plano": {
+  "versao": "vfinal",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual o número e percentual de beneficiários e de bolsas concedidas por semestre e a evolução do acesso ao ensino superior para estudantes de baixa renda?",
+    "re": [
+     "RE.CP1",
+     "RE.MP1",
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3",
+     "PA1.ME4",
+     "PA1.ME5"
+    ],
+    "es": "Espera-se identificar a progressão dos bolsistas ao longo do tempo estratificado por renda familiar mensal.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI3.7 sobre renda familiar mensal.",
+     "No atual sistema de informação da fonte FI3.7 não existe todas as estratificações de renda"
+    ],
+    "pend": [
+     {
+      "id": "P136",
+      "texto": "títulos, custo e risco propostos pela modelagem; o mesmo nas demais perguntas.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual o percentual de atendimento nas autarquias?",
+    "re": [
+     "RE.CP1",
+     "RE.CP3",
+     "RE.MP1",
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3",
+     "PA2.ME4",
+     "PA2.ME5"
+    ],
+    "es": "Espera-se avaliar o percentual de atendimento às diversas autarquias participantes do programa, buscando avaliar se as vagas estão sendo distribuídas de forma justa e se todas as vagas estão sendo ocupadas",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Informações incompletas ou desatualizadas na fonte FI3.7 sobre autarquias",
+     "Número de bolsas limitadas pelo orçamento do estado",
+     "Atualmente não consta no sistema de informação do PROUPE o número total de matriculados e de ingressantes."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Como evoluiu a distribuição geográfica das bolsas entre as regiões de desenvolvimento?",
+    "re": [
+     "RE.MP7"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4",
+     "PA3.ME5"
+    ],
+    "es": "Espera-se identificar a quantidade de bolsistas estratificado por Região de Desenvolvimento, categoria, e o atendimento aos diversos municípios atendidos pelas autarquias e relevância do PROUPE por região",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal, verificando se as vagas estão sendo ocupadas por diferentes municípios nas regiões de desenvolvimento do estado"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "Informações incompletas ou desatualizadas na fonte FI3.7 sobre autarquias",
+     "Dificuldade em obter dados estratificados sobre as matrículas de forma atualizada de FI3.5.",
+     "Atualmente não consta no sistema de informação do PROUPE o número total de matriculados e de ingressantes."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual o percentual de vagas reservadas efetivamente ocupadas pelos grupos prioritários?",
+    "re": [
+     "RE.CP1",
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4",
+     "PA4.ME5",
+     "PA4.ME6",
+     "PA4.ME7",
+     "PA4.ME8",
+     "PA4.ME9",
+     "PA4.ME10"
+    ],
+    "es": "Espera-se identificar percentual de vagas reservadas efetivamente ocupadas pelos grupos prioritários",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal, buscando verificar se os percentuais de 20% previstos em lei para grupos prioritários estão sendo atendidos."
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Informações incompletas ou desatualizadas na fonte FI3.7 sobre grupos prioritários.",
+     "Atualmente o sistema de informação do PROUPE não prevê outros possíveis grupos prioritários."
+    ],
+    "pend": [
+     {
+      "id": "P138",
+      "texto": "as fórmulas numeram os grupos (grupo prioritário 1 a 10) em vez de nomeá-los.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução da matrícula em cursos STEM e licenciaturas?",
+    "re": [
+     "RE.CP2",
+     "RE.MP3",
+     "RE.MP5",
+     "RE.LP3",
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4",
+     "PA5.ME5",
+     "PA5.ME6",
+     "PA5.ME7",
+     "PA5.ME8",
+     "PA5.ME9",
+     "PA5.ME10",
+     "PA5.ME11"
+    ],
+    "es": "Espera-se identificar a evolução das matrículas em cursos STEM e licenciaturas",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal, verificando se o alvo de 70% das vagas para STEM estão sendo atendidos"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE."
+    ],
+    "pend": [
+     {
+      "id": "P138",
+      "texto": "fórmulas genéricas; nas métricas por autarquia (ME4, ME8, ME10), o denominador deveria ser o total da autarquia.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Como o programa contribuiu para o fortalecimento das licenciaturas e cursos STEM?",
+    "re": [
+     "RE.MP4",
+     "RE.MP5",
+     "RE.LP3",
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3",
+     "PA6.ME4",
+     "PA6.ME5"
+    ],
+    "es": "Espera-se identificar como o PROUPE está contribuindo de forma efetiva para fortalecimento de cursos STEM e licenciaturas",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Alto",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Atualmente o sistema de informação do PROUPE não contém informação sobre os alunos não bolsistas."
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a taxa de conclusão e evasão dos bolsistas PROUPE comparada aos demais estudantes?",
+    "re": [
+     "RE.CP4",
+     "RE.MP4",
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3",
+     "PA7.ME4",
+     "PA7.ME5",
+     "PA7.ME6",
+     "PA7.ME7",
+     "PA7.ME8",
+     "PA7.ME9"
+    ],
+    "es": "Espera-se identificar se o PROUPE tem influência positiva na retenção e conclusão dos alunos bolsistas.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Alto",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Atualmente o sistema de informação do PROUPE não contém relatório semestral das autarquias com dos alunos, egressos e evadidos."
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a taxa de permanência e empregabilidade dos egressos nas regiões onde estudaram?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2",
+     "PA8.ME3",
+     "PA8.ME4",
+     "PA8.ME5",
+     "PA8.ME6"
+    ],
+    "es": "Espera-se identificar o impacto do PROUPE na permanência e empregabilidade dos egressos nas regiões",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Dificuldade na atualização dos dados dos egressos para realizar a pesquisa",
+     "Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos."
+    ],
+    "pend": [
+     {
+      "id": "P137",
+      "texto": "parece medir RE.MP6/RE.LP6, e não o RE.MP1.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Como as contrapartidas sociais dos bolsistas impactam as comunidades?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2",
+     "PA9.ME3"
+    ],
+    "es": "Espera-se identificar qual o impacto das atividades de contrapartida sociais geradas pelo PROUPE",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Pode não ser possível identificar outras externalidades destas contrapartidas",
+     "Atualmente não está sendo medido o Número de Projetos científicos, tecnológicos e de inovação"
+    ],
+    "pend": [
+     {
+      "id": "P137",
+      "texto": "parece medir o RE.LP5, e não o RE.CP2.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Como o programa fortalece as cadeias produtivas regionais?",
+    "re": [
+     "RE.MP5"
+    ],
+    "metricas": [
+     "PA10.ME1"
+    ],
+    "es": "Espera-se identificar como o PROUPE pode apoiar no fortalecimento de cadeias produtivas relevantes nas diversas regiões de Pernambuco",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Falta de acesso à fonte FI3.7 para obtenção de informações atualizadas do PROUPE.",
+     "Dificuldade na atualização dos dados dos egressos para realizar a pesquisa",
+     "Atualmente não existe o delineamento metodológico da pesquisa direcionada com os egressos."
+    ],
+    "pend": [
+     {
+      "id": "P137",
+      "texto": "parece medir o RE.LP2 ou o RE.MP6, e não o RE.MP5.",
+      "excluir": false
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Beneficiários PROUPE",
+    "descricao": "Número total de beneficiários do PROUPE por semestre",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Bolsas Mensais Pagas",
+    "descricao": "Número total de bolsas mensais pagas do PROUPE por semestre",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Taxa Beneficiários Renda até 1,5 SM",
+    "descricao": "Percentual de beneficiários atendidos até 1,5 salários mínimos",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Beneficiários atendidos até 1,5 salários mínimos / Número total de beneficiários do PROUPE) × 100"
+   },
+   {
+    "code": "PA1.ME4",
+    "nome": "Taxa Beneficiários Renda 1,5 a 2 SM",
+    "descricao": "Percentual de beneficiários atendidos entre 1,5 e 2 salários mínimos",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Beneficiários atendidos entre 1,5 e 2 salários mínimos / Número total de beneficiários do PROUPE) × 100"
+   },
+   {
+    "code": "PA1.ME5",
+    "nome": "Taxa Beneficiários Renda 2 a 4 SM",
+    "descricao": "Percentual de beneficiários atendidos entre 2 e 4 salários mínimos",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Beneficiários atendidos entre 2 e 4 salários mínimos / Número total de beneficiários do PROUPE) × 100"
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Quantidade Beneficiários por Autarquia",
+    "descricao": "Total de beneficiários do PROUPE por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Quantidade Matriculados Autarquia",
+    "descricao": "Total de matriculados na autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa Matrículas Beneficiários por Autarquia",
+    "descricao": "Percentual das matrículas de beneficiários do PROUPE em relação ao total de matriculados por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Beneficiários matriculados na autarquia / Total de matriculados na autarquia) × 100"
+   },
+   {
+    "code": "PA2.ME4",
+    "nome": "Taxa Vagas Não Ocupadas por Autarquia",
+    "descricao": "Percentual de vagas não ocupadas por autarquia considerando os ingressantes por edital",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas não ocupadas por autarquia / Vagas ofertadas no edital por autarquia) × 100"
+   },
+   {
+    "code": "PA2.ME5",
+    "nome": "Quantidade Beneficiários Ingressantes por Autarquia",
+    "descricao": "Total de beneficiários ingressantes do PROUPE por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Quantidade Matriculados Graduação por RD",
+    "descricao": "Número de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+    "fontes": [
+     "FI3.5"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Taxa Matriculados Graduação por RD",
+    "descricao": "Percentual de matriculados na graduação pelas diversas IESs por Região de Desenvolvimento e por categoria administrativa",
+    "fontes": [
+     "FI3.5",
+     "FI3.7"
+    ],
+    "formula": "(Matriculados na graduação na Região de Desenvolvimento / Total de matriculados na graduação) × 100"
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Taxa Beneficiários na RD da Autarquia",
+    "descricao": "Percentual de beneficiários na região de desenvolvimento da autarquia",
+    "fontes": [
+     "FI3.5",
+     "FI3.7"
+    ],
+    "formula": "(Beneficiários na Região de Desenvolvimento da autarquia / Total de beneficiários do PROUPE) × 100"
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Quantidade Municípios Atendidos por Autarquia",
+    "descricao": "Número de municípios atendidos pelo PROUPE por autarquia na RD",
+    "fontes": [
+     "FI3.5",
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA3.ME5",
+    "nome": "Quantidade Municípios Atendidos PROUPE",
+    "descricao": "Número total de municípios atendidos pelo PROUPE",
+    "fontes": [
+     "FI3.5",
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Taxa Ocupação Vagas PCD",
+    "descricao": "Percentual de ocupação das vagas para pessoas com deficiência no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 1 / Vagas reservadas para o grupo prioritário 1) × 100"
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Taxa Ocupação Vagas PCD por Autarquia",
+    "descricao": "Percentual de ocupação das vagas para pessoas com deficiência por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 2 / Vagas reservadas para o grupo prioritário 2) × 100"
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa Ocupação Vagas Mulheres Vulnerabilidade Socioeconômica",
+    "descricao": "Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 3 / Vagas reservadas para o grupo prioritário 3) × 100"
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Taxa Ocupação Vagas Mulheres Vulnerabilidade Socioeconômica por Autarquia",
+    "descricao": "Percentual de ocupação das vagas para mulheres em vulnerabilidade socioeconômica por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 4 / Vagas reservadas para o grupo prioritário 4) × 100"
+   },
+   {
+    "code": "PA4.ME5",
+    "nome": "Taxa Ocupação Vagas Mulheres Vítimas de Violência",
+    "descricao": "Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 5 / Vagas reservadas para o grupo prioritário 5) × 100"
+   },
+   {
+    "code": "PA4.ME6",
+    "nome": "Taxa Ocupação Vagas Mulheres Vítimas de Violência por Autarquia",
+    "descricao": "Percentual de ocupação das vagas para mulheres vítimas de violência doméstica e familiar por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 6 / Vagas reservadas para o grupo prioritário 6) × 100"
+   },
+   {
+    "code": "PA4.ME7",
+    "nome": "Taxa Ocupação Vagas Professores Segunda Licenciatura",
+    "descricao": "Percentual de ocupação das vagas para professores em segunda licenciatura no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 7 / Vagas reservadas para o grupo prioritário 7) × 100"
+   },
+   {
+    "code": "PA4.ME8",
+    "nome": "Taxa Ocupação Vagas Professores Segunda Licenciatura por Autarquia",
+    "descricao": "Percentual de ocupação das vagas para professores em segunda licenciatura por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 8 / Vagas reservadas para o grupo prioritário 8) × 100"
+   },
+   {
+    "code": "PA4.ME9",
+    "nome": "Taxa Ocupação Vagas Grupos Prioritários",
+    "descricao": "Percentual de ocupação das vagas para grupos prioritários no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 9 / Vagas reservadas para o grupo prioritário 9) × 100"
+   },
+   {
+    "code": "PA4.ME10",
+    "nome": "Taxa Ocupação Vagas Grupos Prioritários por Autarquia",
+    "descricao": "Percentual de ocupação das vagas para grupos prioritários por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Vagas reservadas ocupadas pelo grupo prioritário 10 / Vagas reservadas para o grupo prioritário 10) × 100"
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Quantidade Bolsistas STEM",
+    "descricao": "Número de bolsistas em cursos STEM por semestre no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Quantidade Bolsistas STEM por Autarquia",
+    "descricao": "Número de bolsistas em cursos STEM por semestre por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa Bolsistas STEM",
+    "descricao": "Percentual de bolsistas em cursos STEM por semestre no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas no grupo/curso da métrica ME3 / Total de bolsistas do PROUPE no semestre) × 100"
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Taxa Bolsistas STEM por Autarquia",
+    "descricao": "Percentual de bolsistas em cursos STEM por semestre por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas no grupo/curso da métrica ME4 / Total de bolsistas do PROUPE no semestre) × 100"
+   },
+   {
+    "code": "PA5.ME5",
+    "nome": "Quantidade Bolsistas Licenciaturas",
+    "descricao": "Número de bolsistas em licenciaturas por semestre no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA5.ME6",
+    "nome": "Quantidade Bolsistas Licenciaturas por Autarquia",
+    "descricao": "Número de bolsistas em licenciaturas por semestre por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA5.ME7",
+    "nome": "Taxa Bolsistas Licenciaturas",
+    "descricao": "Percentual de bolsistas em licenciaturas por semestre no PROUPE",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas no grupo/curso da métrica ME7 / Total de bolsistas do PROUPE no semestre) × 100"
+   },
+   {
+    "code": "PA5.ME8",
+    "nome": "Taxa Bolsistas Licenciaturas por Autarquia",
+    "descricao": "Percentual de bolsistas em licenciaturas por semestre por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas no grupo/curso da métrica ME8 / Total de bolsistas do PROUPE no semestre) × 100"
+   },
+   {
+    "code": "PA5.ME9",
+    "nome": "Quantidade Bolsistas por Curso e Autarquia",
+    "descricao": "Número de bolsistas por curso por autarquia por semestre",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA5.ME10",
+    "nome": "Taxa Bolsistas por Curso e Autarquia",
+    "descricao": "Percentual de bolsistas por curso por autarquia por semestre",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas no grupo/curso da métrica ME10 / Total de bolsistas do PROUPE no semestre) × 100"
+   },
+   {
+    "code": "PA5.ME11",
+    "nome": "Taxa Bolsistas STEM e Licenciaturas",
+    "descricao": "Proporção de bolsistas STEM e licenciatura no total do bolsista por semestre",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "((Bolsistas em cursos STEM + Bolsistas em licenciaturas) / Total de bolsistas do PROUPE) × 100"
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Taxa Conclusão Bolsistas STEM por Autarquia",
+    "descricao": "Taxa de conclusão de bolsistas em cursos STEM por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Concluintes do grupo da métrica ME1 / Ingressantes do grupo da métrica ME1) × 100"
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Taxa Conclusão Não Bolsistas STEM por Autarquia",
+    "descricao": "Taxa de conclusão de não bolsistas em cursos STEM por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Concluintes do grupo da métrica ME2 / Ingressantes do grupo da métrica ME2) × 100"
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Taxa Conclusão Bolsistas Licenciaturas por Autarquia",
+    "descricao": "Taxa de conclusão de bolsistas em licenciaturas por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Concluintes do grupo da métrica ME3 / Ingressantes do grupo da métrica ME3) × 100"
+   },
+   {
+    "code": "PA6.ME4",
+    "nome": "Taxa Conclusão Não Bolsistas Licenciaturas por Autarquia",
+    "descricao": "Taxa de conclusão de não bolsistas em licenciaturas por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Concluintes do grupo da métrica ME4 / Ingressantes do grupo da métrica ME4) × 100",
+    "pend": [
+     {
+      "id": "P136",
+      "texto": "o PR6.FI1 (código de outro programa) virou FI3.7, como na PA6.ME2.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME5",
+    "nome": "Quantidade Professores Concluintes Segunda Licenciatura",
+    "descricao": "Número de professores concluindo segunda graduação em licenciaturas",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Quantidade Bolsistas Concluintes",
+    "descricao": "Número de bolsistas concluintes por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Quantidade Não Bolsistas Concluintes",
+    "descricao": "Número de não bolsistas concluintes por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Média Tempo Conclusão Bolsistas",
+    "descricao": "Tempo médio de conclusão de bolsistas por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "pend": [
+     {
+      "id": "P138",
+      "texto": "média sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME4",
+    "nome": "Média Tempo Conclusão Não Bolsistas",
+    "descricao": "Tempo médio de conclusão de não bolsistas por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "pend": [
+     {
+      "id": "P138",
+      "texto": "média sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME5",
+    "nome": "Taxa Conclusão Bolsistas",
+    "descricao": "Taxa de conclusão de bolsistas por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas concluintes / Bolsistas ingressantes) × 100"
+   },
+   {
+    "code": "PA7.ME6",
+    "nome": "Taxa Conclusão Não Bolsistas",
+    "descricao": "Taxa de conclusão de não bolsistas por curso por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Não bolsistas concluintes / Não bolsistas ingressantes) × 100"
+   },
+   {
+    "code": "PA7.ME7",
+    "nome": "Taxa Evasão Bolsistas",
+    "descricao": "Taxa de evasão semestral de bolsistas por cursos por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Bolsistas evadidos no semestre / Bolsistas matriculados no semestre) × 100"
+   },
+   {
+    "code": "PA7.ME8",
+    "nome": "Taxa Evasão Não Bolsistas",
+    "descricao": "Taxa de evasão semestral de não bolsistas por curso por autarquia",
+    "fontes": [
+     "FI3.7"
+    ],
+    "formula": "(Não bolsistas evadidos no semestre / Não bolsistas matriculados no semestre) × 100"
+   },
+   {
+    "code": "PA7.ME9",
+    "nome": "Quantidade Bolsistas Desvinculados por Tipo",
+    "descricao": "Número de bolsistas desvinculados por semestre segundo o tipo de desvinculação (baixo desempenho acadêmico: coeficiente de aproveitamento e frequência escolar; trancamento e não cumprimento da contrapartida acadêmica)",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Taxa Egressos Trabalhando na Mesma RD",
+    "descricao": "Percentual de egressos bolsistas trabalhando na mesma região de desenvolvimento após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "(Egressos bolsistas no grupo da métrica ME1 / Total de egressos bolsistas no recorte analisado) × 100"
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Taxa Egressos Trabalhando Fora da RD",
+    "descricao": "Percentual de egressos bolsistas trabalhando fora da região de desenvolvimento após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "(Egressos bolsistas no grupo da métrica ME2 / Total de egressos bolsistas no recorte analisado) × 100"
+   },
+   {
+    "code": "PA8.ME3",
+    "nome": "Taxa Egressos Trabalhando na Área de Formação",
+    "descricao": "Percentual de egressos bolsistas trabalhando na área de formação do curso após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "(Egressos bolsistas no grupo da métrica ME3 / Total de egressos bolsistas no recorte analisado) × 100"
+   },
+   {
+    "code": "PA8.ME4",
+    "nome": "Média Renda Egressos",
+    "descricao": "Renda média dos egressos trabalhando após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "Renda total dos egressos bolsistas trabalhando / Número de egressos bolsistas trabalhando"
+   },
+   {
+    "code": "PA8.ME5",
+    "nome": "Taxa Egressos Empreendendo na Mesma RD",
+    "descricao": "Percentual de egressos bolsistas empreendendo na mesma região de desenvolvimento após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "(Egressos bolsistas no grupo da métrica ME5 / Total de egressos bolsistas no recorte analisado) × 100"
+   },
+   {
+    "code": "PA8.ME6",
+    "nome": "Taxa Egressos Emigrantes",
+    "descricao": "Percentual de egressos bolsistas emigrantes para grandes centros urbanos, outra RD ou outros estados após 1 ano da formatura",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ],
+    "formula": "(Egressos bolsistas no grupo da métrica ME6 / Total de egressos bolsistas no recorte analisado) × 100"
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Quantidade Atividades de Contrapartida",
+    "descricao": "Número de atividades educativas, extensão ou científicas e tecnológicas realizadas",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Quantidade Pessoas Beneficiadas Contrapartida",
+    "descricao": "Número de pessoas beneficiadas pelas atividades educativas, extensão ou científicas e tecnológicas",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA9.ME3",
+    "nome": "Quantidade Projetos CT&I para a Comunidade",
+    "descricao": "Número de Projetos científicos, tecnológicos e de inovação desenvolvidos para a comunidade pelos bolsistas.",
+    "fontes": [
+     "FI3.7"
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Quantidade Egressos Setores Estratégicos na RD",
+    "descricao": "Número de egressos bolsistas trabalhando em setores econômicos estratégicos na RD da autarquia de formação",
+    "fontes": [
+     "FI3.7",
+     "FI1.1"
+    ]
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P104",
@@ -434,13 +1344,52 @@
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
+  },
+  {
+   "id": "P136",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; na PA6.ME4, o PR6.FI1 (código de outro programa) virou FI3.7, como na PA6.ME2; o custo foi recalculado pelo Quadro 10 («Moderado» não é classe): Baixo onde só há a Plataforma PROUPE, Médio na PA3, Alto na PA8 e na PA10; o risco (Quadro 11) ficou Alto na PA6, PA7, PA8 e PA10 e Médio nas demais.",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P137",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Ligações com os resultados",
+   "problema": "A PA8 parece medir RE.MP6/RE.LP6 (e não o RE.MP1); a PA9, o RE.LP5 (e não o RE.CP2); a PA10, o RE.LP2 ou o RE.MP6 (e não o RE.MP5). RE.MP6, RE.LP2, RE.LP5 e RE.LP6 estão sem pergunta.",
+   "acao": "Conferir as ligações e incluir pergunta para os resultados que ficaram sem.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P138",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Fórmulas",
+   "problema": "As fórmulas da PA4 numeram os grupos (grupo prioritário 1 a 10) em vez de nomeá-los. As da PA5 são genéricas («grupo/curso da métrica ME3»), e nas métricas por autarquia (ME4, ME8, ME10) o denominador deveria ser o total da autarquia, e não o do PROUPE. PA7.ME3 e PA7.ME4 são médias sem fórmula.",
+   "acao": "Escrever cada fórmula com o grupo e o denominador da métrica e incluir a fórmula das médias.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ],
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "PROUPE",
-  "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+  "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Plano novo modelado a partir da versão final do squad, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, custo e risco foram propostos pela modelagem (P136); ligações com os resultados (P137) e fórmulas (P138) ficam para o squad."
  }
 }

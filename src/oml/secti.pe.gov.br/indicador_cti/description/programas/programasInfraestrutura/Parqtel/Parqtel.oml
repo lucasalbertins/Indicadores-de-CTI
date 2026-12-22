@@ -1,5 +1,6 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/Parqtel/Parqtel#> as Parqtel {
 
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/Parqtel/PA_Parqtel#> as PA_Parqtel
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
@@ -73,6 +74,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:descricao "Programa do C.A.T. Parqtel: promove o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica e laboratorial."
 		base:id "PR32"
 		programa:temCanvas CanvasPR32
+		programa:temPlanoAvaliacao PA_Parqtel:PAV1
 	]
 
 	// Relações Parqtel --> Público-alvo

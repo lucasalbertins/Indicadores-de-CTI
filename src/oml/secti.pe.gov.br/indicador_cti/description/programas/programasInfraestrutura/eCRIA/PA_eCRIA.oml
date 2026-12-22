@@ -1,853 +1,667 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/eCRIA/PA_eCRIA#> as PA_eCRIA {
-	
-	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/eCRIA/eCRIA#> as eCRIA
-	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
-	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosSocioeconomicosTerritoriais#> as fontesDadosSocioeconomicosTerritoriais
+
 	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesBasesAcademicasCientificasEducacionais#> as fontesBasesAcademicasCientificasEducacionais
 	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosSocioeconomicosTerritoriais#> as fontesDadosSocioeconomicosTerritoriais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/eCRIA/eCRIA#> as eCRIA
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
-	uses <http://www.w3.org/2001/XMLSchema#> as xsd
-	
-	instance PAV1 : planoAvaliacao:planoAvaliacao[
-		base:nome "Plano de Avaliação do Programa Espaços Cria"
+
+	// Fonte: documentos/squad4/Espaço ECRIA/Plano de Avaliação do ECRIA_final_ajustado [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Programa Espaços CRIA"
 		base:id "PA-PR5"
-		base:versao "V1-Homologado"
-		base:dataCriacao "2026-06-23T00:00:00"^^xsd:dateTime
-		planoAvaliacao:temQuestaoAvaliacao PA_eCRIA:PA1, PA_eCRIA:PA2, PA_eCRIA:PA3, PA_eCRIA:PA4, PA_eCRIA:PA5, PA_eCRIA:PA6, PA_eCRIA:PA7, PA_eCRIA:PA8, PA_eCRIA:PA9, PA_eCRIA:PA10, 
-		PA_eCRIA:PA11, PA_eCRIA:PA12, PA_eCRIA:PA13, PA_eCRIA:PA14
+		base:versao "final ajustado"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9, PA10, PA11, PA12, PA13, PA14
 	]
-	
+
+	// Perguntas de Avaliação (PA)
+	// RESSALVA (P132): títulos, fontes, custo e risco propostos pela modelagem; o mesmo nas demais perguntas.
 	instance PA1 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Quantos Espaços Cria foram implantados, com distribuição por região de desenvolvimento (RD), tipo de escola e faixa de IDHM?"
 		base:id "PA1 - eCRIA"
-		planoAvaliacao:custo "Médio"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2, PA1.ME3
 		planoAvaliacao:temEscopo PA1.ES
-		planoAvaliacao:temMetodologia PA1.MA1, PA1.MA2, PA1.MA3, PA1.MA4, PA1.MA5, PA1.MA6, PA1.MA7, PA1.MA8, PA1.MA9
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM1
-		planoAvaliacao:alinhaComResultado eCRIA:RE.CP1, eCRIA:RE.LP5
+		planoAvaliacao:temMetodologia PA1.MA4
+		planoAvaliacao:temLimitacao PA1.LI1, PA1.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP1
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP5
 	]
-	
 	instance PA2 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Qual o nível de utilização dos equipamentos (impressoras 3D, kits IoT, etc.) por alunos e professores e tipo de utilização (capacitação)?"
 		base:id "PA2 - eCRIA"
-		planoAvaliacao:custo "Alto"
-		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2, PA2.ME3
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2, PA2.ME3, PA2.ME4
 		planoAvaliacao:temEscopo PA2.ES
-		planoAvaliacao:temMetodologia PA2.MA1, PA2.MA2, PA2.MA3, PA2.MA4, PA2.MA5, PA2.MA6
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM2
-		planoAvaliacao:alinhaComResultado eCRIA:RE.CP1, eCRIA:RE.LP5
+		planoAvaliacao:temMetodologia PA2.MA4
+		planoAvaliacao:temLimitacao PA2.LI1, PA2.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP1
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP5
 	]
-	
 	instance PA3 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Quais as principais barreiras para a operação dos espaços (manutenção, capacitação, conectividade)?"
 		base:id "PA3 - eCRIA"
 		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA3.ME1, PA3.ME2, PA3.ME3, PA3.ME4, PA3.ME5
 		planoAvaliacao:temEscopo PA3.ES
-		planoAvaliacao:temMetodologia PA3.MA1, PA3.MA2, PA3.MA3, PA3.MA4, PA3.MA5, PA3.MA6, PA3.MA7
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM3
+		planoAvaliacao:temMetodologia PA3.MA4
+		planoAvaliacao:temLimitacao PA3.LI1, PA3.LI2, PA3.LI3, PA3.LI4, PA3.LI5
 		planoAvaliacao:alinhaComResultado eCRIA:RE.CP1
 	]
-	
+	// RESSALVA (P134): conferir a ligação com o RE.LP3.
 	instance PA4 : planoAvaliacao:questaoAvaliacao [
-	  base:nome "Como evoluiu a taxa de evasão escolar nas instituições com Espaços CRIA vs. escolas sem o programa por RD?"
-	  base:id "PA4 - eCRIA"
-	  planoAvaliacao:custo "Alto"
-	  planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3
-	  planoAvaliacao:temEscopo PA4.ES
-	  planoAvaliacao:temMetodologia PA4.MA1
-	  planoAvaliacao:risco "Alto"
-	  planoAvaliacao:temLimitacao LIM4
-	  planoAvaliacao:alinhaComResultado eCRIA:RE.CP3, eCRIA:RE.MP4, eCRIA:RE.LP3
+		base:nome "Como evoluiu o indicador da taxa de evasão escolar nas instituições com Espaços CRIA vs. escolas sem o programa por RD?"
+		base:id "PA4 - eCRIA"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA4
+		planoAvaliacao:temLimitacao PA4.LI1, PA4.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP3
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP4
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP3
 	]
-	
+	// RESSALVA (P134): conferir a ligação com o RE.MP3.
 	instance PA5 : planoAvaliacao:questaoAvaliacao [
-	  base:nome "Qual o aumento no interesse dos alunos nas áreas de conhecimento relacionadas com STEM+C mediante participação no programa?"
-	  base:id "PA5 - eCRIA"
-	  planoAvaliacao:custo "Alto"
-	  planoAvaliacao:temMetrica PA5.ME1, PA5.ME2, PA5.ME3, PA5.ME4
-	  planoAvaliacao:temEscopo PA5.ES
-	  planoAvaliacao:temMetodologia PA5.MA1
-	  planoAvaliacao:risco "Alto"
-	  planoAvaliacao:temLimitacao LIM5
-	  planoAvaliacao:alinhaComResultado eCRIA:RE.CP4, eCRIA:RE.MP2, eCRIA:RE.MP3, eCRIA:RE.LP4
+		base:nome "Qual o aumento no interesse dos alunos nas áreas de conhecimento relacionadas com STEM+C mediante participação no programa?"
+		base:id "PA5 - eCRIA"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2, PA5.ME3, PA5.ME4
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA4
+		planoAvaliacao:temLimitacao PA5.LI1, PA5.LI2, PA5.LI3
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP4
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP3
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP4
 	]
-	
 	instance PA6 : planoAvaliacao:questaoAvaliacao [
-	  base:nome "Como o programa impactou os indicadores educacionais (IDEB, SAEPE) das escolas participantes?"
-	  base:id "PA6 - eCRIA"
-	  planoAvaliacao:custo "Médio"
-	  planoAvaliacao:temMetrica PA6.ME1
-	  planoAvaliacao:temEscopo PA6.ES
-	  planoAvaliacao:temMetodologia PA6.MA1
-	  planoAvaliacao:risco "Alto"
-	  planoAvaliacao:temLimitacao LIM6
-	  planoAvaliacao:alinhaComResultado eCRIA:RE.MP4
+		base:nome "Como o programa impactou os indicadores educacionais (IDEB, SAEPE) das escolas participantes?"
+		base:id "PA6 - eCRIA"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA6.ME1
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA4
+		planoAvaliacao:temLimitacao PA6.LI1, PA6.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP4
 	]
-	
 	instance PA7 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Quantos professores foram capacitados em tecnologias 4.0 e metodologias ativas por RD?"
 		base:id "PA7 - eCRIA"
 		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA7.ME1, PA7.ME2, PA7.ME3
 		planoAvaliacao:temEscopo PA7.ES
-		planoAvaliacao:temMetodologia PA7.MA1
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM7
+		planoAvaliacao:temMetodologia PA7.MA4
+		planoAvaliacao:temLimitacao PA7.LI1, PA7.LI2
 		planoAvaliacao:alinhaComResultado eCRIA:RE.LP1
 	]
-	
 	instance PA8 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Qual o percentual de alunos que desenvolveram soft skills (trabalho em equipe, criatividade)?"
 		base:id "PA8 - eCRIA"
-		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
 		planoAvaliacao:temMetrica PA8.ME1
 		planoAvaliacao:temEscopo PA8.ES
 		planoAvaliacao:temMetodologia PA8.MA1
-		planoAvaliacao:risco "Médio"
-		planoAvaliacao:temLimitacao LIM8
-		planoAvaliacao:alinhaComResultado eCRIA:RE.MP1, eCRIA:RE.CP4
+		planoAvaliacao:temLimitacao PA8.LI1, PA8.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP4
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP1
 	]
-	
+	// RESSALVA (P134): conferir a ligação com o RE.MP5 (startups, que é da PA10).
 	instance PA9 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Quantos protótipos/ produtos novos foram criados pelos alunos, com potencial de comercialização?"
 		base:id "PA9 - eCRIA"
-		planoAvaliacao:custo "Alto"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA9.ME1
 		planoAvaliacao:temEscopo PA9.ES
-		planoAvaliacao:temMetodologia PA9.MA1, PA9.MA2, PA9.MA3, PA9.MA4
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM9
-		planoAvaliacao:alinhaComResultado eCRIA:RE.CP2, eCRIA:RE.MP5
+		planoAvaliacao:temMetodologia PA9.MA4
+		planoAvaliacao:temLimitacao PA9.LI1, PA9.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.CP2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP5
 	]
-	
 	instance PA10 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Quantas startups ou iniciativas empreendedoras foram criadas por egressos do programa?"
 		base:id "PA10 - eCRIA"
-		planoAvaliacao:custo "Alto"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Alto"
 		planoAvaliacao:temMetrica PA10.ME1, PA10.ME2
 		planoAvaliacao:temEscopo PA10.ES
-		planoAvaliacao:temMetodologia PA10.MA1, PA10.MA2, PA10.MA3, PA10.MA4, PA10.MA5
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM10
-		planoAvaliacao:alinhaComResultado eCRIA:RE.MP5, eCRIA:RE.LP2
+		planoAvaliacao:temMetodologia PA10.MA4
+		planoAvaliacao:temLimitacao PA10.LI1, PA10.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP5
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP2
 	]
-	
 	instance PA11 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Como o programa beneficiou comunidades em situação de vulnerabilidade?"
 		base:id "PA11 - eCRIA"
 		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA11.ME1, PA11.ME2, PA11.ME3, PA11.ME4
 		planoAvaliacao:temEscopo PA11.ES
-		planoAvaliacao:temMetodologia PA11.MA1
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM11
+		planoAvaliacao:temMetodologia PA11.MA4
+		planoAvaliacao:temLimitacao PA11.LI1, PA11.LI2
 		planoAvaliacao:alinhaComResultado eCRIA:RE.LP3
 	]
-	
+	// RESSALVA (P134): conferir a ligação com o RE.MP3 (empregabilidade); o escopo repete o da PA3, e uma limitação fala de fornecedores.
 	instance PA12 : planoAvaliacao:questaoAvaliacao [
-		base:nome "Qual o aumento na participação de mulheres em atividades STEM+C nos espaços?"
+		base:nome "Participação de mulheres em atividades STEM+C nos espaços?"
 		base:id "PA12 - eCRIA"
-		planoAvaliacao:custo "Médio"
-		planoAvaliacao:temMetrica PA12.ME1, PA12.ME2, PA12.ME3
-		planoAvaliacao:temEscopo PA12.ES
-		planoAvaliacao:temMetodologia PA12.MA1, PA12.MA2, PA12.MA3, PA12.MA4, PA12.MA5
+		planoAvaliacao:custo "Baixo"
 		planoAvaliacao:risco "Médio"
-		planoAvaliacao:temLimitacao LIM12
+		planoAvaliacao:temMetrica PA12.ME1, PA12.ME2
+		planoAvaliacao:temEscopo PA12.ES
+		planoAvaliacao:temMetodologia PA12.MA4
+		planoAvaliacao:temLimitacao PA12.LI1, PA12.LI2
 		planoAvaliacao:alinhaComResultado eCRIA:RE.MP3
 	]
-	
 	instance PA13 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Como evoluiu a empregabilidade de egressos em áreas tecnológicas prioritárias para o Estado?"
 		base:id "PA13 - eCRIA"
 		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
 		planoAvaliacao:temMetrica PA13.ME1
 		planoAvaliacao:temEscopo PA13.ES
-		planoAvaliacao:temMetodologia PA13.MA1, PA13.MA2, PA13.MA3
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM13
-		planoAvaliacao:alinhaComResultado eCRIA:RE.MP3, eCRIA:RE.LP2, eCRIA:RE.LP3
+		planoAvaliacao:temMetodologia PA13.MA4
+		planoAvaliacao:temLimitacao PA13.LI1, PA13.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.MP3
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP3
 	]
-	
+	// RESSALVA (P134): as métricas contam colaborações e projetos, sem medir a competitividade da pergunta.
 	instance PA14 : planoAvaliacao:questaoAvaliacao [
 		base:nome "Existem evidências de impacto do programa na competitividade empresarial regional?"
 		base:id "PA14 - eCRIA"
 		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Médio"
 		planoAvaliacao:temMetrica PA14.ME1, PA14.ME2
 		planoAvaliacao:temEscopo PA14.ES
-		planoAvaliacao:temMetodologia PA14.MA1
-		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temLimitacao LIM14
-		planoAvaliacao:alinhaComResultado eCRIA:RE.LP2, eCRIA:RE.LP3
+		planoAvaliacao:temMetodologia PA14.MA4
+		planoAvaliacao:temLimitacao PA14.LI1, PA14.LI2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP2
+		planoAvaliacao:alinhaComResultado eCRIA:RE.LP3
 	]
-	
-	//Métricas
+
+	// Métricas - PA1
 	instance PA1.ME1 : metricas:metrica [
-		base:nome "Número de espaços planejado"
+		base:nome "Quantidade Espaços Planejados"
+		base:descricao "Número de espaços planejados estratificados por IDHM e RD"
 		base:id "PA1.ME1 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesDadosSocioeconomicosTerritoriais:FI5.1, fontesDadosSocioeconomicosTerritoriais:FI5.2
 	]
-	
 	instance PA1.ME2 : metricas:metrica [
-		base:nome "Número de espaços em processo de implantação"
+		base:nome "Quantidade Espaços em Implantação"
+		base:descricao "Número de espaços em processo de implantação estratificados por IDHM e RD"
 		base:id "PA1.ME2 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesDadosSocioeconomicosTerritoriais:FI5.1, fontesDadosSocioeconomicosTerritoriais:FI5.2
-		
 	]
-	
 	instance PA1.ME3 : metricas:metrica [
-		base:nome "Número de espaços implantados e operacionais"
+		base:nome "Quantidade Espaços Implantados Operacionais"
+		base:descricao "Número de espaços implantados e operacionais estratificados por IDHM e RD"
 		base:id "PA1.ME3 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesDadosSocioeconomicosTerritoriais:FI5.1, fontesDadosSocioeconomicosTerritoriais:FI5.2
 	]
-	
+
+	// Métricas - PA2
 	instance PA2.ME1 : metricas:metrica [
-		base:nome "Carga horária semanal de uso do espaço CRIA"
+		base:nome "Carga Horária Semanal Uso ECRIA"
+		base:descricao "Carga horária semanal de uso do espaço CRIA"
 		base:id "PA2.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+	// Fórmula: Taxa de ocupação = Pessoas_Usuárias_Mês / Capacidade_Mensal_Atendimento × 100
 	instance PA2.ME2 : metricas:metrica [
-		base:nome "Taxa mensal de ocupação média de pessoas"
+		base:nome "Taxa Ocupação Mensal ECRIA"
+		base:descricao "Taxa mensal de ocupação média de pessoas"
 		base:id "PA2.ME2 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA2.ME3 : metricas:metrica [
-		base:nome "Número de alunos diferentes que utilizam o espaço CRIA por mês"
+		base:nome "Quantidade Alunos Usuários ECRIA"
+		base:descricao "Número de alunos diferentes que utilizam o espaço CRIA por mês"
 		base:id "PA2.ME3 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA2.ME4 : metricas:metrica [
-		base:nome "Número de colaborações com parceiros externos participando de atividades nos espaços CRIA por semestre"
+		base:nome "Quantidade Colaborações Parceiros Externos"
+		base:descricao "Número de colaborações com parceiros externos participando de atividades nos espaços CRIA por semestre"
 		base:id "PA2.ME4 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+
+	// Métricas - PA3
+	// Fórmula: Percentual de problemas = Espaços_Com_Problemas / Espaços_Operacionais × 100
 	instance PA3.ME1 : metricas:metrica [
-		base:nome "Percentual de espaços com problemas reportados (por tipo)"
+		base:nome "Taxa Espaços com Problemas Operacionais"
+		base:descricao "Percentual de espaços com problemas reportados"
 		base:id "PA3.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.4
 	]
-	
 	instance PA3.ME2 : metricas:metrica [
-		base:nome "Valor do déficit de recursos humanos para atividades fins"
+		base:nome "Déficit RH Atividades Fim"
+		base:descricao "Valor do déficit de recursos humanos para atividades fins"
 		base:id "PA3.ME2 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.4
 	]
 	instance PA3.ME3 : metricas:metrica [
-		base:nome "Valor do déficit de recursos humanos para suporte administrativo e de infraestrutura"
+		base:nome "Déficit RH Suporte Administrativo Infraestrutura"
+		base:descricao "Valor do déficit de recursos humanos para suporte administrativo e de infraestrutura"
 		base:id "PA3.ME3 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.4
 	]
+	// RESSALVA (P133): percentual sem fórmula.
 	instance PA3.ME4 : metricas:metrica [
-		base:nome "Número de equipamentos de atividade fim necessitando de manutenção"
+		base:nome "Taxa Equipamentos Atividade Fim em Manutenção"
+		base:descricao "Percentual de equipamentos de atividade fim necessitando de manutenção"
 		base:id "PA3.ME4 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.4
 	]
 	instance PA3.ME5 : metricas:metrica [
-		base:nome "Número de equipamentos de infraestrutura básica necessitando de manutenção (por tipo, e.g. ar condicionado, mobiliário)"
+		base:nome "Quantidade Equipamentos Infraestrutura em Manutenção"
+		base:descricao "Número de equipamentos de infraestrutura básica necessitando de manutenção (por tipo, e.g. ar condicionado, mobiliário)"
 		base:id "PA3.ME5 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.4
 	]
-	
+
+	// Métricas - PA4
+	// Fórmula: Taxa de retenção = Alunos_Participantes_Retidos / Total_Alunos_Participantes × 100
 	instance PA4.ME1 : metricas:metrica [
-		base:nome "Taxa de retenção de alunos que participaram de programas no ECRIA"
+		base:nome "Taxa Retenção Alunos Participantes ECRIA"
+		base:descricao "Taxa de retenção de alunos que participaram de programas no ECRIA"
 		base:id "PA4.ME1 - eCRIA"
-		metricas:temFonte fontesBasesAcademicasCientificasEducacionais:FI3.5, fontesSistemasBasesGovernamentais:FI2.8
-	]
-	instance PA4.ME2 : metricas:metrica [
-		base:nome " Taxa de alunos que não participaram de programas no ECRIA"
-		base:id "PA4.ME2 - eCRIA"
-		metricas:temFonte fontesBasesAcademicasCientificasEducacionais:FI3.5, fontesSistemasBasesGovernamentais:FI2.8
-	]
-	instance PA4.ME3 : metricas:metrica [
-		base:nome "Taxa de redução na evasão das escolas em geral usando dados do INEP considerando presença ou não do ECRIA."
-		base:id "PA4.ME3 - eCRIA"
-		metricas:temFonte fontesBasesAcademicasCientificasEducacionais:FI3.5, fontesSistemasBasesGovernamentais:FI2.8
-	]
-	
-	instance PA5.ME1 : metricas:metrica [ 
-		base:nome "Número de alunos envolvidos no desenvolvimento de projetos STEM+C no ECRIA"
-		base:id "PA5.ME1"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1, fontesBasesAcademicasCientificasEducacionais:FI3.6
-	]
-	instance PA5.ME2 : metricas:metrica [ 
-		base:nome "Número de projetos aprovados por agências de fomento"
-		base:id "PA5.ME2"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1, fontesBasesAcademicasCientificasEducacionais:FI3.6
-	]
-	instance PA5.ME3 : metricas:metrica [
-		base:nome "Percentual de colaboradores satisfeitos com o programa"
-		base:id "PA5.ME3"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1, fontesBasesAcademicasCientificasEducacionais:FI3.6
-	]
-	instance PA5.ME4 : metricas:metrica [ 
-		base:nome "Percentual de egressos que ingressaram em cursos superiores na área de STEM+C usando dados do SISU/ENEM"
-		base:id "PA5.ME4"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1, fontesBasesAcademicasCientificasEducacionais:FI3.6
-	]
-	
-	instance PA6.ME1 : metricas:metrica [
-		base:nome "Variação nas notas antes/depois (benchmark com grupo de controle)"
-		base:id "PA6.ME1"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
 	]
-	
+	// RESSALVA (P133): percentual sem fórmula.
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Taxa Alunos Não Participantes ECRIA"
+		base:descricao "Taxa de alunos que não participaram de programas no ECRIA"
+		base:id "PA4.ME2 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// RESSALVA (P135): fonte sem código no catálogo, fora do temFonte: Base de dados do INEP sobre evasão na educação básica.
+	// Fórmula: Taxa de redução na evasão = (Taxa_Evasão_Sem_ECRIA − Taxa_Evasão_Com_ECRIA) / Taxa_Evasão_Sem_ECRIA × 100
+	instance PA4.ME3 : metricas:metrica [
+		base:nome "Taxa Redução Evasão Escolas ECRIA"
+		base:descricao "Taxa de redução na evasão das escolas em geral usando dados do INEP considerando presença ou não do ECRIA"
+		base:id "PA4.ME3 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Quantidade Alunos Projetos STEM+C"
+		base:descricao "Número de alunos envolvidos no desenvolvimento de projetos STEM+C no ECRIA"
+		base:id "PA5.ME1 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Quantidade Projetos Aprovados Agências de Fomento"
+		base:descricao "Número de projetos aprovados por agências de fomento"
+		base:id "PA5.ME2 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: Percentual de satisfação = Colaboradores_Satisfeitos / Total_Colaboradores_Respondentes × 100
+	instance PA5.ME3 : metricas:metrica [
+		base:nome "Taxa Satisfação Colaboradores"
+		base:descricao "Percentual de colaboradores satisfeitos com o programa na pesquisa periódica de satisfação"
+		base:id "PA5.ME3 - eCRIA"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P135): fonte sem código no catálogo, fora do temFonte: Dados de matrículas no SSA/UPE.
+	// Fórmula: Percentual de ingresso = Egressos_Ingressantes_STEMC / Total_Egressos_Acompanhados × 100
+	instance PA5.ME4 : metricas:metrica [
+		base:nome "Taxa Ingresso Egressos Cursos STEM+C"
+		base:descricao "Percentual de egressos que ingressaram em cursos superiores na área de STEM+C usando dados do SISU/ENEM"
+		base:id "PA5.ME4 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.6
+	]
+
+	// Métricas - PA6
+	// RESSALVA (P133): percentual sem fórmula.
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Variação Notas Avaliações Educacionais"
+		base:descricao "Variação nas notas antes/depois (benchmark contrafactual com grupo de controle)."
+		base:id "PA6.ME1 - eCRIA"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA7
 	instance PA7.ME1 : metricas:metrica [
-		base:nome "Número de docentes capacitados por ano por escola com ECRIA"
+		base:nome "Quantidade Docentes Capacitados"
+		base:descricao "Número de docentes capacitados por ano por escola com ECRIA"
 		base:id "PA7.ME1 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+	// Fórmula: Percentual de docentes capacitados = Docentes_Capacitados / Total_Docentes × 100
 	instance PA7.ME2 : metricas:metrica [
-		base:nome "Percentual de docentes capacitados por ano por escola com ECRIA"
+		base:nome "Taxa Docentes Capacitados"
+		base:descricao "Percentual de docentes capacitados por ano por escola com ECRIA"
 		base:id "PA7.ME2 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA7.ME3 : metricas:metrica [
-		base:nome "Número de competências por docente capacitado por ECRIA."
+		base:nome "Quantidade Competências por Docente Capacitado"
+		base:descricao "Número de competências por docente capacitado por ECRIA."
 		base:id "PA7.ME3 - eCRIA"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+
+	// Métricas - PA8
+	// RESSALVA (P133): percentual sem fórmula.
 	instance PA8.ME1 : metricas:metrica [
-		base:nome "Índice de avaliação de softskills via instrumento de avaliação com questões específicas (inspirado no PISA)."
+		base:nome "Índice Soft Skills Alunos"
+		base:descricao "Índice de avaliação de softskills via instrumento de avaliação com questões específicas (inspirado no PISA)."
 		base:id "PA8.ME1 - eCRIA"
 		metricas:temFonte fontesDadosPrimarios:FI1.1
 	]
-	
+
+	// Métricas - PA9
 	instance PA9.ME1 : metricas:metrica [
-		base:nome "Número de protótipos/produtos por ECRIA com formação de parceria ou com registro de propriedade intelectual"
+		base:nome "Quantidade Protótipos Produtos com Parceria ou PI"
+		base:descricao "Número de protótipos/produtos por ECRIA com formação de parceria ou com registro de propriedade intelectual."
 		base:id "PA9.ME1 - eCRIA"
-		metricas:temFonte fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+
+	// Métricas - PA10
 	instance PA10.ME1 : metricas:metrica [
-		base:nome "Número de startups criadas com CNPJ até dois anos de formação do estudante"
+		base:nome "Quantidade Startups Criadas Egressos"
+		base:descricao "Número de startups criadas com CNPJ até dois anos de formação do estudante"
 		base:id "PA10.ME1 - eCRIA"
-		metricas:temFonte fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA10.ME2 : metricas:metrica [
-		base:nome "Número de startups que continuam em operação até cinco anos de formação do estudante"
+		base:nome "Quantidade Startups Ativas Cinco Anos"
+		base:descricao "Número de startups que continuam em operação até cinco anos de formação do estudante"
 		base:id "PA10.ME2 - eCRIA"
-		metricas:temFonte fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+
+	// Métricas - PA11
 	instance PA11.ME1 : metricas:metrica [
-		base:nome "Número de ECRIA em áreas de vulnerabilidade"
+		base:nome "Quantidade ECRIA Áreas Vulnerabilidade"
+		base:descricao "Número de ECRIA em áreas de vulnerabilidade"
 		base:id "PA11.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA11.ME2 : metricas:metrica [
-		base:nome "Número de projetos sociais gerados focados em comunidades em vulnerabilidade"
+		base:nome "Quantidade Projetos Sociais Comunidades Vulneráveis"
+		base:descricao "Número de projetos sociais gerados focados em comunidades em vulnerabilidade"
 		base:id "PA11.ME2 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA11.ME3 : metricas:metrica [
-		base:nome "Número de alunos de comunidades em vulnerabilidade envolvidos em atividades no ECRIA"
+		base:nome "Quantidade Alunos Vulnerabilidade Atividades ECRIA"
+		base:descricao "Número de alunos de comunidades em vulnerabilidade envolvidos em atividades no ECRIA"
 		base:id "PA11.ME3 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA11.ME4 : metricas:metrica [
-		base:nome "Número de alunos de comunidades em vulnerabilidade envolvidos em projetos inovadores no ECRIA."
+		base:nome "Quantidade Alunos Vulnerabilidade Projetos Inovadores"
+		base:descricao "Número de alunos de comunidades em vulnerabilidade envolvidos em projetos inovadores no ECRIA."
 		base:id "PA11.ME4 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+
+	// Métricas - PA12
+	// RESSALVA (P133): percentual sem fórmula.
 	instance PA12.ME1 : metricas:metrica [
-		base:nome "P12.M1. Número de projetos com soluções focadas em igualdade de gênero"
+		base:nome "Taxa Mulheres Atividades ECRIA"
+		base:descricao "Percentual de mulheres envolvidas em atividades no ECRIA"
 		base:id "PA12.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
+	// RESSALVA (P133): percentual sem fórmula.
 	instance PA12.ME2 : metricas:metrica [
-		base:nome "P12.M2. Percentual de mulheres envolvidas em atividades no ECRIA"
+		base:nome "Taxa Mulheres Projetos Inovadores"
+		base:descricao "Percentual de mulheres envolvidas em projetos inovadores no ECRIA"
 		base:id "PA12.ME2 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
-	instance PA12.ME3 : metricas:metrica [
-		base:nome "P12.M3. Percentual de mulheres envolvidas em projetos inovadores no ECRIA"
-		base:id "PA12.ME3 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
-	]
-	
+
+	// Métricas - PA13
+	// RESSALVA (P132): o FI2.2 (RAIS/CAGED) entrou como segunda fonte na padronização.
+	// Fórmula: Percentual de empregabilidade = Egressos_Empregados_STEMC / Total_Egressos_Acompanhados × 100
 	instance PA13.ME1 : metricas:metrica [
-		base:nome "Percentual de egressos empregados em STEM+C ao longo dos anos"
+		base:nome "Taxa Empregabilidade Egressos STEM+C"
+		base:descricao "Percentual de egressos empregados em STEM+C ao longo dos anos"
 		base:id "PA13.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.2
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.2
 	]
-		
+
+	// Métricas - PA14
 	instance PA14.ME1 : metricas:metrica [
-		base:nome "Número de parcerias escolas-empresas por ECRIA"
+		base:nome "Quantidade Colaborações Escolas Empresas"
+		base:descricao "Número de colaborações escolas-empresas por ECRIA"
 		base:id "PA14.ME1 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
 	instance PA14.ME2 : metricas:metrica [
-		base:nome "Número de projetos finalizados com empresa parceira por ECRIA"
+		base:nome "Quantidade Projetos Finalizados Empresas Parceiras"
+		base:descricao "Número de projetos finalizados com empresa parceira por ECRIA."
 		base:id "PA14.ME2 - eCRIA"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
 	]
-	
-	// Escopos e Métodos de Avaliação
-	
+
+	// Escopos e métodos
 	instance PA1.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar a progressão no processo de implantação de ECRIA por RD, tipo de escola e por faixa de IDHM."
 		base:id "PA1.ES - eCRIA"
 	]
-	
-	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar a F1 para obter informações  sobre o processo de planejamento e implantação dos ECRIAs para extrair P1.M1, P1.M2 e P1.M3"
-		base:id "PA1.MA1 - eCRIA"
-	]
-	
-	instance PA1.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI19 para obter informações  sobre o IDHM dos municípios em que os ECRIAs estão inseridos"
-		base:id "PA1.MA2 - eCRIA"
-	]
-	
-	instance PA1.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar F20 para obter informações  sobre a RD em que os ECRIAs estão inseridos"
-		base:id "PA1.MA3 - eCRIA"
-	]
-	
 	instance PA1.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Definir faixas de IDHM como baixo, médio e alto"
+		base:descricao "Método Econométrico: Dados em Painel. Consolidar dados de implantação estratificados por IDHM e RD a partir de fontes administrativas e socioeconômicas, utilizando análise de regressão para comparação transversal."
 		base:id "PA1.MA4 - eCRIA"
 	]
-	
-	instance PA1.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Estratificar P1.M1, P1.M2 e P1.M3  de acordo com o tipo de escola (ETEs, EREMs) (FI18),  faixa de IDHM (FI19) e a RD (FI20)"
-		base:id "PA1.MA5 - eCRIA"
-	]
-	
-	instance PA1.MA6 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Comparar P1.M1 com P1.M1.VE"
-		base:id "PA1.MA6 - eCRIA"
-	]
-	
-	instance PA1.MA7 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Comparar P1.M2 com P1.M2.VE"
-		base:id "PA1.MA7 - eCRIA"
-	]
-	
-	instance PA1.MA8 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Comparar P1.M3 com P1.M3.VE"
-		base:id "PA1.MA8 - eCRIA"
-	]
-	
-	instance PA1.MA9 : planoAvaliacao:metodoAvaliacao [
-		base:descricao ") Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA1.MA9 - eCRIA"
-	]
-	
 	instance PA2.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar se os ECRIAs e os equipamentos (GL: Ativos tangíveis) estão sendo usados com frequência e por um número diverso de pessoas"
+		base:descricao "Espera-se identificar se os ECRIAs e os equipamentos estão sendo usados com frequência e por um número diverso de pessoas"
 		base:id "PA2.ES - eCRIA"
 	]
-	
-	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI21 para obter informações sobre uso do ECRIA"
-		base:id "PA2.MA1 - eCRIA"
-	]
-	
-	instance PA2.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P2.M1 e comparar com P2.M1.VE"
-		base:id "PA2.MA2 - eCRIA"
-	]
-	
-	instance PA2.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P2.M2 e comparar com P2.M2.VE"
-		base:id "PA2.MA3 - eCRIA"
-	]
-	
 	instance PA2.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P2.M3 e comparar com P2.M3.VE"
+		base:descricao "Método Econométrico: Dados em Painel. Analisar relatórios de operação para quantificar a carga horária de uso e o alcance de usuários, aplicando regressão em painel para avaliar a frequência de utilização dos ativos."
 		base:id "PA2.MA4 - eCRIA"
 	]
-	
-	instance PA2.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P2.M4 e comparar com P2.M4.VE"
-		base:id "PA2.MA5 - eCRIA"
-	]
-	instance PA2.MA6 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA2.MA6 - eCRIA"
-	]
-	
 	instance PA3.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços"
+		base:descricao "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços."
 		base:id "PA3.ES - eCRIA"
 	]
-	
-	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI21 para obter informações sobre uso do ECRIA"
-		base:id "PA3.MA1 - eCRIA"
-	]
-	instance PA3.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P3.M1 e comparar com P3.M1.VE"
-		base:id "PA3.MA2 - eCRIA"
-	]
-	instance PA3.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P3.M2 e comparar com P3.M2.VE"
-		base:id "PA3.MA3 - eCRIA"
-	]
 	instance PA3.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P3.M3 e comparar com P3.M3.VE"
+		base:descricao "Método Econométrico: Dados em Painel. Mapear problemas de manutenção e déficit de recursos humanos por meio de dados operacionais e orçamentários, realizando análise transversal das barreiras reportadas."
 		base:id "PA3.MA4 - eCRIA"
 	]
-	instance PA3.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P3.M4 e comparar com P3.M4.VE"
-		base:id "PA3.MA5 - eCRIA"
-	]
-	instance PA3.MA6 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P3.M5 e comparar com P3.M5.VE"
-		base:id "PA3.MA6 - eCRIA"
-	]
-	instance PA3.MA7 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA3.MA7 - eCRIA"
-	]
-	
 	instance PA4.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar o impacto dos ECRIA na retenção de alunos nas escolas"
 		base:id "PA4.ES - eCRIA"
 	]
-	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI18 para obter informações sobre"
-		base:id "PA4.MA1 - eCRIA"
-	]
-	
-	instance PA4.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA4.ME1"
-		base:id "PA4.MA2 - eCRIA"
-	]
-	
-	instance PA4.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA4.ME2"
-		base:id "PA4.MA3 - eCRIA"
-	]
-	
 	instance PA4.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA4.ME3"
+		base:descricao "Método Econométrico: Dados em Painel. Avaliar o impacto na retenção estudantil comparando indicadores acadêmicos internos e do INEP entre escolas participantes e grupos de controle."
 		base:id "PA4.MA4 - eCRIA"
 	]
-	
-	instance PA4.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA4.MA5 - eCRIA"
-	]
-	
-	instance PA5.ES : planoAvaliacao:escopo [ 
+	instance PA5.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar como o interesse nas áreas STEM+C está evoluindo ao longo do tempo"
 		base:id "PA5.ES - eCRIA"
 	]
-	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Acessar FI21, FI25 e FI26 para obter informações sobre interesse nas áreas de STEM+C"
-		base:id "PA5.MA1 - eCRIA"
-	]
-	instance PA5.MA2 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Calcular PA5.ME1"
-		base:id "PA5.MA2 - eCRIA"
-	]
-	instance PA5.MA3 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Calcular PA5.ME2"
-		base:id "PA5.MA3 - eCRIA"
-	]
-	instance PA5.MA4 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Calcular PA5.ME3"
+	instance PA5.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método Econométrico: Dados em Painel. Mensurar o engajamento em áreas tecnológicas através de pesquisas de satisfação e acompanhamento de egressos em cursos superiores via SISU/ENEM."
 		base:id "PA5.MA4 - eCRIA"
 	]
-	instance PA5.MA5 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Calcular PA5.ME4"
-		base:id "PA5.MA5 - eCRIA"
-	]
-	instance PA5.MA6 : planoAvaliacao:metodoAvaliacao [ 
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA5.MA6 - eCRIA"
-	]
-
 	instance PA6.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar o percentual de variação nas notas antes/depois (benchmark com grupo de controle)"
+		base:descricao "Espera-se identificar o percentual de variação nas notas antes/depois (benchmark com grupo de controle)."
 		base:id "PA6.ES - eCRIA"
 	]
-	
-	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI23 para obter informações sobre evolução das notas de avaliação"
-		base:id "PA6.MA1 - eCRIA"
+	instance PA6.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método Econométrico: Dados em Painel. Comparar a evolução do desempenho no IDEB e SAEPE das escolas contempladas frente a grupos de controle utilizando métodos estatísticos de regressão."
+		base:id "PA6.MA4 - eCRIA"
 	]
-	instance PA6.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA6.ME2"
-		base:id "PA6.MA2 - eCRIA"
-	]
-	instance PA6.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA6.MA3 - eCRIA"
-	]
-	
 	instance PA7.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar como os professores estão sendo capacitados"
 		base:id "PA7.ES - eCRIA"
 	]
-	
-	instance PA7.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI27 para obter informações sobre evolução das notas de avaliação"
-		base:id "PA7.MA1 - eCRIA"
-	]
-	instance PA7.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao " Calcular PA7.ME1"
-		base:id "PA7.MA2 - eCRIA"
-	]
-	instance PA7.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao " Calcular PA7.ME2"
-		base:id "PA7.MA3 - eCRIA"
-	]
 	instance PA7.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao " Calcular PA7.ME3"
+		base:descricao "Método Econométrico: Dados em Painel. Quantificar o progresso da formação de professores em tecnologias 4.0 e metodologias ativas com base em relatórios técnicos de capacitação"
 		base:id "PA7.MA4 - eCRIA"
 	]
-	instance PA7.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA7.MA5 - eCRIA"
-	]
-	
-	
 	instance PA8.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar a evolução no desenvolvimento de softskills dos alunos envolvidos nos espaços ECRIA"
 		base:id "PA8.ES - eCRIA"
 	]
-	
 	instance PA8.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI28 para obter informações sobre desenvolvimento de softskills"
+		base:descricao "Análise Descritiva: Método Longitudinal. Monitorar o desenvolvimento de competências socioemocionais nos alunos mediante aplicação de instrumentos de avaliação inspirados em padrões internacionais como o PISA."
 		base:id "PA8.MA1 - eCRIA"
 	]
-	
-	instance PA8.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA8.ME1"
-		base:id "PA8.MA2 - eCRIA"
-	]
-	instance PA8.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA8.MA3 - eCRIA"
-	]
-	
 	instance PA9.ES : planoAvaliacao:escopo [
 		base:descricao "Espera-se identificar quais produtos estão sendo desenvolvidos nos ECRIAs"
 		base:id "PA9.ES - eCRIA"
 	]
-	
-	instance PA9.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI29 para obter informações sobre protótipos/produtos"
-		base:id "PA9.MA1 - eCRIA"
-	]
-	
-	instance PA9.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Verificação dos indicadores formação de parceria ou registro de propriedade intelectual"
-		base:id "PA9.MA2 - eCRIA"
-	]
-	
-	instance PA9.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA9.MA1 e comparar com PA9.MA1.VE"
-		base:id "PA9.MA3 - eCRIA"
-	]
-	
 	instance PA9.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
+		base:descricao "Método Econométrico: Dados em Painel. Identificar a produção de soluções inovadoras através do rastreamento de parcerias firmadas e registros de propriedade intelectual gerados nos espaços."
 		base:id "PA9.MA4 - eCRIA"
 	]
-	
 	instance PA10.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar startups criadas nos ECRIAs e que se mantem em um período de 5 anos"
+		base:descricao "Espera-se identificar startups criadas nos ECRIAs e que se mantém em um período de 5 anos"
 		base:id "PA10.ES - eCRIA"
 	]
-	
-	instance PA10.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI29 para obter informações sobre protótipos/produtos"
-		base:id "PA10.MA1 - eCRIA"
-	]
-	
-	instance PA10.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Verificação dos indicadores formação de parceria ou registro de propriedade intelectual"
-		base:id "PA10.MA2 - eCRIA"
-	]
-	
-	instance PA10.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA10.MA1 e comparar com PA10.MA1.VE"
-		base:id "PA10.MA3 - eCRIA"
-	]
-	
 	instance PA10.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA10.MA1 e comparar com PA10.MA2.VE"
+		base:descricao "Método Econométrico: Dados em Painel. Rastrear a criação e a taxa de sobrevivência de startups e iniciativas empreendedoras criadas por egressos em um horizonte de até cinco anos."
 		base:id "PA10.MA4 - eCRIA"
 	]
-	
-	instance PA10.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal."
-		base:id "PA10.MA5 - eCRIA"
-	]
-	
 	instance PA11.ES : planoAvaliacao:escopo [
-		base:descricao ": Espera-se identificar como os ECRIAs estão impactando em comunidades sob situação de vulnerabilidade"
+		base:descricao "Espera-se identificar como os ECRIAs estão impactando em comunidades sob situação de vulnerabilidade;"
 		base:id "PA11.ES - eCRIA"
 	]
-	
-	instance PA11.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI21 e FI28 para obter informações sobre as ações de vulnerabilidade"
-		base:id "PA11.MA1 - eCRIA"
-	]
-	instance PA11.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA11.ME1"
-		base:id "PA11.MA2 - eCRIA"
-	]
-	instance PA11.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA11.ME2"
-		base:id "PA11.MA3 - eCRIA"
-	]
 	instance PA11.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA11.ME3"
+		base:descricao "Método Econométrico: Dados em Painel. Analisar o alcance social do programa monitorando o envolvimento de comunidades vulneráveis em projetos e atividades de inovação."
 		base:id "PA11.MA4 - eCRIA"
 	]
-	instance PA11.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA11.ME4"
-		base:id "PA11.MA5 - eCRIA"
-	]
-	instance PA11.MA6 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA11.MA6 - eCRIA"
-	]
-
 	instance PA12.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços"
+		base:descricao "Espera-se identificar quais os problemas operacionais dos ECRIAs para apoiar na manutenção de boa operação dos espaços."
 		base:id "PA12.ES - eCRIA"
 	]
-	
-	instance PA12.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI21 para obter informações sobre gênero no uso do ECRIA"
-		base:id "PA12.MA1 - eCRIA"
-	]
-	
-	instance PA12.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P12.M1 e comparar com P12.M1.VE"
-		base:id "PA12.MA2 - eCRIA"
-	]
-	
-	instance PA12.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P12.M2 e comparar com P12.M2.VE"
-		base:id "PA12.MA3 - eCRIA"
-	]
-	
 	instance PA12.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular P12.M3 e comparar com P12.M3.VE"
+		base:descricao "Método Econométrico: Dados em Painel. Avaliar a disparidade de gênero monitorando o percentual de participação feminina em atividades operacionais e projetos de PD&I."
 		base:id "PA12.MA4 - eCRIA"
 	]
-	
-	instance PA12.MA5 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal."
-		base:id "PA12.MA5 - eCRIA"
-	]
-	
 	instance PA13.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar se a política está direcionando alunos para carreiras STEM+C de forma efetiva comparando participantes
- do ECRIA e grupo de controle (não participantes)"
+		base:descricao "Espera-se identificar se a política está direcionando alunos para carreiras STEM+C de forma efetiva, comparando participantes do ECRIA e do grupo de controle (não participantes)."
 		base:id "PA13.ES - eCRIA"
-	] 
-	
-	instance PA13.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI30 semestralmente com amostras de ex-bolsistas e ex-alunos não bolsistas"
-		base:id "PA13.MA1 - eCRIA"
 	]
-	
-	instance PA13.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Comparar número de ex-bolsistas e ex-alunos não bolsistas trabalhando na área de STEM+C para calcular PA13.ME1"
-		base:id "PA13.MA2 - eCRIA"
+	instance PA13.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método Econométrico: Dados em Painel. Verificar a inserção profissional em áreas tecnológicas prioritárias comparando a trajetória de egressos participantes e não participantes via bases do RAIS/CAGED."
+		base:id "PA13.MA4 - eCRIA"
 	]
-	
-	instance PA13.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
-		base:id "PA13.MA3 - eCRIA"
-	]
-	
 	instance PA14.ES : planoAvaliacao:escopo [
-		base:descricao "Espera-se identificar como a participação nos ECRIA está impactando o aumento da competitividade de empresas regionais"
+		base:descricao "Espera-se identificar como a participação nos ECRIA está impactando o aumento da competitividade de empresas regionais."
 		base:id "PA14.ES - eCRIA"
 	]
-	
-	instance PA14.MA1 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Acessar FI29 para obter informações sobre número de colaborações escolas-empresa e números de projetos finalizados com empresas parceiras"
-		base:id "PA14.MA1 - eCRIA"
-	]
-	instance PA14.MA2 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA14.ME1"
-		base:id "PA14.MA2 - eCRIA"
-	]
-	instance PA14.MA3 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Calcular PA14.ME2"
-		base:id "PA14.MA3 - eCRIA"
-	]
 	instance PA14.MA4 : planoAvaliacao:metodoAvaliacao [
-		base:descricao "Aplicar o método de regressão de dados em painel para comparação transversal"
+		base:descricao "Método Econométrico: Dados em Painel. Evidenciar o impacto na economia regional através do mapeamento de colaborações escola-empresa e projetos finalizados com parceiros externos."
 		base:id "PA14.MA4 - eCRIA"
-	] 
+	]
+
 	// Limitações
-	instance LIM1 : planoAvaliacao:limitacao [
-		base:descricao "Os valores P1.M1.VE, P1.M2.VE, P1.M3.VE  podem variar com planos de governo e com disponibilidade financeira"
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
 	]
-	instance LIM2 : planoAvaliacao:limitacao [
-		base:descricao " Alguns ECRIAs podem ter restrições de horário e ou de disponibilidade de pessoas"
+	instance PA1.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldades com entregas por fornecedores vencedores de licitações"
 	]
-	instance LIM3 : planoAvaliacao:limitacao [
-		base:descricao "Morosidade no processo de aquisição e contratação do estado"
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA."
 	]
-	instance LIM4 : planoAvaliacao:limitacao [
+	instance PA2.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Alguns ECRIAs podem ter restrições de horário e ou de disponibilidade de pessoas"
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA."
+	]
+	instance PA3.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acompanhamento adequado dos problemas operacionais do ECRIA"
+	]
+	instance PA3.LI3 : planoAvaliacao:limitacao [
+		base:descricao "Orçamento limitado e falta de planejamento para manutenção e atualização"
+	]
+	instance PA3.LI4 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.4 para obtenção de informações de despesas de capital para manutenção do ECRIA."
+	]
+	instance PA3.LI5 : planoAvaliacao:limitacao [
+		base:descricao "Morosidade no processo de aquisição e contratação do estado."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Não conseguir dados detalhados de escolas que não estão no Programa ECRIA"
+	]
+	instance PA4.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Imprecisão no conceito de evasão escolar, podendo incluir alunos que estão matriculados mas não frequentam a escola ou não se dedicam às atividades."
 	]
-	instance LIM5 : planoAvaliacao:limitacao [ 
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações mensais atualizadas de cada ECRIA."
+	]
+	instance PA5.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldade na implementação da pesquisa periódica de satisfação FI1.1"
+	]
+	instance PA5.LI3 : planoAvaliacao:limitacao [
 		base:descricao "Dificuldade em mapear todas as matrículas em nível superior"
 	]
-	instance LIM6 : planoAvaliacao:limitacao [
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Não conseguir dados detalhados de escolas que não estão no Programa ECRIA"
+	]
+	instance PA6.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Dificuldade em definir de forma justa o grupo de controle"
 	]
-	instance LIM7 : planoAvaliacao:limitacao [
-		base:descricao "Limitação de mapeamento fora de capacititação específica para ECRIA ou providas pela EGAPE"
+	instance PA7.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
 	]
-	instance LIM8 : planoAvaliacao:limitacao [
-		base:descricao "Necessidade de especialistas para delinear e acompanhar FI28."
+	instance PA7.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Limitação de mapeamento fora de capacitação específica para ECRIA ou providas pela EGAPE"
 	]
-	instance LIM9 : planoAvaliacao:limitacao [
+	instance PA8.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Baixa adesão no processo de avaliação ou preenchimento do instrumento com pouca atenção por parte dos alunos"
+	]
+	instance PA8.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Necessidade de especialistas para delinear e acompanhar FI1.1."
+	]
+	instance PA9.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
+	]
+	instance PA9.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Compreensão limitada do que é um protótipo/produto inovador."
 	]
-	
-	instance LIM10 : planoAvaliacao:limitacao [
+	instance PA10.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
+	]
+	instance PA10.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Dificuldade em manter informações de startups criadas ao longo dos anos."
 	]
-	
-	instance LIM11 : planoAvaliacao:limitacao [
+	instance PA11.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
+	]
+	instance PA11.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Dificuldade em mapear todas as pessoas beneficiadas em situação de vulnerabilidade por ser uma questão relacionada com autodeclaração."
 	]
-	
-	instance LIM12 : planoAvaliacao:limitacao [
+	instance PA12.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldades com entregas por fornecedores vencedores de licitações"
+	]
+	instance PA12.LI2 : planoAvaliacao:limitacao [
 		base:descricao "Falta de registro de gênero em projetos inovadores"
 	]
-	
-	instance LIM13 : planoAvaliacao:limitacao [
-		base:descricao "Não incluir pessoas empreendedoras ou que não estão nestas bases de dados mas atuam em carreiras STEM+C"
+	instance PA13.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldade em acessar dados de alunos não participantes do ECRIA"
 	]
-	
-	instance LIM14 : planoAvaliacao:limitacao [
-		base:descricao "Algumas das colaborações com empresas podem não ser formalizadas"
+	instance PA13.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Não incluir pessoas empreendedoras ou que não estão nestas bases de dados mas atuam em carreiras STEM+C."
+	]
+	instance PA14.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Falta de acesso à fonte FI2.9 para obtenção de informações atualizadas de cada ECRIA."
+	]
+	instance PA14.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Algumas das colaborações com empresas podem não ser formalizadas."
 	]
 }

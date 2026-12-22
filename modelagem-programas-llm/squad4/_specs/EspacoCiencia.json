@@ -7,6 +7,7 @@
  "categoria": "programasInfraestrutura",
  "descricao": "Programa do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé: promove a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, para ampliar o acesso da sociedade ao conhecimento científico.",
  "fonte_canvas": "documentos/squad4/Espaço Ciência/Canvas Estratégia Programa CT&I (v4) [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/Espaço Ciência/Plano de Avaliação Programa CT&I [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "v4",
  "parceiros": [
   {
@@ -715,6 +716,494 @@
    "nome": "Impacto social reconhecido e mensurado por indicadores, com redução das desigualdades no acesso ao conhecimento científico e ampliação das oportunidades educacionais e de inclusão para estudantes, professores e comunidades em situação de vulnerabilidade social, nas diferentes regiões de Pernambuco"
   }
  ],
+ "plano": {
+  "versao": "1",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução do alcance e participação do público nas ações do Espaço Ciência e Observatório?",
+    "re": [
+     "RE.CP1",
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Espera-se identificar a ampliação do acesso da sociedade ao conhecimento científico e o aumento do engajamento do público-alvo nas ações promovidas.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual o nível de capilaridade e expansão territorial das ações itinerantes e de divulgação em Pernambuco?",
+    "re": [
+     "RE.CP3",
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3",
+     "PA2.ME4"
+    ],
+    "es": "Espera-se mensurar a interiorização e a presença do programa nas diferentes regiões de Pernambuco, avaliando a democratização do acesso.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a eficácia na captação de recursos complementares para a sustentabilidade institucional e financeira do programa?",
+    "re": [
+     "RE.CP7",
+     "RE.MP7",
+     "RE.LP5"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2"
+    ],
+    "es": "Espera-se identificar a consolidação da sustentabilidade institucional através da atração de recursos externos e diversificação de fomento.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Dependência da transparência e atualização contínua dos fluxos de caixa registrados pelas instituições parceiras."
+    ],
+    "pend": [
+     {
+      "id": "P120",
+      "texto": "custo recalculado pelo Quadro 10 (Alto); o mesmo em PA6 e PA7 (Médio) e PA9 (Alto).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a evolução das condições de acessibilidade e da participação de públicos com deficiência (PCD)?",
+    "re": [
+     "RE.CP6",
+     "RE.MP6"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4"
+    ],
+    "es": "Espera-se avaliar a efetividade da incorporação de novos recursos de acessibilidade na garantia da participação autônoma e qualificada de públicos diversos.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Risco expressivo de subnotificação devido à ausência de autodeclaração por parte dos visitantes espontâneos."
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual o impacto das ações de engajamento científico (feiras, mostras e imersões) no desempenho educacional de longo prazo?",
+    "re": [
+     "RE.LP2",
+     "RE.LP6"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2"
+    ],
+    "es": "Espera-se mensurar o efeito causal das atividades de divulgação científica no letramento e desempenho educacional de escolas públicas.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução da oferta e diversificação das atividades educativas, experiências museais e exposições?",
+    "re": [
+     "RE.CP2",
+     "RE.CP4",
+     "RE.MP3",
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3"
+    ],
+    "es": "Espera-se identificar o crescimento das oportunidades educacionais oferecidas e a contínua atualização das narrativas expositivas (expografia).",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual o avanço nos processos de pesquisa, documentação e transformação digital do acervo do museu?",
+    "re": [
+     "RE.CP5",
+     "RE.MP5",
+     "RE.MP8"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3"
+    ],
+    "es": "Espera-se mensurar a eficiência na organização, difusão digital e democratização do Patrimônio Cultural de C&T da instituição.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual o grau de fortalecimento e expansão das redes de cooperação e parcerias institucionais?",
+    "re": [
+     "RE.MP2",
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2"
+    ],
+    "es": "Espera-se avaliar a capacidade do programa em construir e sustentar parcerias estratégicas que possibilitem a execução territorial contínua.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA9",
+    "nome": "Qual o nível de adequação da infraestrutura, gestão institucional e monitoramento de resultados do programa?",
+    "re": [
+     "RE.CP8",
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2"
+    ],
+    "es": "Espera-se medir o nível de maturidade da gestão e as condições estruturais propiciadas para o funcionamento eficiente do museu e observatório.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual o grau de consolidação e reconhecimento social do Espaço Ciência como instituição de referência em Pernambuco?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA10.ME1"
+    ],
+    "es": "Espera-se aferir subjetiva e objetivamente o reconhecimento de longo prazo do programa na popularização da ciência no estado.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Alto custo para realizar um survey com significância estatística que represente todo o estado de Pernambuco."
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Visitantes Atendidos",
+    "descricao": "Quantidade absoluta de visitantes e participantes atendidos, desagregado por: ano, perfil (estudante, professor, público geral), e município de origem.",
+    "fontes": [
+     "FI2.8",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Taxa de Crescimento de Visitantes",
+    "descricao": "Percentual de variação do número de visitantes em relação ao ano anterior, desagregado por ano e perfil.",
+    "fontes": [
+     "FI2.8"
+    ],
+    "formula": "Taxa_Crescimento_Visitantes = ((Visitantes_Atendidos_{ano} - Visitantes_Atendidos_{ano-1}) / Visitantes_Atendidos_{ano-1}) * 100"
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Municípios Atendidos",
+    "descricao": "Quantidade de municípios distintos do estado de Pernambuco alcançados pelas ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Taxa de Cobertura Territorial",
+    "descricao": "Proporção de municípios atendidos em relação ao total de municípios do estado, desagregado por ano e RDE.",
+    "fontes": [
+     "FI2.8",
+     "FI5.2"
+    ],
+    "formula": "Taxa_Cobertura_Territorial = (Municipios_Atendidos_{ano,rde} / Total_Municipios_{rde}) * 100"
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Quantidade de pessoas Atendidas em ações itinerantes",
+    "descricao": "Quantidade de pessoas atendidas pelas ações ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA2.ME4",
+    "nome": "Quantidade de Escolas Atendidas em Ações Itinerantes",
+    "descricao": "Quantidade de escolas atendidas pelas ações ações itinerantes (ex: Ciência Móvel), desagregado por ano e Região de Desenvolvimento do Estado (RDE).",
+    "fontes": [
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Recursos Captados",
+    "descricao": "Valor total (em Reais) de recursos financeiros captados via editais, chamadas públicas e parcerias, desagregado por ano e fonte financiadora (FACEPE, CNPq, emendas, etc.).",
+    "fontes": [
+     "FI2.1",
+     "FI2.4",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Grau de Diversificação Financeira",
+    "descricao": "Percentual do orçamento total do programa oriundo de fontes de captação externa complementar (editais e parcerias) em relação ao orçamento base estadual, desagregado por ano.",
+    "fontes": [
+     "FI2.1",
+     "FI2.4"
+    ],
+    "formula": "Grau_Diversificacao = (Recursos_Externos_{ano} / (Orcamento_Base_{ano} + Recursos_Externos_{ano})) * 100"
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Visitantes PCD Atendidos",
+    "descricao": "Quantidade de visitantes com deficiência que participaram das atividades, desagregado por ano e tipo de deficiência declarada.",
+    "fontes": [
+     "FI1.1",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Taxa de Inclusão de Visitantes PCD",
+    "descricao": "Proporção de visitantes PCD atendidos sobre o total de visitantes gerais, desagregado por ano.",
+    "fontes": [
+     "FI1.1",
+     "FI2.8"
+    ],
+    "formula": "Taxa_Inclusao = (Visitantes_PCD_Atendidos_{ano} / Visitantes_Atendidos_{ano}) * 100"
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Quantidade de equipamentos com acessibilidade",
+    "descricao": "Total de equipamentos (incluindo experiências) disponíveis com mecanismos de acessibilidade desagregado por ano.",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Avaliação de satisfação sobre acessibilidade",
+    "descricao": "Levantamento de satisfação sobre elementos de acessibilidade do espaço ciência.",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P121",
+      "texto": "a métrica não diz o que mede (nota média, percentual de satisfeitos).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Escolas Participantes Frequentes",
+    "descricao": "Quantidade de escolas públicas engajadas em ações de popularização (ex: Ciência Jovem) em pelo menos 2 anos consecutivos, desagregado por município.",
+    "fontes": [
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Efeito Médio no Desempenho Educacional (IDEB)",
+    "descricao": "Avaliação da taxa de crescimento na nota do IDEB das escolas participantes engajadas ao longo de anos.",
+    "fontes": [
+     "FI2.8"
+    ],
+    "pend": [
+     {
+      "id": "P122",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Relatório da Secretaria de Educação/PE.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Atividades Educativas Ofertadas",
+    "descricao": "Quantidade absoluta de oficinas, monitorias e ações formativas realizadas, desagregado por ano e modalidade.",
+    "fontes": [
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Exposições e Experimentos Renovados",
+    "descricao": "Quantidade absoluta de exposições, áreas do museu e itens interativos desagregado pelo tipo de intervenção (criado, recuperado, e renovados) e por ano.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Taxa de Crescimento de Atividades Ofertadas",
+    "descricao": "Percentual de variação do número de atividades em relação ao ano anterior.",
+    "fontes": [
+     "FI2.8"
+    ],
+    "formula": "Taxa_Cresc_Atividades_{ano} = ((Atividades_{ano} - Atividades_{ano-1}) / Atividades_{ano-1}) * 100"
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Itens de Acervo Catalogados",
+    "descricao": "Quantidade absoluta de peças e documentos do acervo devidamente catalogados e pesquisados, desagregado por ano e tipologia.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Itens de Acervo Catalogados Digitalizados",
+    "descricao": "Quantidade absoluta de peças e documentos do acervo devidamente catalogados que estão digitalizados, desagregado por ano e tipologia.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Taxa de Digitalização do Acervo",
+    "descricao": "Proporção de itens do acervo que estão digitalizados e integrados a sistemas on-line sobre o total de itens catalogados.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ],
+    "formula": "Taxa_Digitalizacao_{ano} = (Acervo_Digitalizado_{ano} / Acervo_Catalogado_{ano}) * 100"
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Parcerias Institucionais Formalizadas",
+    "descricao": "Quantidade absoluta de Acordos de Cooperação Técnica, Convênios e Termos firmados ou vigentes no ano, desagregado por tipo de parceiro (Governo, Academia, Empresas, Terceiro Setor).",
+    "fontes": [
+     "FI2.3",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Taxa de Crescimento de Parcerias",
+    "descricao": "Percentual de variação do número de parceiros institucionais ativos em relação ao ano anterior.",
+    "fontes": [
+     "FI2.3",
+     "FI2.8"
+    ],
+    "formula": "Taxa_Cresc_Parcerias_{ano} = ((Parcerias_Ativas_{ano} - Parcerias_Ativas_{ano-1}) / Parcerias_Ativas_{ano-1}) * 100"
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Indicadores Institucionais Monitorados",
+    "descricao": "Quantidade de indicadores de desempenho, atendimento e gestão monitorados sistematicamente através de sistemas ou relatórios, desagregado por ano.",
+    "fontes": [
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Investimento em Infraestrutura",
+    "descricao": "Volume financeiro (em Reais) executado para manutenção preventiva, adequação e aquisição de equipamentos para o Espaço Ciência e Observatório, desagregado por ano.",
+    "fontes": [
+     "FI2.4",
+     "FI2.7"
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Percepção de Referência Institucional",
+    "descricao": "Percentual de respondentes do público-alvo e parceiros que consideram o Espaço Ciência uma instituição \"Referência\" ou \"Alta Referência\" em divulgação científica, desagregado por ano e perfil.",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P121",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P94",
@@ -723,8 +1212,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos.",
-   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml.",
+   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos; o plano de avaliação também não trazia número, e a padronização pôs o PR31 nos colchetes dos resultados.",
+   "acao": "Pôr no título do canvas e do plano o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml e nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -806,13 +1295,52 @@
    "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
+  },
+  {
+   "id": "P120",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "Custo das PA3, PA6, PA7 e PA9; fontes FI1.3 e FI1.5",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA3 e PA9 ficaram Alto (três ou mais fontes), PA6 e PA7 Médio (duas fontes). FI1.3 e FI1.5, que não existem no catálogo, passaram a FI1.1 (levantamento primário).",
+   "acao": "Confirmar as classes de custo e a troca das fontes no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P121",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "PA4.ME4 e PA10.ME1",
+   "problema": "A PA4.ME4 (avaliação de satisfação sobre acessibilidade) não diz o que mede (nota média, percentual de satisfeitos...). A PA10.ME1 é um percentual sem fórmula.",
+   "acao": "Definir a medida da PA4.ME4 e incluir a fórmula e o «Onde:» da PA10.ME1.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P122",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "PA5.ME2: fonte",
+   "problema": "O relatório da Secretaria de Educação/PE (IDEB) não tem código no catálogo; o plano trazia o FI3.6, que é SISU/ENEM. No .oml, a métrica fica só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ],
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "Espaço Ciência",
-  "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98)."
+  "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98). O plano chegou quase no padrão e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"): PR31 nos colchetes, descrições das fontes, custo pelo Quadro 10 e limitações numeradas. Duas métricas pedem complemento do squad (P121)."
  }
 }

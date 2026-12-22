@@ -177,6 +177,20 @@
    "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
+  },
+  {
+   "id": "G6",
+   "programas": [
+    "Geral",
+    "Parqtel"
+   ],
+   "doc": "Catálogo × ontologia",
+   "onde": "FI3.8",
+   "problema": "O FI3.8 (DGP, CNPq/MCTI) está no catálogo de 07/07/2026, mas não tem instância no arquivo de fontes de bases acadêmicas, científicas e educacionais da ontologia. A PA9.ME3 do Parqtel o usa; no .oml, a métrica fica com as outras fontes.",
+   "acao": "Criar a instância FI3.8 no arquivo de fontes da ontologia e incluí-la na PA9.ME3 do Parqtel.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ]
 }

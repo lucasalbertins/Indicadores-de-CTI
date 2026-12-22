@@ -1,0 +1,936 @@
+{
+ "programa": "REPEPE",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação do REPEPE",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação do REPEPE [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Quantidade total de municípios com presença da rede REPEPE;",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Municípios REPEPE: Quantidade total de municípios com presença da rede REPEPE;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. Quantidade de municípios com presença da rede REPEPE estratificados por RD;",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Quantidade Municípios REPEPE por RD: Quantidade de municípios com presença da rede REPEPE estratificados por RD;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.9 Relatórios Técnicos do Programa | PA1.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE. Alto",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR17.RI1. Falta de acesso à fonte PR17.FI1 para obtenção de informações atualizadas da REPEPE. | PR17.RI2. Informações incompletas, desatualizadas ou inverídicas na fonte PR17.FI1 sobre a gestão da REPEPE. | PA1.LIM1. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte PR17.FI1.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Médio | PA1.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA1.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA1.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Conexão realizada com a rede da ATI (Status binário da conexão - Sim/Não)",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Conexão ATI Realizada: Conexão realizada com a rede da ATI (Status binário da conexão - Sim/Não)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Largura de banda média disponível na interconexão REPEPE-ATI.",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Largura de Banda Média ATI: Largura de banda média disponível na interconexão REPEPE-ATI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.9 Relatórios Técnicos do Programa | PA2.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.MA1.  Análise Descritiva",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE. Alto",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Médio | PA2.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA2.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA2.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PR17.RE.MP3, PR17.RE.LP1]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR17.RE.MP3; PR17.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Evolução percentual anual do número de novos pontos de acesso ativos às instituições do  governo estadual.",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Evolução Pontos de Acesso Governo: Evolução percentual anual do número de novos pontos de acesso ativos às instituições do  governo estadual.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Evolução percentual anual do número de novos pontos de acesso ativos às ICTs.",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Evolução Pontos de Acesso ICTs: Evolução percentual anual do número de novos pontos de acesso ativos às ICTs.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Quantidade de instituições do governo estadual conectadas a REPEPE",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Quantidade Instituições Governo Conectadas: Quantidade de instituições do governo estadual conectadas a REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Quantidade de ICTs conectadas a REPEPE",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Quantidade ICTs Conectadas: Quantidade de ICTs conectadas a REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME5",
+   "texto_antigo": "PA3.ME5. Quantidade total de instituições conectadas",
+   "codigo_novo": "PA3.ME5",
+   "texto_novo": "PA3.ME5. Quantidade Total Instituições Conectadas: Quantidade total de instituições conectadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.9 Relatórios Técnicos do Programa | PA3.ME2.FI2.9 Relatórios Técnicos do Programa | PA3.ME3.FI2.9 Relatórios Técnicos do Programa | PA3.ME4.FI2.9 Relatórios Técnicos do Programa | PA3.ME5.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE. Alto",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Médio | PA3.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA3.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA3.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Quantidade de municípios atendidos (com instituições usufruindo da rede) pela REPEPE",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Quantidade Municípios Atendidos: Quantidade de municípios atendidos (com instituições usufruindo da rede) pela REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE. Alto",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Médio | PA4.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA4.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA4.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PR17.RE.MP2, PR17.RE.LP2]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR17.RE.MP2; PR17.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Listagem de serviços ofertados pela ATI através da rede REPEPE",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Listagem Serviços Ofertados ATI: Listagem de serviços ofertados pela ATI através da rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Listagem de serviços que são ofertados pela ATI e de fato estão sendo consumidos pelas instituições através da rede REPEPE",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Listagem Serviços Consumidos ATI: Listagem de serviços que são ofertados pela ATI e de fato estão sendo consumidos pelas instituições através da rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PA5.ME3. Percentual de incremento anual de serviços ofertados pela ATI através da rede REPEPE",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Incremento Anual Serviços Ofertados ATI: Percentual de incremento anual de serviços ofertados pela ATI através da rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME4",
+   "texto_antigo": "PA5.ME4. Percentual de incremento anual de serviços ofertados pela ATI que estão sendo consumidos pelas instituições através da rede REPEPE",
+   "codigo_novo": "PA5.ME4",
+   "texto_novo": "PA5.ME4. Incremento Anual Serviços Consumidos ATI: Percentual de incremento anual de serviços ofertados pela ATI que estão sendo consumidos pelas instituições através da rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.9 Relatórios Técnicos do Programa | PA5.ME2.FI2.9 Relatórios Técnicos do Programa | PA5.ME3.FI2.9 Relatórios Técnicos do Programa | PA5.ME4.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE. Alto",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Médio | PA5.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA5.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA5.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PR17.RE.MP4, PR17.RE.LP6]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR17.RE.MP4; PR17.RE.LP6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Quantidade de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Quantidade Casos de Sucesso TIC: Quantidade de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. Percentual de incremento anual de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Incremento Anual Casos de Sucesso TIC: Percentual de incremento anual de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1 Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.9 Relatórios Técnicos do Programa | PA6.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA5.ES. Espera-se identificar a evolução dos casos de sucesso no uso de TIC habiitados pela REPEPE | PA5.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se identificar a evolução dos casos de sucesso no uso de TIC habilitados pela REPEPE | PA6.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos do escopo e do método corrigidos (vinham como PA5); nome do Quadro 9; digitação («habiitados»)."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "P6.CE. Alto",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9). Código corrigido (P6.CE).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Médio | PA6.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA6.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA6.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PR17.RE.MP5, PR17.RE.LP7]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR17.RE.MP5; PR17.RE.LP7]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Separador «;» do catálogo."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Custo médio de conectividade por Mbps/instituição comparado aos preços dos serviços de conectividade disponíveis no contrato coorporativo de serviços de telemática",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Custo Médio Conectividade REPEPE x Mercado: Custo médio de conectividade por Mbps/instituição comparado aos preços dos serviços de conectividade disponíveis no contrato corporativo de serviços de telemática",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad; digitação («coorporativo»).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA7.ME2. Custo médio de uso de serviços usufruídos através da REPEPE comparado aos preços dos serviços disponíveis no mercado",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Custo Médio Serviços REPEPE x Mercado: Custo médio de uso de serviços usufruídos através da REPEPE comparado aos preços dos serviços disponíveis no mercado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI2. Contrato coorporativo dos serviços de telemática do governo. | PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI2. Contrato coorporativo dos serviços de telemática do governo.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.9 Relatórios Técnicos do Programa | Fonte sem código no catálogo: Contrato corporativo dos serviços de telemática do governo | PA7.ME2.FI2.9 Relatórios Técnicos do Programa | Fonte sem código no catálogo: Contrato corporativo dos serviços de telemática do governo",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 é o FI2.9 Relatórios Técnicos do Programa. O contrato corporativo de telemática (PR17.FI2) não tem código no catálogo: fica como fonte sem código («coorporativo» corrigido).",
+   "pendencia": "P125"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.MA1. Análise Descritiva",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE. Alto",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI2.9, fonte sem código).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PR17.RI3. Falta de acesso à fonte PR17.FI2 para obtenção de informações. | PR17.RI4. Informações incompletas, desatualizadas ou inverídicas na fonte PR17.FI2. | PA1.LIM1.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Médio | PA7.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA7.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA7.LI3. Falta de acesso ao contrato corporativo de telemática para obtenção de informações. | PA7.LI4. Informações incompletas, desatualizadas ou inverídicas no contrato corporativo de telemática. | PA7.LI5. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Proporção do número de instituições de CT&I conectadas à REPEPE em Regiões de Desenvolvimento do Interior em relação ao número de instituições de CT&I conectadas à REPEPE na RMR",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Proporção Instituições CT&I Interior x RMR: Proporção do número de instituições de CT&I conectadas à REPEPE em Regiões de Desenvolvimento do Interior em relação ao número de instituições de CT&I conectadas à REPEPE na RMR",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Quantidade de municípios com presença da rede REPEPE estratificados por RDs exceto a RMR",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Quantidade Municípios REPEPE Interior: Quantidade de municípios com presença da rede REPEPE estratificados por RDs exceto a RMR",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.9 Relatórios Técnicos do Programa | PA8.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES. Espera-se identificar capaliradade da rede em relação ao interior do estado | PA8.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se identificar capilaridade da rede em relação ao interior do estado | PA8.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Nome do Quadro 9; digitação («capaliradade»)."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "P8.CE. Alto",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9). Código corrigido (P8.CE).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Médio | PA8.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA8.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA8.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Número de rotas de Backbone implantadas",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Rotas de Backbone: Número de rotas de Backbone implantadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2. Percentual da rede com redundância física da topologia.",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Percentual Redundância Física: Percentual da rede com redundância física da topologia.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.9 Relatórios Técnicos do Programa | PA9.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE. Alto",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Médio | PA9.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA9.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA9.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Atividades de Melhoria na Rede: Número de atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME2",
+   "texto_antigo": "PA10.ME2. Estimativa do número de pessoas beneficiadas pela execução das atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+   "codigo_novo": "PA10.ME2",
+   "texto_novo": "PA10.ME2. Estimativa Pessoas Beneficiadas: Estimativa do número de pessoas beneficiadas pela execução das atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia (plano de outubro); a descrição é a do squad.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI. | PR17.FI1. Relatório de gestão semestral sobre a REPEPE da SECTI.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI2.9 Relatórios Técnicos do Programa | PA10.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O PR17.FI1 (relatório de gestão semestral da SECTI) não é código do catálogo: é o FI2.9 Relatórios Técnicos do Programa, com a descrição abreviada do catálogo.",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.MA4. Regressão de Dados em Painel",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Códigos e nomes do Quadro 9 do catálogo."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.CE. Alto",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Baixo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 1 fonte secundária (FI2.9).",
+   "pendencia": "P123"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PR17.RI1. | PR17.RI2. | PA1.LIM1.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Médio | PA10.LI1. Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE. | PA10.LI2. Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE. | PA10.LI3. Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Classe de risco do Quadro 11 (Médio): riscos de falta de acesso ao relatório de gestão e de informações incompletas: parte dos dados pode não estar disponível; os riscos descritos passam a limitações (LI), com as referências repetidas escritas por extenso e as fontes nos códigos do catálogo.",
+   "pendencia": "P123"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 9,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 220 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido tinha 1 comentário do squad, mantidos. O documento novo tem mais 8, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "As métricas ganharam título em itálico: os nomes que elas já têm na ontologia, do plano de outubro (P123).",
+  "O PR17.FI1 (relatório de gestão semestral da SECTI) passou a FI2.9 Relatórios Técnicos do Programa; o contrato corporativo de telemática (PR17.FI2) ficou como fonte sem código (P125).",
+  "Métodos com o código e o nome do Quadro 9. O MA4 (dados em painel) nas perguntas descritivas ficou como está, com comentário (P126).",
+  "Custos pelo Quadro 10: Baixo em todas as perguntas, menos a PA7, Médio (duas fontes); risco Médio em todas, pelo Quadro 11 (P123).",
+  "Os riscos (RI1, RI2...) e as referências à PA1.LIM1 passaram a limitações numeradas PAn.LIk, com o texto por extenso.",
+  "Correções de código (escopo e método da PA6 vinham como PA5; P6.CE e P8.CE) e de digitação (habiitados, capaliradade, coorporativo).",
+  "Sete percentuais sem fórmula, duas listagens e a equação da PA3.ME5 sem «Onde:» pedem complemento do squad (P124)."
+ ]
+}

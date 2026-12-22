@@ -1,0 +1,405 @@
+{
+ "programa": "Espaço Ciência",
+ "squad": "Squad 4",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Programa CT&I",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Programa CT&I [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[RE.CP1; RE.CP3]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR31.RE.CP1; PR31.RE.CP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[RE.CP3; RE.MP1]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR31.RE.CP3; PR31.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME2.FI2.8 Planilhas de acompanhamento | PA2.ME2.FI5.2 Base de Dados do Estado de Pernambuco (BDE) | PA2.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME4.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME2.FI5.2 Base de Dados do Estado de Pernambuco (BDE) | PA2.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME4.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo completa."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[RE.CP7; RE.MP7; RE.LP5]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR31.RE.CP7; PR31.RE.MP7; PR31.RE.LP5]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI2.4 Portal da Transparência de Pernambuco | PA3.ME1.FI2.8 Planilhas de acompanhamento | PA3.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME2.FI2.4 Portal da Transparência de Pernambuco",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI2.4 Portal da Transparência de Pernambuco | PA3.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA3.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME2.FI2.4 Portal da Transparência de Pernambuco",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo completa."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE. Médio",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 3 fontes secundárias (FI2.1, FI2.4, FI2.8).",
+   "pendencia": "P120"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.LI. Dependência da transparência e atualização contínua dos fluxos de caixa registrados pelas instituições parceiras.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.LI1. Dependência da transparência e atualização contínua dos fluxos de caixa registrados pelas instituições parceiras.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[RE.CP6; RE.MP6]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR31.RE.CP6; PR31.RE.MP6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME4",
+   "texto_antigo": "PA4.ME4. Avaliação de satisfação sobre acessibilidade: Levantamento de satisfação sobre elementos de acessibilidade do espaço ciência.",
+   "codigo_novo": "PA4.ME4",
+   "texto_novo": "PA4.ME4. Avaliação de satisfação sobre acessibilidade: Levantamento de satisfação sobre elementos de acessibilidade do espaço ciência.",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Métrica sem medida definida (P121).",
+   "pendencia": "P121"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI1.1 Levantamento primário (formulários, questionários) | PA4.ME1.FI2.8 Planilhas de acompanhamento | PA4.ME2.FI1.1 Levantamento primário | PA4.ME2.FI2.8 Planilhas de acompanhamento | PA4.ME3.FI1.3 Levantamento primário sobre acessibilidade | PA4.ME4.FI1.5 Levantamento primário sobre satisfação dos elementos de acessibilidade",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1.3 e FI1.5 não existem no catálogo: o levantamento primário é o FI1.1. Descrição abreviada do catálogo.",
+   "pendencia": "P120"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.LI. Risco expressivo de subnotificação devido à ausência de autodeclaração por parte dos visitantes espontâneos.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.LI1. Risco expressivo de subnotificação devido à ausência de autodeclaração por parte dos visitantes espontâneos.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[RE.LP2; RE.LP6]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR31.RE.LP2; PR31.RE.LP6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.8 Planilhas de acompanhamento | PA5.ME2.FI2.8 Planilhas de acompanhamento | PA5.ME2.FI3.6 Relatório da Secretaria de Educação/PE",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA5.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | Fonte sem código no catálogo: Relatório da Secretaria de Educação/PE",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O relatório da Secretaria de Educação (IDEB) não é o FI3.6 (SISU/ENEM) e não tem código no catálogo: fica como fonte sem código.",
+   "pendencia": "P122"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do método corrigido: o PA6.MA1 estava na PA5."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[RE.CP2; RE.CP4; RE.MP3; RE.MP4]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR31.RE.CP2; PR31.RE.CP4; PR31.RE.MP3; PR31.RE.MP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.8 Planilhas de acompanhamento | PA6.ME2.FI2.8 Planilhas de acompanhamento | PA6.ME2.FI2.9 Relatórios Técnicos do Programa | PA6.ME3.FI2.8 Planilhas de acompanhamento",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME2.FI2.9 Relatórios Técnicos do Programa | PA6.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo completa."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE. Baixo",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI2.8, FI2.9).",
+   "pendencia": "P120"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[RE.CP5; RE.MP5; RE.MP8]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR31.RE.CP5; PR31.RE.MP5; PR31.RE.MP8]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2.8 Planilhas de acompanhamento | PA7.ME1.FI2.9 Relatórios Técnicos do Programa | PA7.ME2.FI2.8 Planilhas de acompanhamento | PA7.ME2.FI2.9 Relatórios Técnicos do Programa | PA7.ME2.FI2.8 Planilhas de acompanhamento | PA7.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA7.ME1.FI2.9 Relatórios Técnicos do Programa | PA7.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA7.ME2.FI2.9 Relatórios Técnicos do Programa | PA7.ME3.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA7.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As fontes da PA7.ME3 vinham com o código da PA7.ME2."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE. Baixo",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 2 fontes secundárias (FI2.8, FI2.9).",
+   "pendencia": "P120"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[RE.MP2; RE.LP3]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PR31.RE.MP2; PR31.RE.LP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA8.ME1.FI2.8 Planilhas de acompanhamento | PA8.ME2.FI2.3 Diário Oficial do Estado (CEPE) | PA8.ME2.FI2.8 Planilhas de acompanhamento",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA8.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA8.ME2.FI2.3 Diário Oficial do Estado (CEPE) | PA8.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo completa."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "[RE.CP8; RE.LP4]",
+   "codigo_novo": "PA9",
+   "texto_novo": "[PR31.RE.CP8; PR31.RE.LP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI2.8 Planilhas de acompanhamento | PA9.ME1.FI2.9 Relatórios Técnicos do Programa | PA9.ME2.FI2.4 Portal da Transparência de Pernambuco | PA9.ME2.FI2.7 e-Fisco",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA9.ME1.FI2.9 Relatórios Técnicos do Programa | PA9.ME2.FI2.4 Portal da Transparência de Pernambuco | PA9.ME2.FI2.7 e-Fisco",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo completa."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE. Médio",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Quadro 10: 4 fontes secundárias (FI2.8, FI2.9, FI2.4, FI2.7).",
+   "pendencia": "P120"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "[RE.LP1]",
+   "codigo_novo": "PA10",
+   "texto_novo": "[PR31.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR31) acrescentado.",
+   "pendencia": "P94"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Percepção de Referência Institucional: Percentual de respondentes do público-alvo e parceiros que consideram o Espaço Ciência uma instituição \"Referência\" ou \"Alta Referência\" em divulgação científica, desagregado por ano e perfil.",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Percepção de Referência Institucional: Percentual de respondentes do público-alvo e parceiros que consideram o Espaço Ciência uma instituição \"Referência\" ou \"Alta Referência\" em divulgação científica, desagregado por ano e perfil.",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "Percentual sem fórmula (P121).",
+   "pendencia": "P121"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.LI. Alto custo para realizar um survey com significância estatística que represente todo o estado de Pernambuco.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.LI1. Alto custo para realizar um survey com significância estatística que represente todo o estado de Pernambuco.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitações numeradas no padrão PAn.LIk."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 13,
+  "paginas_depois": 14,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 70 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido tinha 2 comentários do squad, mantidos. O documento novo tem mais 4, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "Os colchetes dos resultados passaram a citar o número do programa, PR31, o provisório adotado no canvas (P94).",
+  "As fontes ganharam a descrição abreviada do catálogo. FI1.3 e FI1.5, que não existem no catálogo, viraram FI1.1 (levantamento primário); o relatório da Secretaria de Educação com o IDEB ficou como fonte sem código, porque o FI3.6 é SISU/ENEM (P122).",
+  "Custos recalculados pelo Quadro 10: PA3 e PA9 Alto, PA6 e PA7 Médio (P120).",
+  "Correções de código: o método da PA5 vinha como PA6.MA1 e as fontes da PA7.ME3 com o código da PA7.ME2; as limitações passaram ao padrão PAn.LIk.",
+  "Duas métricas pedem complemento do squad: a PA4.ME4 não define a medida e a PA10.ME1 é um percentual sem fórmula (P121).",
+  "Títulos, métodos, riscos e o restante do texto já seguiam o catálogo e não mudaram; os dois comentários do squad ficaram."
+ ]
+}

@@ -1,5 +1,6 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia#> as EspacoCiencia {
 
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/PA_EspacoCiencia#> as PA_EspacoCiencia
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
@@ -77,6 +78,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:descricao "Programa do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé: promove a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, para ampliar o acesso da sociedade ao conhecimento científico."
 		base:id "PR31"
 		programa:temCanvas CanvasPR31
+		programa:temPlanoAvaliacao PA_EspacoCiencia:PAV1
 	]
 
 	// Relações EspacoCiencia --> Público-alvo

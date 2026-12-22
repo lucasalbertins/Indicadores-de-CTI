@@ -7,8 +7,8 @@
  "categoria": "programasInfraestrutura",
  "descricao": "Programa voltado à integração de instituições de educação, pesquisa e órgãos governamentais por meio de rede óptica digital de alta performance.",
  "fonte_canvas": "documentos/squad4/REPEPE/Canvas Estratégia REPEPE [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados] foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/REPEPE/Plano de Avaliação do REPEPE [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "FE atualizados",
- "plano_existente": true,
  "parceiros": [
   {
    "code": "PC1.1",
@@ -344,6 +344,611 @@
    "nome": "Redução de custos devido à utilização dos serviços para as instituições conectadas na REPEPE"
   }
  ],
+ "plano": {
+  "versao": "1",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a quantidade de municípios e regiões de desenvolvimento com presença da rede REPEPE?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Espera-se identificar a progressão da presença da REPEPE nos municípios de PE ao longo do tempo estratificado por RD.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P123",
+      "texto": "fonte FI2.9, custo e risco propostos pela modelagem; o mesmo nas demais perguntas.",
+      "excluir": false
+     },
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "A conexão com a rede da Agência Estadual de Tecnologia da Informação (ATI) foi estabelecida com sucesso?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2"
+    ],
+    "es": "Espera-se comprovar que a conexão com a rede da ATI foi realizada e avaliar a largura de banda média para checar a viabilidade de expansão da REPEPE.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Houve um aumento efetivo no número de pontos de acesso institucionais e governamentais conectados?",
+    "re": [
+     "RE.MP3",
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4",
+     "PA3.ME5"
+    ],
+    "es": "Espera-se identificar a evolução do número de pontos de acesso tanto do governo quanto de ICTs.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a quantidade de municípios atendidos (com instituições usufruindo da rede) pela REPEPE?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA4.ME1"
+    ],
+    "es": "Espera-se identificar a quantidade de municípios que estão usufruindo de fato da rede REPEPE",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Quais serviços estão sendo consumidos pelas instituições através da conexão ATI/REPEPE?",
+    "re": [
+     "RE.MP2",
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4"
+    ],
+    "es": "Espera-se identificar como os serviços da ATI estão sendo ofertados e consumidos através da rede REPEPE",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Quais os casos de sucesso no uso de TICs das instituições conectadas à REPEPE?",
+    "re": [
+     "RE.MP4",
+     "RE.LP6"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2"
+    ],
+    "es": "Espera-se identificar a evolução dos casos de sucesso no uso de TIC habilitados pela REPEPE",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a redução percentual nos custos de conectividade das instituições após a adesão à REPEPE?",
+    "re": [
+     "RE.MP5",
+     "RE.LP7"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2"
+    ],
+    "es": "Espera-se identificar os custos médios de conectividade e serviços ao utilizar a REPEPE e também ao utilizar serviços do mercado, e realizar uma comparação de custos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Falta de acesso ao contrato corporativo de telemática para obtenção de informações.",
+     "Informações incompletas, desatualizadas ou inverídicas no contrato corporativo de telemática.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "A rede atingiu a capilaridade necessária no interior do estado para mitigar desigualdades regionais de CT&I?",
+    "re": [
+     "RE.LP4"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2"
+    ],
+    "es": "Espera-se identificar capilaridade da rede em relação ao interior do estado",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Novas rotas estratégicas de Backbone foram implementadas para garantir redundância e expansão?",
+    "re": [
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2"
+    ],
+    "es": "Espera-se identificar a capilaridade e redundância na rede REPEPE identificando tendências ao longo do tempo.",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Como a participação em eventos e intercâmbios e realização de cooperações resultaram em melhorias técnicas incrementais na rede?",
+    "re": [
+     "RE.LP5"
+    ],
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2"
+    ],
+    "es": "Espera-se identificar qual o impacto das rede REPEPE na sociedade em termos de atividades suportadas pela rede e beneficiários destas atividades",
+    "ma": [
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Médio",
+    "li": [
+     "Falta de acesso à fonte FI2.9 (relatório de gestão semestral) para obtenção de informações atualizadas da REPEPE.",
+     "Informações incompletas, desatualizadas ou inverídicas na fonte FI2.9 (relatório de gestão semestral) sobre a gestão da REPEPE.",
+     "Dependência dos dados primários localizados e geridos por outras instituições, como ITEP e ATI, para elaboração da fonte FI2.9 (relatório de gestão semestral)."
+    ],
+    "pend": [
+     {
+      "id": "P126",
+      "texto": "método MA4 (dados em painel) numa pergunta descritiva.",
+      "excluir": false
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Municípios REPEPE",
+    "descricao": "Quantidade total de municípios com presença da rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Quantidade Municípios REPEPE por RD",
+    "descricao": "Quantidade de municípios com presença da rede REPEPE estratificados por RD",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Conexão ATI Realizada",
+    "descricao": "Conexão realizada com a rede da ATI (Status binário da conexão - Sim/Não)",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Largura de Banda Média ATI",
+    "descricao": "Largura de banda média disponível na interconexão REPEPE-ATI.",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Evolução Pontos de Acesso Governo",
+    "descricao": "Evolução percentual anual do número de novos pontos de acesso ativos às instituições do  governo estadual.",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Evolução Pontos de Acesso ICTs",
+    "descricao": "Evolução percentual anual do número de novos pontos de acesso ativos às ICTs.",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Quantidade Instituições Governo Conectadas",
+    "descricao": "Quantidade de instituições do governo estadual conectadas a REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Quantidade ICTs Conectadas",
+    "descricao": "Quantidade de ICTs conectadas a REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME5",
+    "nome": "Quantidade Total Instituições Conectadas",
+    "descricao": "Quantidade total de instituições conectadas",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "Quantidade Total = Quantidade de Inst. Governo PE + Quantidade de ICTs",
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "equação sem o «Onde:».",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Quantidade Municípios Atendidos",
+    "descricao": "Quantidade de municípios atendidos (com instituições usufruindo da rede) pela REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Listagem Serviços Ofertados ATI",
+    "descricao": "Listagem de serviços ofertados pela ATI através da rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "listagem, não medida.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Listagem Serviços Consumidos ATI",
+    "descricao": "Listagem de serviços que são ofertados pela ATI e de fato estão sendo consumidos pelas instituições através da rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "listagem, não medida.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Incremento Anual Serviços Ofertados ATI",
+    "descricao": "Percentual de incremento anual de serviços ofertados pela ATI através da rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Incremento Anual Serviços Consumidos ATI",
+    "descricao": "Percentual de incremento anual de serviços ofertados pela ATI que estão sendo consumidos pelas instituições através da rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Quantidade Casos de Sucesso TIC",
+    "descricao": "Quantidade de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Incremento Anual Casos de Sucesso TIC",
+    "descricao": "Percentual de incremento anual de casos de sucesso no uso de TIC habilitados pela conexão com a  REPEPE",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Custo Médio Conectividade REPEPE x Mercado",
+    "descricao": "Custo médio de conectividade por Mbps/instituição comparado aos preços dos serviços de conectividade disponíveis no contrato corporativo de serviços de telemática",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P125",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Contrato corporativo dos serviços de telemática do governo.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Custo Médio Serviços REPEPE x Mercado",
+    "descricao": "Custo médio de uso de serviços usufruídos através da REPEPE comparado aos preços dos serviços disponíveis no mercado",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P125",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Contrato corporativo dos serviços de telemática do governo.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Proporção Instituições CT&I Interior x RMR",
+    "descricao": "Proporção do número de instituições de CT&I conectadas à REPEPE em Regiões de Desenvolvimento do Interior em relação ao número de instituições de CT&I conectadas à REPEPE na RMR",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Quantidade Municípios REPEPE Interior",
+    "descricao": "Quantidade de municípios com presença da rede REPEPE estratificados por RDs exceto a RMR",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Quantidade Rotas de Backbone",
+    "descricao": "Número de rotas de Backbone implantadas",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Percentual Redundância Física",
+    "descricao": "Percentual da rede com redundância física da topologia.",
+    "fontes": [
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P124",
+      "texto": "percentual sem fórmula.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Quantidade Atividades de Melhoria na Rede",
+    "descricao": "Número de atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Estimativa Pessoas Beneficiadas",
+    "descricao": "Estimativa do número de pessoas beneficiadas pela execução das atividades educativas, extensão ou científicas e tecnológicas (incluindo cooperações) realizadas que resultaram em melhoria na rede REPEPE",
+    "fontes": [
+     "FI2.9"
+    ]
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P107",
@@ -383,13 +988,65 @@
    "quem": "Modelagem",
    "gravidade": "impede",
    "situacao": "aberta"
+  },
+  {
+   "id": "P123",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam os títulos que já tinham na ontologia (plano de outubro); o PR17.FI1 (relatório de gestão semestral da SECTI) passou a FI2.9 Relatórios Técnicos do Programa; o custo foi recalculado pelo Quadro 10 (Baixo, menos a PA7, Médio), e o risco proposto foi Médio em todas as perguntas (Quadro 11).",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P124",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas compostas e listagens",
+   "problema": "Sete métricas são percentuais sem fórmula (PA3.ME1, PA3.ME2, PA5.ME3, PA5.ME4, PA6.ME2, PA8.ME1 e PA9.ME2); PA5.ME1 e PA5.ME2 são listagens, não medidas; a equação da PA3.ME5 não tem o «Onde:».",
+   "acao": "Incluir a fórmula e o «Onde:» nos percentuais e na PA3.ME5 e dizer o que se conta nas listagens.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P125",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "PA7.ME1 e PA7.ME2: fonte",
+   "problema": "O contrato corporativo dos serviços de telemática do governo (PR17.FI2) não tem código no catálogo. No .oml, as métricas ficam só com o FI2.9.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P126",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Método das PA1, PA3 a PA6 e PA8 a PA10",
+   "problema": "O método é o MA4 (dados em painel), que pede grupo de comparação e variável de resultado; essas perguntas são descritivas.",
+   "acao": "Confirmar o método ou trocar pelo MA1 (Análise Descritiva: Método Longitudinal).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ],
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "REPEPE",
-  "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+  "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). Plano novo modelado a partir da versão do squad, padronizada pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, fontes, custo e risco foram propostos pela modelagem (P123), e o método das perguntas descritivas está em aberto (P126)."
  }
 }

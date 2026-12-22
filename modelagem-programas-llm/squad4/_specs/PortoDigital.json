@@ -7,6 +7,7 @@
  "categoria": "programasInfraestrutura",
  "descricao": "Programa voltado ao fortalecimento do ecossistema de inovação e empreendedorismo inovador em Pernambuco.",
  "fonte_canvas": "documentos/squad4/Porto Digital/Canvas Estratégia Porto Digital v2 [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad4/Porto Digital/Plano de Avaliação Porto Digital Empreendedorismo [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
  "canvas_versao": "v2",
  "parceiros": [
   {
@@ -656,6 +657,498 @@
    "nome": "Aumento da quantidade de startups com possibilidade de captar investidores"
   }
  ],
+ "plano": {
+  "versao": "1",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual o impacto efetivo das ações realizadas no ecossistema de empreendedorismo inovador de Pernambuco?",
+    "re": [],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Espera-se mensurar o nível de conformidade do programa frente ao Contrato de Gestão e a validação do comitê de monitoramento.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Atrasos na consolidação das atas/relatórios e pareceres por parte da CMA.",
+     "Dependência da disponibilidade e da capacidade operacional dos membros da CMA para realizar as reuniões, analisar os documentos e consolidar as atas, os relatórios e os pareceres dentro dos prazos estabelecidos."
+    ],
+    "pend": [
+     {
+      "id": "P127",
+      "texto": "títulos, fontes (PR21.FI1 a PR21.FI10 ligados pelo sentido) e método MA1 propostos pela modelagem.",
+      "excluir": false
+     },
+     {
+      "id": "P128",
+      "texto": "a pergunta não tem resultado associado (citava só o OB.Ge).",
+      "excluir": false
+     },
+     {
+      "id": "P129",
+      "texto": "as fórmulas do plano não trazem o «Onde:».",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Em que medida o ecossistema de inovação foi mapeado, o mercado local e nacional de TIC foi estudado e os resultados produzidos foram disseminados por meio de ações de integração com stakeholders para conhecimento público?",
+    "re": [
+     "RE.CP5",
+     "RE.LP4",
+     "RE.CP6"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Identificar a evolução do mapeamento setorial dos atores e a abrangência da difusão do conhecimento gerado.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Baixa taxa de engajamento ou preenchimento de dados cadastrais espontâneos pelas empresas e startups na plataforma.",
+     "O mapeamento depende da autodeclaração das empresas ou do esforço ativo de busca, podendo gerar subnotificação."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Quantas ações de mobilização, integração e engajamento foram realizadas para conectar atores e sensibilizar pessoas sobre o ecossistema de inovação em Pernambuco e qual sua eficácia no interior do estado?",
+    "re": [
+     "RE.CP1",
+     "RE.CP2",
+     "RE.MP1",
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4"
+    ],
+    "es": "Avaliar o fortalecimento das ações de ecossistema do empreendedorismo inovador no estado de Pernambuco.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Inscrições orgânicas que não se convertem em presença real (no-show elevado) .",
+     "Dificuldades logísticas e de mobilidade regional podem distorcer os índices de presença física."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Em que medida as ações de mobilização, sensibilização e capacitação contribuíram para desenvolver competências técnicas e habilidades socioemocionais voltadas ao empreendedorismo inovador e à gestão de negócios?",
+    "re": [
+     "RE.CP1",
+     "RE.CP3",
+     "RE.MP2",
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3",
+     "PA4.ME4"
+    ],
+    "es": "Avaliar o alcance das ações de talentos, capacitações, oficinas, maratonas de inovação, hackathons e outras atividades formativas realizadas no período avaliado.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Baixa adesão ou desistência dos participantes ao longo das atividades focadas em talentos.",
+     "Atrasos ou alterações no cronograma das capacitações e maratonas.",
+     "Preenchimento insuficiente dos formulários de avaliação, comprometendo o cálculo do NPS.",
+     "A avaliação depende da qualidade e da completude dos registros, relatórios e formulários disponibilizados.",
+     "Avaliações de curto prazo medem a percepção de aprendizado, mas não a proficiência técnica de longo prazo no mercado de TIC."
+    ],
+    "pend": [
+     {
+      "id": "P127",
+      "texto": "custo Alto só se o NPS vier de formulários (FI1.1).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Os programas de fomento (pré-incubação a pré-aceleração) elevaram a maturidade, a sobrevivência e a atratividade financeira das startups participantes?",
+    "re": [
+     "RE.CP1",
+     "RE.CP4",
+     "RE.MP3",
+     "RE.LP6"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4",
+     "PA5.ME5"
+    ],
+    "es": "Avaliar as ações e programas de empreendedorismo inovador, e a capacidade de fomentar a criação de novos negócios e captação de recursos.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Ausência ou desatualização das informações fornecidas pelas startups após a conclusão do programa.",
+     "Dificuldade de comprovar os investimentos e recursos captados.",
+     "A formalização, a sobrevivência e a captação de recursos também são influenciadas por fatores externos ao programa, como condições econômicas, mercado e perfil das startups."
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "A plataforma de softlanding na Europa facilitou o acesso a novos mercados, a geração de receita externa e a consolidação de filiais operacionais fora do país?",
+    "re": [
+     "RE.CP4",
+     "RE.MP4",
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3"
+    ],
+    "es": "Mensurar o avanço das empresas pernambucanas no processo de internacionalização, considerando o acesso a mercados, a geração de oportunidades, a criação de conexões comerciais e a evolução para operações internacionais sustentáveis.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Alto",
+    "li": [
+     "Registros incompletos ou desatualizados de utilização da plataforma e da evolução das empresas.",
+     "O estabelecimento de filiais exige tempo de maturação que frequentemente extrapola as janelas contratuais de avaliação de curto/médio prazo."
+    ],
+    "pend": [
+     {
+      "id": "P127",
+      "texto": "custo recalculado pelo Quadro 10 (Médio).",
+      "excluir": false
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Taxa Conformidade Relatórios CMA",
+    "descricao": "Taxa de conformidade de relatórios e metas do Comitê.",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "(Relatórios Aprovados / Relatórios Submetidos) x 100"
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Índice Realização Indicadores Contrato de Gestão",
+    "descricao": "Índice de realização dos indicadores do Contrato Gestão.",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "(Indicadores Atingidos / Total de Indicadores Previstos) x 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Taxa Entrega Estudos Inteligência de Mercado",
+    "descricao": "Percentual de entregas dos estudos de inteligência de mercado realizadas. [PR21.RE.CP6]",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "(Estudos Publicados / Estudos Planejados) x 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Taxa Execução Ações Integração Stakeholders",
+    "descricao": "Volume de ações de integração de stakeholders em ações de inteligência de mercado. [PR21.RE.CP5]",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "(ações realizadas / ações previstas) × 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa Atualização Atores Mapeados",
+    "descricao": "Taxa de atualização e aprimoramento dos processos de atores mapeados no ecossistema. [PR21.RE.CP5]",
+    "fontes": [
+     "FI2.9"
+    ],
+    "formula": "((Aprimoramento Ano Atual - Aprimoramento Ano Anterior) / Aprimoramento Ano Anterior) x 100"
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Índice Execução Eventos Ecossistema",
+    "descricao": "Índice de eventos e atividades ligadas ao ecossistema. [PR21.RE.CP1]",
+    "fontes": [
+     "FI2.8",
+     "FI1.1"
+    ],
+    "formula": "(ações realizadas / ações previstas) × 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Taxa Descentralização Presencial Eventos",
+    "descricao": "Taxa de Descentralização Presencial de Eventos. [PR21.RE.LP1]",
+    "fontes": [
+     "FI2.8",
+     "FI1.1"
+    ],
+    "formula": "(Eventos no Interior / Total de Eventos no Estado) x 100"
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Índice Satisfação NPS Gestores Hubs Locais",
+    "descricao": "Índice de Satisfação (NPS) e capacitação de gestores de hubs locais. [PR21.RE.LP2]",
+    "fontes": [
+     "FI2.8",
+     "FI1.1"
+    ],
+    "formula": "percentual de promotores − percentual de detratores"
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Quantidade Participações Institucionais Eventos",
+    "descricao": "Número total de participações institucionais em eventos nacionais e internacionais relacionados ao ecossistema de inovação, no período analisado. [PR21.RE.CP2]",
+    "fontes": [
+     "FI2.8",
+     "FI1.1"
+    ],
+    "formula": "Nº de eventos nacionais com representação + Nº de eventos internacionais com representação"
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Índice Execução Eventos Talentos",
+    "descricao": "Índice de execução de eventos focado em talentos [PR21.RE.CP1]",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "(ações realizadas / ações previstas) × 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Taxa Conclusão Maratonas Capacitações",
+    "descricao": "Índice de Conclusão de Maratonas e Capacitações (Retenção). [PR21.RE.CP3]",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "(Concluintes / Selecionados) x 100"
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Quantidade Soluções Maratonas",
+    "descricao": "Volume de soluções gerados em maratonas (Hackathons e Ideathons).[PR21.RE.MP2]",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "Número total de soluções ou projetos desenvolvidos nas maratonas realizadas no período"
+   },
+   {
+    "code": "PA4.ME4",
+    "nome": "Índice Satisfação NPS Formação Talentos",
+    "descricao": "NPS Geral dos programas de formação de talentos. [PR21.RE.LP2]",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "percentual de promotores − percentual de detratores"
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Índice Execução Eventos Desenvolvimento Negócios",
+    "descricao": "Índice de execução de eventos focado em desenvolvimento de negócios [PR21.RE.CP1]",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "(ações realizadas / ações previstas) × 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta (realizado/previsto), não resultado.",
+      "excluir": false
+     },
+     {
+      "id": "P131",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa Natalidade Novos Negócios",
+    "descricao": "Taxa de Natalidade de Novos Negócios. [PR21.RE.MP3]",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "(Startups Formalizadas no Ano / Total de Projetos Apoiados) x 100",
+    "pend": [
+     {
+      "id": "P131",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa Atendimento Startups",
+    "descricao": "Taxa de atendimento de Startups por ano.  [PR21.RE.CP4]",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "(Startups participante/ Startups Graduadas no Programa) x 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "fórmula invertida? participantes ÷ graduadas passa de 100%.",
+      "excluir": false
+     },
+     {
+      "id": "P131",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Valor Aportes Financeiros Captados",
+    "descricao": "Volume Total de Aportes Financeiros e Editais Captados. [PR21.RE.LP6]",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "soma dos valores captados por meio de investimentos, editais, subvenções, premiações e outras fontes de financiamento no período",
+    "pend": [
+     {
+      "id": "P131",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME5",
+    "nome": "Índice Evolução Maturidade Startups",
+    "descricao": "Índice de evolução da maturidade das startups.  [PR21.RE.CP4]",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "[(pontuação média pós-trilha − pontuação média pré-trilha) ÷ pontuação média pré-trilha] × 100",
+    "pend": [
+     {
+      "id": "P131",
+      "texto": "fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Taxa Utilização Plataforma Softlanding",
+    "descricao": "Taxa de utilização do Hub/Plataforma de Softlanding pelas empresas apoiadas",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "(nº de empresas que utilizaram efetivamente o Hub / nº de empresas habilitadas ao softlanding) × 100"
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Quantidade Oportunidades Internacionais Qualificadas",
+    "descricao": "Número de oportunidades internacionais qualificadas geradas",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Quantidade Empresas Operação Mercado-Alvo",
+    "descricao": "Número de empresas apoiadas que iniciaram presença ou operação comercial no mercado-alvo com constituição de NIF e NIPC",
+    "fontes": [
+     "FI2.9",
+     "FI2.8"
+    ],
+    "formula": "(Número de negócios apoiados com atuação internacional / número de negócios previstos na meta) × 100",
+    "pend": [
+     {
+      "id": "P129",
+      "texto": "execução de meta; a métrica diz «número», mas a fórmula é um percentual da meta.",
+      "excluir": false
+     }
+    ]
+   }
+  ]
+ },
  "pendencias": [
   {
    "id": "P116",
@@ -664,8 +1157,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; documentos dele usam o PR17, que na ontologia é a REPEPE.",
-   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR13, a equipe de modelagem troca no .oml.",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; o plano de avaliação do squad usa o PR21 (antes, PR17, que na ontologia é a REPEPE), mantido na padronização.",
+   "acao": "Confirmar o número na lista do projeto e pô-lo no título do canvas e do plano. Se for o PR21, a equipe de modelagem troca no .oml; se for o PR13, o squad troca nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -708,13 +1201,78 @@
    "quem": "Modelagem",
    "gravidade": "impede",
    "situacao": "aberta"
+  },
+  {
+   "id": "P127",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, método e custo",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; as fontes próprias PR21.FI1 a PR21.FI10 foram ligadas ao catálogo pelo sentido (FI1, FI2 e FI9 → FI2.9; FI3, FI5 e FI10 → FI2.8; FI4, FI6 e FI8 → FI1.1); o MA4 das perguntas descritivas passou a MA1; o custo da PA6 foi recalculado (Médio). Na PA4, o custo Alto só se sustenta se o NPS vier de formulários (FI1.1), que não estão entre as fontes da PA4.ME4.",
+   "acao": "Confirmar ou ajustar no documento; se o NPS vier de formulários, incluir o FI1.1 na PA4.ME4.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P128",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "PA1: resultado associado",
+   "problema": "A PA1 citava só o OB.Ge (objetivo geral) no colchete de resultados. Ficou sem resultado associado, e no .oml não se liga a nenhum RE.",
+   "acao": "Indicar os RE que a PA1 avalia.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P129",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Fórmulas e métricas",
+   "problema": "As fórmulas não trazem o «Onde:» com as métricas simples. Sete métricas medem execução de meta (realizado/previsto), e não resultado: PA1.ME2, PA2.ME1, PA2.ME2, PA3.ME1, PA4.ME1, PA5.ME1 e PA6.ME3. A fórmula da PA5.ME3 (participantes ÷ graduadas) parece invertida, e a PA6.ME3 diz «número», mas a fórmula é um percentual da meta.",
+   "acao": "Incluir o «Onde:», avaliar se as métricas de execução ficam, conferir a PA5.ME3 e alinhar a PA6.ME3.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P130",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados sem pergunta",
+   "problema": "RE.MP5, RE.MP6 e RE.LP5 não são avaliados por nenhuma pergunta do plano.",
+   "acao": "Incluir pergunta para esses resultados ou confirmar que ficam sem avaliação.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P131",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "PA5: fonte",
+   "problema": "O PR21.FI7 (plataformas de monitoramento de investimentos ou dados informados) não tem código no catálogo. No .oml, as métricas da PA5 ficam só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
   }
  ],
  "painel": {
   "situacao": "pendente",
   "canvas": true,
-  "plano": false,
+  "plano": true,
   "rotulo": "Porto Digital",
-  "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Não há plano de avaliação no repositório."
+  "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Plano novo na ontologia, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Títulos, ligação das fontes próprias ao catálogo e método foram propostos pela modelagem (P127); a PA1 está sem resultado associado (P128), e as fórmulas pedem revisão (P129)."
  }
 }

@@ -1,0 +1,373 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PortoDigital/PA_PortoDigital#> as PA_PortoDigital {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PortoDigital/PortoDigital#> as PortoDigital
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad4/Porto Digital/Plano de Avaliação Porto Digital Empreendedorismo [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Porto Digital"
+		base:id "PA-PR13"
+		base:versao "1"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6
+	]
+
+	// Perguntas de Avaliação (PA)
+	// RESSALVA (P127): títulos, fontes (PR21.FI1 a PR21.FI10 ligados pelo sentido) e método MA1 propostos pela modelagem.
+	// RESSALVA (P128): a pergunta não tem resultado associado (citava só o OB.Ge).
+	// RESSALVA (P129): as fórmulas do plano não trazem o «Onde:».
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual o impacto efetivo das ações realizadas no ecossistema de empreendedorismo inovador de Pernambuco?"
+		base:id "PA1 - PortoDigital"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:temLimitacao PA1.LI1, PA1.LI2
+	]
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o ecossistema de inovação foi mapeado, o mercado local e nacional de TIC foi estudado e os resultados produzidos foram disseminados por meio de ações de integração com stakeholders para conhecimento público?"
+		base:id "PA2 - PortoDigital"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2, PA2.ME3
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1, PA2.LI2
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP5
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.LP4
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP6
+	]
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantas ações de mobilização, integração e engajamento foram realizadas para conectar atores e sensibilizar pessoas sobre o ecossistema de inovação em Pernambuco e qual sua eficácia no interior do estado?"
+		base:id "PA3 - PortoDigital"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA3.ME1, PA3.ME2, PA3.ME3, PA3.ME4
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1, PA3.LI2
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP1
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP2
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.MP1
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.LP1
+	]
+	// RESSALVA (P127): custo Alto só se o NPS vier de formulários (FI1.1).
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida as ações de mobilização, sensibilização e capacitação contribuíram para desenvolver competências técnicas e habilidades socioemocionais voltadas ao empreendedorismo inovador e à gestão de negócios?"
+		base:id "PA4 - PortoDigital"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3, PA4.ME4
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1, PA4.LI2, PA4.LI3, PA4.LI4, PA4.LI5
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP1
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP3
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.MP2
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.LP2
+	]
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Os programas de fomento (pré-incubação a pré-aceleração) elevaram a maturidade, a sobrevivência e a atratividade financeira das startups participantes?"
+		base:id "PA5 - PortoDigital"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2, PA5.ME3, PA5.ME4, PA5.ME5
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:temLimitacao PA5.LI1, PA5.LI2, PA5.LI3
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP1
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP4
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.MP3
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.LP6
+	]
+	// RESSALVA (P127): custo recalculado pelo Quadro 10 (Médio).
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "A plataforma de softlanding na Europa facilitou o acesso a novos mercados, a geração de receita externa e a consolidação de filiais operacionais fora do país?"
+		base:id "PA6 - PortoDigital"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA6.ME1, PA6.ME2, PA6.ME3
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:temLimitacao PA6.LI1, PA6.LI2
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.CP4
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.MP4
+		planoAvaliacao:alinhaComResultado PortoDigital:RE.LP3
+	]
+
+	// Métricas - PA1
+	// Fórmula: (Relatórios Aprovados / Relatórios Submetidos) x 100
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Taxa Conformidade Relatórios CMA"
+		base:descricao "Taxa de conformidade de relatórios e metas do Comitê."
+		base:id "PA1.ME1 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// Fórmula: (Indicadores Atingidos / Total de Indicadores Previstos) x 100
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Índice Realização Indicadores Contrato de Gestão"
+		base:descricao "Índice de realização dos indicadores do Contrato Gestão."
+		base:id "PA1.ME2 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA2
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// Fórmula: (Estudos Publicados / Estudos Planejados) x 100
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Taxa Entrega Estudos Inteligência de Mercado"
+		base:descricao "Percentual de entregas dos estudos de inteligência de mercado realizadas. [PR21.RE.CP6]"
+		base:id "PA2.ME1 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// Fórmula: (ações realizadas / ações previstas) × 100
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Taxa Execução Ações Integração Stakeholders"
+		base:descricao "Volume de ações de integração de stakeholders em ações de inteligência de mercado. [PR21.RE.CP5]"
+		base:id "PA2.ME2 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: ((Aprimoramento Ano Atual - Aprimoramento Ano Anterior) / Aprimoramento Ano Anterior) x 100
+	instance PA2.ME3 : metricas:metrica [
+		base:nome "Taxa Atualização Atores Mapeados"
+		base:descricao "Taxa de atualização e aprimoramento dos processos de atores mapeados no ecossistema. [PR21.RE.CP5]"
+		base:id "PA2.ME3 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA3
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// Fórmula: (ações realizadas / ações previstas) × 100
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Índice Execução Eventos Ecossistema"
+		base:descricao "Índice de eventos e atividades ligadas ao ecossistema. [PR21.RE.CP1]"
+		base:id "PA3.ME1 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+	// Fórmula: (Eventos no Interior / Total de Eventos no Estado) x 100
+	instance PA3.ME2 : metricas:metrica [
+		base:nome "Taxa Descentralização Presencial Eventos"
+		base:descricao "Taxa de Descentralização Presencial de Eventos. [PR21.RE.LP1]"
+		base:id "PA3.ME2 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+	// Fórmula: percentual de promotores − percentual de detratores
+	instance PA3.ME3 : metricas:metrica [
+		base:nome "Índice Satisfação NPS Gestores Hubs Locais"
+		base:descricao "Índice de Satisfação (NPS) e capacitação de gestores de hubs locais. [PR21.RE.LP2]"
+		base:id "PA3.ME3 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+	// Fórmula: Nº de eventos nacionais com representação + Nº de eventos internacionais com representação
+	instance PA3.ME4 : metricas:metrica [
+		base:nome "Quantidade Participações Institucionais Eventos"
+		base:descricao "Número total de participações institucionais em eventos nacionais e internacionais relacionados ao ecossistema de inovação, no período analisado. [PR21.RE.CP2]"
+		base:id "PA3.ME4 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA4
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// Fórmula: (ações realizadas / ações previstas) × 100
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Índice Execução Eventos Talentos"
+		base:descricao "Índice de execução de eventos focado em talentos [PR21.RE.CP1]"
+		base:id "PA4.ME1 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: (Concluintes / Selecionados) x 100
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Taxa Conclusão Maratonas Capacitações"
+		base:descricao "Índice de Conclusão de Maratonas e Capacitações (Retenção). [PR21.RE.CP3]"
+		base:id "PA4.ME2 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: Número total de soluções ou projetos desenvolvidos nas maratonas realizadas no período
+	instance PA4.ME3 : metricas:metrica [
+		base:nome "Quantidade Soluções Maratonas"
+		base:descricao "Volume de soluções gerados em maratonas (Hackathons e Ideathons).[PR21.RE.MP2]"
+		base:id "PA4.ME3 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// Fórmula: percentual de promotores − percentual de detratores
+	instance PA4.ME4 : metricas:metrica [
+		base:nome "Índice Satisfação NPS Formação Talentos"
+		base:descricao "NPS Geral dos programas de formação de talentos. [PR21.RE.LP2]"
+		base:id "PA4.ME4 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA5
+	// RESSALVA (P129): execução de meta (realizado/previsto), não resultado.
+	// RESSALVA (P131): fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.
+	// Fórmula: (ações realizadas / ações previstas) × 100
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Índice Execução Eventos Desenvolvimento Negócios"
+		base:descricao "Índice de execução de eventos focado em desenvolvimento de negócios [PR21.RE.CP1]"
+		base:id "PA5.ME1 - PortoDigital"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P131): fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.
+	// Fórmula: (Startups Formalizadas no Ano / Total de Projetos Apoiados) x 100
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Taxa Natalidade Novos Negócios"
+		base:descricao "Taxa de Natalidade de Novos Negócios. [PR21.RE.MP3]"
+		base:id "PA5.ME2 - PortoDigital"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P129): fórmula invertida? participantes ÷ graduadas passa de 100%.
+	// RESSALVA (P131): fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.
+	// Fórmula: (Startups participante/ Startups Graduadas no Programa) x 100
+	instance PA5.ME3 : metricas:metrica [
+		base:nome "Taxa Atendimento Startups"
+		base:descricao "Taxa de atendimento de Startups por ano. [PR21.RE.CP4]"
+		base:id "PA5.ME3 - PortoDigital"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P131): fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.
+	// Fórmula: soma dos valores captados por meio de investimentos, editais, subvenções, premiações e outras fontes de financiamento no período
+	instance PA5.ME4 : metricas:metrica [
+		base:nome "Valor Aportes Financeiros Captados"
+		base:descricao "Volume Total de Aportes Financeiros e Editais Captados. [PR21.RE.LP6]"
+		base:id "PA5.ME4 - PortoDigital"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P131): fonte sem código no catálogo, fora do temFonte: Plataformas de monitoramento de investimentos ou dados informados.
+	// Fórmula: [(pontuação média pós-trilha − pontuação média pré-trilha) ÷ pontuação média pré-trilha] × 100
+	instance PA5.ME5 : metricas:metrica [
+		base:nome "Índice Evolução Maturidade Startups"
+		base:descricao "Índice de evolução da maturidade das startups. [PR21.RE.CP4]"
+		base:id "PA5.ME5 - PortoDigital"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA6
+	// Fórmula: (nº de empresas que utilizaram efetivamente o Hub / nº de empresas habilitadas ao softlanding) × 100
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Taxa Utilização Plataforma Softlanding"
+		base:descricao "Taxa de utilização do Hub/Plataforma de Softlanding pelas empresas apoiadas"
+		base:id "PA6.ME1 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA6.ME2 : metricas:metrica [
+		base:nome "Quantidade Oportunidades Internacionais Qualificadas"
+		base:descricao "Número de oportunidades internacionais qualificadas geradas"
+		base:id "PA6.ME2 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	// RESSALVA (P129): execução de meta; a métrica diz «número», mas a fórmula é um percentual da meta.
+	// Fórmula: (Número de negócios apoiados com atuação internacional / número de negócios previstos na meta) × 100
+	instance PA6.ME3 : metricas:metrica [
+		base:nome "Quantidade Empresas Operação Mercado-Alvo"
+		base:descricao "Número de empresas apoiadas que iniciaram presença ou operação comercial no mercado-alvo com constituição de NIF e NIPC"
+		base:id "PA6.ME3 - PortoDigital"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se mensurar o nível de conformidade do programa frente ao Contrato de Gestão e a validação do comitê de monitoramento."
+		base:id "PA1.ES - PortoDigital"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - PortoDigital"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Identificar a evolução do mapeamento setorial dos atores e a abrangência da difusão do conhecimento gerado."
+		base:id "PA2.ES - PortoDigital"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - PortoDigital"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o fortalecimento das ações de ecossistema do empreendedorismo inovador no estado de Pernambuco."
+		base:id "PA3.ES - PortoDigital"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - PortoDigital"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o alcance das ações de talentos, capacitações, oficinas, maratonas de inovação, hackathons e outras atividades formativas realizadas no período avaliado."
+		base:id "PA4.ES - PortoDigital"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - PortoDigital"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar as ações e programas de empreendedorismo inovador, e a capacidade de fomentar a criação de novos negócios e captação de recursos."
+		base:id "PA5.ES - PortoDigital"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - PortoDigital"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar o avanço das empresas pernambucanas no processo de internacionalização, considerando o acesso a mercados, a geração de oportunidades, a criação de conexões comerciais e a evolução para operações internacionais sustentáveis."
+		base:id "PA6.ES - PortoDigital"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - PortoDigital"
+	]
+
+	// Limitações
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Atrasos na consolidação das atas/relatórios e pareceres por parte da CMA."
+	]
+	instance PA1.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dependência da disponibilidade e da capacidade operacional dos membros da CMA para realizar as reuniões, analisar os documentos e consolidar as atas, os relatórios e os pareceres dentro dos prazos estabelecidos."
+	]
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Baixa taxa de engajamento ou preenchimento de dados cadastrais espontâneos pelas empresas e startups na plataforma."
+	]
+	instance PA2.LI2 : planoAvaliacao:limitacao [
+		base:descricao "O mapeamento depende da autodeclaração das empresas ou do esforço ativo de busca, podendo gerar subnotificação."
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Inscrições orgânicas que não se convertem em presença real (no-show elevado) ."
+	]
+	instance PA3.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldades logísticas e de mobilidade regional podem distorcer os índices de presença física."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Baixa adesão ou desistência dos participantes ao longo das atividades focadas em talentos."
+	]
+	instance PA4.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Atrasos ou alterações no cronograma das capacitações e maratonas."
+	]
+	instance PA4.LI3 : planoAvaliacao:limitacao [
+		base:descricao "Preenchimento insuficiente dos formulários de avaliação, comprometendo o cálculo do NPS."
+	]
+	instance PA4.LI4 : planoAvaliacao:limitacao [
+		base:descricao "A avaliação depende da qualidade e da completude dos registros, relatórios e formulários disponibilizados."
+	]
+	instance PA4.LI5 : planoAvaliacao:limitacao [
+		base:descricao "Avaliações de curto prazo medem a percepção de aprendizado, mas não a proficiência técnica de longo prazo no mercado de TIC."
+	]
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Ausência ou desatualização das informações fornecidas pelas startups após a conclusão do programa."
+	]
+	instance PA5.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dificuldade de comprovar os investimentos e recursos captados."
+	]
+	instance PA5.LI3 : planoAvaliacao:limitacao [
+		base:descricao "A formalização, a sobrevivência e a captação de recursos também são influenciadas por fatores externos ao programa, como condições econômicas, mercado e perfil das startups."
+	]
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Registros incompletos ou desatualizados de utilização da plataforma e da evolução das empresas."
+	]
+	instance PA6.LI2 : planoAvaliacao:limitacao [
+		base:descricao "O estabelecimento de filiais exige tempo de maturação que frequentemente extrapola as janelas contratuais de avaliação de curto/médio prazo."
+	]
+}

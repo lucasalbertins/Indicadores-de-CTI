@@ -683,9 +683,9 @@
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "Espaço Ciência",
-   "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98).",
+   "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98). O plano chegou quase no padrão e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"): PR31 nos colchetes, descrições das fontes, custo pelo Quadro 10 e limitações numeradas. Duas métricas pedem complemento do squad (P121).",
    "sigla": "EspacoCiencia",
    "nome": "Museu Espaço Ciência e Observatório Astronômico do Alto da Sé",
    "pr": "PR31",
@@ -737,19 +737,38 @@
      "doc": 22,
      "oml": 22,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 25,
+     "oml": 25,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
-    "programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia.oml"
+    "programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia.oml",
+    "programas/programasInfraestrutura/EspacoCiencia/PA_EspacoCiencia.oml"
    ],
    "squad": "squad4"
   },
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "Espaços CRIA",
-   "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Plano novo modelado a partir da versão final do squad (PR11 nos documentos; P101), padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, fontes, custo e risco foram propostos pela modelagem (P132); seis métricas compostas estão sem fórmula (P133).",
    "sigla": "eCRIA",
    "nome": "Espaços CRIA",
    "pr": "PR5",
@@ -801,6 +820,24 @@
      "doc": 14,
      "oml": 14,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 36,
+     "oml": 36,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
@@ -812,9 +849,9 @@
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "PROUPE",
-   "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Plano novo modelado a partir da versão final do squad, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, custo e risco foram propostos pela modelagem (P136); ligações com os resultados (P137) e fórmulas (P138) ficam para o squad.",
    "sigla": "PROUPE",
    "nome": "PROUPE",
    "pr": "PR9",
@@ -866,6 +903,24 @@
      "doc": 17,
      "oml": 17,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 60,
+     "oml": 60,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
@@ -877,9 +932,9 @@
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "Parqtel",
-   "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115).",
+   "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano ainda não tem instância na ontologia (G6).",
    "sigla": "Parqtel",
    "nome": "C.A.T. Parqtel",
    "pr": "PR32",
@@ -931,19 +986,38 @@
      "doc": 27,
      "oml": 27,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 39,
+     "oml": 39,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
-    "programas/programasInfraestrutura/Parqtel/Parqtel.oml"
+    "programas/programasInfraestrutura/Parqtel/Parqtel.oml",
+    "programas/programasInfraestrutura/Parqtel/PA_Parqtel.oml"
    ],
    "squad": "squad4"
   },
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "Porto Digital",
-   "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Não há plano de avaliação no repositório.",
+   "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Plano novo na ontologia, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Títulos, ligação das fontes próprias ao catálogo e método foram propostos pela modelagem (P127); a PA1 está sem resultado associado (P128), e as fórmulas pedem revisão (P129).",
    "sigla": "PortoDigital",
    "nome": "Porto Digital",
    "pr": "PR13",
@@ -995,19 +1069,38 @@
      "doc": 18,
      "oml": 18,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 21,
+     "oml": 21,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
-    "programas/programasInfraestrutura/PortoDigital/PortoDigital.oml"
+    "programas/programasInfraestrutura/PortoDigital/PortoDigital.oml",
+    "programas/programasInfraestrutura/PortoDigital/PA_PortoDigital.oml"
    ],
    "squad": "squad4"
   },
   {
    "situacao": "pendente",
    "canvas": true,
-   "plano": false,
+   "plano": true,
    "rotulo": "REPEPE",
-   "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). Plano novo modelado a partir da versão do squad, padronizada pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substitui o plano antigo do repositório. Títulos, fontes, custo e risco foram propostos pela modelagem (P123), e o método das perguntas descritivas está em aberto (P126).",
    "sigla": "REPEPE",
    "nome": "REPEPE",
    "pr": "PR17",
@@ -1059,6 +1152,24 @@
      "doc": 14,
      "oml": 14,
      "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 24,
+     "oml": 24,
+     "grupo": "Plano"
     }
    ],
    "arquivos": [
@@ -1145,6 +1256,20 @@
    "onde": "EN2.3 a EN2.7 e EN5.7",
    "problema": "O catálogo e a ontologia numeram as entradas de dados e sistemas de outro jeito. No catálogo: EN2.3 Outros sistemas de informações, EN2.4 Dados e informações, EN2.5 Documentos, propostas e projetos dos proponentes, EN2.6 Desafios governamentais, EN2.7 Sistema SISC&T do Ministério da Saúde, e o EN5.7 está sem texto. Na ontologia: EN2.3 Plataformas Tecnológicas, EN2.4 Dados, EN2.5 Desafios governamentais, EN2.6 Sistemas de monitoramento dos espaços/projetos, sem EN2.7, e EN5.7 Proposta preliminar e detalhada de projetos elaborados pelos proponentes. No Solano Trindade, o EN2.5 do canvas foi ligado ao EN5.7 da ontologia, que tem o mesmo sentido.",
    "acao": "Alinhar o arquivo de entradas de dados e sistemas e o de instrumentos legais da ontologia ao catálogo, revisando os programas já modelados que usam EN2.5, EN2.6 e EN5.7.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "G6",
+   "programas": [
+    "Geral",
+    "Parqtel"
+   ],
+   "doc": "Catálogo × ontologia",
+   "onde": "FI3.8",
+   "problema": "O FI3.8 (DGP, CNPq/MCTI) está no catálogo de 07/07/2026, mas não tem instância no arquivo de fontes de bases acadêmicas, científicas e educacionais da ontologia. A PA9.ME3 do Parqtel o usa; no .oml, a métrica fica com as outras fontes.",
+   "acao": "Criar a instância FI3.8 no arquivo de fontes da ontologia e incluí-la na PA9.ME3 do Parqtel.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -2365,8 +2490,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos.",
-   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml.",
+   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos; o plano de avaliação também não trazia número, e a padronização pôs o PR31 nos colchetes dos resultados.",
+   "acao": "Pôr no título do canvas e do plano o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml e nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -2450,14 +2575,53 @@
    "situacao": "aberta"
   },
   {
+   "id": "P120",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "Custo das PA3, PA6, PA7 e PA9; fontes FI1.3 e FI1.5",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA3 e PA9 ficaram Alto (três ou mais fontes), PA6 e PA7 Médio (duas fontes). FI1.3 e FI1.5, que não existem no catálogo, passaram a FI1.1 (levantamento primário).",
+   "acao": "Confirmar as classes de custo e a troca das fontes no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P121",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "PA4.ME4 e PA10.ME1",
+   "problema": "A PA4.ME4 (avaliação de satisfação sobre acessibilidade) não diz o que mede (nota média, percentual de satisfeitos...). A PA10.ME1 é um percentual sem fórmula.",
+   "acao": "Definir a medida da PA4.ME4 e incluir a fórmula e o «Onde:» da PA10.ME1.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P122",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Plano",
+   "onde": "PA5.ME2: fonte",
+   "problema": "O relatório da Secretaria de Educação/PE (IDEB) não tem código no catálogo; o plano trazia o FI3.6, que é SISU/ENEM. No .oml, a métrica fica só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P101",
    "programas": [
     "eCRIA"
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5, e as análises de padronização o dão como \"a confirmar\".",
-   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR5, a equipe de modelagem troca no .oml.",
+   "problema": "O título do canvas não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5; o plano de avaliação do squad usa o PR11, mantido na padronização, e as análises de padronização dão o número como \"a confirmar\".",
+   "acao": "Confirmar o número na lista do projeto e pô-lo no título do canvas e do plano. Se for o PR11, a equipe de modelagem troca no .oml; se for o PR5, o squad troca nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -2485,6 +2649,58 @@
    "problema": "Os colchetes dos resultados começavam em OB.ES0, que não existe; os objetivos vão de OB.ES1 a OB.ES8. Na padronização, todos subiram um número, conferido pelo sentido: o OB.ES0 virou OB.ES1 (implantar os espaços), o OB.ES3 dos startups virou OB.ES4 (empreendedorismo), o OB.ES7 do ingresso no ensino superior virou OB.ES8.",
    "acao": "Confirmar os colchetes corrigidos.",
    "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P132",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; as fontes agrupadas passaram a uma por métrica, com os códigos antigos ligados pelo sentido (FI4 → FI2.9, FI6 → FI2.8); o FI2.2 (RAIS/CAGED) entrou na PA13.ME1; o custo foi recalculado pelo Quadro 10 («Moderado» não é classe), e a classe de risco de cada pergunta foi proposta pelo Quadro 11. Se o relatório mensal do coordenador for coleta primária (FI1.1), o custo dessas perguntas é Alto.",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P133",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas compostas sem fórmula",
+   "problema": "Seis percentuais não têm fórmula: PA3.ME4, PA4.ME2, PA6.ME1, PA8.ME1, PA12.ME1 e PA12.ME2.",
+   "acao": "Incluir a fórmula e o «Onde:».",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P134",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Ligações com os resultados; PA12 e PA14",
+   "problema": "Algumas ligações entre pergunta e resultado parecem trocadas: PA4 com o RE.LP3, PA5 com o RE.MP3, PA9 com o RE.MP5 (startups, que é da PA10) e PA12 com o RE.MP3 (empregabilidade). O escopo da PA12 repete o da PA3 (problemas operacionais), e uma limitação dela fala de fornecedores. As métricas da PA14 contam colaborações e projetos, sem medir a competitividade das empresas que a pergunta cita.",
+   "acao": "Conferir as ligações, ajustar o escopo e as limitações da PA12 e rever as métricas da PA14.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P135",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes sem código",
+   "problema": "Três fontes do plano não têm código no catálogo: a base do INEP sobre evasão na educação básica (o FI3.5 é o Censo do Ensino Superior), os dados de matrícula do SSA/UPE e as notas do IDEB e do SAEPE. No .oml, as métricas ficam só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir essas fontes no catálogo e na ontologia.",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },
@@ -2528,14 +2744,53 @@
    "situacao": "aberta"
   },
   {
+   "id": "P136",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; na PA6.ME4, o PR6.FI1 (código de outro programa) virou FI3.7, como na PA6.ME2; o custo foi recalculado pelo Quadro 10 («Moderado» não é classe): Baixo onde só há a Plataforma PROUPE, Médio na PA3, Alto na PA8 e na PA10; o risco (Quadro 11) ficou Alto na PA6, PA7, PA8 e PA10 e Médio nas demais.",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P137",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Ligações com os resultados",
+   "problema": "A PA8 parece medir RE.MP6/RE.LP6 (e não o RE.MP1); a PA9, o RE.LP5 (e não o RE.CP2); a PA10, o RE.LP2 ou o RE.MP6 (e não o RE.MP5). RE.MP6, RE.LP2, RE.LP5 e RE.LP6 estão sem pergunta.",
+   "acao": "Conferir as ligações e incluir pergunta para os resultados que ficaram sem.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P138",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Plano",
+   "onde": "Fórmulas",
+   "problema": "As fórmulas da PA4 numeram os grupos (grupo prioritário 1 a 10) em vez de nomeá-los. As da PA5 são genéricas («grupo/curso da métrica ME3»), e nas métricas por autarquia (ME4, ME8, ME10) o denominador deveria ser o total da autarquia, e não o do PROUPE. PA7.ME3 e PA7.ME4 são médias sem fórmula.",
+   "acao": "Escrever cada fórmula com o grupo e o denominador da métrica e incluir a fórmula das médias.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P110",
    "programas": [
     "Parqtel"
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos.",
-   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml.",
+   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos. O plano de avaliação usava o PR1, que na ontologia é o PBPG; a padronização trocou pelo PR32 nos colchetes dos resultados.",
+   "acao": "Pôr no título do canvas e do plano o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml e nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -2612,8 +2867,8 @@
    ],
    "doc": "Canvas",
    "onde": "Título",
-   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; documentos dele usam o PR17, que na ontologia é a REPEPE.",
-   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR13, a equipe de modelagem troca no .oml.",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; o plano de avaliação do squad usa o PR21 (antes, PR17, que na ontologia é a REPEPE), mantido na padronização.",
+   "acao": "Confirmar o número na lista do projeto e pô-lo no título do canvas e do plano. Se for o PR21, a equipe de modelagem troca no .oml; se for o PR13, o squad troca nos colchetes do plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"
@@ -2658,6 +2913,71 @@
    "situacao": "aberta"
   },
   {
+   "id": "P127",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, método e custo",
+   "problema": "Na padronização, as métricas ganharam títulos propostos pela modelagem; as fontes próprias PR21.FI1 a PR21.FI10 foram ligadas ao catálogo pelo sentido (FI1, FI2 e FI9 → FI2.9; FI3, FI5 e FI10 → FI2.8; FI4, FI6 e FI8 → FI1.1); o MA4 das perguntas descritivas passou a MA1; o custo da PA6 foi recalculado (Médio). Na PA4, o custo Alto só se sustenta se o NPS vier de formulários (FI1.1), que não estão entre as fontes da PA4.ME4.",
+   "acao": "Confirmar ou ajustar no documento; se o NPS vier de formulários, incluir o FI1.1 na PA4.ME4.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P128",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "PA1: resultado associado",
+   "problema": "A PA1 citava só o OB.Ge (objetivo geral) no colchete de resultados. Ficou sem resultado associado, e no .oml não se liga a nenhum RE.",
+   "acao": "Indicar os RE que a PA1 avalia.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P129",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Fórmulas e métricas",
+   "problema": "As fórmulas não trazem o «Onde:» com as métricas simples. Sete métricas medem execução de meta (realizado/previsto), e não resultado: PA1.ME2, PA2.ME1, PA2.ME2, PA3.ME1, PA4.ME1, PA5.ME1 e PA6.ME3. A fórmula da PA5.ME3 (participantes ÷ graduadas) parece invertida, e a PA6.ME3 diz «número», mas a fórmula é um percentual da meta.",
+   "acao": "Incluir o «Onde:», avaliar se as métricas de execução ficam, conferir a PA5.ME3 e alinhar a PA6.ME3.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P130",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados sem pergunta",
+   "problema": "RE.MP5, RE.MP6 e RE.LP5 não são avaliados por nenhuma pergunta do plano.",
+   "acao": "Incluir pergunta para esses resultados ou confirmar que ficam sem avaliação.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P131",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Plano",
+   "onde": "PA5: fonte",
+   "problema": "O PR21.FI7 (plataformas de monitoramento de investimentos ou dados informados) não tem código no catálogo. No .oml, as métricas da PA5 ficam só com as fontes que têm código.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
    "id": "P107",
    "programas": [
     "REPEPE"
@@ -2694,6 +3014,58 @@
    "acao": "A equipe de modelagem cria as instâncias novas.",
    "quem": "Modelagem",
    "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P123",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos, fontes, custo e risco",
+   "problema": "Na padronização, as métricas ganharam os títulos que já tinham na ontologia (plano de outubro); o PR17.FI1 (relatório de gestão semestral da SECTI) passou a FI2.9 Relatórios Técnicos do Programa; o custo foi recalculado pelo Quadro 10 (Baixo, menos a PA7, Médio), e o risco proposto foi Médio em todas as perguntas (Quadro 11).",
+   "acao": "Confirmar ou ajustar no documento.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P124",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas compostas e listagens",
+   "problema": "Sete métricas são percentuais sem fórmula (PA3.ME1, PA3.ME2, PA5.ME3, PA5.ME4, PA6.ME2, PA8.ME1 e PA9.ME2); PA5.ME1 e PA5.ME2 são listagens, não medidas; a equação da PA3.ME5 não tem o «Onde:».",
+   "acao": "Incluir a fórmula e o «Onde:» nos percentuais e na PA3.ME5 e dizer o que se conta nas listagens.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P125",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "PA7.ME1 e PA7.ME2: fonte",
+   "problema": "O contrato corporativo dos serviços de telemática do governo (PR17.FI2) não tem código no catálogo. No .oml, as métricas ficam só com o FI2.9.",
+   "acao": "A equipe de modelagem avalia incluir a fonte no catálogo e na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P126",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Plano",
+   "onde": "Método das PA1, PA3 a PA6 e PA8 a PA10",
+   "problema": "O método é o MA4 (dados em painel), que pede grupo de comparação e variável de resultado; essas perguntas são descritivas.",
+   "acao": "Confirmar o método ou trocar pelo MA1 (Análise Descritiva: Método Longitudinal).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
    "situacao": "aberta"
   }
  ]
