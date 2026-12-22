@@ -1,0 +1,844 @@
+{
+ "programa": "Parqtel",
+ "versao_antes": "Canvas Parqtel [FE atualizados], com os comentários do líder",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026), com código e descrição abreviada",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas Parqtel [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação de Pernambuco – SECTI-PE;",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "SECTI-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2",
+   "texto_antigo": "ICTs Públicas: UFPE, UFRPE, UPE, IFPE, CETENE e ITEP;",
+   "codigo_novo": "PC3.3",
+   "texto_novo": "ICT / IES – Federais e Estaduais",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As ICTs públicas federais e estaduais; o ITEP, da mesma linha, tem código próprio."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC5.4",
+   "texto_novo": "ITEP",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "ITEP, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC",
+   "texto_antigo": "I3. ICTs Privadas: Porto Digital, IATI e ISI/SENAI-PE;",
+   "codigo_novo": "PC5.2",
+   "texto_novo": "Porto Digital",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As ICTs privadas viraram duas linhas; o ISI/SENAI-PE entra no Sistema S (PC4.7)."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC3.5",
+   "texto_novo": "ICT / IES – Privadas",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "IATI, da mesma linha, como ICT privada.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC4",
+   "texto_antigo": "FACEPE, ADEPE, FINEP e MCTI;",
+   "codigo_novo": "PC2.1",
+   "texto_novo": "FACEPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As quatro instituições viraram quatro linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC2.4",
+   "texto_novo": "ADEPE",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "ADEPE, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC2.5",
+   "texto_novo": "FINEP",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "FINEP, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC1.12",
+   "texto_novo": "Ministério da CTI",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "MCTI, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC5",
+   "texto_antigo": "SENAI-PE, SESI-PE e SEBRAE-PE;",
+   "codigo_novo": "PC4.7",
+   "texto_novo": "Sistema S (Sebrae, Senac, Senai e SESC)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "SENAI, SESI e SEBRAE são o Sistema S (o ISI/SENAI-PE também)."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC6",
+   "texto_antigo": "Empresas e indústrias instaladas em Pernambuco (dentro e fora do Parqtel);",
+   "codigo_novo": "PC4.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC7",
+   "texto_antigo": "Startups e empresas de base tecnológica;",
+   "codigo_novo": "PC4.5",
+   "texto_novo": "Empresas privadas - de base tecnológica e startups",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC8",
+   "texto_antigo": "Instituições e ambientes de inovação do Estado;",
+   "codigo_novo": "PC5.9",
+   "texto_novo": "Ambientes Promotores de Inovação",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC9",
+   "texto_antigo": "Pesquisadores, grupos de pesquisa e laboratórios parceiros;",
+   "codigo_novo": "PC3.1",
+   "texto_novo": "ICT em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Pesquisadores, grupos de pesquisa e laboratórios parceiros estão nas ICTs.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC10",
+   "texto_antigo": "Prefeituras e demais órgãos públicos relacionados ao desenvolvimento econômico, tecnológico e industrial.",
+   "codigo_novo": "PC1.11",
+   "texto_novo": "Prefeituras, secretarias e órgãos municipais",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Prefeituras e demais órgãos públicos viraram duas linhas: municipais e estaduais.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC1.10",
+   "texto_novo": "Secretarias e órgãos do governo estadual",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os demais órgãos públicos, da mesma linha, como órgãos do governo estadual.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1",
+   "texto_antigo": "Infraestrutura física e tecnológica do C.A.T. PARQTEL;",
+   "codigo_novo": "EN4.3",
+   "texto_novo": "Infraestrutura de apoio à CT&I",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Infraestrutura física e tecnológica do parque; os laboratórios, da linha de baixo, ficam no mesmo código."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2",
+   "texto_antigo": "Laboratórios multiusuários e equipamentos tecnológicos;",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Laboratórios multiusuários e equipamentos são infraestrutura de apoio à CT&I: estão no EN4.3, da linha anterior."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3",
+   "texto_antigo": "Recursos humanos especializados e equipe técnica;",
+   "codigo_novo": "EN3.2",
+   "texto_novo": "RH SECTI",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A equipe técnica do parque como RH da SECTI.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN4",
+   "texto_antigo": "Recursos orçamentários da SECTI-PE (LOA);",
+   "codigo_novo": "EN1.2",
+   "texto_novo": "Orçamento estadual - SECTI-PE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN5",
+   "texto_antigo": "Recursos provenientes de convênios, projetos e agências de fomento;",
+   "codigo_novo": "EN5.6",
+   "texto_novo": "Convênios",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Recursos de convênios, projetos e agências de fomento no código de convênios.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN6",
+   "texto_antigo": "Competências científicas e tecnológicas das universidades e ICTs parceiras;",
+   "codigo_novo": "",
+   "texto_novo": "Competências científicas e tecnológicas das universidades e ICTs parceiras",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para as competências das ICTs parceiras.",
+   "pendencia": "P112"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN7",
+   "texto_antigo": "Rede de parceiros institucionais;",
+   "codigo_novo": "EN5.4",
+   "texto_novo": "Acordos de Cooperação Técnica",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A rede de parceiros institucionais como acordos de cooperação técnica.",
+   "pendencia": "P111"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN8",
+   "texto_antigo": "Programas de incentivo à inovação e ao empreendedorismo tecnológico;",
+   "codigo_novo": "",
+   "texto_novo": "Programas de incentivo à inovação e ao empreendedorismo tecnológico",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para programas de incentivo à inovação.",
+   "pendencia": "P112"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN9",
+   "texto_antigo": "Softwares de gestão administrativa;",
+   "codigo_novo": "EN2.3",
+   "texto_novo": "Outros sistemas de informações",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Softwares de gestão administrativa e de serviços tecnológicos (EN9 e EN10) são outros sistemas de informações.",
+   "pendencia": "G5"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN10",
+   "texto_antigo": "Softwares para gestão de serviços tecnológicos e equipamentos laboratoriais.",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Softwares de gestão de serviços tecnológicos e equipamentos: estão no EN2.3, da linha anterior."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Empresas e indústrias de Pernambuco, especialmente aquelas com demandas de inovação e modernização tecnológica relacionadas à indústria 4.0;",
+   "codigo_novo": "PU.DI3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Micro, pequenas e médias empresas nas áreas de atuação do Parqtel;",
+   "codigo_novo": "PU.DI3.3",
+   "texto_novo": "Empresas privadas – MPEs",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Micro e pequenas no PU.DI3.3; as médias, no PU.DI3.4.",
+   "pendencia": "P113"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI3.4",
+   "texto_novo": "Empresas privadas – Médias e Grandes",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Médias empresas, da mesma linha.",
+   "pendencia": "P113"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Startups e empreendedores de base tecnológica nas áreas de atuação do Parqtel;",
+   "codigo_novo": "PU.DI3.5",
+   "texto_novo": "Empresas privadas - de base tecnológica e startups",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Startups e empreendedores viraram duas linhas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI3.6",
+   "texto_novo": "Empreendedores inovadores",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Empreendedores, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Universidades, ICTs e grupos de pesquisa com interesse em inovação tecnológica com foco em hardware, empreendedorismo acadêmico e indústria 4.0;",
+   "codigo_novo": "PU.DI1.14",
+   "texto_novo": "ICTs em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Universidades e ICTs no PU.DI1.14; os grupos de pesquisa, no PU.DI1.13."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.13",
+   "texto_novo": "Grupos de Pesquisa",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Grupos de pesquisa, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Pesquisadores, professores e estudantes com interesse em hardware, prototipação, engenharia aplicada e soluções para a indústria;",
+   "codigo_novo": "PU.DI1.2",
+   "texto_novo": "Pesquisadores com doutorado",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Pesquisadores, professores e estudantes viraram três linhas; pesquisadores com doutorado, como nos programas do Squad 3.",
+   "pendencia": "P113"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.3",
+   "texto_novo": "Professores em geral",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Professores, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.8",
+   "texto_novo": "Estudantes em geral",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Estudantes, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Profissionais e técnicos envolvidos em atividades de CT&I;",
+   "codigo_novo": "PU.DI1.7",
+   "texto_novo": "Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI",
+   "texto_antigo": "Órgãos públicos.",
+   "codigo_novo": "PU.DI2.2",
+   "texto_novo": "Órgãos do governo estadual",
+   "marcas": [
+    "confirmar com o squad"
+   ],
+   "justificativa": "Órgãos públicos como órgãos do governo estadual.",
+   "pendencia": "P113"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN",
+   "texto_antigo": "Cadeias econômicas industriais;",
+   "codigo_novo": "",
+   "texto_novo": "Cadeias econômicas industriais",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para cadeias econômicas.",
+   "pendencia": "P112"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN",
+   "texto_antigo": "Sociedade pernambucana, como beneficiária indireta da geração de emprego, renda, conhecimento, inovação e desenvolvimento econômico.",
+   "codigo_novo": "PU.IN5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A sociedade pernambucana é a sociedade em geral."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP1",
+   "texto_antigo": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I",
+   "codigo_novo": "FE.OP1",
+   "texto_novo": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP2",
+   "texto_antigo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
+   "codigo_novo": "FE.OP2",
+   "texto_novo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP4",
+   "texto_antigo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O líder pediu também uma oportunidade ligada à Nova Indústria Brasil: entrou o FE.OP5, logo abaixo."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Pedido do líder: uma oportunidade ligada à Nova Indústria Brasil, política industrial nacional.",
+   "pendencia": "P114"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP6",
+   "texto_antigo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "codigo_novo": "FE.OP6",
+   "texto_novo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP8",
+   "texto_antigo": "Ampliação da infraestrutura de CT&I disponível no estado",
+   "codigo_novo": "FE.OP8",
+   "texto_novo": "Ampliação da infraestrutura de CT&I disponível no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP14",
+   "texto_antigo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "codigo_novo": "FE.OP14",
+   "texto_novo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP17",
+   "texto_antigo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP19",
+   "texto_antigo": "Articulação e formação de redes cooperativas no sistema estadual de CT&I",
+   "codigo_novo": "FE.OP19",
+   "texto_novo": "Articulação e formação de redes cooperativas no sistema estadual de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM1",
+   "texto_antigo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM3",
+   "texto_antigo": "Crises e instabilidades político-econômicas nacionais e internacionais",
+   "codigo_novo": "FE.AM3",
+   "texto_novo": "Crises e instabilidades político-econômicas nacionais e internacionais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM9",
+   "texto_antigo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "codigo_novo": "FE.AM9",
+   "texto_novo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM13",
+   "texto_antigo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "codigo_novo": "FE.AM13",
+   "texto_novo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM22",
+   "texto_antigo": "Rápida obsolescência de equipamentos e tecnologias",
+   "codigo_novo": "FE.AM22",
+   "texto_novo": "Rápida obsolescência de equipamentos e tecnologias",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM27",
+   "texto_antigo": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa",
+   "codigo_novo": "FE.AM27",
+   "texto_novo": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM28",
+   "texto_antigo": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado",
+   "codigo_novo": "FE.AM28",
+   "texto_novo": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "O líder pediu para citar a prefeitura do Recife; o texto fica o da tabela final, e os sinônimos do fator cobrem a articulação com as prefeituras.",
+   "pendencia": "P114"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM29",
+   "texto_antigo": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado",
+   "codigo_novo": "FE.AM29",
+   "texto_novo": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "O líder explicou que o problema é a concorrência com outras ações; o fator da tabela fica.",
+   "pendencia": "P114"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "ARE.CP3",
+   "texto_antigo": "mpliação dos projetos de P,D&I...",
+   "codigo_novo": "RE.CP3",
+   "texto_novo": "Ampliação dos projetos de P,D&I...",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A letra A de \"Ampliação\" estava antes do código."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP1",
+   "texto_antigo": "Consolidação do PARQTEL como ambiente estratégico de CT&I e de integração entre governo, academia e setor produtivo",
+   "codigo_novo": "RE.LP1",
+   "texto_novo": "Consolidação do PARQTEL como ambiente estratégico de CT&I e de integração entre governo, academia e setor produtivo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP2",
+   "texto_antigo": "Fortalecimento do ecossistema pernambucano de ciência, tecnologia e inovação",
+   "codigo_novo": "RE.LP2",
+   "texto_novo": "Fortalecimento do ecossistema pernambucano de ciência, tecnologia e inovação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP3",
+   "texto_antigo": "Aumento da capacidade tecnológica e inovadora da indústria estadual",
+   "codigo_novo": "RE.LP3",
+   "texto_novo": "Aumento da capacidade tecnológica e inovadora da indústria estadual",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP4",
+   "texto_antigo": "Atração e consolidação de empresas de base tecnológica, centros e atividades de P,D&I em Pernambuco com foco industrial",
+   "codigo_novo": "RE.LP4",
+   "texto_novo": "Atração e consolidação de empresas de base tecnológica, centros e atividades de P,D&I em Pernambuco com foco industrial",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP5",
+   "texto_antigo": "Ampliação da geração e transferência de tecnologias para o setor produtivo",
+   "codigo_novo": "RE.LP5",
+   "texto_novo": "Ampliação da geração e transferência de tecnologias para o setor produtivo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP6",
+   "texto_antigo": "Inserção e reconhecimento do PARQTEL em redes nacionais e internacionais de ciência, tecnologia e inovação",
+   "codigo_novo": "RE.LP6",
+   "texto_novo": "Inserção e reconhecimento do PARQTEL em redes nacionais e internacionais de ciência, tecnologia e inovação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP7",
+   "texto_antigo": "Geração de empregos qualificados e renda, diretos e indiretos relacionados às áreas de atuação do PARQTEL",
+   "codigo_novo": "RE.LP7",
+   "texto_novo": "Geração de empregos qualificados e renda, diretos e indiretos relacionados às áreas de atuação do PARQTEL",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP8",
+   "texto_antigo": "Fortalecimento e diversificação da matriz econômica e tecnológica do Estado",
+   "codigo_novo": "RE.LP8",
+   "texto_novo": "Fortalecimento e diversificação da matriz econômica e tecnológica do Estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP9",
+   "texto_antigo": "Contribuição para o desenvolvimento econômico de Pernambuco baseado em inovação, conhecimento e aumento da competitividade industrial",
+   "codigo_novo": "RE.LP9",
+   "texto_novo": "Contribuição para o desenvolvimento econômico de Pernambuco baseado em inovação, conhecimento e aumento da competitividade industrial",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Resultado de longo prazo numerado como médio prazo."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 6,
+  "paginas_depois": 6,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 274 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 3 comentários do documento recebido (respostas do líder) foram atendidos e saíram. Ficaram 9 comentários curtos, só nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos vinham com numeração própria (PC1, EN1, PU.DI.). Passaram aos códigos do catálogo de 07/07/2026, com a descrição abreviada; linhas com várias instituições viraram uma linha por código, e o que não tem código no catálogo ficou na linha, sem código.",
+  "Os colchetes das atividades ([EN...]) passaram aos códigos novos das entradas; as entradas sem código saíram deles. Os colchetes dos resultados passaram de OBS1 a OB.ES1.",
+  "Os resultados de longo prazo vinham numerados como RE.MP1 a RE.MP9 e passaram a RE.LP1 a RE.LP9; o \"ARE.CP3. mpliação\" foi corrigido.",
+  "Fatores externos: entrou o FE.OP5, a pedido do líder (Nova Indústria Brasil); o FE.AM28 e o FE.AM29 ficam com o texto da tabela final, com comentário.",
+  "Os títulos das seções ganharam a sigla, e os prazos dos resultados, o código (RE.CP, RE.MP, RE.LP)."
+ ]
+}

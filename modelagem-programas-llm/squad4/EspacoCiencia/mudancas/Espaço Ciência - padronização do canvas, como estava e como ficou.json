@@ -1,0 +1,707 @@
+{
+ "programa": "Espaço Ciência",
+ "versao_antes": "Canvas Estratégia Programa CT&I (v4) [FE atualizados], com os comentários do líder",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026), com código e descrição abreviada",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas Estratégia Programa CT&I (v4) [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação de Pernambuco - SECTI;",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "SECTI-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2",
+   "texto_antigo": "Fundação de Amparo à Ciência e Tecnologia de Pernambuco - FACEPE;",
+   "codigo_novo": "PC2.1",
+   "texto_novo": "FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3",
+   "texto_antigo": "Ministério da Ciência, Tecnologia e Inovação - MCTI;",
+   "codigo_novo": "PC1.12",
+   "texto_novo": "Ministério da CTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC4",
+   "texto_antigo": "Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq;",
+   "codigo_novo": "PC2.7",
+   "texto_novo": "CNPq/MCTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC5",
+   "texto_antigo": "Secretaria de Educação do Estado de Pernambuco;",
+   "codigo_novo": "PC1.3",
+   "texto_novo": "SEE-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC6",
+   "texto_antigo": "Assembleia Legislativa de Pernambuco - ALEPE e parlamentares parceiros;",
+   "codigo_novo": "PC1.17",
+   "texto_novo": "Órgãos públicos em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para a Assembleia Legislativa; ficou no código geral de órgãos públicos.",
+   "pendencia": "P96"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC7",
+   "texto_antigo": "Empresas privadas parceiras e patrocinadoras;",
+   "codigo_novo": "PC4.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Patrocinadoras são empresas privadas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC8",
+   "texto_antigo": "Museus municipais e estaduais, centros e espaços culturais;",
+   "codigo_novo": "",
+   "texto_novo": "Museus municipais e estaduais, centros e espaços culturais",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Museus e espaços culturais não têm código no catálogo (mesmo caso da P87, do Museus).",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC9",
+   "texto_antigo": "Parque Tecnológico Industrial - Parqtel;",
+   "codigo_novo": "PC5.3",
+   "texto_novo": "Parqtel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC10",
+   "texto_antigo": "Prefeituras municipais parceiras;",
+   "codigo_novo": "PC1.11",
+   "texto_novo": "Prefeituras, secretarias e órgãos municipais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC11",
+   "texto_antigo": "Prefeitura de Olinda;",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "A Prefeitura de Olinda está no PC1.11, da linha anterior; a linha sai para não repetir o código.",
+   "pendencia": "P96"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC12",
+   "texto_antigo": "Universidades públicas e privadas e Institutos federais;",
+   "codigo_novo": "PC3.2",
+   "texto_novo": "IES em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Universidades públicas e privadas e institutos federais são IES."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1",
+   "texto_antigo": "Recursos orçamentários da SECTI, previstos na Lei Orçamentária Anual (LOA), destinados à manutenção e execução das atividades do Espaço Ciência e do Observatório;",
+   "codigo_novo": "EN1.2",
+   "texto_novo": "Orçamento estadual - SECTI-PE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2",
+   "texto_antigo": "Emendas parlamentares estaduais e federais e recursos provenientes de outras fontes públicas de financiamento;",
+   "codigo_novo": "",
+   "texto_novo": "Emendas parlamentares estaduais e federais e recursos provenientes de outras fontes públicas de financiamento",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para emendas parlamentares.",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3",
+   "texto_antigo": "Editais da FACEPE: bolsas de cooperação técnica e recursos para materiais de consumo;",
+   "codigo_novo": "EN1.1",
+   "texto_novo": "Orçamento estadual - FACEPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Editais da FACEPE = orçamento da FACEPE."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN4",
+   "texto_antigo": "Chamadas do CNPq/MCTI de popularização da ciência (Pop Ciência), voltadas à Semana Nacional de Ciência e Tecnologia (SNCT), às feiras de ciências e mostras científicas, incluindo a Ciência Jovem, e às olimpíadas científicas, com recursos para materiais de consumo, serviços, diárias, passagens e bolsas de Iniciação Científica Júnior (ICJr);",
+   "codigo_novo": "",
+   "texto_novo": "Chamadas do CNPq/MCTI de popularização da ciência (Pop Ciência), voltadas à Semana Nacional de Ciência e Tecnologia (SNCT), às feiras de ciências e mostras científicas, incluindo a Ciência Jovem, e às olimpíadas científicas, com recursos para materiais de consumo, serviços, diárias, passagens e bolsas de Iniciação Científica Júnior (ICJr)",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para recursos do CNPq/MCTI.",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN5",
+   "texto_antigo": "Outros editais e chamadas públicas de órgãos de fomento à ciência, tecnologia, educação e cultura, bem como patrocínios e parcerias com a iniciativa privada;",
+   "codigo_novo": "EN1.5",
+   "texto_novo": "Contrapartida Financeira de instituições parceira e proponentes",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Patrocínios e parcerias com a iniciativa privada como contrapartida de parceiros; outros editais não têm código.",
+   "pendencia": "P96"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN6",
+   "texto_antigo": "Bolsas e recursos provenientes de chamadas estaduais e federais ou fontes permanentes, destinadas à formação, pesquisa, extensão e apoio técnico às atividades do museu e do observatório;",
+   "codigo_novo": "",
+   "texto_novo": "Bolsas e recursos provenientes de chamadas estaduais e federais ou fontes permanentes, destinadas à formação, pesquisa, extensão e apoio técnico às atividades do museu e do observatório",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Repete o EN1.1 (chamadas estaduais) e as chamadas federais, que não têm código.",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN7",
+   "texto_antigo": "Equipes técnicas, educativas, administrativas e de apoio, compostas por servidores, profissionais contratados, bolsistas e estagiários;",
+   "codigo_novo": "EN3.2",
+   "texto_novo": "RH SECTI",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "A equipe do museu é da SECTI.",
+   "pendencia": "P96"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN8",
+   "texto_antigo": "Infraestrutura física do Espaço Ciência e do Observatório Astronômico do Alto da Sé (OAAS), equipamentos, experimentos, exposições e demais recursos necessários à realização das atividades;",
+   "codigo_novo": "EN4.3",
+   "texto_novo": "Infraestrutura de apoio à CT&I",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN9",
+   "texto_antigo": "Acervos e documentação do Espaço Ciência, utilizados em ações de pesquisa, educação, exposição e divulgação científica;",
+   "codigo_novo": "",
+   "texto_novo": "Acervos e documentação do Espaço Ciência, utilizados em ações de pesquisa, educação, exposição e divulgação científica",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código de entrada para acervos.",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN10",
+   "texto_antigo": "Conhecimentos técnicos, científicos, museológicos e educativos produzidos ou mobilizados pela instituição;",
+   "codigo_novo": "",
+   "texto_novo": "Conhecimentos técnicos, científicos, museológicos e educativos produzidos ou mobilizados pela instituição",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para conhecimentos da instituição.",
+   "pendencia": "P95"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN11",
+   "texto_antigo": "Parcerias e redes de cooperação que possibilitem a realização e ampliação das ações do programa.",
+   "codigo_novo": "EN5.4",
+   "texto_novo": "Acordos de Cooperação Técnica",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Parcerias e redes de cooperação como acordos de cooperação técnica.",
+   "pendencia": "P96"
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "Objetivo Geral:",
+   "texto_antigo": "(texto do objetivo geral)",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "(mesmo texto)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o código."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1",
+   "texto_antigo": "Estudantes da educação básica e da educação de jovens e adultos (EJA), das redes pública e privada;",
+   "codigo_novo": "PU.DI1.9",
+   "texto_novo": "Estudantes da educação básica (ensino fundamental e médio)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A EJA e as redes ficam no código da educação básica."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI2",
+   "texto_antigo": "Professores da educação básica das redes pública e privada, de Pernambuco e de outros estados do país;",
+   "codigo_novo": "PU.DI1.4",
+   "texto_novo": "Professores da educação básica (ensino fundamental e médio)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI3",
+   "texto_antigo": "Estudantes e professores universitários e pesquisadores;",
+   "codigo_novo": "PU.DI1.10",
+   "texto_novo": "Estudantes de graduação",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Estudantes, professores e pesquisadores viraram três linhas.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.5",
+   "texto_novo": "Professores de graduação",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Professores universitários, da mesma linha.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.2",
+   "texto_novo": "Pesquisadores com doutorado",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pesquisadores, da mesma linha; com doutorado, como nos programas do Squad 3.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI4",
+   "texto_antigo": "Visitantes espontâneos do museu e do Observatório Astronômico do Alto da Sé, de diferentes faixas etárias e perfis sociais;",
+   "codigo_novo": "PU.DI5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Visitantes espontâneos de todas as idades e perfis = sociedade em geral.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI5",
+   "texto_antigo": "Crianças, adultos e idosos participantes dos cursos da ação social;",
+   "codigo_novo": "PU.DI5.4",
+   "texto_novo": "Grupo sociais em situação de vulnerabilidade",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Participantes dos cursos da ação social como grupos em situação de vulnerabilidade.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI6",
+   "texto_antigo": "Estudantes e professores participantes de feiras, mostras e maratonas científicas, de alcance nacional e/ou internacional;",
+   "codigo_novo": "PU.DI1.8",
+   "texto_novo": "Estudantes em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Estudantes e professores de feiras e mostras viraram duas linhas.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.3",
+   "texto_novo": "Professores em geral",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Professores participantes de feiras e mostras, da mesma linha.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI7",
+   "texto_antigo": "Escolas, municípios e comunidades de diferentes regiões de Pernambuco atendidos pelas ações itinerantes.",
+   "codigo_novo": "PU.DI2.6",
+   "texto_novo": "Escolas de ensino médio",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Escolas atendidas pelas ações itinerantes; municípios e comunidades saem da linha.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI2.7",
+   "texto_novo": "Escolas de ensino fundamental",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Escolas de ensino fundamental, da mesma linha.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN1",
+   "texto_antigo": "Famílias e comunidades escolares dos participantes;",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Famílias e comunidades escolares entram na sociedade em geral, no PU.IN5.1 do fim da lista.",
+   "pendencia": "P97"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN2",
+   "texto_antigo": "Redes de ensino e secretarias municipais e estaduais de educação, beneficiadas pela formação de professores e pelo apoio a práticas de ensino de ciências;",
+   "codigo_novo": "PU.IN2.2",
+   "texto_novo": "Órgãos do governo estadual",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Secretarias estaduais e municipais viraram duas linhas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.IN2.3",
+   "texto_novo": "Órgãos dos governos municipais",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Secretarias municipais de educação, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN3",
+   "texto_antigo": "Instituições parceiras de ensino, pesquisa e cultura;",
+   "codigo_novo": "PU.IN2.5",
+   "texto_novo": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Instituições parceiras de ensino e pesquisa; a cultura não tem código."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN4",
+   "texto_antigo": "Sociedade pernambucana em geral, pelo fortalecimento da cultura científica e da valorização do Patrimônio Cultural de Ciência e Tecnologia.",
+   "codigo_novo": "PU.IN5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP1",
+   "texto_antigo": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I",
+   "codigo_novo": "FE.OP1",
+   "texto_novo": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP4",
+   "texto_antigo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "O líder pediu para manter a oportunidade das políticas de popularização da ciência: é o FE.OP4.",
+   "pendencia": "P99"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Pedido do líder: manter as políticas federais, que hoje dão muito incentivo.",
+   "pendencia": "P99"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP6",
+   "texto_antigo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "codigo_novo": "FE.OP6",
+   "texto_novo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP9",
+   "texto_antigo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "codigo_novo": "FE.OP9",
+   "texto_novo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP17",
+   "texto_antigo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "",
+   "texto_antigo": "Ampliação da atuação do Espaço Ciência em diferentes regiões de Pernambuco por meio de ações itinerantes e redes de cooperação",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "não pertence a esta seção",
+    "removido",
+    "confirmar com o squad"
+   ],
+   "justificativa": "É ação do próprio programa; o líder pediu, no lugar, a oportunidade das políticas de popularização (FE.OP4).",
+   "pendencia": "P99"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM1",
+   "texto_antigo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM13",
+   "texto_antigo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "codigo_novo": "FE.AM13",
+   "texto_novo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM15",
+   "texto_antigo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "codigo_novo": "FE.AM15",
+   "texto_novo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "marcas": [
+    "mesmo item",
+    "comentário no .docx"
+   ],
+   "justificativa": "O líder pediu para manter as políticas federais; o FE.AM15 é só estadual.",
+   "pendencia": "P100"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM23",
+   "texto_antigo": "Crises e emergências sanitárias, ambientais, climáticas ou sociais",
+   "codigo_novo": "FE.AM23",
+   "texto_novo": "Crises e emergências sanitárias, ambientais, climáticas ou sociais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM26",
+   "texto_antigo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "codigo_novo": "FE.AM26",
+   "texto_novo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A descrição inclui a falta de transporte ou a distância (a logística dos estudantes, citada pelo líder)."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "",
+   "texto_antigo": "Necessidade de manutenção de equipamentos, experimentos, estruturas expositivas e infraestrutura predial, com custos elevados",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "não pertence a esta seção",
+    "removido"
+   ],
+   "justificativa": "Necessidade interna do programa; o líder concordou em tirar."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 194 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 8 comentários do documento recebido (os da revisão anterior e as respostas do líder) foram atendidos e saíram. Ficaram 18 comentários curtos, só nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos vinham com numeração própria (PC1, EN1, PU.DI1...). Passaram aos códigos do catálogo de 07/07/2026, com a descrição abreviada; o que não tem código no catálogo ficou na linha, sem código.",
+  "Os fatores externos já estavam na tabela final; aqui entram só as respostas do líder aos comentários.",
+  "Os colchetes das atividades ([EN...]) passaram aos códigos novos das entradas; as entradas sem código saíram deles. Atividades, saídas, objetivos e resultados não mudaram, fora o código OB.GE do objetivo geral.",
+  "Os títulos das seções ganharam a sigla: (PC), (EN), (OB), (PU), (DI), (IN), (AC), (FE), (OP), (AM), (SA) e (RE).",
+  "Os comentários da revisão anterior, já respondidos, saíram; ficaram só comentários curtos nos pontos em aberto, cada um com o id da pendência."
+ ]
+}

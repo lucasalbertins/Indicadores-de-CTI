@@ -1,0 +1,445 @@
+{
+ "programa": "PROUPE",
+ "versao_antes": "Canvas Estratégia Programa CT&I PROUPE Vfinal_Rastreabilidade [FE atualizados], com os comentários do líder",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas Estratégia Programa CT&I PROUPE Vfinal_Rastreabilidade [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Atividades-chave (AC)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1.1.",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação (SECTI).",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "Secretaria de Ciência, Tecnologia e Inovação (SECTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3.7",
+   "texto_antigo": "Associação das Instituições Municipais de Ensino Superior de Pernambuco (ASSIESPE)",
+   "codigo_novo": "PC3.7",
+   "texto_novo": "Associação das Instituições Municipais de Ensino Superior de Pernambuco (ASSIESPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3.4",
+   "texto_antigo": "Autarquias Municipais de Ensino Superior do estado de Pernambuco:",
+   "codigo_novo": "PC3.4",
+   "texto_novo": "Autarquias Municipais de Ensino Superior do estado de Pernambuco:",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad e a lista das autarquias ficam."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.2",
+   "texto_antigo": "Orçamento estadual - SECTI-PE",
+   "codigo_novo": "EN1.2",
+   "texto_novo": "Orçamento estadual - SECTI-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.2",
+   "texto_antigo": "Recursos humanos SECTI: equipe técnica responsável pela gestão do programa; apoio jurídico, administrativo e de comunicação; profissionais de tecnologia da informação para operação e manutenção do sistema de gerenciamento do PROUPE",
+   "codigo_novo": "EN3.2",
+   "texto_novo": "Recursos humanos SECTI: equipe técnica responsável pela gestão do programa; apoio jurídico, administrativo e de comunicação; profissionais de tecnologia da informação para operação e manutenção do sistema de gerenciamento do PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.3",
+   "texto_antigo": "Recursos humanos Autarquias Municipais de Ensino Superior: equipe responsável pela inscrição, validação e acompanhamento dos bolsistas; professores orientadores das atividades de contrapartida educativa",
+   "codigo_novo": "EN3.3",
+   "texto_novo": "Recursos humanos Autarquias Municipais de Ensino Superior: equipe responsável pela inscrição, validação e acompanhamento dos bolsistas; professores orientadores das atividades de contrapartida educativa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.2",
+   "texto_antigo": "Tecnologia da Informação: sistema de gerenciamento do PROUPE, responsável pelo controle das inscrições,resultados, contrapartida educativa e pagamentos",
+   "codigo_novo": "EN2.2",
+   "texto_novo": "Tecnologia da Informação: sistema de gerenciamento do PROUPE, responsável pelo controle das inscrições,resultados, contrapartida educativa e pagamentos",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "Objetivo Geral",
+   "texto_antigo": "(texto do objetivo geral)",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "(mesmo texto)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o código."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1.10.",
+   "texto_antigo": "Estudantes das Autarquias Municipais de Ensino Superior do Estado de Pernambuco, não portadores de diploma de curso superior, cuja renda familiar mensal per capita não exceda o valor de 1,5 (um e meio) salário mínimo, ressalvado os casos de complementação pedagógica para bacharéis e segunda licenciatura em áreas afins para professores do ensino fundamental ou médio.",
+   "codigo_novo": "PU.DI1.10",
+   "texto_novo": "Estudantes das Autarquias Municipais de Ensino Superior do Estado de Pernambuco, não portadores de diploma de curso superior, cuja renda familiar mensal per capita não exceda o valor de 1,5 (um e meio) salário mínimo, ressalvado os casos de complementação pedagógica para bacharéis e segunda licenciatura em áreas afins para professores do ensino fundamental ou médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC8",
+   "texto_antigo": "Divulgação do resultado preliminar",
+   "codigo_novo": "AC7",
+   "texto_novo": "Divulgação do resultado preliminar",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC9",
+   "texto_antigo": "Período para apresentação de recursos pelos candidatos",
+   "codigo_novo": "AC8",
+   "texto_novo": "Período para apresentação de recursos pelos candidatos",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC10",
+   "texto_antigo": "Publicação da primeira convocação",
+   "codigo_novo": "AC9",
+   "texto_novo": "Publicação da primeira convocação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC11",
+   "texto_antigo": "Divulgação das listas de remanejamento, conforme disponibilidade de vagas",
+   "codigo_novo": "AC10",
+   "texto_novo": "Divulgação das listas de remanejamento, conforme disponibilidade de vagas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC12",
+   "texto_antigo": "Assinatura obrigatória pelo candidato em cada etapa de convocação após cada etapa de convocação",
+   "codigo_novo": "AC11",
+   "texto_novo": "Assinatura obrigatória pelo candidato em cada etapa de convocação após cada etapa de convocação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC13",
+   "texto_antigo": "Implementação das bolsas",
+   "codigo_novo": "AC12",
+   "texto_novo": "Implementação das bolsas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC14",
+   "texto_antigo": "Repasse financeiro mensal às Autarquias Municipais de Ensino Superior para garantir a efetivação das bolsas de estudo",
+   "codigo_novo": "AC13",
+   "texto_novo": "Repasse financeiro mensal às Autarquias Municipais de Ensino Superior para garantir a efetivação das bolsas de estudo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC15",
+   "texto_antigo": "Cumprimento, pelos bolsistas, de atividades educativas, de extensão, científicas ou tecnológicas, sob supervisão docente, em escolas públicas municipais ou estaduais, ou em instituições públicas ou privadas",
+   "codigo_novo": "AC14",
+   "texto_novo": "Cumprimento, pelos bolsistas, de atividades educativas, de extensão, científicas ou tecnológicas, sob supervisão docente, em escolas públicas municipais ou estaduais, ou em instituições públicas ou privadas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC16",
+   "texto_antigo": "Registro e acompanhamento das atividades de contrapartida pelas Autarquias Municipais de Ensino Superior, com inserção das informações no sistema de gerenciamento do PROUPE",
+   "codigo_novo": "AC15",
+   "texto_novo": "Registro e acompanhamento das atividades de contrapartida pelas Autarquias Municipais de Ensino Superior, com inserção das informações no sistema de gerenciamento do PROUPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC17",
+   "texto_antigo": "Validação pela SECTI do cumprimento da contrapartida como condição para manutenção e renovação da bolsa",
+   "codigo_novo": "AC16",
+   "texto_novo": "Validação pela SECTI do cumprimento da contrapartida como condição para manutenção e renovação da bolsa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC18",
+   "texto_antigo": "Acompanhamento contínuo da execução do PROUPE por meio do sistema de gerenciamento, incluindo controle das bolsas ativas, repasses financeiros, cumprimento da contrapartida educativa, controle de desempenho acadêmico e índices de evasão",
+   "codigo_novo": "AC17",
+   "texto_novo": "Acompanhamento contínuo da execução do PROUPE por meio do sistema de gerenciamento, incluindo controle das bolsas ativas, repasses financeiros, cumprimento da contrapartida educativa, controle de desempenho acadêmico e índices de evasão",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC19",
+   "texto_antigo": "Verificação mensal das informações prestadas pelas Autarquias Municipais de Ensino Superior, assegurando conformidade com a legislação e os critérios do edital",
+   "codigo_novo": "AC18",
+   "texto_novo": "Verificação mensal das informações prestadas pelas Autarquias Municipais de Ensino Superior, assegurando conformidade com a legislação e os critérios do edital",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC20",
+   "texto_antigo": "Emissão de relatórios técnicos e financeiros para avaliação da execução do programa e apoio à tomada de decisão",
+   "codigo_novo": "AC19",
+   "texto_novo": "Emissão de relatórios técnicos e financeiros para avaliação da execução do programa e apoio à tomada de decisão",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC21",
+   "texto_antigo": "Avaliação do impacto do programa na ampliação do acesso ao ensino superior, na redução das desigualdades educacionais e na formação de profissionais qualificados nas regiões atendidas",
+   "codigo_novo": "AC20",
+   "texto_novo": "Avaliação do impacto do programa na ampliação do acesso ao ensino superior, na redução das desigualdades educacionais e na formação de profissionais qualificados nas regiões atendidas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A numeração pulava o AC7; daqui em diante, cada atividade desceu um número."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM10",
+   "texto_antigo": "Inobservância de requisitos legais levando a riscos de questionamento jurídico e perda de credibilidade do programa de CT&I",
+   "codigo_novo": "FE.AM10",
+   "texto_novo": "Inobservância de requisitos legais levando a riscos de questionamento jurídico e perda de credibilidade do programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM11",
+   "texto_antigo": "Dificuldades no cumprimento da proporção legal de bolsas prevista na Lei nº 17.945/2022",
+   "codigo_novo": "FE.AM11",
+   "texto_novo": "Dificuldades no cumprimento da proporção legal de bolsas prevista na Lei nº 17.945/2022",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM12",
+   "texto_antigo": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I",
+   "codigo_novo": "FE.AM12",
+   "texto_novo": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM20",
+   "texto_antigo": "Limitações ou falhas nos sistemas de informação de suporte ao programa de CT&I",
+   "codigo_novo": "FE.AM20",
+   "texto_novo": "Limitações ou falhas nos sistemas de informação de suporte ao programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Pedido do líder: uma oportunidade para as licenciaturas, meta prioritária do governo do estado.",
+   "pendencia": "P105"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP5",
+   "texto_antigo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP9",
+   "texto_antigo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "codigo_novo": "FE.OP9",
+   "texto_novo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP11",
+   "texto_antigo": "Expansão da demanda por Ensino Superior no interior",
+   "codigo_novo": "FE.OP11",
+   "texto_novo": "Expansão da demanda por Ensino Superior no interior",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP12",
+   "texto_antigo": "Crescente valorização das áreas STEM",
+   "codigo_novo": "FE.OP12",
+   "texto_novo": "Crescente valorização das áreas STEM",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O FE.OP12 fica só com STEM, como na tabela; as licenciaturas, pedidas pelo líder, entraram no FE.OP4."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP13",
+   "texto_antigo": "Aumento da demanda do mercado de trabalho por profissionais qualificados",
+   "codigo_novo": "FE.OP13",
+   "texto_novo": "Aumento da demanda do mercado de trabalho por profissionais qualificados",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP14",
+   "texto_antigo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "codigo_novo": "FE.OP14",
+   "texto_novo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O líder respondeu que as parcerias estratégicas não precisam voltar: o PROUPE é mais formação e estímulo. O FE.OP14 fica."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 6,
+  "paginas_depois": 6,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 53 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 4 comentários do documento recebido (os da revisão anterior e as respostas do líder) foram atendidos e saíram. Ficaram 4 comentários curtos, só nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos já usavam os códigos do catálogo, com o texto do squad, que ficou. Saiu só o ponto final depois do PC1.1 e do PU.DI1.10.",
+  "A numeração das atividades pulava o AC7: do antigo AC8 em diante, cada atividade desceu um número. Na ontologia, as atividades do PROUPE são os sete grupos (AC19 a AC25), e as saídas, as instâncias SA18 a SA34, que já existiam.",
+  "Fatores externos: entrou o FE.OP4, a pedido do líder, pelas licenciaturas; o FE.OP12 e o FE.OP14 ficam, conforme as respostas do líder.",
+  "O RE.MP3 repete o texto do RE.CP2; ficou um comentário para o squad diferenciar os dois.",
+  "Os títulos das seções ganharam a sigla, os prazos dos resultados, o código (RE.CP, RE.MP, RE.LP), e o objetivo geral, o código OB.GE."
+ ]
+}

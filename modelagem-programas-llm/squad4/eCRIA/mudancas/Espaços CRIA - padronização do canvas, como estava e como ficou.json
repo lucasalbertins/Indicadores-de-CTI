@@ -1,0 +1,540 @@
+{
+ "programa": "Espaços CRIA",
+ "versao_antes": "Canvas da Estratégia dos espaços_consolidado [FE atualizados]",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas da Estratégia dos espaços_consolidado [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1.1",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação (SECTI)",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "Secretaria de Ciência, Tecnologia e Inovação (SECTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1.3",
+   "texto_antigo": "Secretaria de Educação e Esportes (SEE)",
+   "codigo_novo": "PC1.3",
+   "texto_novo": "Secretaria de Educação e Esportes (SEE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2.1",
+   "texto_antigo": "Fundação de Amparo à Ciência e Tecnologia do Estado de Pernambuco (FACEPE)",
+   "codigo_novo": "PC2.1",
+   "texto_novo": "Fundação de Amparo à Ciência e Tecnologia do Estado de Pernambuco (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3.10",
+   "texto_antigo": "Escolas Técnicas Estaduais (ETEs) e Escolas de Referência em Ensino Médio",
+   "codigo_novo": "PC3.10",
+   "texto_novo": "Escolas Técnicas Estaduais (ETEs) e Escolas de Referência em Ensino Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1.5",
+   "texto_antigo": "Secretaria de Administração (SAD)",
+   "codigo_novo": "PC1.5",
+   "texto_novo": "Secretaria de Administração (SAD)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.3.",
+   "texto_antigo": "Orçamento estadual — Outras secretarias",
+   "codigo_novo": "EN1.3",
+   "texto_novo": "Orçamento estadual — Outras secretarias",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.5.",
+   "texto_antigo": "Contrapartida Financeira de instituições parceira e proponentes",
+   "codigo_novo": "EN1.5",
+   "texto_novo": "Contrapartida Financeira de instituições parceira e proponentes",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.1.",
+   "texto_antigo": "RH FACEPE",
+   "codigo_novo": "EN3.1",
+   "texto_novo": "RH FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.2.",
+   "texto_antigo": "RH SECTI",
+   "codigo_novo": "EN3.2",
+   "texto_novo": "RH SECTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.7.",
+   "texto_antigo": "Avaliadores externos e ad-hoc",
+   "codigo_novo": "EN3.7",
+   "texto_novo": "Avaliadores externos e ad-hoc",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN4.3",
+   "texto_antigo": "Infraestrutura pública adequados nas escolas",
+   "codigo_novo": "EN4.2",
+   "texto_novo": "Infraestrutura pública adequados nas escolas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O texto é o do EN4.2 Espaços físicos nas escolas de educação básica; o EN4.3 é a infraestrutura de apoio à CT&I."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.1",
+   "texto_antigo": "Sistema de gerenciamento de dados (AgilFAP)",
+   "codigo_novo": "EN2.1",
+   "texto_novo": "Sistema de gerenciamento de dados (AgilFAP)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; o texto do squad fica."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.3",
+   "texto_antigo": "Sistemas de monitoramento dos espaços/projetos",
+   "codigo_novo": "EN2.3",
+   "texto_novo": "Sistemas de monitoramento dos espaços/projetos",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O EN2.3 do catálogo é \"Outros sistemas de informações\"; na ontologia, os sistemas de monitoramento são o EN2.6 (divergência G5).",
+   "pendencia": "G5"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1.9.",
+   "texto_antigo": "Estudantes da rede estadual de ensino (ETEs e EREMs) com futuro para as EREFEMs",
+   "codigo_novo": "PU.DI1.9",
+   "texto_novo": "Estudantes da rede estadual de ensino (ETEs e EREMs) com futuro para as EREFEMs",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1.4.",
+   "texto_antigo": "Professores da redes estadual de ensino",
+   "codigo_novo": "PU.DI1.4",
+   "texto_novo": "Professores da redes estadual de ensino",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN5.1.",
+   "texto_antigo": "Cidadão e sociedade em geral",
+   "codigo_novo": "PU.IN5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN3.7.",
+   "texto_antigo": "Cooperativas e associações e outras organizações afins",
+   "codigo_novo": "PU.IN3.7",
+   "texto_novo": "Cooperativas e associações e outras organizações afins",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN3.3.",
+   "texto_antigo": "Empresas privadas — MPEs",
+   "codigo_novo": "PU.IN3.3",
+   "texto_novo": "Empresas privadas — MPEs",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN5.3.",
+   "texto_antigo": "Povos e comunidades tradicionais (quilombolas, indígenas, ribeirinhos etc)",
+   "codigo_novo": "PU.IN5.3",
+   "texto_novo": "Povos e comunidades tradicionais (quilombolas, indígenas, ribeirinhos etc)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código já era o do catálogo; só saiu o ponto final, como nos outros canvas."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP9",
+   "texto_antigo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "codigo_novo": "FE.OP9",
+   "texto_novo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP17",
+   "texto_antigo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP20",
+   "texto_antigo": "Crescente engajamento de estudantes de nível médio e técnico no ecossistema de CT&I",
+   "codigo_novo": "FE.OP20",
+   "texto_novo": "Crescente engajamento de estudantes de nível médio e técnico no ecossistema de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM9",
+   "texto_antigo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "codigo_novo": "FE.AM9",
+   "texto_novo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM13",
+   "texto_antigo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "codigo_novo": "FE.AM13",
+   "texto_novo": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM15",
+   "texto_antigo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "codigo_novo": "FE.AM15",
+   "texto_novo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM24",
+   "texto_antigo": "Evasão e desistência de estudantes e participantes",
+   "codigo_novo": "FE.AM24",
+   "texto_novo": "Evasão e desistência de estudantes e participantes",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM26",
+   "texto_antigo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "codigo_novo": "FE.AM26",
+   "texto_novo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP1",
+   "texto_antigo": "[OB.ES0]",
+   "codigo_novo": "RE.CP1",
+   "texto_novo": "[OB.ES1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP2",
+   "texto_antigo": "[OB.ES1, OB.ES2]",
+   "codigo_novo": "RE.CP2",
+   "texto_novo": "[OB.ES2, OB.ES3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP3",
+   "texto_antigo": "[OB.ES5]",
+   "codigo_novo": "RE.CP3",
+   "texto_novo": "[OB.ES6]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP4",
+   "texto_antigo": "[OB.ES2, OB.ES3]",
+   "codigo_novo": "RE.CP4",
+   "texto_novo": "[OB.ES3, OB.ES4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP1",
+   "texto_antigo": "[OB.ES2, OB.ES4]",
+   "codigo_novo": "RE.MP1",
+   "texto_novo": "[OB.ES3, OB.ES5]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP2",
+   "texto_antigo": "[OB.ES7]",
+   "codigo_novo": "RE.MP2",
+   "texto_novo": "[OB.ES8]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP3",
+   "texto_antigo": "[OB.ES2, OB.ES3]",
+   "codigo_novo": "RE.MP3",
+   "texto_novo": "[OB.ES3, OB.ES4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP4",
+   "texto_antigo": "[OB.ES6]",
+   "codigo_novo": "RE.MP4",
+   "texto_novo": "[OB.ES7]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP5",
+   "texto_antigo": "[OB.ES3]",
+   "codigo_novo": "RE.MP5",
+   "texto_novo": "[OB.ES4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP1",
+   "texto_antigo": "[OB.ES4]",
+   "codigo_novo": "RE.LP1",
+   "texto_novo": "[OB.ES5]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP2",
+   "texto_antigo": "[OB.ES2, OB.ES3]",
+   "codigo_novo": "RE.LP2",
+   "texto_novo": "[OB.ES3, OB.ES4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP3",
+   "texto_antigo": "[OB.ES2]",
+   "codigo_novo": "RE.LP3",
+   "texto_novo": "[OB.ES3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP4",
+   "texto_antigo": "[OB.ES7]",
+   "codigo_novo": "RE.LP4",
+   "texto_novo": "[OB.ES8]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP5",
+   "texto_antigo": "[OB.ES0, OB.ES1]",
+   "codigo_novo": "RE.LP5",
+   "texto_novo": "[OB.ES1, OB.ES2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "pendencia": "P103",
+   "justificativa": "Os objetivos começam em OB.ES1; o colchete subiu um número."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 5,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 86 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 2, curtos, nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos já usavam os códigos do catálogo, com o texto do squad, que ficou. Mudou só o EN4.3, que passou a EN4.2 (o texto é o dos espaços físicos nas escolas), e o ponto final depois dos códigos de entradas e públicos, que saiu.",
+  "O EN2.3 do canvas (sistemas de monitoramento) segue o catálogo e fica no documento; na ontologia, ele corresponde ao EN2.6 (divergência G5, já registrada).",
+  "Os colchetes dos resultados começavam em OB.ES0, mas os objetivos começam em OB.ES1: todos subiram um número, conferido pelo sentido (por exemplo, a maior quantidade de startups de egressos vai para o OB.ES4, empreendedorismo).",
+  "Atividades e saídas são as mesmas instâncias que a ontologia já tinha para o ECRIA (AC8 a AC18 e SA12 a SA17). Os fatores externos já estavam na tabela final, e o líder não comentou este canvas.",
+  "Os títulos das seções ganharam a sigla, e os prazos dos resultados, o código (RE.CP, RE.MP, RE.LP)."
+ ]
+}

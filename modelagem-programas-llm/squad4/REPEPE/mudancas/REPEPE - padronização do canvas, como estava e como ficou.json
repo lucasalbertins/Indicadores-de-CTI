@@ -1,0 +1,370 @@
+{
+ "programa": "REPEPE",
+ "versao_antes": "Canvas Estratégia REPEPE [FE atualizados]",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026), com código e descrição abreviada",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas Estratégia REPEPE [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação (SECTI) – Coordenação-Geral da REPEPE.",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "SECTI-PE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A coordenação-geral da REPEPE é da SECTI."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2",
+   "texto_antigo": "Rede Nacional de Ensino e Pesquisa (RNP).",
+   "codigo_novo": "PC3.12",
+   "texto_novo": "RNP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3",
+   "texto_antigo": "ITEP",
+   "codigo_novo": "PC5.4",
+   "texto_novo": "ITEP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC4",
+   "texto_antigo": "NEOENERGIA",
+   "codigo_novo": "PC4.8",
+   "texto_novo": "Neoenergia",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC5",
+   "texto_antigo": "Provedores de Internet parceiros",
+   "codigo_novo": "PC4.9",
+   "texto_novo": "Provedores de internet",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC6",
+   "texto_antigo": "Agência Estadual de Tecnologia da Informação (ATI).",
+   "codigo_novo": "PC1.9",
+   "texto_novo": "ATI-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC7",
+   "texto_antigo": "Secretaria de Educação",
+   "codigo_novo": "PC1.3",
+   "texto_novo": "SEE-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC8",
+   "texto_antigo": "Secretaria de Saúde (SES)",
+   "codigo_novo": "PC1.4",
+   "texto_novo": "SES-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC9",
+   "texto_antigo": "Demais Secretarias Estaduais integrantes do Comitê Gestor (SEPLAG e SAD).",
+   "codigo_novo": "PC1.2",
+   "texto_novo": "SEPLAG-PE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As duas secretarias do Comitê Gestor viraram duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC1.5",
+   "texto_novo": "SAD-PE",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "SAD, da mesma linha."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1",
+   "texto_antigo": "Infraestrutura de rede óptica digital de alta performance.",
+   "codigo_novo": "EN4.1",
+   "texto_novo": "Rede óptica digital",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2",
+   "texto_antigo": "Recursos humanos especializados em TIC e gestão de redes.",
+   "codigo_novo": "EN3.4",
+   "texto_novo": "RH Especialista em TIC e gestão de redes",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3",
+   "texto_antigo": "Acordos de cooperação técnica com RNP e demais instituições.",
+   "codigo_novo": "EN5.4",
+   "texto_novo": "Acordos de Cooperação Técnica",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo; a RNP e as demais instituições saem da linha."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN4",
+   "texto_antigo": "Marcos legais de CT&I (Lei 10.973/2004, Lei 13.243/2016, Lei Estadual 13.690/2008).",
+   "codigo_novo": "EN5.2",
+   "texto_novo": "Marco Legal Nacional de CT&I - Lei 10.973/2004, Lei 13.243/2016 etc.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Os marcos legais nacional e estadual viraram duas linhas."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "EN5.3",
+   "texto_novo": "Marco Legal Estadual de CT&I - Lei Estadual 13.690/2008 etc.",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Lei Estadual 13.690/2008, da mesma linha."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "",
+   "texto_antigo": "(texto do objetivo geral)",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "(mesmo texto)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o código."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1",
+   "texto_antigo": "Instituições de Ensino e Pesquisa públicas e privadas do Estado de Pernambuco;",
+   "codigo_novo": "PU.DI2.5",
+   "texto_novo": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI2",
+   "texto_antigo": "Unidades de Rede de Ensino Pública Estadual e Municipal;",
+   "codigo_novo": "PU.DI2.6",
+   "texto_novo": "Escolas de ensino médio",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As unidades das redes estadual e municipal de ensino são escolas; viraram duas linhas.",
+   "pendencia": "P108"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI2.7",
+   "texto_novo": "Escolas de ensino fundamental",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Escolas de ensino fundamental, da mesma linha.",
+   "pendencia": "P108"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI3",
+   "texto_antigo": "Hospitais públicos e privados, assim como unidades básicas de saúde, como UPAs;",
+   "codigo_novo": "PU.DI2.4",
+   "texto_novo": "Hospitais públicos e privados e unidades de saúde",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Era o primeiro de dois PU.DI3 do canvas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI3",
+   "texto_antigo": "Instituições Governamentais.",
+   "codigo_novo": "PU.DI2.2",
+   "texto_novo": "Órgãos do governo estadual",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Era o segundo PU.DI3 do canvas. Instituições governamentais ligadas aos órgãos do governo estadual, como nos resultados (instituições do Governo Estadual).",
+   "pendencia": "P108"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM1",
+   "texto_antigo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM9",
+   "texto_antigo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "codigo_novo": "FE.AM9",
+   "texto_novo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM19",
+   "texto_antigo": "Riscos tecnológicos e de segurança da informação",
+   "codigo_novo": "FE.AM19",
+   "texto_novo": "Riscos tecnológicos e de segurança da informação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP4",
+   "texto_antigo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP5",
+   "texto_antigo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP7",
+   "texto_antigo": "Expansão da demanda por conectividade de alta velocidade",
+   "codigo_novo": "FE.OP7",
+   "texto_novo": "Expansão da demanda por conectividade de alta velocidade",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 5,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 87 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 2, curtos, nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos vinham com numeração própria (PC1, EN1, PU.DI1...). Passaram aos códigos do catálogo de 07/07/2026, com a descrição abreviada.",
+  "O canvas tinha dois PU.DI3 (hospitais e instituições governamentais); com os códigos do catálogo, cada um ficou com o seu (PU.DI2.4 e PU.DI2.2).",
+  "Os colchetes das atividades ([EN...]) passaram aos códigos novos das entradas; os das saídas ([SA...]) não mudaram. Atividades, saídas, objetivos e resultados mantêm o texto do squad.",
+  "Os fatores externos já estavam na tabela final, e o líder não comentou este canvas.",
+  "Os títulos das seções ganharam a sigla, os prazos dos resultados, o código (RE.CP, RE.MP, RE.LP), e o objetivo geral, o código OB.GE."
+ ]
+}

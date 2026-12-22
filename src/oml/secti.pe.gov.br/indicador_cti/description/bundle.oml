@@ -55,6 +55,8 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PortoDigital/PortoDigital#> 
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/REPEPE/REPEPE#> 
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/REPEPE/PA_REPEPE#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/Parqtel/Parqtel#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PPSUS/PPSUS#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PPSUS/PA_PPSUS#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PPSUS/metricasPPSUS/PA2.ME1#>

@@ -1,0 +1,446 @@
+{
+ "pr": "PR9",
+ "nome": "PROUPE",
+ "nome_doc": "PROUPE",
+ "nome_programa": "ProUPE",
+ "pasta": "PROUPE",
+ "categoria": "programasInfraestrutura",
+ "descricao": "O Proupe (Programa Universidade para Todos em Pernambuco) é um programa de bolsas de estudo para alunos de instituições de ensino superior públicas estaduais, principalmente de autarquias municipais de Pernambuco",
+ "fonte_canvas": "documentos/squad4/PROUPE/Canvas Estratégia Programa CT&I PROUPE Vfinal_Rastreabilidade [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "Vfinal_Rastreabilidade",
+ "plano_existente": true,
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "local": "PC1.1",
+   "doc": "Secretaria de Ciência, Tecnologia e Inovação (SECTI)"
+  },
+  {
+   "code": "PC3.7",
+   "local": "PC3.7",
+   "doc": "Associação das Instituições Municipais de Ensino Superior de Pernambuco (ASSIESPE)"
+  },
+  {
+   "code": "PC3.4",
+   "local": "PC3.4",
+   "doc": "Autarquias Municipais de Ensino Superior do estado de Pernambuco:"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.AM10",
+   "local": "FE.AM10",
+   "doc": "Inobservância de requisitos legais levando a riscos de questionamento jurídico e perda de credibilidade do programa de CT&I"
+  },
+  {
+   "code": "FE.AM11",
+   "local": "FE.AM11",
+   "doc": "Dificuldades no cumprimento da proporção legal de bolsas prevista na Lei nº 17.945/2022"
+  },
+  {
+   "code": "FE.AM12",
+   "local": "FE.AM12",
+   "doc": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I"
+  },
+  {
+   "code": "FE.AM20",
+   "local": "FE.AM20",
+   "doc": "Limitações ou falhas nos sistemas de informação de suporte ao programa de CT&I"
+  },
+  {
+   "code": "FE.OP4",
+   "local": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "pend": "P105",
+   "texto": "entrou a pedido do líder, pelas licenciaturas, meta prioritária do governo do estado."
+  },
+  {
+   "code": "FE.OP5",
+   "local": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.OP11",
+   "local": "FE.OP11",
+   "doc": "Expansão da demanda por Ensino Superior no interior"
+  },
+  {
+   "code": "FE.OP12",
+   "local": "FE.OP12",
+   "doc": "Crescente valorização das áreas STEM"
+  },
+  {
+   "code": "FE.OP13",
+   "local": "FE.OP13",
+   "doc": "Aumento da demanda do mercado de trabalho por profissionais qualificados"
+  },
+  {
+   "code": "FE.OP14",
+   "local": "FE.OP14",
+   "doc": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.2",
+   "local": "EN1.2",
+   "doc": "Orçamento estadual - SECTI-PE"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "Recursos humanos SECTI: equipe técnica responsável pela gestão do programa; apoio jurídico, administrativo e de comunicação; profissionais de tecnologia da informação para operação e manutenção do sistema de gerenciamento do PROUPE"
+  },
+  {
+   "code": "EN3.3",
+   "local": "EN3.3",
+   "doc": "Recursos humanos Autarquias Municipais de Ensino Superior: equipe responsável pela inscrição, validação e acompanhamento dos bolsistas; professores orientadores das atividades de contrapartida educativa"
+  },
+  {
+   "code": "EN2.2",
+   "local": "EN2.2",
+   "doc": "Tecnologia da Informação: sistema de gerenciamento do PROUPE, responsável pelo controle das inscrições,resultados, contrapartida educativa e pagamentos"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC19",
+   "local": "AC1, AC2",
+   "doc": "Planejamento Orçamentário"
+  },
+  {
+   "code": "AC20",
+   "local": "AC3 a AC6",
+   "doc": "Processo Seletivo de Bolsas"
+  },
+  {
+   "code": "AC21",
+   "local": "AC7 a AC10",
+   "doc": "Publicação de Resultados do processo seletivo pela SECTI"
+  },
+  {
+   "code": "AC22",
+   "local": "AC11",
+   "doc": "Assinatura de Termo de Compromisso pelo candidato"
+  },
+  {
+   "code": "AC23",
+   "local": "AC12, AC13",
+   "doc": "Concessão e Pagamento das Bolsas pela SECTI"
+  },
+  {
+   "code": "AC24",
+   "local": "AC14 a AC16",
+   "doc": "Entrega de Contrapartida"
+  },
+  {
+   "code": "AC25",
+   "local": "AC17 a AC20",
+   "doc": "Monitoramento de execução do PROUPE"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA18",
+   "local": "SA1",
+   "doc": "Declaração de Disponibilidade Orçamentária (DDO) emitida e aprovada"
+  },
+  {
+   "code": "SA19",
+   "local": "SA2",
+   "doc": "Recursos orçamentários assegurados e liberados para execução do programa"
+  },
+  {
+   "code": "SA20",
+   "local": "SA3",
+   "doc": "Fluxo financeiro regular estabelecido para repasse mensal às Autarquias Municipais de Ensino Superior"
+  },
+  {
+   "code": "SA21",
+   "local": "SA4",
+   "doc": "Edital de seleção publicado e amplamente divulgado"
+  },
+  {
+   "code": "SA22",
+   "local": "SA5",
+   "doc": "Inscrições de candidatos realizadas e validadas pelas Autarquias Municipais de Ensino Superior"
+  },
+  {
+   "code": "SA23",
+   "local": "SA6",
+   "doc": "Base de dados de candidatos, organizada e registrada no sistema de gerenciamento do PROUPE"
+  },
+  {
+   "code": "SA24",
+   "local": "SA7",
+   "doc": "Resultado preliminar e listas de convocação divulgadas publicamente, garantindo transparência e ampla concorrência"
+  },
+  {
+   "code": "SA25",
+   "local": "SA8",
+   "doc": "Processos de recursos analisados e respondidos dentro do prazo"
+  },
+  {
+   "code": "SA26",
+   "local": "SA9",
+   "doc": "Listas de remanejamento publicadas até o preenchimento total das vagas ou convocação de todos os candidatos aptos"
+  },
+  {
+   "code": "SA27",
+   "local": "SA10",
+   "doc": "Termos de compromisso assinados e enviados digitalmente para SECTI"
+  },
+  {
+   "code": "SA28",
+   "local": "SA11",
+   "doc": "Bolsas implementadas e repasses mensais efetivados às Autarquias Municipais de Ensino Superior"
+  },
+  {
+   "code": "SA29",
+   "local": "SA12",
+   "doc": "Controle financeiro e acadêmico dos bolsistas atualizado no sistema de gerenciamento do PROUPE"
+  },
+  {
+   "code": "SA30",
+   "local": "SA13",
+   "doc": "Atividades educativas, científicas, de extensão ou tecnológicas realizadas sob supervisão docente"
+  },
+  {
+   "code": "SA31",
+   "local": "SA14",
+   "doc": "Relatórios de contrapartida validados pelas Autarquias e registrados no sistema de gerenciamento do PROUPE, semestralmente"
+  },
+  {
+   "code": "SA32",
+   "local": "SA15",
+   "doc": "Relatórios mensais, semestrais e anuais de desempenho orçamentário e financeiro do PROUPE"
+  },
+  {
+   "code": "SA33",
+   "local": "SA16",
+   "doc": "Painel de acompanhamento atualizado no sistema de gerenciamento do PROUPE, com dados de bolsas, contrapartidas e indicadores de desvinculação do programa (evasão ou conclusão)"
+  },
+  {
+   "code": "SA34",
+   "local": "SA17",
+   "doc": "Avaliação de impacto do programa publicada periodicamente, evidenciando resultados e benefícios sociais, educacionais e econômicos"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "local": "PU.DI1.10",
+   "doc": "Estudantes das Autarquias Municipais de Ensino Superior do Estado de Pernambuco, não portadores de diploma de curso superior, cuja renda familiar mensal per capita não exceda o valor de 1,5 (um e meio) salário mínimo, ressalvado os casos de complementação pedagógica para bacharéis e segunda licenciatura em áreas afins para professores do ensino fundamental ou médio"
+  }
+ ],
+ "og": "Ampliar o acesso ao Ensino Superior e promover a formação de profissionais qualificados, capazes de contribuir para o desenvolvimento social, econômico e tecnológico de Pernambuco, especialmente nas regiões interioranas, reduzindo desigualdades educacionais e fortalecendo a interiorização da educação superior",
+ "oe": {
+  "OB.ES1": "Ampliação do acesso ao Ensino Superior: garantir condições financeiras para que estudantes de baixa renda (renda familiar per capita entre 1,5 e 4 salários-mínimos) possam cursar graduação nas Autarquias Municipais de Ensino Superior, reduzindo desigualdades educacionais, e favorecendo jovens de regiões historicamente menos atendidas",
+  "OB.ES2": "Qualificação do capital humano: formar profissionais em áreas estratégicas, com prioridade para cursos de STEM, licenciaturas e cursos superiores de tecnologia; desenvolver competências técnicas, científicas e pedagógicas para promover o desenvolvimento econômico, social e tecnológico das diversas regiões de desenvolvimento de Pernambuco",
+  "OB.ES3": "Inclusão social e equidade: reservar até 20% das vagas para professores em exercício, pessoas com deficiência e mulheres em situação de vulnerabilidade socioeconômica ou vítimas de violência doméstica e familiar; contribuir para a diversidade e inclusão no Ensino Superior, reconhecendo condições sociais que exigem atenção especial",
+  "OB.ES4": "Interiorização do Ensino Superior: incentivar a permanência de talentos na região onde estudam, reduzindo deslocamentos para grandes centros urbanos; estimular o desenvolvimento regional por meio da qualificação de profissionais localmente, fortalecendo a economia, a ciência e a tecnologia nos municípios atendidos",
+  "OB.ES5": "Aumentar o número de pessoas formadas com nível superior em Pernambuco: diminuir a evasão durante o programa e melhorar o desempenho dos estudantes",
+  "OB.ES6": "Impacto social e retorno à sociedade: promover impacto social nas regiões atendidas pelo PROUPE, por meio da realização, pelos bolsistas, de atividades educativas, de extensão, científicas e tecnológicas, contribuindo para o fortalecimento da educação pública, da produção do conhecimento, da inovação e do desenvolvimento social e econômico"
+ },
+ "janelas": {
+  "curto": "(0 a 2 anos)",
+  "médio": "(2 a 5 anos)",
+  "longo": "(acima de 5 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Aumento do número de estudantes de baixa renda matriculados em cursos de graduação nas Autarquias Municipais de Ensino Superior de Pernambuco por meio da concessão de bolsas de estudo, integrais ou parciais. Esse crescimento inclui a ampliação da matrícula de pessoas com deficiência e de mulheres em situação de vulnerabilidade socioeconômica ou vítimas de violência doméstica e familiar, bem como o aumento do número de professores matriculados para a realização da segunda graduação em licenciaturas"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Crescimento da matrícula em cursos STEM e licenciaturas, fortalecendo áreas estratégicas"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do acesso ao ensino superior, com maior ocupação das vagas disponíveis"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Redução da evasão e aumento do número de concluintes de graduação"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Expansão do número de estudantes beneficiados com bolsas de estudo"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Ocupação de todas as vagas reservadas para pessoas com deficiência e para mulheres em situação de vulnerabilidade socioeconômica ou vítimas de violência doméstica e familiar, assim como para professores em segunda licenciatura"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Crescimento da matrícula em cursos STEM e licenciaturas, fortalecendo áreas estratégicas",
+   "pend": "P106",
+   "texto": "mesmo texto do RE.CP2."
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Consolidação da redução da evasão estudantil, com aumento significativo de concluintes e formação de capital humano qualificado, alinhado às demandas do Estado e às áreas prioritárias (STEM, licenciaturas e cursos superiores de tecnologia)"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Aumento do número de professores concluindo segunda graduação em licenciaturas"
+  },
+  {
+   "code": "RE.MP6",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2",
+    "OB.ES4"
+   ],
+   "nome": "Aumento da trabalhabilidade e retenção de talentos nas regiões de desenvolvimento onde o bolsista está inserido"
+  },
+  {
+   "code": "RE.MP7",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Aumento do número de residentes na respectiva região de desenvolvimento, matriculado na respectiva Autarquia"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Sustentação de alta ocupação de vagas e baixa evasão, consolidando o impacto das bolsas na permanência estudantil"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Formação consistente de profissionais qualificados, contribuindo para o desenvolvimento científico, tecnológico, econômico e social de Pernambuco"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Consolidação do estímulo às licenciaturas, fortalecendo a formação de professores e melhorando a qualidade da educação básica no estado"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Continuidade do incentivo aos cursos STEM, priorizando áreas estratégicas para o desenvolvimento do Estado"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Impacto social das contrapartidas pelos bolsistas, promovendo atividades educativas, de extensão, científicas ou tecnológicas sob supervisão docente"
+  },
+  {
+   "code": "RE.LP6",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Retenção do talento na região de desenvolvimento onde realizou a graduação"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P104",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o PROUPE é o PR9.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR9, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P105",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP4",
+   "problema": "O líder pediu uma oportunidade para as licenciaturas, meta prioritária do governo do estado, que saíram da descrição do FE.OP12 na tabela final. Entrou o FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I.",
+   "acao": "Confirmar o FE.OP4. Se o squad quiser um fator só para as licenciaturas, a equipe de modelagem avalia incluí-lo na tabela.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P106",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados RE.CP2 e RE.MP3",
+   "problema": "O RE.MP3 repete, palavra por palavra, o RE.CP2 (\"Crescimento da matrícula em cursos STEM e licenciaturas, fortalecendo áreas estratégicas\"). No .oml, os dois ficaram com o mesmo nome.",
+   "acao": "Diferenciar os dois resultados (por exemplo, o de médio prazo como consolidação) ou tirar um deles.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "PROUPE",
+  "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+ }
+}

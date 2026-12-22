@@ -80,6 +80,21 @@
     }
    ],
    "nota": "Os 7 programas têm .oml gerado e validado; o Museus, só com o canvas, porque o plano ainda não chegou. Falta o time corrigir as pendências nos documentos e na ontologia."
+  },
+  {
+   "id": "squad4",
+   "nome": "Squad 4",
+   "pasta": "squad4",
+   "ordem": [
+    "EspacoCiencia",
+    "eCRIA",
+    "PROUPE",
+    "Parqtel",
+    "PortoDigital",
+    "REPEPE"
+   ],
+   "programas": [],
+   "nota": "Os 6 canvas foram padronizados pela equipe de modelagem a partir das versões [FE atualizados], com as respostas do líder aos comentários dos fatores externos, e têm .oml gerado e validado. Espaços CRIA, PROUPE e REPEPE seguem ligados aos planos antigos do repositório; os planos padronizados ainda vão ser analisados."
   }
  ],
  "pendencias": [
@@ -151,7 +166,9 @@
    "id": "G5",
    "programas": [
     "Geral",
-    "SolanoTrindade"
+    "SolanoTrindade",
+    "eCRIA",
+    "Parqtel"
    ],
    "doc": "Catálogo × ontologia",
    "onde": "EN2.3 a EN2.7 e EN5.7",

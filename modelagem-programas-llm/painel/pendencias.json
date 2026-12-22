@@ -24,6 +24,20 @@
     "TECNOVA",
     "Museus"
    ]
+  },
+  {
+   "id": "squad4",
+   "nome": "Squad 4",
+   "pasta": "squad4",
+   "nota": "Os 6 canvas foram padronizados pela equipe de modelagem a partir das versões [FE atualizados], com as respostas do líder aos comentários dos fatores externos, e têm .oml gerado e validado. Espaços CRIA, PROUPE e REPEPE seguem ligados aos planos antigos do repositório; os planos padronizados ainda vão ser analisados.",
+   "programas": [
+    "EspacoCiencia",
+    "eCRIA",
+    "PROUPE",
+    "Parqtel",
+    "PortoDigital",
+    "REPEPE"
+   ]
   }
  ],
  "programas": [
@@ -665,6 +679,393 @@
     "programas/programasApoioAPesquisa/Museus/Museus.oml"
    ],
    "squad": "squad3"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "Espaço Ciência",
+   "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98).",
+   "sigla": "EspacoCiencia",
+   "nome": "Museu Espaço Ciência e Observatório Astronômico do Alto da Sé",
+   "pr": "PR31",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 11,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 11,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 10,
+     "oml": 0,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 17,
+     "oml": 1,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 15,
+     "oml": 14,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 22,
+     "oml": 22,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia.oml"
+   ],
+   "squad": "squad4"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "Espaços CRIA",
+   "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "sigla": "eCRIA",
+   "nome": "Espaços CRIA",
+   "pr": "PR5",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/eCRIA/eCRIA.oml",
+    "programas/programasInfraestrutura/eCRIA/PA_eCRIA.oml"
+   ],
+   "squad": "squad4"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "PROUPE",
+   "nota": "Canvas refeito a partir da versão final com os fatores externos da tabela final e as respostas do líder, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "sigla": "PROUPE",
+   "nome": "PROUPE",
+   "pr": "PR9",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 3,
+     "oml": 3,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 17,
+     "oml": 17,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 1,
+     "oml": 1,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 17,
+     "oml": 17,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/PROUPE/PROUPE.oml",
+    "programas/programasInfraestrutura/PROUPE/PA_PROUPE.oml"
+   ],
+   "squad": "squad4"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "Parqtel",
+   "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115).",
+   "sigla": "Parqtel",
+   "nome": "C.A.T. Parqtel",
+   "pr": "PR32",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 16,
+     "oml": 16,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 17,
+     "oml": 17,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 8,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 10,
+     "oml": 0,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 12,
+     "oml": 1,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 14,
+     "oml": 13,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 27,
+     "oml": 27,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/Parqtel/Parqtel.oml"
+   ],
+   "squad": "squad4"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "Porto Digital",
+   "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Não há plano de avaliação no repositório.",
+   "sigla": "PortoDigital",
+   "nome": "Porto Digital",
+   "pr": "PR13",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 13,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 16,
+     "oml": 16,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 4,
+     "oml": 3,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 12,
+     "oml": 3,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 12,
+     "oml": 2,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 19,
+     "oml": 14,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 18,
+     "oml": 18,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/PortoDigital/PortoDigital.oml"
+   ],
+   "squad": "squad4"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "REPEPE",
+   "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado.",
+   "sigla": "REPEPE",
+   "nome": "REPEPE",
+   "pr": "PR17",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 1,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 3,
+     "oml": 0,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasInfraestrutura/REPEPE/REPEPE.oml",
+    "programas/programasInfraestrutura/REPEPE/PA_REPEPE.oml"
+   ],
+   "squad": "squad4"
   }
  ],
  "pendencias": [
@@ -736,7 +1137,9 @@
    "id": "G5",
    "programas": [
     "Geral",
-    "SolanoTrindade"
+    "SolanoTrindade",
+    "eCRIA",
+    "Parqtel"
    ],
    "doc": "Catálogo × ontologia",
    "onde": "EN2.3 a EN2.7 e EN5.7",
@@ -1953,6 +2356,344 @@
    "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR30, a equipe de modelagem troca no .oml.",
    "quem": "Squad",
    "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P94",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P95",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiro PC8 (museus e espaços culturais); entradas EN2 (emendas parlamentares), EN4 (chamadas do CNPq/MCTI), EN6 (bolsas e recursos de chamadas estaduais e federais), EN9 (acervos) e EN10 (conhecimentos da instituição)",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml. Os museus são o mesmo caso da P87 (Museus). Os colchetes das atividades deixaram de citar essas entradas.",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido (museus e espaços culturais, como na P87; emendas parlamentares e orçamento federal do CNPq/MCTI em Orçamento e Financiamento; acervos). O squad decide se o EN6, que repete o EN3 e o EN4, e o EN10 ficam no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P96",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros e entradas ligados por aproximação",
+   "problema": "Na padronização, alguns itens foram ligados ao código mais próximo: a ALEPE e os parlamentares ao PC1.17 Órgãos públicos em geral; a Prefeitura de Olinda ao PC1.11, junto das prefeituras parceiras (a linha dela saiu); os outros editais, patrocínios e parcerias com a iniciativa privada ao EN1.5 Contrapartida Financeira de instituições parceiras e proponentes; as equipes do museu ao EN3.2 RH SECTI; as parcerias e redes de cooperação ao EN5.4 Acordos de Cooperação Técnica.",
+   "acao": "Confirmar as cinco ligações ou indicar outro código.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P97",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização: estudantes, professores universitários e pesquisadores viraram PU.DI1.10, PU.DI1.5 e PU.DI1.2 (pesquisadores com doutorado); visitantes espontâneos, PU.DI5.1 Cidadão e sociedade em geral; participantes da ação social, PU.DI5.4 Grupo sociais em situação de vulnerabilidade; estudantes e professores de feiras, PU.DI1.8 e PU.DI1.3; escolas, municípios e comunidades das ações itinerantes, PU.DI2.6 e PU.DI2.7 (escolas); famílias e comunidades escolares entraram no PU.IN5.1, junto da sociedade em geral (a linha delas saiu).",
+   "acao": "Confirmar as ligações ou indicar outro código (por exemplo, PU.DI1.1 para pesquisadores sem doutorado).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P98",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC10 e saídas SA1 a SA17",
+   "problema": "As atividades e saídas do Espaço Ciência (mediação, exposições, ações itinerantes, feiras, acervos, observatório, transformação digital) não têm instância de mesmo sentido na ontologia, que hoje só tem as de programas de bolsa, ECRIA, PROUPE e PPSUS. Ficaram fora do .oml; só a SA14 (parcerias) foi ligada, por aproximação, ao SA5.",
+   "acao": "A equipe de modelagem cria as instâncias novas de uma vez, com a lista confirmada pelo squad.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P99",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP4, FE.OP5 e a linha das ações itinerantes",
+   "problema": "Respostas do líder aos comentários da revisão dos fatores externos: a linha das ações itinerantes (ação do próprio programa) saiu, e a oportunidade pedida no lugar, a demanda por políticas de popularização da ciência, é o FE.OP4, que já estava no canvas; o FE.OP5 entrou pelo incentivo das políticas federais.",
+   "acao": "Confirmar.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P100",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.AM15",
+   "problema": "O líder pediu para manter as políticas federais na ameaça de descontinuidade das políticas. O FE.AM15 da tabela final trata só da gestão estadual.",
+   "acao": "A equipe de modelagem avalia ampliar a descrição do FE.AM15 para as políticas federais ou incluir um fator para elas na tabela.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P101",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5, e as análises de padronização o dão como \"a confirmar\".",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR5, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P102",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: curto, médio e longo prazo",
+   "problema": "Os prazos dos resultados não têm janela de tempo (os outros canvas trazem, por exemplo, \"0 a 2 anos\").",
+   "acao": "Definir as janelas de tempo dos três prazos, por exemplo a partir da implantação do espaço.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P103",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: colchetes dos objetivos",
+   "problema": "Os colchetes dos resultados começavam em OB.ES0, que não existe; os objetivos vão de OB.ES1 a OB.ES8. Na padronização, todos subiram um número, conferido pelo sentido: o OB.ES0 virou OB.ES1 (implantar os espaços), o OB.ES3 dos startups virou OB.ES4 (empreendedorismo), o OB.ES7 do ingresso no ensino superior virou OB.ES8.",
+   "acao": "Confirmar os colchetes corrigidos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P104",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o PROUPE é o PR9.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR9, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P105",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP4",
+   "problema": "O líder pediu uma oportunidade para as licenciaturas, meta prioritária do governo do estado, que saíram da descrição do FE.OP12 na tabela final. Entrou o FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I.",
+   "acao": "Confirmar o FE.OP4. Se o squad quiser um fator só para as licenciaturas, a equipe de modelagem avalia incluí-lo na tabela.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P106",
+   "programas": [
+    "PROUPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados RE.CP2 e RE.MP3",
+   "problema": "O RE.MP3 repete, palavra por palavra, o RE.CP2 (\"Crescimento da matrícula em cursos STEM e licenciaturas, fortalecendo áreas estratégicas\"). No .oml, os dois ficaram com o mesmo nome.",
+   "acao": "Diferenciar os dois resultados (por exemplo, o de médio prazo como consolidação) ou tirar um deles.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P110",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P111",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros e entradas ligados por aproximação",
+   "problema": "Na padronização: o IATI virou PC3.5 ICT/IES privadas, e o ISI/SENAI-PE entrou no Sistema S (PC4.7); pesquisadores, grupos de pesquisa e laboratórios parceiros, PC3.1 ICT em geral; prefeituras e demais órgãos públicos, PC1.11 e PC1.10; a equipe técnica do parque, EN3.2 RH SECTI; recursos de convênios, projetos e agências de fomento, EN5.6 Convênios; a rede de parceiros institucionais, EN5.4 Acordos de Cooperação Técnica.",
+   "acao": "Confirmar as ligações ou indicar outro código.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P112",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Entradas EN6 (competências das ICTs parceiras) e EN8 (programas de incentivo à inovação); público indireto \"cadeias econômicas industriais\"",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10) viraram EN2.3 Outros sistemas de informações, do catálogo, que também ficou fora do .oml: na ontologia, o EN2.3 é outra entrada (divergência G5).",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido; o squad decide se o EN6 (que repete os parceiros) fica no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P113",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização: micro, pequenas e médias empresas viraram PU.DI3.3 e PU.DI3.4 (médias e grandes); pesquisadores, PU.DI1.2 Pesquisadores com doutorado; órgãos públicos, PU.DI2.2 Órgãos do governo estadual.",
+   "acao": "Confirmar as ligações ou indicar outro código (por exemplo, PU.DI1.1 para pesquisadores sem doutorado, PU.DI2.3 para órgãos municipais).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P114",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP5, FE.AM28 e FE.AM29",
+   "problema": "Respostas do líder aos comentários da revisão dos fatores externos: entrou o FE.OP5 Integração com políticas, estratégias e agendas nacionais e internacionais, pela Nova Indústria Brasil; o FE.AM28 fica com o texto da tabela final, cujos sinônimos cobrem a articulação com as prefeituras (o líder pediu para citar a do Recife); o FE.AM29 fica com a concorrência com outras ações, citada pelo líder.",
+   "acao": "Confirmar.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P115",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC10 e saídas SA1 a SA12",
+   "problema": "As atividades e saídas do Parqtel (infraestrutura e serviços tecnológicos, projetos de P,D&I, incubação, prototipagem, transferência de tecnologia) não têm instância de mesmo sentido na ontologia. Ficaram fora do .oml; só a SA8 (parcerias e acordos de cooperação) foi ligada, por aproximação, ao SA5.",
+   "acao": "A equipe de modelagem cria as instâncias novas de uma vez, com a lista confirmada pelo squad.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P116",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; documentos dele usam o PR17, que na ontologia é a REPEPE.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR13, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P117",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros PC3 (mentores e especialistas) e PC7 (lideranças do ecossistema); entrada EN2 (RH do Porto Digital); públicos PU.DI5 (profissionais de TI), PU.IN1 (cadeias produtivas), PU.IN2 (colaboradores das empresas embarcadas), PU.IN7 (trabalhadores de TIC), e 65+ e autistas, do PU.IN5",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml.",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido (por exemplo, RH do Porto Digital em Capital Humano, mentores e especialistas, profissionais e trabalhadores de TIC).",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P118",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros, entradas e públicos ligados por aproximação",
+   "problema": "Na padronização: empresas interessadas em inovação aberta viraram PC4.2 Empresas privadas em geral; a contrapartida dos negócios, EN1.5 Contrapartida Financeira; comunidades de tecnologia e inovação, PU.DI4.5 Comunidades de startups; empresas consolidadas, PU.DI3.2; gestores de mecanismos de inovação, PU.DI4.9 Ambientes promotores de inovação; pesquisadores, PU.DI1.2 Pesquisadores com doutorado; os grupos de minorias, PU.IN5.6, PU.IN5.7 (pessoas negras, como mulheres negras ou pardas), PU.IN5.8 e PU.IN5.5; empresas do mercado nacional e internacional, PU.IN3.2, que no .oml fica só como público direto.",
+   "acao": "Confirmar as ligações ou indicar outro código; dizer se a contrapartida dos negócios é financeira.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P119",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC12 e saídas SA1 a SA12",
+   "problema": "Só três atividades e duas saídas têm instância de mesmo sentido na ontologia: AC6 = AC1 Gestão do ciclo de vida do edital; AC4 = AC3 Acompanhamento técnico/financeiro; AC1 = AC5 Gestão de parcerias, por aproximação; SA2 = SA5 Parcerias formalizadas; SA9 = SA3 Relatórios de acompanhamento. As demais ficaram fora do .oml. O .oml antigo ligava atividades e saídas pelo número, com outro sentido.",
+   "acao": "A equipe de modelagem cria as instâncias novas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P107",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o número do programa. Na ontologia, a REPEPE é o PR17; os documentos do Porto Digital também usam PR17.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR17, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P108",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização, as unidades das redes de ensino pública estadual e municipal viraram PU.DI2.6 Escolas de ensino médio e PU.DI2.7 Escolas de ensino fundamental, e as instituições governamentais, PU.DI2.2 Órgãos do governo estadual.",
+   "acao": "Confirmar as ligações; se as instituições governamentais incluírem as prefeituras, acrescentar o PU.DI2.3 Órgãos dos governos municipais.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P109",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC5 e saídas SA1 a SA3",
+   "problema": "As atividades e saídas da REPEPE (rede óptica, interconexão, normas de uso, integração com sistemas nacionais, modelo de sustentabilidade) não têm instância de mesmo sentido na ontologia. Ficaram fora do .oml; só o AC5 (acordos e convênios com parceiros) foi ligado, por aproximação, ao AC5 Gestão de parcerias com entes públicos e privados. O .oml antigo ligava AC1 a AC5 e SA1 a SA3 pelo número, com outro sentido.",
+   "acao": "A equipe de modelagem cria as instâncias novas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
    "situacao": "aberta"
   }
  ]

@@ -1,180 +1,181 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/REPEPE/REPEPE#> as REPEPE {
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioInstitucionalLegal#> as fatoresCenarioInstitucionalLegal
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioTecnologico#> as fatoresCenarioTecnologico
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresDinamicaEcossistema#> as fatoresDinamicaEcossistema
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
-	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
-	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
-	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+
 	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/REPEPE/PA_REPEPE#> as PA_REPEPE
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
-	uses <http://www.w3.org/2001/XMLSchema#> as xsd
-	
+
+	// Fonte: documentos/squad4/REPEPE/Canvas Estratégia REPEPE [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados] foi padronizado pela equipe de modelagem).
 	instance CanvasPR17 : canvas:canvas [
-		base:nome "Canvas do Programa Rede Pernambucana de Pesquisa e Educação"
+		base:nome "Canvas do REPEPE"
 		base:id "C-PR17"
-		base:versao "V1-Homologado"
-		base:dataCriacao "2026-05-12T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAcademiaICTs:PC3.3,parceirosAcademiaICTs:PC3.4, parceirosAcademiaICTs:PC3.5, 
-		parceirosAcademiaICTs:PC3.6, parceirosEmpresas:PC4.7, parceirosEmpresas:PC4.8, parceirosGoverno:PC1.9
-		canvas:condicionadoPor fatoresCenarioTecnologico:FE3.OP1, fatoresCenarioTecnologico:FE3.OP4, fatoresCenarioTecnologico:FE3.AM2, fatoresCenarioInstitucionalLegal:FE2.AM2,
-		 fatoresDinamicaEcossistema:FE5.OP2, fatoresDinamicaEcossistema:FE5.OP3, fatoresDinamicaEcossistema:FE5.OP5
-		canvas:recebeEntradas entradasInfraestruturaFisica:EN4.1, entradasCapitalHumano:EN3.4, entradasInstrumentosLegaisNormativos:EN5.4,
-		 entradasInstrumentosLegaisNormativos:EN5.2
-		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC5
-		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3 
-		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.LP1, RE.LP2, RE.LP3, RE.LP4, RE.LP5, RE.LP6, RE.LP7 
-		canvas:buscaAtingirGeral OB.GE 
+		base:versao "FE atualizados"
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAcademiaICTs:PC3.12, parceirosAmbientesInovacao:PC5.4, parceirosEmpresas:PC4.8, parceirosEmpresas:PC4.9, parceirosGoverno:PC1.9, parceirosGoverno:PC1.3, parceirosGoverno:PC1.4, parceirosGoverno:PC1.2, parceirosGoverno:PC1.5
+		canvas:condicionadoPor fatoresExternos:FE.AM1, fatoresExternos:FE.AM9, fatoresExternos:FE.AM19, fatoresExternos:FE.OP4, fatoresExternos:FE.OP5, fatoresExternos:FE.OP7
+		canvas:recebeEntradas entradasInfraestruturaFisica:EN4.1, entradasCapitalHumano:EN3.4, entradasInstrumentosLegaisNormativos:EN5.4, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
+		// PENDENTE (P109): AC1 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P109): AC2 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P109): AC3 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P109): AC4 sem atividade de mesmo sentido na ontologia.
+		// RESSALVA (P109): AC5 ligada ao AC5 Gestão de parcerias com entes públicos e privados, por aproximação.
+		canvas:executa atividadeChave:AC5
+		// PENDENTE (P109): SA1 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P109): SA2 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P109): SA3 sem saída de mesmo sentido na ontologia.
+		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.LP1, RE.LP2, RE.LP3, RE.LP4, RE.LP5, RE.LP6, RE.LP7
+		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4
 	]
-	
-	instance PR17 : programa:programaCTI [ 
-		base:nome "Rede Pernambucana de Pesquisa e Educação" 
-		base:descricao "Programa voltado à integração de instituições de educação, pesquisa e órgãos governamentais por meio de rede óptica digital de alta performance." 
-		base:id "PR17" 
+
+	instance PR17 : programa:programaCTI [
+		base:nome "Rede Pernambucana de Pesquisa e Educação"
+		base:descricao "Programa voltado à integração de instituições de educação, pesquisa e órgãos governamentais por meio de rede óptica digital de alta performance."
+		base:id "PR17"
 		programa:temCanvas CanvasPR17
+		// plano antigo, mantido até o plano novo ser modelado
 		programa:temPlanoAvaliacao PA_REPEPE:PAV1
 	]
-	
-	// Relações REPEPE --> Público-Alvo 
-	relation instance PR17.direcionadoA.PU1 : canvas:direcionadoA [
-		from CanvasPR17 
-		to publicosAcademiaICTs:PU1.14 
+
+	// Relações REPEPE --> Público-alvo
+	relation instance PR17.direcionadoA.PU2.5 : canvas:direcionadoA [
+		from CanvasPR17
+		to publicosGovernoInstituicoesPublicas:PU2.5
 		base:tipo "direto"
-	] 
-	
-	relation instance PR17.direcionadoA.PU2 : canvas:direcionadoA [ 
+	]
+	// RESSALVA (P108): PU.DI2.6 unidades das redes de ensino pública estadual e municipal ligadas às escolas (PU2.6 e PU2.7).
+	relation instance PR17.direcionadoA.PU2.6 : canvas:direcionadoA [
+		from CanvasPR17
+		to publicosGovernoInstituicoesPublicas:PU2.6
+		base:tipo "direto"
+	]
+	// RESSALVA (P108): PU.DI2.7 escolas de ensino fundamental (redes municipais).
+	relation instance PR17.direcionadoA.PU2.7 : canvas:direcionadoA [
+		from CanvasPR17
+		to publicosGovernoInstituicoesPublicas:PU2.7
+		base:tipo "direto"
+	]
+	relation instance PR17.direcionadoA.PU2.4 : canvas:direcionadoA [
+		from CanvasPR17
+		to publicosGovernoInstituicoesPublicas:PU2.4
+		base:tipo "direto"
+	]
+	// RESSALVA (P108): PU.DI2.2 instituições governamentais ligadas ao PU2.2 Órgãos do governo estadual.
+	relation instance PR17.direcionadoA.PU2.2 : canvas:direcionadoA [
 		from CanvasPR17
 		to publicosGovernoInstituicoesPublicas:PU2.2
-		 base:tipo "direto"
-	]
-	
-	relation instance PR17.direcionadoA.PU3 : canvas:direcionadoA [ 
-		from CanvasPR17 
-		to publicosGovernoInstituicoesPublicas:PU2.3 
 		base:tipo "direto"
-	] 
-	
-	relation instance PR17.direcionadoA.PU4 : canvas:direcionadoA [ 
-		from CanvasPR17 
-		to publicosGovernoInstituicoesPublicas:PU2.4 
-		base:tipo "indireto"
-	] 
-	
-	// Objetivo Geral 
-	
-	instance OB.GE : canvas:ObjetivoGeral [ 
-		base:nome "Integrar instituições de educação ou pesquisa, públicas ou privadas, e órgãos governamentais por meio de rede de informação e comunicação de alta performance baseada em tecnologia óptica digital." 
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Integrar instituições de educação ou pesquisa, públicas ou privadas, podendo contemplar demais órgãos ou entidades do Poder Executivo Estadual e dos demais Poderes, por meio de rede de informação e comunicação de alta performance, baseada em tecnologia óptica digital, ampliando a conectividade, a cooperação científica e o desenvolvimento tecnológico em Pernambuco"
 		base:id "OB.GE - REPEPE"
-	] 
-	
-	// Objetivos Específicos 
-	instance OB.ES1 : canvas:ObjetivoEspecifico [ 
-		base:nome "Ampliar e desenvolver a oferta de conectividade expansível de alta qualidade para interconectar instituições na Região Metropolitana do Recife e demais regiões do Estado." 
-		base:id "OB.ES1 - REPEPE" 
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar e desenvolver a oferta de conectividade expansível de alta qualidade, de serviços, de capacitação e de inovações no uso de redes avançadas para interconectar instituições na Região Metropolitana do Recife e demais Regiões de Desenvolvimento do Estado"
+		base:id "OB.ES1 - REPEPE"
 		canvas:buscaAtingir RE.CP1, RE.MP1, RE.MP2, RE.LP1, RE.LP2, RE.LP3, RE.LP4
-	] 
-	instance OB.ES2 : canvas:ObjetivoEspecifico [ 
-		base:nome "Promover a cooperação, intercâmbio de conhecimento técnico e integração do sistema estadual ao Sistema Nacional de Ciência, Tecnologia e Inovação." 
-		base:id "OB.ES2 - REPEPE" 
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a cooperação, o intercâmbio de conhecimento técnico, a troca de experiências e de informações e, especialmente, o apoio às ações relativas à integração e interconexão do Sistema Estadual ao Sistema Nacional de Ciência Tecnologia e inovação;"
+		base:id "OB.ES2 - REPEPE"
 		canvas:buscaAtingir RE.CP2, RE.MP3, RE.LP5
-	] 
-	instance OB.ES3 : canvas:ObjetivoEspecifico [ 
-		base:nome "Estimular soluções tecnológicas e modelos sustentáveis de uso compartilhado de infraestrutura digital." 
-		base:id "OB.ES3 - REPEPE" canvas:buscaAtingir RE.MP4, RE.LP6
-	] 
-	instance OB.ES4 : canvas:ObjetivoEspecifico [ 
-		base:nome "Promover integração e compartilhamento de infraestrutura TIC entre instituições públicas e privadas." 
-		base:id "OB.ES4 - REPEPE" 
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar e fomentar a busca de soluções e alternativas com base em tecnologias, meios de distribuição, modelos de uso e sustentabilidade compartilhados, que possibilitem estimular e incrementar a aplicação de novas tecnologias como fator de desenvolvimento do Estado e do país;"
+		base:id "OB.ES3 - REPEPE"
+		canvas:buscaAtingir RE.MP4, RE.LP6
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a integração e compartilhamento de infraestrutura de Tecnologias da Informação e Comunicação TIC entre instituições públicas e privadas, visando à otimização de recursos"
+		base:id "OB.ES4 - REPEPE"
 		canvas:buscaAtingir RE.MP5, RE.LP7
-	] 
-	
-	// Resultados Esperados 
-	
-	// Curto Prazo 
-	
-	instance RE.CP1 : canvas:ResultadoEsperado [ 
-		base:nome "Ampliação do Backbone ao longo do Estado" 
-		base:id "RE.CP1 - REPEPE" 
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (0 a 2 anos)
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do Backbone ao longo do Estado"
+		base:id "RE.CP1 - REPEPE"
 		canvas:prazo "curto"
-	] 
-	instance RE.CP2 : canvas:ResultadoEsperado [ 
-		base:nome "Conexão à rede da ATI" 
-		base:id "RE.CP2 - REPEPE" 
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Conexão à REDE da ATI"
+		base:id "RE.CP2 - REPEPE"
 		canvas:prazo "curto"
-	] 
-	
-	// Médio Prazo 
-	
-	instance RE.MP1 : canvas:ResultadoEsperado [ 
-		base:nome "Ampliação da rede de acesso às instituições" 
-		base:id "RE.MP1 - REPEPE" 
+	]
+	// Médio Prazo (2 a 5 anos)
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da rede de acesso às instituições"
+		base:id "RE.MP1 - REPEPE"
 		canvas:prazo "médio"
-	] 
-	instance RE.MP2 : canvas:ResultadoEsperado [ 
-		base:nome "Fornecimento de serviços por meio da conexão da ATI à rede REPEPE" 
-		base:id "RE.MP2 - REPEPE" 
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Fornecimento de serviços por meio da conexão da ATI à Rede REPEPE"
+		base:id "RE.MP2 - REPEPE"
 		canvas:prazo "médio"
-	] 
-	instance RE.MP3 : canvas:ResultadoEsperado [ 
-		base:nome "Conectar pontos de instituições do Governo Estadual à REPEPE" 
-		base:id "RE.MP3 - REPEPE" 
+	]
+	instance RE.MP3 : canvas:ResultadoEsperado [
+		base:nome "Conectar pontos de instituições do Governo Estadual à REPEPE"
+		base:id "RE.MP3 - REPEPE"
 		canvas:prazo "médio"
-	] 
-	instance RE.MP4 : canvas:ResultadoEsperado [ 
-		base:nome "Habilitar o desenvolvimento de soluções e alternativas tecnológicas pelas instituições governamentais através da conexão à rede REPEPE" 
-		base:id "RE.MP4 - REPEPE" 
+	]
+	instance RE.MP4 : canvas:ResultadoEsperado [
+		base:nome "Habilitar o desenvolvimento de soluções e alternativas tecnológicas pelas instituições governamentais através da conexão à rede REPEPE"
+		base:id "RE.MP4 - REPEPE"
 		canvas:prazo "médio"
-	] 
-	instance RE.MP5 : canvas:ResultadoEsperado [ 
-		base:nome "Redução de custos operacionais de conectividade para as instituições conectadas na REPEPE" 
-		base:id "RE.MP5 - REPEPE" 
+	]
+	instance RE.MP5 : canvas:ResultadoEsperado [
+		base:nome "Redução de custos operacionais de conectividade para as instituições conectadas na REPEPE"
+		base:id "RE.MP5 - REPEPE"
 		canvas:prazo "médio"
-	] 
-	
-	// Longo Prazo 
-	
-	instance RE.LP1 : canvas:ResultadoEsperado [ 
-		base:nome "Ampliação das instituições conectadas à Rede REPEPE" 
-		base:id "RE.LP1 - REPEPE" 
+	]
+	// Longo Prazo (acima de 5 anos)
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação das instituições conectadas à Rede REPEPE"
+		base:id "RE.LP1 - REPEPE"
 		canvas:prazo "longo"
-	] 
-	instance RE.LP2 : canvas:ResultadoEsperado [ 
-		base:nome "Ampliação de serviços fornecidos pela ATI através da Rede REPEPE" 
-		base:id "RE.LP2 - REPEPE" 
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação de serviços fornecidos pela ATI através da Rede REPEPE"
+		base:id "RE.LP2 - REPEPE"
 		canvas:prazo "longo"
-	] 
+	]
 	instance RE.LP3 : canvas:ResultadoEsperado [
-		base:nome "Ampliação de novas rotas do Backbone" 
-		base:id "RE.LP3 - REPEPE" 
+		base:nome "Ampliar novas rotas do Backbone"
+		base:id "RE.LP3 - REPEPE"
 		canvas:prazo "longo"
-	] 
-	instance RE.LP4 : canvas:ResultadoEsperado [ 
-		base:nome "Ampliação da quantidade de pontos de presença da REPEPE no interior do Estado" 
-		base:id "RE.LP4 - REPEPE" 
+	]
+	instance RE.LP4 : canvas:ResultadoEsperado [
+		base:nome "Ampliar a quantidade de pontos de presença da REPEPE no interior do Estado"
+		base:id "RE.LP4 - REPEPE"
 		canvas:prazo "longo"
-	] 
-	instance RE.LP5 : canvas:ResultadoEsperado [ 
-		base:nome "Participação em eventos de cooperação técnica e intercâmbio para melhoria da Rede REPEPE" 
-		base:id "RE.LP5 - REPEPE" 
+	]
+	instance RE.LP5 : canvas:ResultadoEsperado [
+		base:nome "Participação em eventos que permitam cooperação técnica, intercâmbio ou troca de experiências para melhoria da Rede REPEPE"
+		base:id "RE.LP5 - REPEPE"
 		canvas:prazo "longo"
-	] 
-	instance RE.LP6 : canvas:ResultadoEsperado [ 
-		base:nome "Expansão do uso avançado de TIC pelas instituições governamentais através da conexão à REPEPE" 
-		base:id "RE.LP6 - REPEPE" 
+	]
+	instance RE.LP6 : canvas:ResultadoEsperado [
+		base:nome "Expansão do uso avançado de TIC pelas instituições governamentais através da conexão à rede REPEPE"
+		base:id "RE.LP6 - REPEPE"
 		canvas:prazo "longo"
-	] 
-	instance RE.LP7 : canvas:ResultadoEsperado [ 
-		base:nome " Redução de custos devido à utilização dos serviços para as instituições conectadas na REPEPE " 
-		base:id "RE.LP7 - REPEPE" 
+	]
+	instance RE.LP7 : canvas:ResultadoEsperado [
+		base:nome "Redução de custos devido à utilização dos serviços para as instituições conectadas na REPEPE"
+		base:id "RE.LP7 - REPEPE"
 		canvas:prazo "longo"
 	]
 }

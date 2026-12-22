@@ -1,0 +1,315 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/EspacoCiencia/EspacoCiencia#> as EspacoCiencia {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad4/Espaço Ciência/Canvas Estratégia Programa CT&I (v4) [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).
+	instance CanvasPR31 : canvas:canvas [
+		base:nome "Canvas do Espaço Ciência"
+		base:id "C-PR31"
+		base:versao "v4"
+		// RESSALVA (P96): PC1.17 ALEPE e parlamentares parceiros ligados ao PC1.17 Órgãos públicos em geral.
+		// PENDENTE (P95): sem código Museus municipais e estaduais, centros e espaços culturais: fica fora até existir o código.
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosGoverno:PC1.12, parceirosAgenciasFomento:PC2.7, parceirosGoverno:PC1.3, parceirosGoverno:PC1.17, parceirosEmpresas:PC4.2, parceirosAmbientesInovacao:PC5.3, parceirosGoverno:PC1.11, parceirosAcademiaICTs:PC3.2
+		// RESSALVA (P99): FE.OP4 o FE.OP4 cobre a demanda por políticas de popularização da ciência pedida pelo líder.
+		// RESSALVA (P99): FE.OP5 entrou a pedido do líder, pelo incentivo das políticas federais.
+		// RESSALVA (P100): FE.AM15 o FE.AM15 é só estadual; as políticas federais citadas pelo líder não estão na tabela.
+		canvas:condicionadoPor fatoresExternos:FE.OP1, fatoresExternos:FE.OP4, fatoresExternos:FE.OP5, fatoresExternos:FE.OP6, fatoresExternos:FE.OP9, fatoresExternos:FE.OP17, fatoresExternos:FE.AM1, fatoresExternos:FE.AM13, fatoresExternos:FE.AM15, fatoresExternos:FE.AM23, fatoresExternos:FE.AM26
+		// PENDENTE (P95): sem código Emendas parlamentares estaduais e federais: fica fora até existir o código.
+		// PENDENTE (P95): sem código Chamadas do CNPq/MCTI de popularização da ciência: fica fora até existir o código.
+		// RESSALVA (P96): EN1.5 outros editais e patrocínios ligados ao EN1.5 Contrapartida Financeira de instituições parceiras e proponentes.
+		// PENDENTE (P95): sem código Bolsas e recursos de chamadas estaduais e federais: fica fora até existir o código.
+		// RESSALVA (P96): EN3.2 equipes técnicas, educativas e administrativas ligadas ao EN3.2 RH SECTI.
+		// PENDENTE (P95): sem código Acervos e documentação: fica fora até existir o código.
+		// PENDENTE (P95): sem código Conhecimentos técnicos, científicos, museológicos e educativos: fica fora até existir o código.
+		// RESSALVA (P96): EN5.4 parcerias e redes de cooperação ligadas ao EN5.4 Acordos de Cooperação Técnica.
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.2, entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.2, entradasInfraestruturaFisica:EN4.3, entradasInstrumentosLegaisNormativos:EN5.4
+		// PENDENTE (P98): AC1 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC2 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC3 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC4 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC5 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC6 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC7 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC8 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC9 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): AC10 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA1 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA2 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA3 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA4 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA5 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA6 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA7 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA8 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA9 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA10 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA11 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA12 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA13 sem saída de mesmo sentido na ontologia.
+		// RESSALVA (P98): SA14 ligada ao SA5 Parcerias formalizadas por meio de instrumentos legais, por aproximação.
+		// PENDENTE (P98): SA15 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA16 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P98): SA17 sem saída de mesmo sentido na ontologia.
+		canvas:geraSaidas saida:SA5
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.CP6, RE.CP7, RE.CP8, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.MP6, RE.MP7, RE.MP8, RE.LP1, RE.LP2, RE.LP3, RE.LP4, RE.LP5, RE.LP6
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6
+	]
+
+	instance PR31 : programa:programaCTI [
+		base:nome "Espaço Ciência"
+		base:descricao "Programa do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé: promove a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, para ampliar o acesso da sociedade ao conhecimento científico."
+		base:id "PR31"
+		programa:temCanvas CanvasPR31
+	]
+
+	// Relações EspacoCiencia --> Público-alvo
+	relation instance PR31.direcionadoA.PU1.9 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.9
+		base:tipo "direto"
+	]
+	relation instance PR31.direcionadoA.PU1.4 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.4
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI1.10 estudantes universitários ligados ao PU1.10 Estudantes de graduação.
+	relation instance PR31.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI1.5 professores universitários ligados ao PU1.5.
+	relation instance PR31.direcionadoA.PU1.5 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.5
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI1.2 pesquisadores ligados ao PU1.2 Pesquisadores com doutorado.
+	relation instance PR31.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI5.1 visitantes espontâneos do museu e do observatório ligados ao PU5.1.
+	relation instance PR31.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI5.4 participantes dos cursos da ação social ligados ao PU5.4.
+	relation instance PR31.direcionadoA.PU5.4 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosSociedadeTerceiroSetor:PU5.4
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI1.8 estudantes participantes de feiras e mostras ligados ao PU1.8 Estudantes em geral.
+	relation instance PR31.direcionadoA.PU1.8 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.8
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI1.3 professores de feiras ligados ao PU1.3.
+	relation instance PR31.direcionadoA.PU1.3 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosAcademiaICTs:PU1.3
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI2.6 escolas, municípios e comunidades atendidos pelas ações itinerantes ligados às escolas (PU2.6 e PU2.7).
+	relation instance PR31.direcionadoA.PU2.6 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosGovernoInstituicoesPublicas:PU2.6
+		base:tipo "direto"
+	]
+	// RESSALVA (P97): PU.DI2.7 escolas de ensino fundamental (ações itinerantes).
+	relation instance PR31.direcionadoA.PU2.7 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosGovernoInstituicoesPublicas:PU2.7
+		base:tipo "direto"
+	]
+	relation instance PR31.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+	relation instance PR31.direcionadoA.PU2.3 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosGovernoInstituicoesPublicas:PU2.3
+		base:tipo "indireto"
+	]
+	relation instance PR31.direcionadoA.PU2.5 : canvas:direcionadoA [
+		from CanvasPR31
+		to publicosGovernoInstituicoesPublicas:PU2.5
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Promover, por meio do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé, a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, articulando acervos, exposições, pesquisa, acessibilidade e parcerias institucionais para ampliar o acesso da sociedade ao conhecimento científico e fortalecer a relação entre ciência, sociedade e território."
+		base:id "OB.GE - EspacoCiencia"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Desenvolver ações integrativas voltadas à popularização do conhecimento científico, tecnológico e natural, aproximando ciência, sociedade e território"
+		base:id "OB.ES1 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.CP3, RE.MP1, RE.MP3, RE.MP4, RE.LP1, RE.LP2, RE.LP6
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Promover atividades de pesquisa, documentação e difusão dos acervos do Espaço Ciência, reconhecendo sua relação com o Patrimônio Cultural de Ciência e Tecnologia e estimulando a interdisciplinaridade entre diferentes áreas do conhecimento"
+		base:id "OB.ES2 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP5, RE.MP5, RE.MP8, RE.LP4
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar a divulgação científica por meio de exposições, publicações técnico-científicas, ações educativas, atividades culturais, oficinas, monitorias e iniciativas itinerantes"
+		base:id "OB.ES3 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.CP4, RE.MP3, RE.MP4, RE.MP8, RE.LP1
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar as condições de acessibilidade e inclusão para visitantes e funcionários, buscando garantir a participação autônoma e qualificada de diferentes públicos nas atividades e experiências oferecidas pelo museu e observatório"
+		base:id "OB.ES4 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP6, RE.MP4, RE.MP6, RE.LP2, RE.LP6
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Promover atividades de cooperação e intercâmbio com instituições de ensino, pesquisa, cultura, órgãos públicos, profissionais e pesquisadores de áreas afins, fortalecendo redes de colaboração e ampliando o alcance das ações do Espaço Ciência"
+		base:id "OB.ES5 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP3, RE.MP1, RE.MP2, RE.LP3, RE.LP6
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer a gestão e a sustentabilidade institucional e financeira do Espaço Ciência, assegurando condições para a manutenção e a renovação de sua infraestrutura, acervos, exposições, equipamentos e equipes"
+		base:id "OB.ES6 - EspacoCiencia"
+		canvas:buscaAtingir RE.CP7, RE.CP8, RE.MP7, RE.MP8, RE.LP4, RE.LP5
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (0 a 2 anos)
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Aumento do número de visitantes, estudantes, professores e demais participantes atendidos pelas ações do Espaço Ciência"
+		base:id "RE.CP1 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Aumento da quantidade de oficinas, monitorias, atividades educativas, ações itinerantes e capacitações realizadas"
+		base:id "RE.CP2 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do número de escolas, municípios, instituições e pessoas alcançados pelo Ciência Móvel, Ciência Jovem, IdeiatEC, CLIC, Jardim da Ciência, Gepetto, Observatório Astronômico do Alto da Sé e demais projetos"
+		base:id "RE.CP3 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP4 : canvas:ResultadoEsperado [
+		base:nome "Renovação da expografia do museu e do observatório, com aquisição de novos itens interativos para o acervo, nova narrativa expositiva e redistribuição das áreas do museu"
+		base:id "RE.CP4 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP5 : canvas:ResultadoEsperado [
+		base:nome "Aprimoramento dos processos de pesquisa, documentação e organização do acervo e das informações institucionais"
+		base:id "RE.CP5 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP6 : canvas:ResultadoEsperado [
+		base:nome "Incorporação de novos recursos e estratégias de acessibilidade e inclusão nos espaços e atividades do museu e do observatório"
+		base:id "RE.CP6 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP7 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da captação de recursos em editais e chamadas de fomento da FACEPE, do CNPq, da CAPES e da FINEP, entre outros, de forma complementar ao orçamento institucional"
+		base:id "RE.CP7 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	instance RE.CP8 : canvas:ResultadoEsperado [
+		base:nome "Implantação de rotina de monitoramento de indicadores e de planejamento das equipes, com relatórios periódicos que subsidiem a tomada de decisão"
+		base:id "RE.CP8 - EspacoCiencia"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo (2 a 5 anos)
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da presença do Espaço Ciência em diferentes regiões de Pernambuco, com aumento do número de municípios, escolas, universidades e instituições atendidos de forma contínua"
+		base:id "RE.MP1 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação e formalização de parcerias e redes de colaboração que favoreçam a circulação de programas, exposições e ações itinerantes"
+		base:id "RE.MP2 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP3 : canvas:ResultadoEsperado [
+		base:nome "Aumento das oportunidades de participação de estudantes e professores em experiências, projetos, feiras e iniciativas de ciência"
+		base:id "RE.MP3 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP4 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do alcance das ações de divulgação científica, educação ambiental, inovação, inclusão digital e formação científica"
+		base:id "RE.MP4 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP5 : canvas:ResultadoEsperado [
+		base:nome "Acervo organizado, documentado e integrado às atividades institucionais, com ampliação de seu uso em pesquisa, educação e valorização do Patrimônio Cultural de Ciência e Tecnologia"
+		base:id "RE.MP5 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP6 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da oferta de experiências acessíveis e adequadas aos diferentes públicos"
+		base:id "RE.MP6 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP7 : canvas:ResultadoEsperado [
+		base:nome "Diversificação das fontes de financiamento, com captação de recursos por meio de parcerias público-privadas, patrocínios e cooperação com a iniciativa privada"
+		base:id "RE.MP7 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	instance RE.MP8 : canvas:ResultadoEsperado [
+		base:nome "Avanço na transformação digital do Espaço Ciência, com acervos digitalizados e acessíveis on-line, ampliação da oferta de conteúdos e experiências digitais e processos de gestão integrados em sistemas digitais"
+		base:id "RE.MP8 - EspacoCiencia"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo (acima de 5 anos)
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Consolidação do Espaço Ciência como instituição de referência em divulgação científica, educação não formal e popularização da ciência em Pernambuco, com atuação contínua e socialmente reconhecida"
+		base:id "RE.LP1 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Contribuição permanente para o fortalecimento da cultura científica, do pensamento crítico, da educação ambiental, da inovação e da inclusão no estado"
+		base:id "RE.LP2 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+	instance RE.LP3 : canvas:ResultadoEsperado [
+		base:nome "Consolidação de redes de cooperação permanentes que assegurem a atuação territorial contínua do museu e do observatório. Principalmente relacionado à expansão de espaço físico do Observatório para melhor desenvolver atividades, oficinas, observação e exposições"
+		base:id "RE.LP3 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+	instance RE.LP4 : canvas:ResultadoEsperado [
+		base:nome "Estrutura institucional adequada à dimensão da atuação do museu e do observatório, com infraestrutura, equipamentos, exposições, acervos e equipes compatíveis e capacidade de planejamento, gestão, manutenção e renovação"
+		base:id "RE.LP4 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+	instance RE.LP5 : canvas:ResultadoEsperado [
+		base:nome "Sustentabilidade institucional e financeira, com recursos regulares suficientes para as atividades essenciais, permitindo que editais e chamadas públicas sejam direcionados prioritariamente a novos projetos, experimentações e iniciativas de caráter extraordinário"
+		base:id "RE.LP5 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+	instance RE.LP6 : canvas:ResultadoEsperado [
+		base:nome "Impacto social reconhecido e mensurado por indicadores, com redução das desigualdades no acesso ao conhecimento científico e ampliação das oportunidades educacionais e de inclusão para estudantes, professores e comunidades em situação de vulnerabilidade social, nas diferentes regiões de Pernambuco"
+		base:id "RE.LP6 - EspacoCiencia"
+		canvas:prazo "longo"
+	]
+}

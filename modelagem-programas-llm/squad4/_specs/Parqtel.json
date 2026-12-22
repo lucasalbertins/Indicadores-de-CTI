@@ -1,0 +1,864 @@
+{
+ "pr": "PR32",
+ "nome": "Parqtel",
+ "nome_doc": "C.A.T. Parqtel",
+ "nome_programa": "Parqtel",
+ "pasta": "Parqtel",
+ "categoria": "programasInfraestrutura",
+ "descricao": "Programa do C.A.T. Parqtel: promove o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica e laboratorial.",
+ "fonte_canvas": "documentos/squad4/Parqtel/Canvas Parqtel [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "FE atualizados",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "local": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC3.3",
+   "local": "PC3.3",
+   "doc": "ICT / IES – Federais e Estaduais"
+  },
+  {
+   "code": "PC5.4",
+   "local": "PC5.4",
+   "doc": "ITEP"
+  },
+  {
+   "code": "PC5.2",
+   "local": "PC5.2",
+   "doc": "Porto Digital"
+  },
+  {
+   "code": "PC3.5",
+   "local": "PC3.5",
+   "doc": "ICT / IES – Privadas",
+   "pend": "P111",
+   "texto": "IATI ligado ao PC3.5 ICT/IES privadas."
+  },
+  {
+   "code": "PC2.1",
+   "local": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC2.4",
+   "local": "PC2.4",
+   "doc": "ADEPE"
+  },
+  {
+   "code": "PC2.5",
+   "local": "PC2.5",
+   "doc": "FINEP"
+  },
+  {
+   "code": "PC1.12",
+   "local": "PC1.12",
+   "doc": "Ministério da CTI"
+  },
+  {
+   "code": "PC4.7",
+   "local": "PC4.7",
+   "doc": "Sistema S (Sebrae, Senac, Senai e SESC)"
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PC4.5",
+   "local": "PC4.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "code": "PC5.9",
+   "local": "PC5.9",
+   "doc": "Ambientes Promotores de Inovação"
+  },
+  {
+   "code": "PC3.1",
+   "local": "PC3.1",
+   "doc": "ICT em geral",
+   "pend": "P111",
+   "texto": "pesquisadores, grupos de pesquisa e laboratórios parceiros ligados ao PC3.1 ICT em geral."
+  },
+  {
+   "code": "PC1.11",
+   "local": "PC1.11",
+   "doc": "Prefeituras, secretarias e órgãos municipais",
+   "pend": "P111",
+   "texto": "prefeituras ligadas ao PC1.11."
+  },
+  {
+   "code": "PC1.10",
+   "local": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual",
+   "pend": "P111",
+   "texto": "demais órgãos públicos ligados ao PC1.10 Secretarias e órgãos do governo estadual."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP1",
+   "local": "FE.OP1",
+   "doc": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I"
+  },
+  {
+   "code": "FE.OP2",
+   "local": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
+   "code": "FE.OP4",
+   "local": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"
+  },
+  {
+   "code": "FE.OP5",
+   "local": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "pend": "P114",
+   "texto": "entrou a pedido do líder, pela Nova Indústria Brasil."
+  },
+  {
+   "code": "FE.OP6",
+   "local": "FE.OP6",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"
+  },
+  {
+   "code": "FE.OP8",
+   "local": "FE.OP8",
+   "doc": "Ampliação da infraestrutura de CT&I disponível no estado"
+  },
+  {
+   "code": "FE.OP14",
+   "local": "FE.OP14",
+   "doc": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
+  },
+  {
+   "code": "FE.OP17",
+   "local": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+  },
+  {
+   "code": "FE.OP19",
+   "local": "FE.OP19",
+   "doc": "Articulação e formação de redes cooperativas no sistema estadual de CT&I"
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM3",
+   "local": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM9",
+   "local": "FE.AM9",
+   "doc": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+  },
+  {
+   "code": "FE.AM13",
+   "local": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM22",
+   "local": "FE.AM22",
+   "doc": "Rápida obsolescência de equipamentos e tecnologias"
+  },
+  {
+   "code": "FE.AM27",
+   "local": "FE.AM27",
+   "doc": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa"
+  },
+  {
+   "code": "FE.AM28",
+   "local": "FE.AM28",
+   "doc": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado",
+   "pend": "P114",
+   "texto": "a articulação com a prefeitura do Recife, citada pelo líder, está nos sinônimos do fator."
+  },
+  {
+   "code": "FE.AM29",
+   "local": "FE.AM29",
+   "doc": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado",
+   "pend": "P114",
+   "texto": "a concorrência com outras ações, citada pelo líder, fica no FE.AM29."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN4.3",
+   "local": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI",
+   "pend": "P111",
+   "texto": "equipe técnica do Parqtel ligada ao EN3.2 RH SECTI."
+  },
+  {
+   "code": "EN1.2",
+   "local": "EN1.2",
+   "doc": "Orçamento estadual - SECTI-PE"
+  },
+  {
+   "code": "EN5.6",
+   "local": "EN5.6",
+   "doc": "Convênios",
+   "pend": "P111",
+   "texto": "recursos de convênios, projetos e agências de fomento ligados ao EN5.6 Convênios."
+  },
+  {
+   "local": "sem código",
+   "doc": "Competências científicas e tecnológicas das universidades e ICTs parceiras",
+   "pend": "P112",
+   "texto": "Competências científicas e tecnológicas das ICTs parceiras: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN5.4",
+   "local": "EN5.4",
+   "doc": "Acordos de Cooperação Técnica",
+   "pend": "P111",
+   "texto": "rede de parceiros institucionais ligada ao EN5.4 Acordos de Cooperação Técnica."
+  },
+  {
+   "local": "sem código",
+   "doc": "Programas de incentivo à inovação e ao empreendedorismo tecnológico",
+   "pend": "P112",
+   "texto": "Programas de incentivo à inovação e ao empreendedorismo tecnológico: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN2.3",
+   "local": "EN2.3",
+   "doc": "Outros sistemas de informações",
+   "pend": "G5",
+   "texto": "o EN2.3 do catálogo (Outros sistemas de informações) não tem instância na ontologia, onde o EN2.3 é Plataformas Tecnológicas (G5).",
+   "excluir": true
+  }
+ ],
+ "atividades": [
+  {
+   "local": "AC1",
+   "doc": "Gestão e disponibilização da infraestrutura e recursos tecnológicos avançados do C.A.T. PARQTEL",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC2",
+   "doc": "Apoio à elaboração e execução de projetos de P,D&I",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC3",
+   "doc": "Articulação entre empresas, universidades, ICTs e governo",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC4",
+   "doc": "Prospecção de demandas tecnológicas junto ao setor produtivo",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC5",
+   "doc": "Apoio à transferência e difusão de tecnologias",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC6",
+   "doc": "Incubação e apoio ao desenvolvimento de startups e projetos inovadores",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC7",
+   "doc": "Promoção de capacitações, eventos, workshops e ações de difusão científica e tecnológica",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC8",
+   "doc": "Captação de recursos e desenvolvimento de projetos estruturantes",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC9",
+   "doc": "Apoio à prototipagem, desenvolvimento e validação de produtos e processos",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC10",
+   "doc": "Fortalecimento e expansão dos laboratórios multiusuários",
+   "pend": "P115",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "saidas": [
+  {
+   "local": "SA1",
+   "doc": "Projetos de P,D&I desenvolvidos",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA2",
+   "doc": "Serviços tecnológicos e laboratoriais realizados",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA3",
+   "doc": "Protótipos, produtos e processos desenvolvidos ou aperfeiçoados",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA4",
+   "doc": "Empresas e startups atendidas",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA5",
+   "doc": "Projetos e startups incubados",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA6",
+   "doc": "Capacitações, cursos, workshops e eventos realizados",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA7",
+   "doc": "Formação de pessoas em tecnologias avançadas",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "SA5",
+   "local": "SA8",
+   "doc": "Parcerias e acordos de cooperação estabelecidos",
+   "pend": "P115",
+   "texto": "ligada ao SA5 Parcerias formalizadas por meio de instrumentos legais, por aproximação."
+  },
+  {
+   "local": "SA9",
+   "doc": "Propriedade intelectual gerada",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA10",
+   "doc": "Recursos captados para projetos de CT&I",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA11",
+   "doc": "Recursos captados para melhoria de infraestrutura e de recursos laboratoriais",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA12",
+   "doc": "Empresas conectadas a universidades, pesquisadores e infraestrutura tecnológica",
+   "pend": "P115",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU3.2",
+   "tipo": "direto",
+   "local": "PU.DI3.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU3.3",
+   "tipo": "direto",
+   "local": "PU.DI3.3",
+   "doc": "Empresas privadas – MPEs",
+   "pend": "P113",
+   "texto": "micro e pequenas empresas (PU3.3)."
+  },
+  {
+   "code": "PU3.4",
+   "tipo": "direto",
+   "local": "PU.DI3.4",
+   "doc": "Empresas privadas – Médias e Grandes",
+   "pend": "P113",
+   "texto": "médias empresas (PU3.4)."
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "direto",
+   "local": "PU.DI3.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "code": "PU3.6",
+   "tipo": "direto",
+   "local": "PU.DI3.6",
+   "doc": "Empreendedores inovadores"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "local": "PU.DI1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU1.13",
+   "tipo": "direto",
+   "local": "PU.DI1.13",
+   "doc": "Grupos de Pesquisa"
+  },
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "local": "PU.DI1.2",
+   "doc": "Pesquisadores com doutorado",
+   "pend": "P113",
+   "texto": "pesquisadores ligados ao PU1.2 Pesquisadores com doutorado."
+  },
+  {
+   "code": "PU1.3",
+   "tipo": "direto",
+   "local": "PU.DI1.3",
+   "doc": "Professores em geral"
+  },
+  {
+   "code": "PU1.8",
+   "tipo": "direto",
+   "local": "PU.DI1.8",
+   "doc": "Estudantes em geral"
+  },
+  {
+   "code": "PU1.7",
+   "tipo": "direto",
+   "local": "PU.DI1.7",
+   "doc": "Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "direto",
+   "local": "PU.DI2.2",
+   "doc": "Órgãos do governo estadual",
+   "pend": "P113",
+   "texto": "órgãos públicos ligados ao PU2.2 Órgãos do governo estadual."
+  },
+  {
+   "tipo": "indireto",
+   "local": "sem código",
+   "doc": "Cadeias econômicas industriais",
+   "pend": "P112",
+   "texto": "Cadeias econômicas industriais (indireto): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Promover o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica, ambientes de inovação e apoio ao desenvolvimento de projetos de Pesquisa, Desenvolvimento e Inovação (P,D&I), contribuindo para o aumento da competitividade do setor produtivo e para a geração e difusão de novas tecnologias",
+ "oe": {
+  "OB.ES1": "Fortalecer a interação entre academia, governo e setores econômicos produtivos",
+  "OB.ES2": "Apoiar processos de inovação e modernização tecnológica da indústria pernambucana",
+  "OB.ES3": "Estimular o desenvolvimento de produtos, processos e serviços inovadores para indústria",
+  "OB.ES4": "Disponibilizar infraestrutura laboratorial e tecnológica para empresas, pesquisadores e empreendedores",
+  "OB.ES5": "Estimular o empreendedorismo e apoiar startups e empresas de base tecnológica nas áreas prioritárias de atuação do Parqtel",
+  "OB.ES6": "Contribuir para formação e qualificação de recursos humanos em áreas tecnológicas estratégicas",
+  "OB.ES7": "Promover a sustentabilidade operacional do PARQTEL por meio do fortalecimento e da manutenção de recursos humanos qualificados"
+ },
+ "janelas": {
+  "curto": "0 a 2 anos",
+  "médio": "2 a 5 anos",
+  "longo": "mais de 5 anos"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES4"
+   ],
+   "nome": "Ampliação da utilização da infraestrutura laboratorial e tecnológica do C.A.T. PARQTEL"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES5"
+   ],
+   "nome": "Aumento do número de empresas, startups, pesquisadores e projetos atendidos"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Ampliação dos projetos de P,D&I e das atividades de desenvolvimento e prototipação de soluções tecnológicas"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Ampliação do número de capacitações, cursos, workshops e ações de formação tecnológica"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Fortalecimento dos laboratórios e dos serviços de prototipação de hardwares"
+  },
+  {
+   "code": "RE.CP6",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Intensificação da integração entre PARQTEL, atores do Oeste Inovador, indústrias e demais atores do ecossistema de inovação"
+  },
+  {
+   "code": "RE.CP7",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação das parcerias institucionais e prospecção de cooperações nacionais e internacionais"
+  },
+  {
+   "code": "RE.CP8",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES4"
+   ],
+   "nome": "Fortalecimento da infraestrutura tecnológica do Parque com a entrada em operação do Data Center"
+  },
+  {
+   "code": "RE.CP9",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES4"
+   ],
+   "nome": "Ampliação da captação de recursos para manutenção, modernização e expansão da infraestrutura e das ações de inovação"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Consolidação do C.A.T. PARQTEL como ambiente de referência em inovação industrial, desenvolvimento tecnológico e prototipação de hardware em Pernambuco"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Ampliação da cooperação entre empresas, universidades e ICTs para o desenvolvimento de projetos de P,D&I"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Aumento da transferência e aplicação de tecnologias no setor produtivo"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Desenvolvimento e introdução de novos produtos, processos e soluções tecnológicas"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Crescimento e amadurecimento das startups e empresas de base tecnológica apoiadas pelo C.A.T. PARQTEL"
+  },
+  {
+   "code": "RE.MP6",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES4",
+    "OB.ES5"
+   ],
+   "nome": "Atração de novos projetos e empresas para o ambiente do Parque"
+  },
+  {
+   "code": "RE.MP7",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3",
+    "OB.ES6"
+   ],
+   "nome": "Consolidação de parcerias nacionais e internacionais, promovendo intercâmbio de conhecimento, cooperação tecnológica e desenvolvimento de projetos conjuntos"
+  },
+  {
+   "code": "RE.MP8",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Contribuição para o aumento da capacidade de inovação, produtividade e competitividade das empresas atendidas"
+  },
+  {
+   "code": "RE.MP9",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Fortalecimento da sustentabilidade operacional do PARQTEL por meio da consolidação de uma equipe técnica qualificada, assegurando a continuidade das atividades e dos serviços tecnológicos"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES4"
+   ],
+   "nome": "Consolidação do PARQTEL como ambiente estratégico de CT&I e de integração entre governo, academia e setor produtivo"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Fortalecimento do ecossistema pernambucano de ciência, tecnologia e inovação"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Aumento da capacidade tecnológica e inovadora da indústria estadual"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES5"
+   ],
+   "nome": "Atração e consolidação de empresas de base tecnológica, centros e atividades de P,D&I em Pernambuco com foco industrial"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Ampliação da geração e transferência de tecnologias para o setor produtivo"
+  },
+  {
+   "code": "RE.LP6",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Inserção e reconhecimento do PARQTEL em redes nacionais e internacionais de ciência, tecnologia e inovação"
+  },
+  {
+   "code": "RE.LP7",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5",
+    "OB.ES6"
+   ],
+   "nome": "Geração de empregos qualificados e renda, diretos e indiretos relacionados às áreas de atuação do PARQTEL"
+  },
+  {
+   "code": "RE.LP8",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Fortalecimento e diversificação da matriz econômica e tecnológica do Estado"
+  },
+  {
+   "code": "RE.LP9",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES4",
+    "OB.ES5",
+    "OB.ES6"
+   ],
+   "nome": "Contribuição para o desenvolvimento econômico de Pernambuco baseado em inovação, conhecimento e aumento da competitividade industrial"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P110",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título (\"CAT PARQTEL\") não traz o número do programa, e as análises de padronização o dão como \"a confirmar\". O .oml usa o PR32, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR32, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P111",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros e entradas ligados por aproximação",
+   "problema": "Na padronização: o IATI virou PC3.5 ICT/IES privadas, e o ISI/SENAI-PE entrou no Sistema S (PC4.7); pesquisadores, grupos de pesquisa e laboratórios parceiros, PC3.1 ICT em geral; prefeituras e demais órgãos públicos, PC1.11 e PC1.10; a equipe técnica do parque, EN3.2 RH SECTI; recursos de convênios, projetos e agências de fomento, EN5.6 Convênios; a rede de parceiros institucionais, EN5.4 Acordos de Cooperação Técnica.",
+   "acao": "Confirmar as ligações ou indicar outro código.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P112",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Entradas EN6 (competências das ICTs parceiras) e EN8 (programas de incentivo à inovação); público indireto \"cadeias econômicas industriais\"",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10) viraram EN2.3 Outros sistemas de informações, do catálogo, que também ficou fora do .oml: na ontologia, o EN2.3 é outra entrada (divergência G5).",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido; o squad decide se o EN6 (que repete os parceiros) fica no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P113",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização: micro, pequenas e médias empresas viraram PU.DI3.3 e PU.DI3.4 (médias e grandes); pesquisadores, PU.DI1.2 Pesquisadores com doutorado; órgãos públicos, PU.DI2.2 Órgãos do governo estadual.",
+   "acao": "Confirmar as ligações ou indicar outro código (por exemplo, PU.DI1.1 para pesquisadores sem doutorado, PU.DI2.3 para órgãos municipais).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P114",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP5, FE.AM28 e FE.AM29",
+   "problema": "Respostas do líder aos comentários da revisão dos fatores externos: entrou o FE.OP5 Integração com políticas, estratégias e agendas nacionais e internacionais, pela Nova Indústria Brasil; o FE.AM28 fica com o texto da tabela final, cujos sinônimos cobrem a articulação com as prefeituras (o líder pediu para citar a do Recife); o FE.AM29 fica com a concorrência com outras ações, citada pelo líder.",
+   "acao": "Confirmar.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P115",
+   "programas": [
+    "Parqtel"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC10 e saídas SA1 a SA12",
+   "problema": "As atividades e saídas do Parqtel (infraestrutura e serviços tecnológicos, projetos de P,D&I, incubação, prototipagem, transferência de tecnologia) não têm instância de mesmo sentido na ontologia. Ficaram fora do .oml; só a SA8 (parcerias e acordos de cooperação) foi ligada, por aproximação, ao SA5.",
+   "acao": "A equipe de modelagem cria as instâncias novas de uma vez, com a lista confirmada pelo squad.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "Parqtel",
+  "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115)."
+ }
+}

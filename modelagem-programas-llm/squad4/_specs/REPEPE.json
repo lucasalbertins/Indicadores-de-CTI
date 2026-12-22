@@ -1,0 +1,395 @@
+{
+ "pr": "PR17",
+ "nome": "REPEPE",
+ "nome_doc": "REPEPE",
+ "nome_programa": "Rede Pernambucana de Pesquisa e Educação",
+ "pasta": "REPEPE",
+ "categoria": "programasInfraestrutura",
+ "descricao": "Programa voltado à integração de instituições de educação, pesquisa e órgãos governamentais por meio de rede óptica digital de alta performance.",
+ "fonte_canvas": "documentos/squad4/REPEPE/Canvas Estratégia REPEPE [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados] foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "FE atualizados",
+ "plano_existente": true,
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "local": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC3.12",
+   "local": "PC3.12",
+   "doc": "RNP"
+  },
+  {
+   "code": "PC5.4",
+   "local": "PC5.4",
+   "doc": "ITEP"
+  },
+  {
+   "code": "PC4.8",
+   "local": "PC4.8",
+   "doc": "Neoenergia"
+  },
+  {
+   "code": "PC4.9",
+   "local": "PC4.9",
+   "doc": "Provedores de internet"
+  },
+  {
+   "code": "PC1.9",
+   "local": "PC1.9",
+   "doc": "ATI-PE"
+  },
+  {
+   "code": "PC1.3",
+   "local": "PC1.3",
+   "doc": "SEE-PE"
+  },
+  {
+   "code": "PC1.4",
+   "local": "PC1.4",
+   "doc": "SES-PE"
+  },
+  {
+   "code": "PC1.2",
+   "local": "PC1.2",
+   "doc": "SEPLAG-PE"
+  },
+  {
+   "code": "PC1.5",
+   "local": "PC1.5",
+   "doc": "SAD-PE"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.AM1",
+   "local": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM9",
+   "local": "FE.AM9",
+   "doc": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+  },
+  {
+   "code": "FE.AM19",
+   "local": "FE.AM19",
+   "doc": "Riscos tecnológicos e de segurança da informação"
+  },
+  {
+   "code": "FE.OP4",
+   "local": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"
+  },
+  {
+   "code": "FE.OP5",
+   "local": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"
+  },
+  {
+   "code": "FE.OP7",
+   "local": "FE.OP7",
+   "doc": "Expansão da demanda por conectividade de alta velocidade"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN4.1",
+   "local": "EN4.1",
+   "doc": "Rede óptica digital"
+  },
+  {
+   "code": "EN3.4",
+   "local": "EN3.4",
+   "doc": "RH Especialista em TIC e gestão de redes"
+  },
+  {
+   "code": "EN5.4",
+   "local": "EN5.4",
+   "doc": "Acordos de Cooperação Técnica"
+  },
+  {
+   "code": "EN5.2",
+   "local": "EN5.2",
+   "doc": "Marco Legal Nacional de CT&I - Lei 10.973/2004, Lei 13.243/2016 etc."
+  },
+  {
+   "code": "EN5.3",
+   "local": "EN5.3",
+   "doc": "Marco Legal Estadual de CT&I - Lei Estadual 13.690/2008 etc."
+  }
+ ],
+ "atividades": [
+  {
+   "local": "AC1",
+   "doc": "Implantação e operação da infraestrutura de rede óptica",
+   "pend": "P109",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC2",
+   "doc": "Gestão e monitoramento pela SECTI/Comitê Gestor",
+   "pend": "P109",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC3",
+   "doc": "Integração com sistemas nacionais de CT&I",
+   "pend": "P109",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC4",
+   "doc": "Estabelecimento de normas de uso e políticas de interoperabilidade da rede",
+   "pend": "P109",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "AC5",
+   "local": "AC5",
+   "doc": "Celebração e manutenção de acordos, convênios e instrumentos legais com parceiros",
+   "pend": "P109",
+   "texto": "ligada ao AC5 Gestão de parcerias com entes públicos e privados, por aproximação."
+  }
+ ],
+ "saidas": [
+  {
+   "local": "SA1",
+   "doc": "Rede estadual de pesquisa e educação implantada",
+   "pend": "P109",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA2",
+   "doc": "Instituições interconectadas com alta performance",
+   "pend": "P109",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA3",
+   "doc": "Modelo de sustentabilidade operacional que atenda à operação e manutenção da infraestrutura",
+   "pend": "P109",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU2.5",
+   "tipo": "direto",
+   "local": "PU.DI2.5",
+   "doc": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco"
+  },
+  {
+   "code": "PU2.6",
+   "tipo": "direto",
+   "local": "PU.DI2.6",
+   "doc": "Escolas de ensino médio",
+   "pend": "P108",
+   "texto": "unidades das redes de ensino pública estadual e municipal ligadas às escolas (PU2.6 e PU2.7)."
+  },
+  {
+   "code": "PU2.7",
+   "tipo": "direto",
+   "local": "PU.DI2.7",
+   "doc": "Escolas de ensino fundamental",
+   "pend": "P108",
+   "texto": "escolas de ensino fundamental (redes municipais)."
+  },
+  {
+   "code": "PU2.4",
+   "tipo": "direto",
+   "local": "PU.DI2.4",
+   "doc": "Hospitais públicos e privados e unidades de saúde"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "direto",
+   "local": "PU.DI2.2",
+   "doc": "Órgãos do governo estadual",
+   "pend": "P108",
+   "texto": "instituições governamentais ligadas ao PU2.2 Órgãos do governo estadual."
+  }
+ ],
+ "og": "Integrar instituições de educação ou pesquisa, públicas ou privadas, podendo contemplar demais órgãos ou entidades do Poder Executivo Estadual e dos demais Poderes, por meio de rede de informação e comunicação de alta performance, baseada em tecnologia óptica digital, ampliando a conectividade, a cooperação científica e o desenvolvimento tecnológico em Pernambuco",
+ "oe": {
+  "OB.ES1": "Ampliar e desenvolver a oferta de conectividade expansível de alta qualidade, de serviços, de capacitação e de inovações no uso de redes avançadas para interconectar instituições na Região Metropolitana do Recife e demais Regiões de Desenvolvimento do Estado",
+  "OB.ES2": "Promover a cooperação, o intercâmbio de conhecimento técnico, a troca de experiências e de informações e, especialmente, o apoio às ações relativas à integração e interconexão do Sistema Estadual ao Sistema Nacional de Ciência Tecnologia e inovação;",
+  "OB.ES3": "Incentivar e fomentar a busca de soluções e alternativas com base em tecnologias, meios de distribuição, modelos de uso e sustentabilidade compartilhados, que possibilitem estimular e incrementar a aplicação de novas tecnologias como fator de desenvolvimento do Estado e do país;",
+  "OB.ES4": "Promover a integração e compartilhamento de infraestrutura de Tecnologias da Informação e Comunicação TIC entre instituições públicas e privadas, visando à otimização de recursos"
+ },
+ "janelas": {
+  "curto": "(0 a 2 anos)",
+  "médio": "(2 a 5 anos)",
+  "longo": "(acima de 5 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação do Backbone ao longo do Estado"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Conexão à REDE da ATI"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação da rede de acesso às instituições"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Fornecimento de serviços por meio da conexão da ATI à Rede REPEPE"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Conectar pontos de instituições do Governo Estadual à REPEPE"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Habilitar o desenvolvimento de soluções e alternativas tecnológicas pelas instituições governamentais através da conexão à rede REPEPE"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Redução de custos operacionais de conectividade para as instituições conectadas na REPEPE"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação das instituições conectadas à Rede REPEPE"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação de serviços fornecidos pela ATI através da Rede REPEPE"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliar novas rotas do Backbone"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliar a quantidade de pontos de presença da REPEPE no interior do Estado"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Participação em eventos que permitam cooperação técnica, intercâmbio ou troca de experiências para melhoria da Rede REPEPE"
+  },
+  {
+   "code": "RE.LP6",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Expansão do uso avançado de TIC pelas instituições governamentais através da conexão à rede REPEPE"
+  },
+  {
+   "code": "RE.LP7",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Redução de custos devido à utilização dos serviços para as instituições conectadas na REPEPE"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P107",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o número do programa. Na ontologia, a REPEPE é o PR17; os documentos do Porto Digital também usam PR17.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR17, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P108",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização, as unidades das redes de ensino pública estadual e municipal viraram PU.DI2.6 Escolas de ensino médio e PU.DI2.7 Escolas de ensino fundamental, e as instituições governamentais, PU.DI2.2 Órgãos do governo estadual.",
+   "acao": "Confirmar as ligações; se as instituições governamentais incluírem as prefeituras, acrescentar o PU.DI2.3 Órgãos dos governos municipais.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P109",
+   "programas": [
+    "REPEPE"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC5 e saídas SA1 a SA3",
+   "problema": "As atividades e saídas da REPEPE (rede óptica, interconexão, normas de uso, integração com sistemas nacionais, modelo de sustentabilidade) não têm instância de mesmo sentido na ontologia. Ficaram fora do .oml; só o AC5 (acordos e convênios com parceiros) foi ligado, por aproximação, ao AC5 Gestão de parcerias com entes públicos e privados. O .oml antigo ligava AC1 a AC5 e SA1 a SA3 pelo número, com outro sentido.",
+   "acao": "A equipe de modelagem cria as instâncias novas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "REPEPE",
+  "nota": "Canvas refeito com os fatores externos da tabela final; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Atividades e saídas ficaram fora do .oml, por falta de instância de mesmo sentido (P109). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+ }
+}

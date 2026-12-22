@@ -1,0 +1,720 @@
+{
+ "pr": "PR13",
+ "nome": "Porto Digital",
+ "nome_doc": "Porto Digital",
+ "nome_programa": "Porto Digital",
+ "pasta": "PortoDigital",
+ "categoria": "programasInfraestrutura",
+ "descricao": "Programa voltado ao fortalecimento do ecossistema de inovação e empreendedorismo inovador em Pernambuco.",
+ "fonte_canvas": "documentos/squad4/Porto Digital/Canvas Estratégia Porto Digital v2 [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "v2",
+ "parceiros": [
+  {
+   "code": "PC1.10",
+   "local": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual"
+  },
+  {
+   "code": "PC1.11",
+   "local": "PC1.11",
+   "doc": "Prefeituras, secretarias e órgãos municipais"
+  },
+  {
+   "code": "PC5.5",
+   "local": "PC5.5",
+   "doc": "Comunidades de startups"
+  },
+  {
+   "local": "sem código",
+   "doc": "Mentores, instrutores, especialistas",
+   "pend": "P117",
+   "texto": "Mentores, instrutores, especialistas: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PC4.5",
+   "local": "PC4.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "code": "PC4.7",
+   "local": "PC4.7",
+   "doc": "Sistema S (Sebrae, Senac, Senai e SESC)"
+  },
+  {
+   "code": "PC2.1",
+   "local": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC2.5",
+   "local": "PC2.5",
+   "doc": "FINEP"
+  },
+  {
+   "code": "PC3.3",
+   "local": "PC3.3",
+   "doc": "ICT / IES – Federais e Estaduais"
+  },
+  {
+   "code": "PC3.5",
+   "local": "PC3.5",
+   "doc": "ICT / IES – Privadas"
+  },
+  {
+   "local": "sem código",
+   "doc": "Lideranças do Ecossistema de inovação",
+   "pend": "P117",
+   "texto": "Lideranças do ecossistema de inovação: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PC2.8",
+   "local": "PC2.8",
+   "doc": "Fundos de investimentos privados e Venture Capital"
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.2",
+   "doc": "Empresas privadas em geral",
+   "pend": "P118",
+   "texto": "empresas e organizações interessadas em inovação aberta ligadas ao PC4.2."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.AM3",
+   "local": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM9",
+   "local": "FE.AM9",
+   "doc": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+  },
+  {
+   "code": "FE.AM15",
+   "local": "FE.AM15",
+   "doc": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado"
+  },
+  {
+   "code": "FE.AM21",
+   "local": "FE.AM21",
+   "doc": "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado"
+  },
+  {
+   "code": "FE.AM24",
+   "local": "FE.AM24",
+   "doc": "Evasão e desistência de estudantes e participantes"
+  },
+  {
+   "code": "FE.AM25",
+   "local": "FE.AM25",
+   "doc": "Barreiras culturais e desigualdades sociais nos territórios do estado"
+  },
+  {
+   "code": "FE.AM26",
+   "local": "FE.AM26",
+   "doc": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I"
+  },
+  {
+   "code": "FE.AM27",
+   "local": "FE.AM27",
+   "doc": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa"
+  },
+  {
+   "code": "FE.AM28",
+   "local": "FE.AM28",
+   "doc": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado"
+  },
+  {
+   "code": "FE.AM29",
+   "local": "FE.AM29",
+   "doc": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado"
+  },
+  {
+   "code": "FE.OP2",
+   "local": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
+   "code": "FE.OP4",
+   "local": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"
+  },
+  {
+   "code": "FE.OP10",
+   "local": "FE.OP10",
+   "doc": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+  },
+  {
+   "code": "FE.OP13",
+   "local": "FE.OP13",
+   "doc": "Aumento da demanda do mercado de trabalho por profissionais qualificados"
+  },
+  {
+   "code": "FE.OP14",
+   "local": "FE.OP14",
+   "doc": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
+  },
+  {
+   "code": "FE.OP17",
+   "local": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN5.5",
+   "local": "EN5.5",
+   "doc": "Contrato de Gestão"
+  },
+  {
+   "local": "sem código",
+   "doc": "Recursos humanos de execução dos programas",
+   "pend": "P117",
+   "texto": "Recursos humanos de execução dos programas (equipe do Porto Digital): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN4.3",
+   "local": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I"
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceira e proponentes",
+   "pend": "P118",
+   "texto": "contrapartida dos negócios participantes ligada ao EN1.5 (se for financeira)."
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC5",
+   "local": "AC1",
+   "doc": "Mapear e prospectar possíveis parceiros para iniciativas no ecossistema de inovação",
+   "pend": "P119",
+   "texto": "ligada ao AC5 Gestão de parcerias com entes públicos e privados, por aproximação."
+  },
+  {
+   "local": "AC2",
+   "doc": "Organizar e  apoiar eventos, encontros e ações de empreendedorismo inovador",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC3",
+   "doc": "Realizar processos de contratações e pagamentos de produtos e serviços",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "AC3",
+   "local": "AC4",
+   "doc": "Acompanhamento técnico e financeiro do projeto"
+  },
+  {
+   "local": "AC5",
+   "doc": "Realizar visitas externas e receber visitas institucionais",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "AC1",
+   "local": "AC6",
+   "doc": "Gestão do ciclo de vida do Edital de programas de empreendedorismo (elaboração, divulgação, julgamento, resultado e contratação)"
+  },
+  {
+   "local": "AC7",
+   "doc": "Gestão das maratonas de inovação",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC8",
+   "doc": "Planejar e realizar eventos de conexão com investidores (roadshows de investimento) para aproximar as startups participantes do programa de potenciais investidores e oportunidades de captação",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC9",
+   "doc": "Realizar diagnóstico de maturidade das startups participantes dos programas de empreendedorismo inovador",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC10",
+   "doc": "Viabilizar a formalização jurídica das empresas",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC11",
+   "doc": "Operação do coworking",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC12",
+   "doc": "Realizar formação empreendedora",
+   "pend": "P119",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "saidas": [
+  {
+   "local": "SA1",
+   "doc": "Base de dados e/ou mapeamento atualizado de atores do ecossistema",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "SA5",
+   "local": "SA2",
+   "doc": "Formalização de parcerias entre atores do ecossistema com o Porto Digital",
+   "pend": "P119",
+   "texto": "ligada ao SA5 Parcerias formalizadas por meio de instrumentos legais."
+  },
+  {
+   "local": "SA3",
+   "doc": "Eventos realizados – AC2",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA4",
+   "doc": "Processo de contratação e pagamentos, treinamentos, consultorias, equipamentos, passagens, diárias, ingressos etc",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA5",
+   "doc": "Apresentações institucionais realizadas e articulações para possíveis parcerias",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA6",
+   "doc": "Empresas formalizadas, internacionalizadas, competitivas",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA7",
+   "doc": "Diagnóstico da startup, com o plano de desenvolvimento de negócio",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA8",
+   "doc": "Fomento a novos negócios",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "SA3",
+   "local": "SA9",
+   "doc": "Relatórios de acompanhamento do projeto"
+  },
+  {
+   "local": "SA10",
+   "doc": "Conexões entre as empresas estabelecidas",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA11",
+   "doc": "Negócios Formalizados",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA12",
+   "doc": "Desenvolvimento de talentos empreendedores",
+   "pend": "P119",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU4.5",
+   "tipo": "direto",
+   "local": "PU.DI4.5",
+   "doc": "Comunidades de startups",
+   "pend": "P118",
+   "texto": "comunidades de tecnologia e inovação ligadas ao PU4.5 Comunidades de startups."
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "direto",
+   "local": "PU.DI3.2",
+   "doc": "Empresas privadas em geral",
+   "pend": "P118",
+   "texto": "empresas de tecnologia e inovação consolidadas ligadas ao PU3.2."
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "direto",
+   "local": "PU.DI4.9",
+   "doc": "Ambientes promotores de inovação em geral",
+   "pend": "P118",
+   "texto": "gestores de mecanismos de inovação ligados ao PU4.9 Ambientes promotores de inovação em geral."
+  },
+  {
+   "code": "PU1.9",
+   "tipo": "direto",
+   "local": "PU.DI1.9",
+   "doc": "Estudantes da educação básica (ensino fundamental e médio)"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "local": "PU.DI1.10",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "tipo": "indireto",
+   "local": "sem código",
+   "doc": "Profissionais de TI em início de carreira ou em transição para TI",
+   "pend": "P117",
+   "texto": "Profissionais de TI em início de carreira ou em transição para TI (direto): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "local": "PU.DI1.2",
+   "doc": "Pesquisadores com doutorado",
+   "pend": "P118",
+   "texto": "pesquisadores ligados ao PU1.2 Pesquisadores com doutorado."
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "direto",
+   "local": "PU.DI3.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "tipo": "indireto",
+   "local": "sem código",
+   "doc": "Cadeias produtivas regionais",
+   "pend": "P117",
+   "texto": "Cadeias produtivas regionais (indireto): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "tipo": "indireto",
+   "local": "sem código",
+   "doc": "Colaboradores das empresas embarcadas",
+   "pend": "P117",
+   "texto": "Colaboradores das empresas embarcadas (indireto): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "local": "PU.IN2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral"
+  },
+  {
+   "code": "PU5.6",
+   "tipo": "indireto",
+   "local": "PU.IN5.6",
+   "doc": "Mulheres em geral",
+   "pend": "P118",
+   "texto": "mulheres (grupos de minorias sociais) ligadas ao PU5.6."
+  },
+  {
+   "code": "PU5.7",
+   "tipo": "indireto",
+   "local": "PU.IN5.7",
+   "doc": "Mulheres negras ou pardas",
+   "pend": "P118",
+   "texto": "pessoas negras ligadas ao PU5.7 Mulheres negras ou pardas, por aproximação."
+  },
+  {
+   "code": "PU5.8",
+   "tipo": "indireto",
+   "local": "PU.IN5.8",
+   "doc": "PCDs"
+  },
+  {
+   "code": "PU5.5",
+   "tipo": "indireto",
+   "local": "PU.IN5.5",
+   "doc": "População LGBTQIA+"
+  },
+  {
+   "code": "PU2.5",
+   "tipo": "indireto",
+   "local": "PU.IN2.5",
+   "doc": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco"
+  },
+  {
+   "tipo": "indireto",
+   "local": "sem código",
+   "doc": "Trabalhadores de TIC",
+   "pend": "P117",
+   "texto": "Trabalhadores de TIC (indireto): fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "local": "PU.IN3.2",
+   "doc": "Empresas privadas em geral",
+   "pend": "P118",
+   "texto": "empresas do mercado nacional e internacional (indireto) já ligadas como público direto (PU.DI3.2); a ontologia guarda uma ligação por público.",
+   "excluir": true
+  }
+ ],
+ "og": "Fomentar o empreendedorismo inovador no estado de Pernambuco por meio da implementação de ações estratégicas voltadas à inteligência de mercado, desenvolvimento do ecossistema de inovação, formação de talentos, apoio à criação e crescimento de negócios inovadores e suporte à internacionalização de empresas",
+ "oe": {
+  "OB.ES1": "Efetuar o mapeamento e articulação dos atores do ecossistema de inovação para direcionar as estratégias das demais ações. O desenvolvimento de uma plataforma digital para disseminação de estudos e sistematização de informações de inteligência de mercado que suportem tomadas de decisão, articulação e promoção de integração entre os stakeholders envolvidos no processo de fomento ao empreendedorismo inovador",
+  "OB.ES2": "Realizar ações de mobilização e integração, como eventos, capacitações e atividades de sensibilização para gerar a conexão entre os atores do ecossistema, em vistas a geração de legitimidade, desenvolvimento e fortalecimento do ecossistema de inovação em Pernambuco",
+  "OB.ES3": "Realizar ações de mobilização, sensibilização e capacitação de pessoas, visando o desenvolvimento de competências técnicas e habilidades socioemocionais alinhadas às tendências de empreendedorismo inovador e gestão de negócios",
+  "OB.ES4": "Implementar programa de fomento ao empreendedorismo, que preveja as Trilhas de pré-incubação, incubação e pré-aceleração de empresas de base tecnológica, negócios inovadores e startups",
+  "OB.ES5": "Implementar programa de internacionalização de empresas pernambucanas, a partir de plataforma de softlanding na Europa, com o objetivo de acesso a novos mercados, acesso a fontes de investimentos internacionais, cooperação com empresas e mecanismo de suporte à inovação internacional"
+ },
+ "janelas": {
+  "curto": "(CP: Até 12 meses)",
+  "médio": "(MP: De 12 meses a 36 meses)",
+  "longo": "(LP: acima de 36 meses)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Expansão do número de eventos e atividades ligadas a empreendedorismo inovador em todo o Estado de Pernambuco"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Ampliação da participação de representantes do ecossistema do Porto Digital em eventos nacionais e internacionais"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Crescimento do número de maratonas de experimentação e sensibilização de Talentos (Hackathons e Ideathons) no Estado de Pernambuco"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4",
+    "OB.ES5"
+   ],
+   "nome": "Expansão da quantidade de atendimento e desenvolvimento de negócios inovadores"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Consolidação dos dados de empresas na plataforma do Porto Digital"
+  },
+  {
+   "code": "RE.CP6",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Disponibilização de dashboards iniciais com diagnósticos em tempo real sobre o mercado de TI e a saúde do ecossistema"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Promoção de capacitação para gestores de mecanismos de inovação"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Desenvolvimento de talentos para preparação dos negócios do futuro para o Estado"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Expansão do número de startups ativas no estado de Pernambuco"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Expansão de oportunidades em negócios internacionais"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do número de negócios com atuação internacional"
+  },
+  {
+   "code": "RE.MP6",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Lançamento do Portal estratégico e vitrine de negócios do Porto Digital"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Expansão do número de ações no interior do estado"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Aumento de profissionais qualificados para atender às demandas específicas do mercado de TIC"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Consolidação física de empresas pernambucanas no mercado internacional"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Consolidação de um portal integrado de inteligência, com a estruturação e cruzamento de dados da trajetória, evolução e interação de atores do ecossistema, permitindo suporte à tomada de decisão de políticas e programas"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Consolidação do hub internacional que conecta nativamente quem gera tecnologia com quem precisa dela"
+  },
+  {
+   "code": "RE.LP6",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Aumento da quantidade de startups com possibilidade de captar investidores"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P116",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa. Na ontologia, o Porto Digital é o PR13; documentos dele usam o PR17, que na ontologia é a REPEPE.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR13, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P117",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros PC3 (mentores e especialistas) e PC7 (lideranças do ecossistema); entrada EN2 (RH do Porto Digital); públicos PU.DI5 (profissionais de TI), PU.IN1 (cadeias produtivas), PU.IN2 (colaboradores das empresas embarcadas), PU.IN7 (trabalhadores de TIC), e 65+ e autistas, do PU.IN5",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml.",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido (por exemplo, RH do Porto Digital em Capital Humano, mentores e especialistas, profissionais e trabalhadores de TIC).",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P118",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros, entradas e públicos ligados por aproximação",
+   "problema": "Na padronização: empresas interessadas em inovação aberta viraram PC4.2 Empresas privadas em geral; a contrapartida dos negócios, EN1.5 Contrapartida Financeira; comunidades de tecnologia e inovação, PU.DI4.5 Comunidades de startups; empresas consolidadas, PU.DI3.2; gestores de mecanismos de inovação, PU.DI4.9 Ambientes promotores de inovação; pesquisadores, PU.DI1.2 Pesquisadores com doutorado; os grupos de minorias, PU.IN5.6, PU.IN5.7 (pessoas negras, como mulheres negras ou pardas), PU.IN5.8 e PU.IN5.5; empresas do mercado nacional e internacional, PU.IN3.2, que no .oml fica só como público direto.",
+   "acao": "Confirmar as ligações ou indicar outro código; dizer se a contrapartida dos negócios é financeira.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P119",
+   "programas": [
+    "PortoDigital"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC12 e saídas SA1 a SA12",
+   "problema": "Só três atividades e duas saídas têm instância de mesmo sentido na ontologia: AC6 = AC1 Gestão do ciclo de vida do edital; AC4 = AC3 Acompanhamento técnico/financeiro; AC1 = AC5 Gestão de parcerias, por aproximação; SA2 = SA5 Parcerias formalizadas; SA9 = SA3 Relatórios de acompanhamento. As demais ficaram fora do .oml. O .oml antigo ligava atividades e saídas pelo número, com outro sentido.",
+   "acao": "A equipe de modelagem cria as instâncias novas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "Porto Digital",
+  "nota": "Canvas refeito a partir da v2 com os fatores externos da tabela final e as respostas do líder; usava numeração própria e foi padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Só três atividades e duas saídas têm instância de mesmo sentido na ontologia (P119). Não há plano de avaliação no repositório."
+ }
+}

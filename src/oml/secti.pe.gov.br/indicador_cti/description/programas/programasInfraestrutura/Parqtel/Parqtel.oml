@@ -1,0 +1,332 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/Parqtel/Parqtel#> as Parqtel {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad4/Parqtel/Canvas Parqtel [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).
+	instance CanvasPR32 : canvas:canvas [
+		base:nome "Canvas do Parqtel"
+		base:id "C-PR32"
+		base:versao "FE atualizados"
+		// RESSALVA (P111): PC3.5 IATI ligado ao PC3.5 ICT/IES privadas.
+		// RESSALVA (P111): PC3.1 pesquisadores, grupos de pesquisa e laboratórios parceiros ligados ao PC3.1 ICT em geral.
+		// RESSALVA (P111): PC1.11 prefeituras ligadas ao PC1.11.
+		// RESSALVA (P111): PC1.10 demais órgãos públicos ligados ao PC1.10 Secretarias e órgãos do governo estadual.
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAcademiaICTs:PC3.3, parceirosAmbientesInovacao:PC5.4, parceirosAmbientesInovacao:PC5.2, parceirosAcademiaICTs:PC3.5, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.4, parceirosAgenciasFomento:PC2.5, parceirosGoverno:PC1.12, parceirosEmpresas:PC4.7, parceirosEmpresas:PC4.2, parceirosEmpresas:PC4.5, parceirosAmbientesInovacao:PC5.9, parceirosAcademiaICTs:PC3.1, parceirosGoverno:PC1.11, parceirosGoverno:PC1.10
+		// RESSALVA (P114): FE.OP5 entrou a pedido do líder, pela Nova Indústria Brasil.
+		// RESSALVA (P114): FE.AM28 a articulação com a prefeitura do Recife, citada pelo líder, está nos sinônimos do fator.
+		// RESSALVA (P114): FE.AM29 a concorrência com outras ações, citada pelo líder, fica no FE.AM29.
+		canvas:condicionadoPor fatoresExternos:FE.OP1, fatoresExternos:FE.OP2, fatoresExternos:FE.OP4, fatoresExternos:FE.OP5, fatoresExternos:FE.OP6, fatoresExternos:FE.OP8, fatoresExternos:FE.OP14, fatoresExternos:FE.OP17, fatoresExternos:FE.OP19, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM9, fatoresExternos:FE.AM13, fatoresExternos:FE.AM22, fatoresExternos:FE.AM27, fatoresExternos:FE.AM28, fatoresExternos:FE.AM29
+		// RESSALVA (P111): EN3.2 equipe técnica do Parqtel ligada ao EN3.2 RH SECTI.
+		// RESSALVA (P111): EN5.6 recursos de convênios, projetos e agências de fomento ligados ao EN5.6 Convênios.
+		// PENDENTE (P112): sem código Competências científicas e tecnológicas das ICTs parceiras: fica fora até existir o código.
+		// RESSALVA (P111): EN5.4 rede de parceiros institucionais ligada ao EN5.4 Acordos de Cooperação Técnica.
+		// PENDENTE (P112): sem código Programas de incentivo à inovação e ao empreendedorismo tecnológico: fica fora até existir o código.
+		// PENDENTE (G5): EN2.3 o EN2.3 do catálogo (Outros sistemas de informações) não tem instância na ontologia, onde o EN2.3 é Plataformas Tecnológicas (G5).
+		canvas:recebeEntradas entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.2, entradasOrcamentoFinanciamento:EN1.2, entradasInstrumentosLegaisNormativos:EN5.6, entradasInstrumentosLegaisNormativos:EN5.4
+		// PENDENTE (P115): AC1 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC2 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC3 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC4 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC5 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC6 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC7 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC8 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC9 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): AC10 sem atividade de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA1 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA2 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA3 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA4 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA5 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA6 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA7 sem saída de mesmo sentido na ontologia.
+		// RESSALVA (P115): SA8 ligada ao SA5 Parcerias formalizadas por meio de instrumentos legais, por aproximação.
+		// PENDENTE (P115): SA9 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA10 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA11 sem saída de mesmo sentido na ontologia.
+		// PENDENTE (P115): SA12 sem saída de mesmo sentido na ontologia.
+		canvas:geraSaidas saida:SA5
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.CP6, RE.CP7, RE.CP8, RE.CP9, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.MP6, RE.MP7, RE.MP8, RE.MP9, RE.LP1, RE.LP2, RE.LP3, RE.LP4, RE.LP5, RE.LP6, RE.LP7, RE.LP8, RE.LP9
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6, OB.ES7
+	]
+
+	instance PR32 : programa:programaCTI [
+		base:nome "Parqtel"
+		base:descricao "Programa do C.A.T. Parqtel: promove o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica e laboratorial."
+		base:id "PR32"
+		programa:temCanvas CanvasPR32
+	]
+
+	// Relações Parqtel --> Público-alvo
+	relation instance PR32.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "direto"
+	]
+	// RESSALVA (P113): PU.DI3.3 micro e pequenas empresas (PU3.3).
+	relation instance PR32.direcionadoA.PU3.3 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosEmpresasEmpreendedores:PU3.3
+		base:tipo "direto"
+	]
+	// RESSALVA (P113): PU.DI3.4 médias empresas (PU3.4).
+	relation instance PR32.direcionadoA.PU3.4 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosEmpresasEmpreendedores:PU3.4
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU3.5 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosEmpresasEmpreendedores:PU3.5
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU3.6 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosEmpresasEmpreendedores:PU3.6
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "direto"
+	]
+	// RESSALVA (P113): PU.DI1.2 pesquisadores ligados ao PU1.2 Pesquisadores com doutorado.
+	relation instance PR32.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU1.3 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.3
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU1.8 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.8
+		base:tipo "direto"
+	]
+	relation instance PR32.direcionadoA.PU1.7 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosAcademiaICTs:PU1.7
+		base:tipo "direto"
+	]
+	// RESSALVA (P113): PU.DI2.2 órgãos públicos ligados ao PU2.2 Órgãos do governo estadual.
+	relation instance PR32.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "direto"
+	]
+	// PENDENTE (P112): sem código Cadeias econômicas industriais (indireto): fica fora até existir o código.
+	relation instance PR32.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR32
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Promover o desenvolvimento científico, tecnológico, industrial e econômico de Pernambuco por meio da integração entre governo, universidades, ICTs, empresas e empreendedores, disponibilizando infraestrutura tecnológica, ambientes de inovação e apoio ao desenvolvimento de projetos de Pesquisa, Desenvolvimento e Inovação (P,D&I), contribuindo para o aumento da competitividade do setor produtivo e para a geração e difusão de novas tecnologias"
+		base:id "OB.GE - Parqtel"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer a interação entre academia, governo e setores econômicos produtivos"
+		base:id "OB.ES1 - Parqtel"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.CP3, RE.CP6, RE.CP7, RE.MP1, RE.MP2, RE.MP3, RE.MP6, RE.MP7, RE.LP1, RE.LP2, RE.LP4, RE.LP5, RE.LP6, RE.LP9
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar processos de inovação e modernização tecnológica da indústria pernambucana"
+		base:id "OB.ES2 - Parqtel"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.CP3, RE.CP5, RE.CP8, RE.CP9, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP6, RE.MP8, RE.LP2, RE.LP3, RE.LP4, RE.LP5, RE.LP8, RE.LP9
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular o desenvolvimento de produtos, processos e serviços inovadores para indústria"
+		base:id "OB.ES3 - Parqtel"
+		canvas:buscaAtingir RE.CP3, RE.CP5, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP7, RE.MP8, RE.LP2, RE.LP3, RE.LP5, RE.LP8, RE.LP9
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Disponibilizar infraestrutura laboratorial e tecnológica para empresas, pesquisadores e empreendedores"
+		base:id "OB.ES4 - Parqtel"
+		canvas:buscaAtingir RE.CP1, RE.CP5, RE.CP8, RE.CP9, RE.MP1, RE.MP6, RE.LP1, RE.LP9
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular o empreendedorismo e apoiar startups e empresas de base tecnológica nas áreas prioritárias de atuação do Parqtel"
+		base:id "OB.ES5 - Parqtel"
+		canvas:buscaAtingir RE.CP2, RE.MP5, RE.MP6, RE.LP2, RE.LP4, RE.LP7, RE.LP8, RE.LP9
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Contribuir para formação e qualificação de recursos humanos em áreas tecnológicas estratégicas"
+		base:id "OB.ES6 - Parqtel"
+		canvas:buscaAtingir RE.CP4, RE.MP7, RE.LP7, RE.LP9
+	]
+	instance OB.ES7 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a sustentabilidade operacional do PARQTEL por meio do fortalecimento e da manutenção de recursos humanos qualificados"
+		base:id "OB.ES7 - Parqtel"
+		canvas:buscaAtingir RE.MP9
+	]
+
+	// Resultados Esperados
+	// Curto Prazo 0 a 2 anos
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da utilização da infraestrutura laboratorial e tecnológica do C.A.T. PARQTEL"
+		base:id "RE.CP1 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Aumento do número de empresas, startups, pesquisadores e projetos atendidos"
+		base:id "RE.CP2 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Ampliação dos projetos de P,D&I e das atividades de desenvolvimento e prototipação de soluções tecnológicas"
+		base:id "RE.CP3 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP4 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do número de capacitações, cursos, workshops e ações de formação tecnológica"
+		base:id "RE.CP4 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP5 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento dos laboratórios e dos serviços de prototipação de hardwares"
+		base:id "RE.CP5 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP6 : canvas:ResultadoEsperado [
+		base:nome "Intensificação da integração entre PARQTEL, atores do Oeste Inovador, indústrias e demais atores do ecossistema de inovação"
+		base:id "RE.CP6 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP7 : canvas:ResultadoEsperado [
+		base:nome "Ampliação das parcerias institucionais e prospecção de cooperações nacionais e internacionais"
+		base:id "RE.CP7 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP8 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento da infraestrutura tecnológica do Parque com a entrada em operação do Data Center"
+		base:id "RE.CP8 - Parqtel"
+		canvas:prazo "curto"
+	]
+	instance RE.CP9 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da captação de recursos para manutenção, modernização e expansão da infraestrutura e das ações de inovação"
+		base:id "RE.CP9 - Parqtel"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo 2 a 5 anos
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Consolidação do C.A.T. PARQTEL como ambiente de referência em inovação industrial, desenvolvimento tecnológico e prototipação de hardware em Pernambuco"
+		base:id "RE.MP1 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da cooperação entre empresas, universidades e ICTs para o desenvolvimento de projetos de P,D&I"
+		base:id "RE.MP2 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP3 : canvas:ResultadoEsperado [
+		base:nome "Aumento da transferência e aplicação de tecnologias no setor produtivo"
+		base:id "RE.MP3 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP4 : canvas:ResultadoEsperado [
+		base:nome "Desenvolvimento e introdução de novos produtos, processos e soluções tecnológicas"
+		base:id "RE.MP4 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP5 : canvas:ResultadoEsperado [
+		base:nome "Crescimento e amadurecimento das startups e empresas de base tecnológica apoiadas pelo C.A.T. PARQTEL"
+		base:id "RE.MP5 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP6 : canvas:ResultadoEsperado [
+		base:nome "Atração de novos projetos e empresas para o ambiente do Parque"
+		base:id "RE.MP6 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP7 : canvas:ResultadoEsperado [
+		base:nome "Consolidação de parcerias nacionais e internacionais, promovendo intercâmbio de conhecimento, cooperação tecnológica e desenvolvimento de projetos conjuntos"
+		base:id "RE.MP7 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP8 : canvas:ResultadoEsperado [
+		base:nome "Contribuição para o aumento da capacidade de inovação, produtividade e competitividade das empresas atendidas"
+		base:id "RE.MP8 - Parqtel"
+		canvas:prazo "médio"
+	]
+	instance RE.MP9 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento da sustentabilidade operacional do PARQTEL por meio da consolidação de uma equipe técnica qualificada, assegurando a continuidade das atividades e dos serviços tecnológicos"
+		base:id "RE.MP9 - Parqtel"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo mais de 5 anos
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Consolidação do PARQTEL como ambiente estratégico de CT&I e de integração entre governo, academia e setor produtivo"
+		base:id "RE.LP1 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento do ecossistema pernambucano de ciência, tecnologia e inovação"
+		base:id "RE.LP2 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP3 : canvas:ResultadoEsperado [
+		base:nome "Aumento da capacidade tecnológica e inovadora da indústria estadual"
+		base:id "RE.LP3 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP4 : canvas:ResultadoEsperado [
+		base:nome "Atração e consolidação de empresas de base tecnológica, centros e atividades de P,D&I em Pernambuco com foco industrial"
+		base:id "RE.LP4 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP5 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da geração e transferência de tecnologias para o setor produtivo"
+		base:id "RE.LP5 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP6 : canvas:ResultadoEsperado [
+		base:nome "Inserção e reconhecimento do PARQTEL em redes nacionais e internacionais de ciência, tecnologia e inovação"
+		base:id "RE.LP6 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP7 : canvas:ResultadoEsperado [
+		base:nome "Geração de empregos qualificados e renda, diretos e indiretos relacionados às áreas de atuação do PARQTEL"
+		base:id "RE.LP7 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP8 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento e diversificação da matriz econômica e tecnológica do Estado"
+		base:id "RE.LP8 - Parqtel"
+		canvas:prazo "longo"
+	]
+	instance RE.LP9 : canvas:ResultadoEsperado [
+		base:nome "Contribuição para o desenvolvimento econômico de Pernambuco baseado em inovação, conhecimento e aumento da competitividade industrial"
+		base:id "RE.LP9 - Parqtel"
+		canvas:prazo "longo"
+	]
+}

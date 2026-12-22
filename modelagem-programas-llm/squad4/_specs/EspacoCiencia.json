@@ -1,0 +1,818 @@
+{
+ "pr": "PR31",
+ "nome": "Espaço Ciência",
+ "nome_doc": "Museu Espaço Ciência e Observatório Astronômico do Alto da Sé",
+ "nome_programa": "Espaço Ciência",
+ "pasta": "EspacoCiencia",
+ "categoria": "programasInfraestrutura",
+ "descricao": "Programa do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé: promove a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, para ampliar o acesso da sociedade ao conhecimento científico.",
+ "fonte_canvas": "documentos/squad4/Espaço Ciência/Canvas Estratégia Programa CT&I (v4) [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados], comentado pelo líder do squad, foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "v4",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "local": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC2.1",
+   "local": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC1.12",
+   "local": "PC1.12",
+   "doc": "Ministério da CTI"
+  },
+  {
+   "code": "PC2.7",
+   "local": "PC2.7",
+   "doc": "CNPq/MCTI"
+  },
+  {
+   "code": "PC1.3",
+   "local": "PC1.3",
+   "doc": "SEE-PE"
+  },
+  {
+   "code": "PC1.17",
+   "local": "PC1.17",
+   "doc": "Órgãos públicos em geral",
+   "pend": "P96",
+   "texto": "ALEPE e parlamentares parceiros ligados ao PC1.17 Órgãos públicos em geral."
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "local": "sem código",
+   "doc": "Museus municipais e estaduais, centros e espaços culturais",
+   "pend": "P95",
+   "texto": "Museus municipais e estaduais, centros e espaços culturais: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "PC5.3",
+   "local": "PC5.3",
+   "doc": "Parqtel"
+  },
+  {
+   "code": "PC1.11",
+   "local": "PC1.11",
+   "doc": "Prefeituras, secretarias e órgãos municipais"
+  },
+  {
+   "code": "PC3.2",
+   "local": "PC3.2",
+   "doc": "IES em geral"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP1",
+   "local": "FE.OP1",
+   "doc": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I"
+  },
+  {
+   "code": "FE.OP4",
+   "local": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "pend": "P99",
+   "texto": "o FE.OP4 cobre a demanda por políticas de popularização da ciência pedida pelo líder."
+  },
+  {
+   "code": "FE.OP5",
+   "local": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "pend": "P99",
+   "texto": "entrou a pedido do líder, pelo incentivo das políticas federais."
+  },
+  {
+   "code": "FE.OP6",
+   "local": "FE.OP6",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.OP17",
+   "local": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM13",
+   "local": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM15",
+   "local": "FE.AM15",
+   "doc": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "pend": "P100",
+   "texto": "o FE.AM15 é só estadual; as políticas federais citadas pelo líder não estão na tabela."
+  },
+  {
+   "code": "FE.AM23",
+   "local": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  },
+  {
+   "code": "FE.AM26",
+   "local": "FE.AM26",
+   "doc": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.2",
+   "local": "EN1.2",
+   "doc": "Orçamento estadual - SECTI-PE"
+  },
+  {
+   "local": "sem código",
+   "doc": "Emendas parlamentares estaduais e federais e recursos provenientes de outras fontes públicas de financiamento",
+   "pend": "P95",
+   "texto": "Emendas parlamentares estaduais e federais: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN1.1",
+   "local": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "local": "sem código",
+   "doc": "Chamadas do CNPq/MCTI de popularização da ciência (Pop Ciência), voltadas à Semana Nacional de Ciência e Tecnologia (SNCT), às feiras de ciências e mostras científicas, incluindo a Ciência Jovem, e às olimpíadas científicas, com recursos para materiais de consumo, serviços, diárias, passagens e bolsas de Iniciação Científica Júnior (ICJr)",
+   "pend": "P95",
+   "texto": "Chamadas do CNPq/MCTI de popularização da ciência: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceira e proponentes",
+   "pend": "P96",
+   "texto": "outros editais e patrocínios ligados ao EN1.5 Contrapartida Financeira de instituições parceiras e proponentes."
+  },
+  {
+   "local": "sem código",
+   "doc": "Bolsas e recursos provenientes de chamadas estaduais e federais ou fontes permanentes, destinadas à formação, pesquisa, extensão e apoio técnico às atividades do museu e do observatório",
+   "pend": "P95",
+   "texto": "Bolsas e recursos de chamadas estaduais e federais: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI",
+   "pend": "P96",
+   "texto": "equipes técnicas, educativas e administrativas ligadas ao EN3.2 RH SECTI."
+  },
+  {
+   "code": "EN4.3",
+   "local": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I"
+  },
+  {
+   "local": "sem código",
+   "doc": "Acervos e documentação do Espaço Ciência, utilizados em ações de pesquisa, educação, exposição e divulgação científica",
+   "pend": "P95",
+   "texto": "Acervos e documentação: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "local": "sem código",
+   "doc": "Conhecimentos técnicos, científicos, museológicos e educativos produzidos ou mobilizados pela instituição",
+   "pend": "P95",
+   "texto": "Conhecimentos técnicos, científicos, museológicos e educativos: fica fora até existir o código.",
+   "excluir": true
+  },
+  {
+   "code": "EN5.4",
+   "local": "EN5.4",
+   "doc": "Acordos de Cooperação Técnica",
+   "pend": "P96",
+   "texto": "parcerias e redes de cooperação ligadas ao EN5.4 Acordos de Cooperação Técnica."
+  }
+ ],
+ "atividades": [
+  {
+   "local": "AC1",
+   "doc": "Educação, mediação e divulgação científica: Atendimento e mediação de visitantes; visitas educativas; oficinas; atividades práticas; semanas temáticas; atividades de educação ambiental; ações de formação e outras experiências de educação não formal.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC2",
+   "doc": "Exposições e experiências museais: Desenvolvimento, renovação e manutenção de exposições e experimentos interativos; reorganização dos espaços; criação de novas formas de mediação e construção de narrativas científicas.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC3",
+   "doc": "Ações itinerantes e atuação territorial: Realização de ações de divulgação científica fora da sede do museu, especialmente por meio do Ciência Móvel (Programa de Museu Itinerante), alcançando escolas, municípios e instituições de diferentes regiões de Pernambuco.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC4",
+   "doc": "Feiras, eventos e estímulo à cultura científica: Realização e participação em feiras, mostras, competições, olimpíadas, maratonas de ideias e eventos de popularização da ciência, com certificação e premiação de participantes.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC5",
+   "doc": "Pesquisa, documentação e difusão dos acervos: Pesquisa sobre os acervos do Espaço Ciência; catalogação, documentação, conservação e organização das coleções; produção e difusão de informações sobre o patrimônio científico e tecnológico da instituição.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC6",
+   "doc": "Formação, inclusão e acessibilidade: Formação de professores e outros profissionais; cursos de inclusão e alfabetização digital; mentorias; desenvolvimento de recursos e estratégias de acessibilidade; produção de materiais e experiências que favoreçam a participação de diferentes públicos.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC7",
+   "doc": "Projetos sociais e programas educativos: Desenvolvimento de projetos educativos continuados, articulados às demais ações educativas, científicas e culturais do Espaço Ciência.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC8",
+   "doc": "Observatório Astronômico do Alto da Sé (OAAS): Sessões de observação astronômica com telescópios; mediação sobre o céu noturno e identificação de constelações; exibição de vídeos e animações sobre o universo; jogos, oficinas e montagem de instrumentos astronômicos; e programações especiais associadas a fenômenos astronômicos e a períodos de férias escolares.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC9",
+   "doc": "Gestão, monitoramento e sustentabilidade institucional: Planejamento e gestão das equipes, com dimensionamento do quadro, qualificação continuada e registro de processos e conhecimentos que assegurem a continuidade das ações; monitoramento sistemático de indicadores de atendimento, execução e resultados, com relatórios periódicos; captação de recursos por meio de editais, emendas parlamentares e parcerias público-privadas; e planejamento da manutenção preventiva da infraestrutura, dos equipamentos e das exposições do Espaço Ciência e do Observatório.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "AC10",
+   "doc": "Transformação digital: Digitalização de acervos e documentos institucionais; produção e difusão de conteúdos e experiências digitais de divulgação científica; e implantação e integração de sistemas digitais para gestão de inscrições, feiras, eventos, agendamentos e indicadores.",
+   "pend": "P98",
+   "texto": "sem atividade de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "saidas": [
+  {
+   "local": "SA1",
+   "doc": "Visitantes e grupos atendidos por meio de mediações e visitas educativas",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA2",
+   "doc": "Oficinas, atividades práticas, experiências educativas e ações de formação realizadas",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA3",
+   "doc": "Atividades de educação ambiental realizadas",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA4",
+   "doc": "Exposições, experimentos, recursos e materiais de divulgação científica desenvolvidos ou renovados",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA5",
+   "doc": "Ações itinerantes realizadas em escolas, municípios e instituições de diferentes regiões de Pernambuco",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA6",
+   "doc": "Feiras, mostras, competições, desafios, maratonas e demais eventos de ciência realizados",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA7",
+   "doc": "Participantes certificados e premiados em feiras, competições e desafios científicos",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA8",
+   "doc": "Professores, estudantes, profissionais e demais participantes envolvidos em ações de formação, capacitação e mentoria",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA9",
+   "doc": "Cursos de inclusão e alfabetização digital ofertados",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA10",
+   "doc": "Jogos, materiais e recursos educativos produzidos",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA11",
+   "doc": "Ações e recursos voltados à acessibilidade e à inclusão desenvolvidos e incorporados às atividades do museu e do observatório",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA12",
+   "doc": "Acervos pesquisados, documentados, catalogados e disponibilizados para ações de pesquisa, educação, exposição e divulgação",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA13",
+   "doc": "Publicações, registros, conteúdos e outros produtos de difusão científica e museológica produzidos",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "code": "SA5",
+   "local": "SA14",
+   "doc": "Parcerias, intercâmbios e ações de cooperação estabelecidos ou fortalecidos",
+   "pend": "P98",
+   "texto": "ligada ao SA5 Parcerias formalizadas por meio de instrumentos legais, por aproximação."
+  },
+  {
+   "local": "SA15",
+   "doc": "Sessões de observação astronômica, oficinas e programações especiais realizadas no Observatório Astronômico do Alto da Sé",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA16",
+   "doc": "Instrumentos de planejamento, monitoramento e prestação de contas elaborados, com indicadores e relatórios periódicos",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  },
+  {
+   "local": "SA17",
+   "doc": "Acervos e documentos digitalizados, conteúdos digitais publicados e sistemas digitais de gestão implantados",
+   "pend": "P98",
+   "texto": "sem saída de mesmo sentido na ontologia.",
+   "excluir": true
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.9",
+   "tipo": "direto",
+   "local": "PU.DI1.9",
+   "doc": "Estudantes da educação básica (ensino fundamental e médio)"
+  },
+  {
+   "code": "PU1.4",
+   "tipo": "direto",
+   "local": "PU.DI1.4",
+   "doc": "Professores da educação básica (ensino fundamental e médio)"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "local": "PU.DI1.10",
+   "doc": "Estudantes de graduação",
+   "pend": "P97",
+   "texto": "estudantes universitários ligados ao PU1.10 Estudantes de graduação."
+  },
+  {
+   "code": "PU1.5",
+   "tipo": "direto",
+   "local": "PU.DI1.5",
+   "doc": "Professores de graduação",
+   "pend": "P97",
+   "texto": "professores universitários ligados ao PU1.5."
+  },
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "local": "PU.DI1.2",
+   "doc": "Pesquisadores com doutorado",
+   "pend": "P97",
+   "texto": "pesquisadores ligados ao PU1.2 Pesquisadores com doutorado."
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "direto",
+   "local": "PU.DI5.1",
+   "doc": "Cidadão e sociedade em geral",
+   "pend": "P97",
+   "texto": "visitantes espontâneos do museu e do observatório ligados ao PU5.1."
+  },
+  {
+   "code": "PU5.4",
+   "tipo": "direto",
+   "local": "PU.DI5.4",
+   "doc": "Grupo sociais em situação de vulnerabilidade",
+   "pend": "P97",
+   "texto": "participantes dos cursos da ação social ligados ao PU5.4."
+  },
+  {
+   "code": "PU1.8",
+   "tipo": "direto",
+   "local": "PU.DI1.8",
+   "doc": "Estudantes em geral",
+   "pend": "P97",
+   "texto": "estudantes participantes de feiras e mostras ligados ao PU1.8 Estudantes em geral."
+  },
+  {
+   "code": "PU1.3",
+   "tipo": "direto",
+   "local": "PU.DI1.3",
+   "doc": "Professores em geral",
+   "pend": "P97",
+   "texto": "professores de feiras ligados ao PU1.3."
+  },
+  {
+   "code": "PU2.6",
+   "tipo": "direto",
+   "local": "PU.DI2.6",
+   "doc": "Escolas de ensino médio",
+   "pend": "P97",
+   "texto": "escolas, municípios e comunidades atendidos pelas ações itinerantes ligados às escolas (PU2.6 e PU2.7)."
+  },
+  {
+   "code": "PU2.7",
+   "tipo": "direto",
+   "local": "PU.DI2.7",
+   "doc": "Escolas de ensino fundamental",
+   "pend": "P97",
+   "texto": "escolas de ensino fundamental (ações itinerantes)."
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "local": "PU.IN2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU2.3",
+   "tipo": "indireto",
+   "local": "PU.IN2.3",
+   "doc": "Órgãos dos governos municipais"
+  },
+  {
+   "code": "PU2.5",
+   "tipo": "indireto",
+   "local": "PU.IN2.5",
+   "doc": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral",
+   "excluir": true
+  }
+ ],
+ "og": "Promover, por meio do Museu Espaço Ciência e do Observatório Astronômico do Alto da Sé, a popularização da ciência e a educação não formal por meio de ações museológicas, educativas, culturais e de divulgação científica, articulando acervos, exposições, pesquisa, acessibilidade e parcerias institucionais para ampliar o acesso da sociedade ao conhecimento científico e fortalecer a relação entre ciência, sociedade e território.",
+ "oe": {
+  "OB.ES1": "Desenvolver ações integrativas voltadas à popularização do conhecimento científico, tecnológico e natural, aproximando ciência, sociedade e território",
+  "OB.ES2": "Promover atividades de pesquisa, documentação e difusão dos acervos do Espaço Ciência, reconhecendo sua relação com o Patrimônio Cultural de Ciência e Tecnologia e estimulando a interdisciplinaridade entre diferentes áreas do conhecimento",
+  "OB.ES3": "Ampliar a divulgação científica por meio de exposições, publicações técnico-científicas, ações educativas, atividades culturais, oficinas, monitorias e iniciativas itinerantes",
+  "OB.ES4": "Ampliar as condições de acessibilidade e inclusão para visitantes e funcionários, buscando garantir a participação autônoma e qualificada de diferentes públicos nas atividades e experiências oferecidas pelo museu e observatório",
+  "OB.ES5": "Promover atividades de cooperação e intercâmbio com instituições de ensino, pesquisa, cultura, órgãos públicos, profissionais e pesquisadores de áreas afins, fortalecendo redes de colaboração e ampliando o alcance das ações do Espaço Ciência",
+  "OB.ES6": "Fortalecer a gestão e a sustentabilidade institucional e financeira do Espaço Ciência, assegurando condições para a manutenção e a renovação de sua infraestrutura, acervos, exposições, equipamentos e equipes"
+ },
+ "janelas": {
+  "curto": "(0 a 2 anos)",
+  "médio": "(2 a 5 anos)",
+  "longo": "(acima de 5 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Aumento do número de visitantes, estudantes, professores e demais participantes atendidos pelas ações do Espaço Ciência"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Aumento da quantidade de oficinas, monitorias, atividades educativas, ações itinerantes e capacitações realizadas"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do número de escolas, municípios, instituições e pessoas alcançados pelo Ciência Móvel, Ciência Jovem, IdeiatEC, CLIC, Jardim da Ciência, Gepetto, Observatório Astronômico do Alto da Sé e demais projetos"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Renovação da expografia do museu e do observatório, com aquisição de novos itens interativos para o acervo, nova narrativa expositiva e redistribuição das áreas do museu"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Aprimoramento dos processos de pesquisa, documentação e organização do acervo e das informações institucionais"
+  },
+  {
+   "code": "RE.CP6",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Incorporação de novos recursos e estratégias de acessibilidade e inclusão nos espaços e atividades do museu e do observatório"
+  },
+  {
+   "code": "RE.CP7",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Ampliação da captação de recursos em editais e chamadas de fomento da FACEPE, do CNPq, da CAPES e da FINEP, entre outros, de forma complementar ao orçamento institucional"
+  },
+  {
+   "code": "RE.CP8",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Implantação de rotina de monitoramento de indicadores e de planejamento das equipes, com relatórios periódicos que subsidiem a tomada de decisão"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES5"
+   ],
+   "nome": "Ampliação da presença do Espaço Ciência em diferentes regiões de Pernambuco, com aumento do número de municípios, escolas, universidades e instituições atendidos de forma contínua"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Ampliação e formalização de parcerias e redes de colaboração que favoreçam a circulação de programas, exposições e ações itinerantes"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Aumento das oportunidades de participação de estudantes e professores em experiências, projetos, feiras e iniciativas de ciência"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Ampliação do alcance das ações de divulgação científica, educação ambiental, inovação, inclusão digital e formação científica"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Acervo organizado, documentado e integrado às atividades institucionais, com ampliação de seu uso em pesquisa, educação e valorização do Patrimônio Cultural de Ciência e Tecnologia"
+  },
+  {
+   "code": "RE.MP6",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Ampliação da oferta de experiências acessíveis e adequadas aos diferentes públicos"
+  },
+  {
+   "code": "RE.MP7",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Diversificação das fontes de financiamento, com captação de recursos por meio de parcerias público-privadas, patrocínios e cooperação com a iniciativa privada"
+  },
+  {
+   "code": "RE.MP8",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3",
+    "OB.ES6"
+   ],
+   "nome": "Avanço na transformação digital do Espaço Ciência, com acervos digitalizados e acessíveis on-line, ampliação da oferta de conteúdos e experiências digitais e processos de gestão integrados em sistemas digitais"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Consolidação do Espaço Ciência como instituição de referência em divulgação científica, educação não formal e popularização da ciência em Pernambuco, com atuação contínua e socialmente reconhecida"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES4"
+   ],
+   "nome": "Contribuição permanente para o fortalecimento da cultura científica, do pensamento crítico, da educação ambiental, da inovação e da inclusão no estado"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Consolidação de redes de cooperação permanentes que assegurem a atuação territorial contínua do museu e do observatório. Principalmente relacionado à expansão de espaço físico do Observatório para melhor desenvolver atividades, oficinas, observação e  exposições"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2",
+    "OB.ES6"
+   ],
+   "nome": "Estrutura institucional adequada à dimensão da atuação do museu e do observatório, com infraestrutura, equipamentos, exposições, acervos e equipes compatíveis e capacidade de planejamento, gestão, manutenção e renovação"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Sustentabilidade institucional e financeira, com recursos regulares suficientes para as atividades essenciais, permitindo que editais e chamadas públicas sejam direcionados prioritariamente a novos projetos, experimentações e iniciativas de caráter extraordinário"
+  },
+  {
+   "code": "RE.LP6",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES4",
+    "OB.ES5"
+   ],
+   "nome": "Impacto social reconhecido e mensurado por indicadores, com redução das desigualdades no acesso ao conhecimento científico e ampliação das oportunidades educacionais e de inclusão para estudantes, professores e comunidades em situação de vulnerabilidade social, nas diferentes regiões de Pernambuco"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P94",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o nome nem o número do programa, e as análises de padronização de 09/11/2026 o dão como \"a confirmar\". O .oml usa o PR31, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o nome e o número do programa na lista do projeto. Se não for o PR31, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P95",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiro PC8 (museus e espaços culturais); entradas EN2 (emendas parlamentares), EN4 (chamadas do CNPq/MCTI), EN6 (bolsas e recursos de chamadas estaduais e federais), EN9 (acervos) e EN10 (conhecimentos da instituição)",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml. Os museus são o mesmo caso da P87 (Museus). Os colchetes das atividades deixaram de citar essas entradas.",
+   "acao": "A equipe de modelagem cria os códigos que fizerem sentido (museus e espaços culturais, como na P87; emendas parlamentares e orçamento federal do CNPq/MCTI em Orçamento e Financiamento; acervos). O squad decide se o EN6, que repete o EN3 e o EN4, e o EN10 ficam no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P96",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros e entradas ligados por aproximação",
+   "problema": "Na padronização, alguns itens foram ligados ao código mais próximo: a ALEPE e os parlamentares ao PC1.17 Órgãos públicos em geral; a Prefeitura de Olinda ao PC1.11, junto das prefeituras parceiras (a linha dela saiu); os outros editais, patrocínios e parcerias com a iniciativa privada ao EN1.5 Contrapartida Financeira de instituições parceiras e proponentes; as equipes do museu ao EN3.2 RH SECTI; as parcerias e redes de cooperação ao EN5.4 Acordos de Cooperação Técnica.",
+   "acao": "Confirmar as cinco ligações ou indicar outro código.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P97",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Público-alvo ligado por aproximação",
+   "problema": "Na padronização: estudantes, professores universitários e pesquisadores viraram PU.DI1.10, PU.DI1.5 e PU.DI1.2 (pesquisadores com doutorado); visitantes espontâneos, PU.DI5.1 Cidadão e sociedade em geral; participantes da ação social, PU.DI5.4 Grupo sociais em situação de vulnerabilidade; estudantes e professores de feiras, PU.DI1.8 e PU.DI1.3; escolas, municípios e comunidades das ações itinerantes, PU.DI2.6 e PU.DI2.7 (escolas); famílias e comunidades escolares entraram no PU.IN5.1, junto da sociedade em geral (a linha delas saiu).",
+   "acao": "Confirmar as ligações ou indicar outro código (por exemplo, PU.DI1.1 para pesquisadores sem doutorado).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P98",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Atividades AC1 a AC10 e saídas SA1 a SA17",
+   "problema": "As atividades e saídas do Espaço Ciência (mediação, exposições, ações itinerantes, feiras, acervos, observatório, transformação digital) não têm instância de mesmo sentido na ontologia, que hoje só tem as de programas de bolsa, ECRIA, PROUPE e PPSUS. Ficaram fora do .oml; só a SA14 (parcerias) foi ligada, por aproximação, ao SA5.",
+   "acao": "A equipe de modelagem cria as instâncias novas de uma vez, com a lista confirmada pelo squad.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P99",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP4, FE.OP5 e a linha das ações itinerantes",
+   "problema": "Respostas do líder aos comentários da revisão dos fatores externos: a linha das ações itinerantes (ação do próprio programa) saiu, e a oportunidade pedida no lugar, a demanda por políticas de popularização da ciência, é o FE.OP4, que já estava no canvas; o FE.OP5 entrou pelo incentivo das políticas federais.",
+   "acao": "Confirmar.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P100",
+   "programas": [
+    "EspacoCiencia"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.AM15",
+   "problema": "O líder pediu para manter as políticas federais na ameaça de descontinuidade das políticas. O FE.AM15 da tabela final trata só da gestão estadual.",
+   "acao": "A equipe de modelagem avalia ampliar a descrição do FE.AM15 para as políticas federais ou incluir um fator para elas na tabela.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "Espaço Ciência",
+  "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P98)."
+ }
+}

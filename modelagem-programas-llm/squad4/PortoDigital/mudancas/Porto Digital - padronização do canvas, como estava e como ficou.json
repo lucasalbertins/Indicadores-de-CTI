@@ -1,0 +1,737 @@
+{
+ "programa": "Porto Digital",
+ "versao_antes": "Canvas Estratégia Porto Digital v2 [FE atualizados], com os comentários do líder",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026), com código e descrição abreviada",
+ "referencia": "catálogo e tabela final",
+ "squad": "Squad 4",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "arquivo": "Canvas Estratégia Porto Digital v2 [FE atualizados][padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1",
+   "texto_antigo": "Governo do Estado de Pernambuco, Secretaria estaduais e/ou Secretarias Municipais.",
+   "codigo_novo": "PC1.10",
+   "texto_novo": "Secretarias e órgãos do governo estadual",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Governo do estado e secretarias estaduais; as secretarias municipais viraram outra linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC1.11",
+   "texto_novo": "Prefeituras, secretarias e órgãos municipais",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Secretarias municipais, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2",
+   "texto_antigo": "Comunidades (Manguezal, Sete Colinas, ACIC, Tapioca Valley, Caroá Hub; São Francisco Valley, etc)",
+   "codigo_novo": "PC5.5",
+   "texto_novo": "Comunidades de startups",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC3",
+   "texto_antigo": "Mentores, instrutores, especialistas",
+   "codigo_novo": "",
+   "texto_novo": "Mentores, instrutores, especialistas",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para mentores e especialistas.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC4",
+   "texto_antigo": "Empresas de base tecnológica",
+   "codigo_novo": "PC4.5",
+   "texto_novo": "Empresas privadas - de base tecnológica e startups",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC5",
+   "texto_antigo": "Sistema S (SEBRAE, SESC, SENAC, SENAI)",
+   "codigo_novo": "PC4.7",
+   "texto_novo": "Sistema S (Sebrae, Senac, Senai e SESC)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC6",
+   "texto_antigo": "Instituições de Fomento (FACEPE, FINEP)",
+   "codigo_novo": "PC2.1",
+   "texto_novo": "FACEPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "FACEPE e FINEP viraram duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC2.5",
+   "texto_novo": "FINEP",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "FINEP, da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "IES (UFPE, UPE, SENAC, Uninassau, ASCES, UNICAP)",
+   "codigo_novo": "PC3.3",
+   "texto_novo": "ICT / IES – Federais e Estaduais",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A linha não tinha código. IES públicas (UFPE, UPE) no PC3.3; as privadas, no PC3.5."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PC3.5",
+   "texto_novo": "ICT / IES – Privadas",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "IES privadas (Uninassau, ASCES, UNICAP), da mesma linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC7",
+   "texto_antigo": "Lideranças do Ecossistema de inovação",
+   "codigo_novo": "",
+   "texto_novo": "Lideranças do Ecossistema de inovação",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para lideranças do ecossistema.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC8",
+   "texto_antigo": "Fundos de investimentos, Venture Capital (FIP NE; HIKER VENTURES; CRIATEC 4; TRIAXIS, BABSON ANGELS, etc)",
+   "codigo_novo": "PC2.8",
+   "texto_novo": "Fundos de investimentos privados e Venture Capital",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC9",
+   "texto_antigo": "Empresas e organizações interessadas em inovação aberta",
+   "codigo_novo": "PC4.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Empresas interessadas em inovação aberta como empresas privadas em geral.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1",
+   "texto_antigo": "Contrato de Gestão",
+   "codigo_novo": "EN5.5",
+   "texto_novo": "Contrato de Gestão",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2",
+   "texto_antigo": "Recursos humanos de execução dos programas",
+   "codigo_novo": "",
+   "texto_novo": "Recursos humanos de execução dos programas",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para o RH do Porto Digital.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3",
+   "texto_antigo": "Infraestrutura tecnológica",
+   "codigo_novo": "EN4.3",
+   "texto_novo": "Infraestrutura de apoio à CT&I",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Infraestrutura tecnológica e infraestrutura física do ecossistema ficam no mesmo código."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN4",
+   "texto_antigo": "Infraestrutura física do ecossistema de inovação",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido"
+   ],
+   "justificativa": "Infraestrutura física do ecossistema de inovação é infraestrutura de apoio à CT&I: está no EN4.3, da linha anterior."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN5",
+   "texto_antigo": "Contrapartida dos negócios participantes dos programas de empreendedorismo.",
+   "codigo_novo": "EN1.5",
+   "texto_novo": "Contrapartida Financeira de instituições parceira e proponentes",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Contrapartida dos negócios participantes como contrapartida financeira de proponentes.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "Objetivo Geral",
+   "texto_antigo": "(texto do objetivo geral)",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "(mesmo texto)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o código."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI1",
+   "texto_antigo": "Comunidades de Tecnologia e inovação",
+   "codigo_novo": "PU.DI4.5",
+   "texto_novo": "Comunidades de startups",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Comunidades de tecnologia e inovação como comunidades de startups.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI2",
+   "texto_antigo": "Empresas de tecnologia e inovação, consolidadas",
+   "codigo_novo": "PU.DI3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Empresas de tecnologia consolidadas como empresas privadas em geral.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI3",
+   "texto_antigo": "Gestores de mecanismos de inovação (incubadoras, aceleradoras, hubs, parques tecnológicos)",
+   "codigo_novo": "PU.DI4.9",
+   "texto_novo": "Ambientes promotores de inovação em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Gestores de incubadoras, aceleradoras, hubs e parques: ambientes promotores de inovação.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI4",
+   "texto_antigo": "Estudantes (médio, técnico e universitários)",
+   "codigo_novo": "PU.DI1.9",
+   "texto_novo": "Estudantes da educação básica (ensino fundamental e médio)",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Estudantes de nível médio e técnico no PU.DI1.9; os universitários, no PU.DI1.10."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.DI1.10",
+   "texto_novo": "Estudantes de graduação",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Estudantes universitários, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI5",
+   "texto_antigo": "Profissionais de TI em início de carreira ou em transição para TI.",
+   "codigo_novo": "",
+   "texto_novo": "Profissionais de TI em início de carreira ou em transição para TI",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para profissionais de TI.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI6",
+   "texto_antigo": "Pesquisadores e estudantes com interesse em empreendedorismo",
+   "codigo_novo": "PU.DI1.2",
+   "texto_novo": "Pesquisadores com doutorado",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Pesquisadores com interesse em empreendedorismo; os estudantes já estão nas linhas acima. Com doutorado, como nos programas do Squad 3.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI7",
+   "texto_antigo": "Startups em diversas fases de maturidade",
+   "codigo_novo": "PU.DI3.5",
+   "texto_novo": "Empresas privadas - de base tecnológica e startups",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN1",
+   "texto_antigo": "Cadeias produtivas regionais",
+   "codigo_novo": "",
+   "texto_novo": "Cadeias produtivas regionais",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para cadeias produtivas.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN2",
+   "texto_antigo": "Colaboradores das empresas embarcadas",
+   "codigo_novo": "",
+   "texto_novo": "Colaboradores das empresas embarcadas",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para trabalhadores de empresas.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN3",
+   "texto_antigo": "Governo",
+   "codigo_novo": "PU.IN2.2",
+   "texto_novo": "Órgãos do governo estadual",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Governo como órgãos do governo estadual."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN4",
+   "texto_antigo": "Sociedade civil",
+   "codigo_novo": "PU.IN5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN5",
+   "texto_antigo": "Grupos autodeclarados minorias sociais (mulheres, pessoas negras, pessoas com deficiência, população LGBTQIA+, 65+ e Autistas etc)",
+   "codigo_novo": "PU.IN5.6",
+   "texto_novo": "Mulheres em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Os grupos de minorias viraram quatro linhas, uma por código do catálogo; 65+ e autistas não têm código.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.IN5.7",
+   "texto_novo": "Mulheres negras ou pardas",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pessoas negras, da mesma linha.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.IN5.8",
+   "texto_novo": "PCDs",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "Pessoas com deficiência, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PU.IN5.5",
+   "texto_novo": "População LGBTQIA+",
+   "marcas": [
+    "item novo"
+   ],
+   "justificativa": "População LGBTQIA+, da mesma linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN6",
+   "texto_antigo": "IES (UFPE, UPE, SENAC, Uninassau, ASCES, etc)",
+   "codigo_novo": "PU.IN2.5",
+   "texto_novo": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "As IES citadas são instituições de ensino e pesquisa do estado."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN7",
+   "texto_antigo": "Trabalhadores de TIC",
+   "codigo_novo": "",
+   "texto_novo": "Trabalhadores de TIC",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "O catálogo não tem código para trabalhadores de TIC.",
+   "pendencia": "P117"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN8",
+   "texto_antigo": "Empresas do mercado nacional e internacional",
+   "codigo_novo": "PU.IN3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Empresas do mercado nacional e internacional como empresas privadas em geral.",
+   "pendencia": "P118"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM3",
+   "texto_antigo": "Crises e instabilidades político-econômicas nacionais e internacionais",
+   "codigo_novo": "FE.AM3",
+   "texto_novo": "Crises e instabilidades político-econômicas nacionais e internacionais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM9",
+   "texto_antigo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "codigo_novo": "FE.AM9",
+   "texto_novo": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM15",
+   "texto_antigo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "codigo_novo": "FE.AM15",
+   "texto_novo": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O líder confirmou: pode ficar assim."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM21",
+   "texto_antigo": "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado",
+   "codigo_novo": "FE.AM21",
+   "texto_novo": "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM24",
+   "texto_antigo": "Evasão e desistência de estudantes e participantes",
+   "codigo_novo": "FE.AM24",
+   "texto_novo": "Evasão e desistência de estudantes e participantes",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM25",
+   "texto_antigo": "Barreiras culturais e desigualdades sociais nos territórios do estado",
+   "codigo_novo": "FE.AM25",
+   "texto_novo": "Barreiras culturais e desigualdades sociais nos territórios do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM26",
+   "texto_antigo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "codigo_novo": "FE.AM26",
+   "texto_novo": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM27",
+   "texto_antigo": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa",
+   "codigo_novo": "FE.AM27",
+   "texto_novo": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM28",
+   "texto_antigo": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado",
+   "codigo_novo": "FE.AM28",
+   "texto_novo": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM29",
+   "texto_antigo": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado",
+   "codigo_novo": "FE.AM29",
+   "texto_novo": "Baixa maturidade e competitividade do ecossistema de CT&I nos territórios do estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP2",
+   "texto_antigo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
+   "codigo_novo": "FE.OP2",
+   "texto_novo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP4",
+   "texto_antigo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP10",
+   "texto_antigo": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado",
+   "codigo_novo": "FE.OP10",
+   "texto_novo": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP13",
+   "texto_antigo": "Aumento da demanda do mercado de trabalho por profissionais qualificados",
+   "codigo_novo": "FE.OP13",
+   "texto_novo": "Aumento da demanda do mercado de trabalho por profissionais qualificados",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP14",
+   "texto_antigo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "codigo_novo": "FE.OP14",
+   "texto_novo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP17",
+   "texto_antigo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Já estava no código e no texto da referência; sem mudança."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "",
+   "texto_antigo": "Crescimento no número de empresas embarcadas no Porto Digital",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "não pertence a esta seção",
+    "removido"
+   ],
+   "justificativa": "É resultado do próprio programa; o líder concordou em retirar (é uma força)."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP5",
+   "texto_antigo": ": Consolidação do hub internacional...",
+   "codigo_novo": "RE.LP5",
+   "texto_novo": "Consolidação do hub internacional...",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sobravam dois-pontos depois do código."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP1",
+   "texto_antigo": "[OB.ES2] / [OB.ES3] / [OB.ES4]",
+   "codigo_novo": "RE.CP1",
+   "texto_novo": "[OB.ES2, OB.ES3, OB.ES4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Os objetivos ficaram num colchete só, como nos outros resultados."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP4",
+   "texto_antigo": "[OB.ES4] / [OB.ES5]",
+   "codigo_novo": "RE.CP4",
+   "texto_novo": "[OB.ES4, OB.ES5]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Os objetivos ficaram num colchete só, como nos outros resultados."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 3,
+  "paginas_depois": 3,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 127 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 4 comentários do documento recebido (os da revisão anterior e as respostas do líder) foram atendidos e saíram. Ficaram 9 comentários curtos, só nos pontos em aberto, cada um com o id da pendência."
+ },
+ "notas": [
+  "Parceiros, entradas e públicos vinham com numeração própria (PC1, EN1, PU.DI1...). Passaram aos códigos do catálogo de 07/07/2026, com a descrição abreviada; linhas com várias instituições ou grupos viraram uma linha por código, e o que não tem código no catálogo ficou na linha, sem código. A linha das IES, que não tinha número, ganhou os códigos.",
+  "Fatores externos: saiu a linha das empresas embarcadas, como o líder concordou; o FE.AM15 fica, como ele confirmou.",
+  "Atividades, saídas, objetivos e resultados mantêm o texto e a numeração do squad; só os colchetes \"[OB.ES2] / [OB.ES3]\" viraram um colchete só, e saíram os dois-pontos repetidos do RE.LP5.",
+  "Os títulos das seções ganharam a sigla, e o objetivo geral, o código OB.GE."
+ ]
+}

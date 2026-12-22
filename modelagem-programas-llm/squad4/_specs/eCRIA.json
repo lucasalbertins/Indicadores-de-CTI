@@ -1,0 +1,432 @@
+{
+ "pr": "PR5",
+ "nome": "Programa Espaços CRIA",
+ "nome_doc": "Espaços CRIA",
+ "nome_programa": "Espaços CRIA",
+ "pasta": "eCRIA",
+ "categoria": "programasInfraestrutura",
+ "descricao": "Foi criado para fomentar a cultura da inovação e do empreendedorismo criativo entre estudantes da rede pública estadual de ensino médio e técnico de Pernambuco, através da criação de ambientes de aprendizagem colaborativos e inovadores",
+ "fonte_canvas": "documentos/squad4/Espaço ECRIA/Canvas da Estratégia dos espaços_consolidado [FE atualizados][padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas [FE atualizados] foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "consolidado",
+ "plano_existente": true,
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "local": "PC1.1",
+   "doc": "Secretaria de Ciência, Tecnologia e Inovação (SECTI)"
+  },
+  {
+   "code": "PC1.3",
+   "local": "PC1.3",
+   "doc": "Secretaria de Educação e Esportes (SEE)"
+  },
+  {
+   "code": "PC2.1",
+   "local": "PC2.1",
+   "doc": "Fundação de Amparo à Ciência e Tecnologia do Estado de Pernambuco (FACEPE)"
+  },
+  {
+   "code": "PC3.10",
+   "local": "PC3.10",
+   "doc": "Escolas Técnicas Estaduais (ETEs) e Escolas de Referência em Ensino Médio"
+  },
+  {
+   "code": "PC1.5",
+   "local": "PC1.5",
+   "doc": "Secretaria de Administração (SAD)"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.OP17",
+   "local": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+  },
+  {
+   "code": "FE.OP20",
+   "local": "FE.OP20",
+   "doc": "Crescente engajamento de estudantes de nível médio e técnico no ecossistema de CT&I"
+  },
+  {
+   "code": "FE.AM9",
+   "local": "FE.AM9",
+   "doc": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+  },
+  {
+   "code": "FE.AM13",
+   "local": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM15",
+   "local": "FE.AM15",
+   "doc": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado"
+  },
+  {
+   "code": "FE.AM24",
+   "local": "FE.AM24",
+   "doc": "Evasão e desistência de estudantes e participantes"
+  },
+  {
+   "code": "FE.AM26",
+   "local": "FE.AM26",
+   "doc": "Baixa adesão e participação dos beneficiários nas ações do programa de CT&I"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.3",
+   "local": "EN1.3",
+   "doc": "Orçamento estadual — Outras secretarias"
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceira e proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "local": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI"
+  },
+  {
+   "code": "EN3.7",
+   "local": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN4.2",
+   "local": "EN4.2",
+   "doc": "Infraestrutura pública adequados nas escolas"
+  },
+  {
+   "code": "EN2.1",
+   "local": "EN2.1",
+   "doc": "Sistema de gerenciamento de dados (AgilFAP)"
+  },
+  {
+   "code": "EN2.6",
+   "local": "EN2.3",
+   "doc": "Sistemas de monitoramento dos espaços/projetos",
+   "pend": "G5",
+   "texto": "o EN2.3 do canvas (sistemas de monitoramento) é o EN2.6 da ontologia; o EN2.3 da ontologia é outra entrada (G5)."
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC8",
+   "local": "AC1",
+   "doc": "Celebração de TED para infraestrutura (SECTI e SEE)"
+  },
+  {
+   "code": "AC9",
+   "local": "AC2",
+   "doc": "Procedimento de licitação para equipamentos"
+  },
+  {
+   "code": "AC10",
+   "local": "AC3",
+   "doc": "Implantação e Inauguração dos Espaços CRIA nas diferentes regiões de desenvolvimento do estado"
+  },
+  {
+   "code": "AC11",
+   "local": "AC4",
+   "doc": "Manutenção dos equipamentos e infraestrutura do ECRIA"
+  },
+  {
+   "code": "AC12",
+   "local": "AC5",
+   "doc": "Aprimoramento tecnológico dos ECRIA"
+  },
+  {
+   "code": "AC13",
+   "local": "AC6",
+   "doc": "Celebração de TED para operação (SEE e FACEPE)"
+  },
+  {
+   "code": "AC14",
+   "local": "AC7",
+   "doc": "Lançamento de Edital de Bolsas e Auxílios"
+  },
+  {
+   "code": "AC15",
+   "local": "AC8",
+   "doc": "Gestão de ciclo anual do Edital de apoio aos ECRIA"
+  },
+  {
+   "code": "AC16",
+   "local": "AC9",
+   "doc": "Ações de sensibilização e mobilização nas escolas"
+  },
+  {
+   "code": "AC17",
+   "local": "AC10",
+   "doc": "Monitoramento e avaliação dos projetos"
+  },
+  {
+   "code": "AC18",
+   "local": "AC11",
+   "doc": "Formação dos professores responsáveis"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA12",
+   "local": "SA1",
+   "doc": "Formação de jovens com competências portadoras de futuro, com foco no mercado de trabalho"
+  },
+  {
+   "code": "SA13",
+   "local": "SA2",
+   "doc": "Professores atualizados de acordo com as demandas na área de STEM+C"
+  },
+  {
+   "code": "SA14",
+   "local": "SA3",
+   "doc": "ECRIA montados e operacionais"
+  },
+  {
+   "code": "SA15",
+   "local": "SA4",
+   "doc": "Execução de projetos: Pagamento de bolsas; Compra de itens de custeio e manutenção; Relatórios técnicos parciais e finais para cada ciclo"
+  },
+  {
+   "code": "SA16",
+   "local": "SA5",
+   "doc": "Eventos de divulgação de projetos dos espaços CRIA"
+  },
+  {
+   "code": "SA17",
+   "local": "SA6",
+   "doc": "Portfólios de projetos de inovação, empreendedores e inclusivos, protótipos, produtos e soluções inovadoras desenvolvidas nos ECRIA"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.9",
+   "tipo": "direto",
+   "local": "PU.DI1.9",
+   "doc": "Estudantes da rede estadual de ensino (ETEs e EREMs) com futuro para as EREFEMs"
+  },
+  {
+   "code": "PU1.4",
+   "tipo": "direto",
+   "local": "PU.DI1.4",
+   "doc": "Professores da redes estadual de ensino"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU.IN5.1",
+   "doc": "Cidadão e sociedade em geral"
+  },
+  {
+   "code": "PU3.7",
+   "tipo": "indireto",
+   "local": "PU.IN3.7",
+   "doc": "Cooperativas e associações e outras organizações afins"
+  },
+  {
+   "code": "PU3.3",
+   "tipo": "indireto",
+   "local": "PU.IN3.3",
+   "doc": "Empresas privadas — MPEs"
+  },
+  {
+   "code": "PU5.3",
+   "tipo": "indireto",
+   "local": "PU.IN5.3",
+   "doc": "Povos e comunidades tradicionais (quilombolas, indígenas, ribeirinhos etc)"
+  }
+ ],
+ "og": "Implantação de Espaços de Criação, Inovação e Aprendizagem, através da estruturação de centros de inovação para promover o fortalecimento dos ecossistemas de inovação indústria 4.0 e cultura maker, economia criativa, economia circular e negócios 4.0, nas diferentes regiões de desenvolvimento do Estado de Pernambuco, com foco na formação de habilidades portadoras de futuro e no empreendedorismo inovador",
+ "oe": {
+  "OB.ES1": "Implantar espaços e garantir estrutura física e equipamentos para permitir a execução do programa",
+  "OB.ES2": "Estimular a criatividade, soft skills e o protagonismo estudantil através da resolução de desafios cotidianos",
+  "OB.ES3": "Estimular projetos e formação na área de STEM+C",
+  "OB.ES4": "Estimular o empreendedorismo inovador",
+  "OB.ES5": "Capacitar o corpo docente em novas tecnologias habilitadoras",
+  "OB.ES6": "Mitigar a evasão escolar",
+  "OB.ES7": "Melhorar os indicadores de educação",
+  "OB.ES8": "Estimular o ingresso em cursos de nível superior na área de STEM+C"
+ },
+ "janelas": {},
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Espaços implantados com equipamentos (ativos tangíveis) promovendo a cultura Maker e de inovação relacionados à  indústria 4.0, desenvolvendo competências portadoras de futuro"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2",
+    "OB.ES3"
+   ],
+   "nome": "Novos produtos/protótipos criativos gerados"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Maior permanência dos alunos nas escolas com espaços CRIA"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Promoção da cultura Maker e de indústria 4.0, desenvolvendo competências portadoras de futuro"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3",
+    "OB.ES5"
+   ],
+   "nome": "Mais capital humano capacitado em competências portadoras de futuro (ativos intangíveis)"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "Maior ingresso de estudantes da rede pública em cursos superiores STEM+C"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Aumento da empregabilidade e trabalhabilidade de pessoas na área de STEM+C em áreas prioritárias para o Estado"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Melhores índices educacionais das escolas do Estado com Espaços CRIA"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Maior número de startups por egressos das escolas com espaços CRIA"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Mais professores capazes de formar recursos humanos em STEM+C"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Maior competitividade das empresas e entidades pernambucanas"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Mais recursos humanos desenvolvendo soluções baseadas em CT&I em todo o território pernambucano promovendo transformação social"
+  },
+  {
+   "code": "RE.LP4",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "Mais estudantes formados em cursos superiores nas áreas de STEM+C"
+  },
+  {
+   "code": "RE.LP5",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1",
+    "OB.ES2"
+   ],
+   "nome": "Promoção da modernização das escolas e práticas para atividades curriculares"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "P101",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o número do programa. Na ontologia, o Espaços CRIA é o PR5, e as análises de padronização o dão como \"a confirmar\".",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR5, a equipe de modelagem troca no .oml.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P102",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: curto, médio e longo prazo",
+   "problema": "Os prazos dos resultados não têm janela de tempo (os outros canvas trazem, por exemplo, \"0 a 2 anos\").",
+   "acao": "Definir as janelas de tempo dos três prazos, por exemplo a partir da implantação do espaço.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P103",
+   "programas": [
+    "eCRIA"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: colchetes dos objetivos",
+   "problema": "Os colchetes dos resultados começavam em OB.ES0, que não existe; os objetivos vão de OB.ES1 a OB.ES8. Na padronização, todos subiram um número, conferido pelo sentido: o OB.ES0 virou OB.ES1 (implantar os espaços), o OB.ES3 dos startups virou OB.ES4 (empreendedorismo), o OB.ES7 do ingresso no ensino superior virou OB.ES8.",
+   "acao": "Confirmar os colchetes corrigidos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "Espaços CRIA",
+  "nota": "Canvas refeito a partir do consolidado com os fatores externos da tabela final, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano de avaliação antigo do repositório continua ligado até o plano novo ser modelado."
+ }
+}
