@@ -1,0 +1,119 @@
+{
+ "pr": "PR30",
+ "nome": "CT&I nos Museus de PE",
+ "nome_doc": "CT&I nos Museus de PE",
+ "nome_programa": "CT&I nos Museus de PE",
+ "pasta": "Museus",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "Programa CT&I nos Museus de PE: apoia atividades de CT&I para fortalecer os museus de Pernambuco, incluindo espaços científico-culturais, planetários, jardins zoobotânicos e parques de ciência, estimulando a criatividade, a observação, a experimentação e a interdisciplinaridade na pesquisa, na divulgação e na popularização dos seus acervos.",
+ "fonte_canvas": "documentos/squad3/Museus/Canvas inicial Museus Homologado [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas homologado veio sem códigos e foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "homologado",
+ "parceiros": [
+  {"code": "PC1.1", "doc": "SECTI-PE"},
+  {"local": "sem código", "doc": "Museus e Espaços Científico-Culturais", "pend": "P87", "texto": "Museus e Espaços Científico-Culturais: fica fora até existir o código no catálogo e na ontologia.", "excluir": true},
+  {"code": "PC3.1", "doc": "ICT em geral"},
+  {"code": "PC1.3", "doc": "SEE-PE"},
+  {"code": "PC1.11", "doc": "Prefeituras, secretarias e órgãos municipais"},
+  {"code": "PC3.10", "doc": "Escolas de ensino médio"},
+  {"code": "PC3.11", "doc": "Escolas de ensino fundamental"},
+  {"code": "PC1.15", "doc": "Outros Ministérios e órgãos do governo federal"},
+  {"local": "sem código", "doc": "Redes de museologia/preservação de acervos", "pend": "P87", "texto": "Redes de museologia/preservação de acervos: fica fora até existir o código no catálogo e na ontologia.", "excluir": true}
+ ],
+ "fe": [
+  {"code": "FE.OP5", "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"},
+  {"code": "FE.OP6", "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"},
+  {"code": "FE.OP4", "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I", "local": "FE.OP4", "pend": "P91", "texto": "articulação com feiras científicas escolares, mostras culturais e a Semana Nacional de C&T, ligada como política de popularização da ciência."},
+  {"code": "FE.OP17", "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado", "local": "FE.OP17", "pend": "P91", "texto": "captação de contrapartidas institucionais dos museus, ligada como parceria com repasse de recursos."},
+  {"code": "FE.AM21", "doc": "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado", "local": "FE.AM21", "pend": "P91", "texto": "vulnerabilidade da infraestrutura predial e de climatização/segurança dos museus (a tabela não tem fator para segurança predial)."},
+  {"code": "FE.AM24", "doc": "Evasão e desistência de estudantes e participantes"}
+ ],
+ "entradas": [
+  {"code": "EN1.1", "doc": "Orçamento estadual - FACEPE"},
+  {"code": "EN3.5", "doc": "Câmaras de assessoramento da FACEPE"},
+  {"code": "EN3.7", "doc": "Avaliadores externos e ad-hoc"},
+  {"code": "EN3.1", "doc": "RH FACEPE"},
+  {"code": "EN2.1", "doc": "Sistema AgilFAP"},
+  {"code": "EN5.1", "doc": "Estratégia Estadual CT&I"}
+ ],
+ "atividades": [
+  {"code": "AC1", "local": "AC1", "doc": "Gestão do ciclo de vida da concessão, divulgação, julgamento e resultados"},
+  {"code": "AC2", "local": "AC2", "doc": "Gestão das bolsas"},
+  {"code": "AC3", "local": "AC3", "doc": "Acompanhamento técnico"},
+  {"code": "AC4", "local": "AC4", "doc": "Manutenção evolutiva e corretiva do AgilFAP"}
+ ],
+ "saidas": [
+  {"code": "SA1", "local": "SA1", "doc": "Edital gerenciado com sucesso"},
+  {"code": "SA2", "local": "SA2", "doc": "Cotas de Bolsas implementadas e pagas de acordo com o planejamento"},
+  {"code": "SA3", "local": "SA3", "doc": "Relatórios de acompanhamento dos bolsistas"},
+  {"code": "SA4", "local": "SA4", "doc": "AgilFAP em operação plena para atendimento"},
+  {"code": "SA7", "local": "SA5", "doc": "Plano de Avaliação executado"}
+ ],
+ "publicos": [
+  {"code": "PU5.1", "tipo": "direto", "local": "PU.DI5.1", "doc": "Cidadão e sociedade em geral"},
+  {"tipo": "direto", "local": "sem código", "doc": "Museus e Espaços Científico-Culturais de PE", "pend": "P88", "texto": "Museus e Espaços Científico-Culturais de PE: fica fora até existir o código no catálogo e na ontologia.", "excluir": true},
+  {"code": "PU1.10", "tipo": "direto", "local": "PU.DI1.10", "doc": "Estudantes de graduação"},
+  {"code": "PU1.2", "tipo": "direto", "local": "PU.DI1.2", "doc": "Pesquisadores com doutorado", "pend": "P89", "texto": "Pesquisadores/Coordenadores e Orientadores: ligado ao PU1.2, como no BFP, BIA, BPP e PIBIC."},
+  {"code": "PU1.14", "tipo": "indireto", "local": "PU.IN1.14", "doc": "ICTs em geral"},
+  {"tipo": "indireto", "local": "sem código", "doc": "Ecossistema Estadual de Museologia e Difusão de CT&I", "pend": "P88", "texto": "Ecossistema Estadual de Museologia e Difusão de CT&I: fica fora até existir o código no catálogo e na ontologia.", "excluir": true},
+  {"code": "PU3.2", "tipo": "indireto", "local": "PU.IN3.2", "doc": "Empresas privadas em geral", "pend": "P90", "texto": "inclui o setor de turismo científico e cultural do estado."},
+  {"code": "PU2.2", "tipo": "indireto", "local": "PU.IN2.2", "doc": "Órgãos do governo estadual"},
+  {"code": "PU2.3", "tipo": "indireto", "local": "PU.IN2.3", "doc": "Órgãos dos governos municipais"}
+ ],
+ "og": "Apoiar atividades em CT&I para o fortalecimento dos Museus existentes em Pernambuco, incluindo os espaços científico-culturais, planetários, jardins zoobotânicos, parques de ciência e instituições similares, visando promover estímulo à criatividade, a observação, a experimentação e a interdisciplinaridade no campo da pesquisa, divulgação e popularização dos seus acervos, contribuindo para a melhoria da qualidade de vida da sociedade.",
+ "oe": {
+  "OB.ES1": "Fortalecer os Museus de Pernambuco como espaços de educação, cultura, ciência e inovação, promovendo ações interativas e interdisciplinares que valorizem os acervos, ampliem o acesso ao conhecimento e incentivem a visitação de diferentes públicos em articulação com redes de educação formal e não formal",
+  "OB.ES2": "Promover a descentralização e a interiorização da popularização da CT&I em todas as Regiões de Desenvolvimento (RD) de Pernambuco",
+  "OB.ES3": "Capacitar estudantes de graduação em mediação cultural, comunicação científica e pesquisa aplicada em museus",
+  "OB.ES4": "Favorecer a continuidade e o fortalecimento institucional dos Museus de Pernambuco, mediante ações permanentes de preservação de seus acervos, incluindo a documentação digital"
+ },
+ "janelas": {
+  "curto": "[durante a vigência de 12 meses do projeto]",
+  "médio": "[de 1 a 2 anos após o ciclo do edital]",
+  "longo": "[mais de 2 anos de consolidação da política pública]"
+ },
+ "re": [
+  {"code": "RE.CP1", "prazo": "curto", "ob": ["OB.ES1", "OB.ES3"], "nome": "Modernização e dinamização das rotinas expográficas e educativas dos acervos contemplados", "pend": "P92", "texto": "os objetivos vinham por prazo ([OB.ES1,3]); cada resultado do curto prazo ficou com os dois."},
+  {"code": "RE.CP2", "prazo": "curto", "ob": ["OB.ES1", "OB.ES3"], "nome": "Letramento científico, pedagógico e museológico dos graduandos"},
+  {"code": "RE.MP1", "prazo": "médio", "ob": ["OB.ES1", "OB.ES2"], "nome": "Aumento no fluxo anual de visitantes e no agendamento de grupos escolares nos museus apoiados", "pend": "P92", "texto": "os objetivos vinham por prazo ([OB.ES.1,2]); cada resultado do médio prazo ficou com os dois."},
+  {"code": "RE.MP2", "prazo": "médio", "ob": ["OB.ES1", "OB.ES2"], "nome": "Interiorização efetiva da oferta de atividades de difusão científica, ampliando a participação e a capacidade operacional de museus no Sertão, Agreste e Zona da Mata"},
+  {"code": "RE.LP1", "prazo": "longo", "ob": ["OB.ES1", "OB.ES2", "OB.ES4"], "nome": "Preservação e salvaguarda do acervo", "pend": "P92", "texto": "os objetivos vinham por prazo ([OB.ES. 1, 2 e4]); cada resultado do longo prazo ficou com os três."},
+  {"code": "RE.LP2", "prazo": "longo", "ob": ["OB.ES1", "OB.ES2", "OB.ES4"], "nome": "Consolidação e permanência de centros difusores de CT&I descentralizados no Estado, fortalecendo a cultura científica e a cidadania da população"}
+ ],
+ "pendencias": [
+  {"id": "P87", "programas": ["Museus"], "doc": "Canvas", "onde": "Parceiros: Museus e Espaços Científico-Culturais; redes de museologia/preservação de acervos",
+   "problema": "Os dois parceiros não têm código no catálogo de 07/07/2026 nem na ontologia. O quadro consolidado das análises de padronização já apontava os museus e espaços culturais como lacuna recorrente (Espaço Ciência, Squad 4). Ficaram fora do .oml.",
+   "acao": "Incluir no catálogo e na ontologia um parceiro para museus e espaços científico-culturais, no grupo Academia e ICTs (PC3), e decidir se as redes de museologia entram nele. Depois, o squad põe o código no canvas.",
+   "quem": "Modelagem", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P88", "programas": ["Museus"], "doc": "Canvas", "onde": "Público direto: Museus e Espaços Científico-Culturais de PE; público indireto: Ecossistema Estadual de Museologia e Difusão de CT&I",
+   "problema": "Os dois públicos não têm código no catálogo nem na ontologia. Os museus são o público central do programa e ficaram fora do .oml.",
+   "acao": "Incluir no catálogo e na ontologia um público para museus e espaços científico-culturais, no grupo Academia e ICTs (PU1), e decidir se o ecossistema de museologia entra nele. Depois, o squad põe o código no canvas.",
+   "quem": "Modelagem", "gravidade": "impede", "situacao": "aberta"},
+  {"id": "P89", "programas": ["Museus"], "doc": "Canvas", "onde": "Público direto: Pesquisadores/Coordenadores e Orientadores",
+   "problema": "O canvas não diz se a coordenação exige doutorado. Na padronização, o item foi ligado ao PU.DI1.2 Pesquisadores com doutorado, como no BFP, BIA, BPP e PIBIC.",
+   "acao": "Confirmar o PU.DI1.2, ou trocar pelo PU.DI1.1 Pesquisadores sem doutorado ou pelo PU.DI1.7 Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico (se a coordenação for da equipe dos museus).",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P90", "programas": ["Museus"], "doc": "Canvas", "onde": "Público indireto: Setor de Turismo Científico e Cultural do Estado de Pernambuco",
+   "problema": "O catálogo não tem código para o setor de turismo. Na padronização, o item entrou no PU.IN3.2 Empresas privadas em geral, junto com a iniciativa privada.",
+   "acao": "Confirmar, indicar outro código (por exemplo, PU.IN3.3 Empresas privadas – MPEs) ou tirar o item.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P91", "programas": ["Museus"], "doc": "Canvas", "onde": "Fatores externos: FE.OP4, FE.OP17 e FE.AM21",
+   "problema": "Os fatores vieram sem código e foram ligados à tabela final pelo sentido. Três ligações são aproximações: a articulação com feiras científicas escolares, mostras culturais e a Semana Nacional de C&T foi para o FE.OP4 (políticas de popularização da ciência); a captação de contrapartidas institucionais dos museus, para o FE.OP17 (parcerias com ou sem repasse de recursos); a vulnerabilidade da infraestrutura predial e de climatização/segurança dos museus, para o FE.AM21 (a tabela não tem fator para segurança predial).",
+   "acao": "Confirmar as três escolhas. Se a contrapartida for exigência do edital, ela é entrada (EN1.5 Contrapartida Financeira de instituições parceiras e proponentes) e sai dos fatores externos.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P92", "programas": ["Museus"], "doc": "Canvas", "onde": "Resultados: objetivos associados",
+   "problema": "Os objetivos associados vinham por prazo ([OB.ES1,3] no curto, [OB.ES.1,2] no médio e [OB.ES. 1, 2 e4] no longo). Na padronização, cada resultado ficou com todos os objetivos do seu prazo, no formato [OB.ES{1,3}].",
+   "acao": "Confirmar, ou indicar os objetivos de cada resultado (por exemplo, o RE.CP2 só com o OB.ES3 e o RE.LP1 só com o OB.ES4).",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"},
+  {"id": "P93", "programas": ["Museus"], "doc": "Canvas", "onde": "Título",
+   "problema": "O título não traz o número do programa (DO PRnn.), e nenhum outro documento do projeto o indica. O .oml usa o PR30, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR30, a equipe de modelagem troca no .oml.",
+   "quem": "Squad", "gravidade": "ressalva", "situacao": "aberta"}
+ ],
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": false,
+  "rotulo": "Museus",
+  "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas homologado veio sem códigos e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\". Os museus, que são o público central do programa, ficaram fora do .oml porque não têm código no catálogo (P87 e P88, com a equipe de modelagem). O PR30 é provisório (P93)."
+ }
+}

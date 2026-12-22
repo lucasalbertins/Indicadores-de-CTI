@@ -20,7 +20,8 @@
     "BIA",
     "BPP",
     "PIBIC",
-    "TECNOVA"
+    "TECNOVA",
+    "Museus"
    ],
    "programas": [
     {
@@ -78,7 +79,7 @@
      "nota": "Novo na ontologia. O PR28 está livre."
     }
    ],
-   "nota": "Os 6 programas têm .oml gerado e validado. Falta o time corrigir as pendências nos documentos e na ontologia."
+   "nota": "Os 7 programas têm .oml gerado e validado; o Museus, só com o canvas, porque o plano ainda não chegou. Falta o time corrigir as pendências nos documentos e na ontologia."
   }
  ],
  "pendencias": [

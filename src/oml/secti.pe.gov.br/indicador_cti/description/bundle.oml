@@ -65,6 +65,7 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PernambucanasInovadoras/PA_PernambucanasInovadoras#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/SolanoTrindade#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/PA_SolanoTrindade#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/Museus/Museus#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PBPG/PA-PBPG#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PBPG/PBPG#>
 	// Estudo de caso sintético (109 cotas), versionado. Quem tiver o

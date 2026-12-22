@@ -1,0 +1,153 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/Museus/Museus#> as Museus {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad3/Museus/Canvas inicial Museus Homologado [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas homologado veio sem códigos e foi padronizado pela equipe de modelagem).
+	instance CanvasPR30 : canvas:canvas [
+		base:nome "Canvas do CT&I nos Museus de PE"
+		base:id "C-PR30"
+		base:versao "homologado"
+		// PENDENTE (P87): sem código Museus e Espaços Científico-Culturais: fica fora até existir o código no catálogo e na ontologia.
+		// PENDENTE (P87): sem código Redes de museologia/preservação de acervos: fica fora até existir o código no catálogo e na ontologia.
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAcademiaICTs:PC3.1, parceirosGoverno:PC1.3, parceirosGoverno:PC1.11, parceirosAcademiaICTs:PC3.10, parceirosAcademiaICTs:PC3.11, parceirosGoverno:PC1.15
+		// RESSALVA (P91): FE.OP4 articulação com feiras científicas escolares, mostras culturais e a Semana Nacional de C&T, ligada como política de popularização da ciência.
+		// RESSALVA (P91): FE.OP17 captação de contrapartidas institucionais dos museus, ligada como parceria com repasse de recursos.
+		// RESSALVA (P91): FE.AM21 vulnerabilidade da infraestrutura predial e de climatização/segurança dos museus (a tabela não tem fator para segurança predial).
+		canvas:condicionadoPor fatoresExternos:FE.OP5, fatoresExternos:FE.OP6, fatoresExternos:FE.OP4, fatoresExternos:FE.OP17, fatoresExternos:FE.AM21, fatoresExternos:FE.AM24
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasCapitalHumano:EN3.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.1
+		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA7
+		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.LP1, RE.LP2
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4
+	]
+
+	instance PR30 : programa:programaCTI [
+		base:nome "CT&I nos Museus de PE"
+		base:descricao "Programa CT&I nos Museus de PE: apoia atividades de CT&I para fortalecer os museus de Pernambuco, incluindo espaços científico-culturais, planetários, jardins zoobotânicos e parques de ciência, estimulando a criatividade, a observação, a experimentação e a interdisciplinaridade na pesquisa, na divulgação e na popularização dos seus acervos."
+		base:id "PR30"
+		programa:temCanvas CanvasPR30
+	]
+
+	// Relações Museus --> Público-alvo
+	relation instance PR30.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "direto"
+	]
+	// PENDENTE (P88): sem código Museus e Espaços Científico-Culturais de PE: fica fora até existir o código no catálogo e na ontologia.
+	relation instance PR30.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	// RESSALVA (P89): PU.DI1.2 Pesquisadores/Coordenadores e Orientadores: ligado ao PU1.2, como no BFP, BIA, BPP e PIBIC.
+	relation instance PR30.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR30.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "indireto"
+	]
+	// PENDENTE (P88): sem código Ecossistema Estadual de Museologia e Difusão de CT&I: fica fora até existir o código no catálogo e na ontologia.
+	// RESSALVA (P90): PU.IN3.2 inclui o setor de turismo científico e cultural do estado.
+	relation instance PR30.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+	relation instance PR30.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+	relation instance PR30.direcionadoA.PU2.3 : canvas:direcionadoA [
+		from CanvasPR30
+		to publicosGovernoInstituicoesPublicas:PU2.3
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Apoiar atividades em CT&I para o fortalecimento dos Museus existentes em Pernambuco, incluindo os espaços científico-culturais, planetários, jardins zoobotânicos, parques de ciência e instituições similares, visando promover estímulo à criatividade, a observação, a experimentação e a interdisciplinaridade no campo da pesquisa, divulgação e popularização dos seus acervos, contribuindo para a melhoria da qualidade de vida da sociedade."
+		base:id "OB.GE - Museus"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer os Museus de Pernambuco como espaços de educação, cultura, ciência e inovação, promovendo ações interativas e interdisciplinares que valorizem os acervos, ampliem o acesso ao conhecimento e incentivem a visitação de diferentes públicos em articulação com redes de educação formal e não formal"
+		base:id "OB.ES1 - Museus"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.LP1, RE.LP2
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a descentralização e a interiorização da popularização da CT&I em todas as Regiões de Desenvolvimento (RD) de Pernambuco"
+		base:id "OB.ES2 - Museus"
+		canvas:buscaAtingir RE.MP1, RE.MP2, RE.LP1, RE.LP2
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Capacitar estudantes de graduação em mediação cultural, comunicação científica e pesquisa aplicada em museus"
+		base:id "OB.ES3 - Museus"
+		canvas:buscaAtingir RE.CP1, RE.CP2
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Favorecer a continuidade e o fortalecimento institucional dos Museus de Pernambuco, mediante ações permanentes de preservação de seus acervos, incluindo a documentação digital"
+		base:id "OB.ES4 - Museus"
+		canvas:buscaAtingir RE.LP1, RE.LP2
+	]
+
+	// Resultados Esperados
+	// Curto Prazo [durante a vigência de 12 meses do projeto]
+	// RESSALVA (P92): os objetivos vinham por prazo ([OB.ES1,3]); cada resultado do curto prazo ficou com os dois.
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Modernização e dinamização das rotinas expográficas e educativas dos acervos contemplados"
+		base:id "RE.CP1 - Museus"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Letramento científico, pedagógico e museológico dos graduandos"
+		base:id "RE.CP2 - Museus"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo [de 1 a 2 anos após o ciclo do edital]
+	// RESSALVA (P92): os objetivos vinham por prazo ([OB.ES.1,2]); cada resultado do médio prazo ficou com os dois.
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Aumento no fluxo anual de visitantes e no agendamento de grupos escolares nos museus apoiados"
+		base:id "RE.MP1 - Museus"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Interiorização efetiva da oferta de atividades de difusão científica, ampliando a participação e a capacidade operacional de museus no Sertão, Agreste e Zona da Mata"
+		base:id "RE.MP2 - Museus"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo [mais de 2 anos de consolidação da política pública]
+	// RESSALVA (P92): os objetivos vinham por prazo ([OB.ES. 1, 2 e4]); cada resultado do longo prazo ficou com os três.
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Preservação e salvaguarda do acervo"
+		base:id "RE.LP1 - Museus"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Consolidação e permanência de centros difusores de CT&I descentralizados no Estado, fortalecendo a cultura científica e a cidadania da população"
+		base:id "RE.LP2 - Museus"
+		canvas:prazo "longo"
+	]
+}

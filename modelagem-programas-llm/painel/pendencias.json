@@ -14,14 +14,15 @@
    "id": "squad3",
    "nome": "Squad 3",
    "pasta": "squad3",
-   "nota": "Os 6 programas têm .oml gerado e validado. Falta o time corrigir as pendências nos documentos e na ontologia.",
+   "nota": "Os 7 programas têm .oml gerado e validado; o Museus, só com o canvas, porque o plano ainda não chegou. Falta o time corrigir as pendências nos documentos e na ontologia.",
    "programas": [
     "AMD",
     "BFP",
     "BIA",
     "BPP",
     "PIBIC",
-    "TECNOVA"
+    "TECNOVA",
+    "Museus"
    ]
   }
  ],
@@ -598,6 +599,70 @@
    "arquivos": [
     "programas/programasEmpreendedorismoInovacao/Tecnova/Tecnova.oml",
     "programas/programasEmpreendedorismoInovacao/Tecnova/PA_Tecnova.oml"
+   ],
+   "squad": "squad3"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": false,
+   "rotulo": "Museus",
+   "nota": "Novo na ontologia, só com o canvas: o plano ainda não chegou. O canvas homologado veio sem códigos e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\". Os museus, que são o público central do programa, ficaram fora do .oml porque não têm código no catálogo (P87 e P88, com a equipe de modelagem). O PR30 é provisório (P93).",
+   "sigla": "Museus",
+   "nome": "CT&I nos Museus de PE",
+   "pr": "PR30",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 9,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 9,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/Museus/Museus.oml"
    ],
    "squad": "squad3"
   }
@@ -1795,6 +1860,97 @@
    "onde": "PA1.ME5",
    "problema": "É a única métrica do plano sem desagregação.",
    "acao": "Acrescentar \"desagregado por edital e região de desenvolvimento\", como nas demais métricas da PA1.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P87",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros: Museus e Espaços Científico-Culturais; redes de museologia/preservação de acervos",
+   "problema": "Os dois parceiros não têm código no catálogo de 07/07/2026 nem na ontologia. O quadro consolidado das análises de padronização já apontava os museus e espaços culturais como lacuna recorrente (Espaço Ciência, Squad 4). Ficaram fora do .oml.",
+   "acao": "Incluir no catálogo e na ontologia um parceiro para museus e espaços científico-culturais, no grupo Academia e ICTs (PC3), e decidir se as redes de museologia entram nele. Depois, o squad põe o código no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P88",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Público direto: Museus e Espaços Científico-Culturais de PE; público indireto: Ecossistema Estadual de Museologia e Difusão de CT&I",
+   "problema": "Os dois públicos não têm código no catálogo nem na ontologia. Os museus são o público central do programa e ficaram fora do .oml.",
+   "acao": "Incluir no catálogo e na ontologia um público para museus e espaços científico-culturais, no grupo Academia e ICTs (PU1), e decidir se o ecossistema de museologia entra nele. Depois, o squad põe o código no canvas.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P89",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Público direto: Pesquisadores/Coordenadores e Orientadores",
+   "problema": "O canvas não diz se a coordenação exige doutorado. Na padronização, o item foi ligado ao PU.DI1.2 Pesquisadores com doutorado, como no BFP, BIA, BPP e PIBIC.",
+   "acao": "Confirmar o PU.DI1.2, ou trocar pelo PU.DI1.1 Pesquisadores sem doutorado ou pelo PU.DI1.7 Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico (se a coordenação for da equipe dos museus).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P90",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Público indireto: Setor de Turismo Científico e Cultural do Estado de Pernambuco",
+   "problema": "O catálogo não tem código para o setor de turismo. Na padronização, o item entrou no PU.IN3.2 Empresas privadas em geral, junto com a iniciativa privada.",
+   "acao": "Confirmar, indicar outro código (por exemplo, PU.IN3.3 Empresas privadas – MPEs) ou tirar o item.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P91",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: FE.OP4, FE.OP17 e FE.AM21",
+   "problema": "Os fatores vieram sem código e foram ligados à tabela final pelo sentido. Três ligações são aproximações: a articulação com feiras científicas escolares, mostras culturais e a Semana Nacional de C&T foi para o FE.OP4 (políticas de popularização da ciência); a captação de contrapartidas institucionais dos museus, para o FE.OP17 (parcerias com ou sem repasse de recursos); a vulnerabilidade da infraestrutura predial e de climatização/segurança dos museus, para o FE.AM21 (a tabela não tem fator para segurança predial).",
+   "acao": "Confirmar as três escolhas. Se a contrapartida for exigência do edital, ela é entrada (EN1.5 Contrapartida Financeira de instituições parceiras e proponentes) e sai dos fatores externos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P92",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: objetivos associados",
+   "problema": "Os objetivos associados vinham por prazo ([OB.ES1,3] no curto, [OB.ES.1,2] no médio e [OB.ES. 1, 2 e4] no longo). Na padronização, cada resultado ficou com todos os objetivos do seu prazo, no formato [OB.ES{1,3}].",
+   "acao": "Confirmar, ou indicar os objetivos de cada resultado (por exemplo, o RE.CP2 só com o OB.ES3 e o RE.LP1 só com o OB.ES4).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P93",
+   "programas": [
+    "Museus"
+   ],
+   "doc": "Canvas",
+   "onde": "Título",
+   "problema": "O título não traz o número do programa (DO PRnn.), e nenhum outro documento do projeto o indica. O .oml usa o PR30, provisório, livre na ontologia e nos documentos conhecidos.",
+   "acao": "Pôr no título o número do programa na lista do projeto. Se não for o PR30, a equipe de modelagem troca no .oml.",
    "quem": "Squad",
    "gravidade": "ressalva",
    "situacao": "aberta"

@@ -1,0 +1,626 @@
+{
+ "programa": "Museus",
+ "squad": "Squad 3",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "versao_antes": "Canvas inicial Museus Homologado (sem códigos)",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026), com código e descrição abreviada",
+ "referencia": "catálogo e tabela final",
+ "arquivo": "Canvas inicial Museus Homologado [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Atividades-chave (AC)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Fatores externos (FE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Saídas das atividades (SA)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Secretaria de Ciência, Tecnologia e Inovação de Pernambuco (SECTI-PE)",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "SECTI-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Museus e Espaços Científico-Culturais",
+   "texto_novo": "Museus e Espaços Científico-Culturais",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no catálogo nem na ontologia; a equipe de modelagem vai criar um.",
+   "pendencia": "P87"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Instituições de Ciência e Tecnologia (ICTs)",
+   "codigo_novo": "PC3.1",
+   "texto_novo": "ICT em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Secretarias de Educação (Estadual e Municipais)",
+   "codigo_novo": "PC1.3",
+   "texto_novo": "SEE-PE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A secretaria estadual; o item virou duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Secretarias de Educação (Estadual e Municipais)",
+   "codigo_novo": "PC1.11",
+   "texto_novo": "Prefeituras, secretarias e órgãos municipais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "As secretarias municipais; o item virou duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Rede Escolar de Ensino",
+   "codigo_novo": "PC3.10",
+   "texto_novo": "Escolas de ensino médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A rede escolar inclui os dois níveis; o item virou duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Rede Escolar de Ensino",
+   "codigo_novo": "PC3.11",
+   "texto_novo": "Escolas de ensino fundamental",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A rede escolar inclui os dois níveis; o item virou duas linhas."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+   "codigo_novo": "PC1.15",
+   "texto_novo": "Outros Ministérios e órgãos do governo federal",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O IPHAN é autarquia federal; o nome sai da linha."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "texto_antigo": "redes de museologia/preservação de acervos",
+   "texto_novo": "Redes de museologia/preservação de acervos",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no catálogo; pode entrar no mesmo código dos museus.",
+   "pendencia": "P87"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Orçamento estadual - LOA FACEPE",
+   "codigo_novo": "EN1.1",
+   "texto_novo": "Orçamento estadual - FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Câmaras da FACEPE",
+   "codigo_novo": "EN3.5",
+   "texto_novo": "Câmaras de assessoramento da FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Avaliadores ad-hoc das propostas",
+   "codigo_novo": "EN3.7",
+   "texto_novo": "Avaliadores externos e ad-hoc",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Recursos humanos de suporte ao",
+   "codigo_novo": "EN3.1",
+   "texto_novo": "RH FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O texto estava incompleto (\"de suporte ao\"); é a equipe da FACEPE, como no BIA."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Sistema de informação (AgilFAP)",
+   "codigo_novo": "EN2.1",
+   "texto_novo": "Sistema AgilFAP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "texto_antigo": "Estratégia estadual de CT&I",
+   "codigo_novo": "EN5.1",
+   "texto_novo": "Estratégia Estadual CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Sociedade em geral e comunidades locais receptoras de ações culturais gratuitas e acessíveis",
+   "codigo_novo": "PU.DI5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Direto. As ações culturais gratuitas e acessíveis saem da linha."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Museus e Espaços Científico-Culturais de PE",
+   "texto_novo": "Museus e Espaços Científico-Culturais de PE",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Direto. Sem código no catálogo nem na ontologia; a equipe de modelagem vai criar um.",
+   "pendencia": "P88"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Estudantes de Graduação bolsistas",
+   "codigo_novo": "PU.DI1.10",
+   "texto_novo": "Estudantes de graduação",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Direto. Estava na mesma linha dos museus e ganhou linha própria."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Pesquisadores/Coordenadores e Orientadores",
+   "codigo_novo": "PU.DI1.2",
+   "texto_novo": "Pesquisadores com doutorado",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Direto. Como no BFP, BIA, BPP e PIBIC; se a coordenação não exige doutorado, PU.DI1.1 ou PU.DI1.7.",
+   "pendencia": "P89"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Instituições de Ciência e Tecnologia (ICTs)",
+   "codigo_novo": "PU.IN1.14",
+   "texto_novo": "ICTs em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Indireto. Código e descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Setor de Turismo Científico e Cultural do Estado de Pernambuco",
+   "codigo_novo": "PU.IN3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Indireto. Não há código para o turismo; entrou no item das empresas privadas, junto com a iniciativa privada.",
+   "pendencia": "P90"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Ecossistema Estadual de Museologia e Difusão de CT&I",
+   "texto_novo": "Ecossistema Estadual de Museologia e Difusão de CT&I",
+   "marcas": [
+    "comentário no .docx"
+   ],
+   "justificativa": "Indireto. Sem código no catálogo; pode entrar no mesmo código dos museus.",
+   "pendencia": "P88"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Iniciativa privada e Governo",
+   "codigo_novo": "PU.IN3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Indireto. A iniciativa privada; o item virou três linhas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Iniciativa privada e Governo",
+   "codigo_novo": "PU.IN2.2",
+   "texto_novo": "Órgãos do governo estadual",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Indireto. O governo estadual; o item virou três linhas."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "texto_antigo": "Iniciativa privada e Governo",
+   "codigo_novo": "PU.IN2.3",
+   "texto_novo": "Órgãos dos governos municipais",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Indireto. O governo municipal, como no BIA; o item virou três linhas."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "texto_antigo": "Gestão do ciclo de vida da concessão, divulgação, julgamento e resultados",
+   "codigo_novo": "AC1",
+   "texto_novo": "Gestão do ciclo de vida da concessão, divulgação, julgamento e resultados",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, AC1 Gestão do ciclo de vida do edital/concessão."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "texto_antigo": "Gestão das bolsas",
+   "codigo_novo": "AC2",
+   "texto_novo": "Gestão das bolsas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, AC2 Gestão das bolsas."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "texto_antigo": "Acompanhamento técnico",
+   "codigo_novo": "AC3",
+   "texto_novo": "Acompanhamento técnico",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, AC3 Acompanhamento técnico/financeiro do Programa."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "texto_antigo": "Manutenção evolutiva e corretiva do AgilFAP",
+   "codigo_novo": "AC4",
+   "texto_novo": "Manutenção evolutiva e corretiva do AgilFAP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, AC4."
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Alinhamento com a Política Nacional de Museus (IPHAN/IBRAM) e com as diretrizes do Conselho Internacional de Museus (ICOM)",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Alinhar o programa a políticas nacionais e internacionais; o nome das políticas sai da linha."
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Uso de tecnologias digitais, realidade virtual/aumentada e mídias sociais para atrair o público jovem e escolar",
+   "codigo_novo": "FE.OP6",
+   "texto_novo": "Surgimento e difusão de novas tecnologias e suas aplicações",
+   "categoria": "Grupo 3 · Cenário tecnológico",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Está nos sinônimos: avanços tecnológicos que permitem novas formas de interação com o público."
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Articulação direta com feiras científicas escolares, mostras culturais e a Semana Nacional de C&T no Estado",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Feiras, mostras e a Semana Nacional de C&T como políticas de popularização da ciência, citada na descrição do FE.OP4.",
+   "pendencia": "P91"
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Captação de contrapartidas institucionais dos museus para expansão de suas estruturas físicas",
+   "codigo_novo": "FE.OP17",
+   "texto_novo": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado",
+   "categoria": "Grupo 5 · Dinâmica do ecossistema",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "Parcerias com ou sem repasse de recursos; se a contrapartida for exigência do edital, é entrada (EN1.5).",
+   "pendencia": "P91"
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Vulnerabilidade da infraestrutura predial e de climatização/segurança dos museus (risco de sinistros em acervos históricos)",
+   "codigo_novo": "FE.AM21",
+   "texto_novo": "Ausência ou insuficiência de infraestrutura física, laboratorial e de conectividade para desenvolvimento tecnológico nos territórios do estado",
+   "categoria": "Grupo 3 · Cenário tecnológico",
+   "marcas": [
+    "confirmar com o squad",
+    "detalhe sai da linha",
+    "comentário no .docx"
+   ],
+   "justificativa": "A tabela não tem fator para segurança predial; o mais próximo é a insuficiência de infraestrutura física.",
+   "pendencia": "P91"
+  },
+  {
+   "grupo": "Fatores externos (FE)",
+   "texto_antigo": "Evasão ou rotatividade de bolsistas devido à conclusão do curso ou choque de horários (mitigada pela exigência de vigência remanescente de no mínimo 90 dias para substituições)",
+   "codigo_novo": "FE.AM24",
+   "texto_novo": "Evasão e desistência de estudantes e participantes",
+   "categoria": "Grupo 4 · Cenário social e educacional",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "A regra dos 90 dias para substituição é do próprio programa e sai da linha, como no AMD."
+  },
+  {
+   "grupo": "Saídas das atividades (SA)",
+   "texto_antigo": "Edital gerenciado com sucesso",
+   "codigo_novo": "SA1",
+   "texto_novo": "Edital gerenciado com sucesso",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, SA1."
+  },
+  {
+   "grupo": "Saídas das atividades (SA)",
+   "texto_antigo": "Cotas de Bolsas implementadas e pagas de acordo com o planejamento",
+   "codigo_novo": "SA2",
+   "texto_novo": "Cotas de Bolsas implementadas e pagas de acordo com o planejamento",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Só ganhou o número; na ontologia, SA2."
+  },
+  {
+   "grupo": "Saídas das atividades (SA)",
+   "texto_antigo": "Relatórios de acompanhamento dos bolsistas - AgilFAP em operação plena para atendimento - - Plano de Avaliação executado",
+   "codigo_novo": "SA3",
+   "texto_novo": "Relatórios de acompanhamento dos bolsistas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Três saídas estavam na mesma linha; cada uma ganhou linha própria. Na ontologia, SA3."
+  },
+  {
+   "grupo": "Saídas das atividades (SA)",
+   "texto_antigo": "Relatórios de acompanhamento dos bolsistas - AgilFAP em operação plena para atendimento - - Plano de Avaliação executado",
+   "codigo_novo": "SA4",
+   "texto_novo": "AgilFAP em operação plena para atendimento",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Três saídas estavam na mesma linha; cada uma ganhou linha própria. Na ontologia, SA4."
+  },
+  {
+   "grupo": "Saídas das atividades (SA)",
+   "texto_antigo": "Relatórios de acompanhamento dos bolsistas - AgilFAP em operação plena para atendimento - - Plano de Avaliação executado",
+   "codigo_novo": "SA5",
+   "texto_novo": "Plano de Avaliação executado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Três saídas estavam na mesma linha; cada uma ganhou linha própria. Na ontologia, SA7."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "texto_antigo": "Apoiar atividades em CT&I para o fortalecimento dos Museus existentes em Pernambuco (...)",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "Apoiar atividades em CT&I para o fortalecimento dos Museus existentes em Pernambuco (...)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ganhou o código OB.GE; o texto ficou igual."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES.1",
+   "texto_antigo": "Fortalecer os Museus de Pernambuco como espaços de educação, cultura, ciência e inovação (...)",
+   "codigo_novo": "OB.ES1",
+   "texto_novo": "Fortalecer os Museus de Pernambuco como espaços de educação, cultura, ciência e inovação (...)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no formato OB.ES1; o texto ficou igual."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES.2",
+   "texto_antigo": "Promover a descentralização e a interiorização da popularização da CT&I (...)",
+   "codigo_novo": "OB.ES2",
+   "texto_novo": "Promover a descentralização e a interiorização da popularização da CT&I (...)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no formato OB.ES2; o texto ficou igual."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES.3",
+   "texto_antigo": "Capacitar estudantes de graduação em mediação cultural, comunicação científica e pesquisa aplicada em museus",
+   "codigo_novo": "OB.ES3",
+   "texto_novo": "Capacitar estudantes de graduação em mediação cultural, comunicação científica e pesquisa aplicada em museus",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no formato OB.ES3; o texto ficou igual."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES.4",
+   "texto_antigo": "Favorecer a continuidade e o fortalecimento institucional dos Museus de Pernambuco (...)",
+   "codigo_novo": "OB.ES4",
+   "texto_novo": "Favorecer a continuidade e o fortalecimento institucional dos Museus de Pernambuco (...)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no formato OB.ES4; o texto ficou igual."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP1",
+   "texto_antigo": "Modernização e dinamização das rotinas expográficas e educativas dos acervos contemplados (objetivos no título do curto prazo: [OB.ES1,3])",
+   "codigo_novo": "RE.CP1",
+   "texto_novo": "Modernização e dinamização das rotinas expográficas e educativas dos acervos contemplados [OB.ES{1,3}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do curto prazo.",
+   "pendencia": "P92"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP2",
+   "texto_antigo": "Letramento científico, pedagógico e museológico dos graduandos (objetivos no título do curto prazo: [OB.ES1,3])",
+   "codigo_novo": "RE.CP2",
+   "texto_novo": "Letramento científico, pedagógico e museológico dos graduandos [OB.ES{1,3}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do curto prazo.",
+   "pendencia": "P92"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP1",
+   "texto_antigo": "Aumento no fluxo anual de visitantes e no agendamento de grupos escolares nos museus apoiados (objetivos no título do médio prazo: [OB.ES.1,2])",
+   "codigo_novo": "RE.MP1",
+   "texto_novo": "Aumento no fluxo anual de visitantes e no agendamento de grupos escolares nos museus apoiados [OB.ES{1,2}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do médio prazo.",
+   "pendencia": "P92"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP2",
+   "texto_antigo": "Interiorização efetiva da oferta de atividades de difusão científica, ampliando a participação e a capacidade operacional de museus no Sertão, Agreste e Zona da Mata (objetivos no título do médio prazo: [OB.ES.1,2])",
+   "codigo_novo": "RE.MP2",
+   "texto_novo": "Interiorização efetiva da oferta de atividades de difusão científica, ampliando a participação e a capacidade operacional de museus no Sertão, Agreste e Zona da Mata [OB.ES{1,2}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do médio prazo.",
+   "pendencia": "P92"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP1",
+   "texto_antigo": "Preservação e salvaguarda do acervo (objetivos no título do longo prazo: [OB.ES. 1, 2 e4])",
+   "codigo_novo": "RE.LP1",
+   "texto_novo": "Preservação e salvaguarda do acervo [OB.ES{1,2,4}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do longo prazo.",
+   "pendencia": "P92"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP2",
+   "texto_antigo": "Consolidação e permanência de centros difusores de CT&I descentralizados no Estado, fortalecendo a cultura científica e a cidadania da população (objetivos no título do longo prazo: [OB.ES. 1, 2 e4])",
+   "codigo_novo": "RE.LP2",
+   "texto_novo": "Consolidação e permanência de centros difusores de CT&I descentralizados no Estado, fortalecendo a cultura científica e a cidadania da população [OB.ES{1,2,4}]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Os objetivos vinham por prazo; o resultado ficou com todos os objetivos do longo prazo.",
+   "pendencia": "P92"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 3,
+  "paginas_depois": 3,
+  "revisoes_pendentes": "O canvas homologado não tinha alterações controladas. As 132 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O original não tinha comentários. O documento novo tem 11 comentários curtos, nas linhas sem código ou a confirmar, cada um com o id da pendência."
+ },
+ "notas": [
+  "O canvas homologado veio sem nenhum código. Parceiros, entradas e públicos seguem o catálogo de 07/07/2026, e os fatores externos, a tabela final de 27/11/2026, com código e descrição abreviada.",
+  "Atividades, saídas, objetivos e resultados mantêm o texto do squad e só ganharam a numeração do canvas (AC1, SA1, OB.ES1, RE.CP1).",
+  "Os títulos das seções ganharam a sigla, como nos outros canvas: Parceiros-chave (PC), Entradas (EN), Público-alvo (PU), DIRETOS (DI), INDIRETOS (IN), Atividades-chave (AC), Fatores-externos (FE), OPORTUNIDADES (OP), AMEAÇAS (AM), Saídas das atividades (SA) e Resultados (RE) [Objetivo(s) Específico(s) associado]. Os prazos dos resultados passaram ao formato CURTO PRAZO (CP) [durante a vigência de 12 meses do projeto].",
+  "O título não traz o número do programa; o .oml usa o PR30, provisório (P93).",
+  "Grupo: grande grupo da tabela final, só para localizar o fator (não faz parte do código)."
+ ]
+}
