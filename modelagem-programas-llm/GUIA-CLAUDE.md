@@ -150,7 +150,6 @@ O squad lê: vermelho sai, verde entra.
 
 1. **PC, EN, PU, FI e MA:**
    - Use o código do catálogo, conferindo o texto com a instância.
-   - A numeração diverge entre catálogo e ontologia em EN2.3–EN2.7 e EN5.7 (pendência geral G5, ressalva).
    - Item que tem dois sentidos vira duas linhas, com dois códigos. Ex.: "Secretarias de Educação (Estadual e Municipais)" → `PC1.3` e `PC1.11`; "Iniciativa privada e Governo" → `PU.IN3.2`, `PU.IN2.2` e `PU.IN2.3`.
 2. **Público direto ou indireto:** tire o `DI`/`IN` para achar a instância (`PU.DI1.2` → `PU1.2`). Direto ou indireto vai no `base:tipo` do `direcionadoA`. Siga a seção do canvas, sem chutar.
 3. **Fatores externos:**

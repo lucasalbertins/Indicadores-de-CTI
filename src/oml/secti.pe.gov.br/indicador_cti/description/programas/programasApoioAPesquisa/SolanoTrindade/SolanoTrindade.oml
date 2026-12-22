@@ -33,9 +33,8 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		// RESSALVA (P61): FE.AM12 código de numeração anterior; o texto é o do FE.AM13 na tabela final.
 		// RESSALVA (P61): FE.AM14 código de numeração anterior; o texto é o do FE.AM15 na tabela final.
 		canvas:condicionadoPor fatoresExternos:FE.OP1, fatoresExternos:FE.OP4, fatoresExternos:FE.OP10, fatoresExternos:FE.OP5, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM13, fatoresExternos:FE.AM15
-		// RESSALVA (G5): EN2.5 Documentos, propostas e projetos dos proponentes: é o EN2.5 do catálogo, mas na ontologia esse sentido está no EN5.7 (o EN2.5 da ontologia é Desafios governamentais).
 		// PENDENTE (P59): EN5.7 Estratégia Nacional de CT&I: no catálogo o EN5.7 está sem texto e na ontologia o EN5.7 é Proposta preliminar e detalhada de projetos.
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.7, entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.7, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.5, entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.7, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
 		// PENDENTE (P62): AC2 Atuação da Comissão de Equidade, Diversidade e Inclusão (CEDI/FACEPE): não há atividade-chave equivalente na ontologia.
 		// RESSALVA (P63): AC4 Liberação de recursos e concessão de bolsas ligada ao AC28 Desembolso de recursos (a concessão de bolsas não tem par direto).
 		// RESSALVA (P63): AC6 Seminários de acompanhamento ligados ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação).

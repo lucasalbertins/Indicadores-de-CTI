@@ -31,4 +31,8 @@ description <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/f
 		base:nome "Plataforma PROUPE"
 		base:id "FI3.7"
 	]
+	instance FI3.8 : planoAvaliacao:fonteInformacao [
+		base:nome "DGP (CNPq/MCTI)"
+		base:id "FI3.8"
+	]
 }

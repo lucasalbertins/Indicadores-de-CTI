@@ -25,8 +25,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:versao "consolidado"
 		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosGoverno:PC1.3, parceirosAgenciasFomento:PC2.1, parceirosAcademiaICTs:PC3.10, parceirosGoverno:PC1.5
 		canvas:condicionadoPor fatoresExternos:FE.OP9, fatoresExternos:FE.OP17, fatoresExternos:FE.OP20, fatoresExternos:FE.AM9, fatoresExternos:FE.AM13, fatoresExternos:FE.AM15, fatoresExternos:FE.AM24, fatoresExternos:FE.AM26
-		// RESSALVA (G5): EN2.3 o EN2.3 do canvas (sistemas de monitoramento) é o EN2.6 da ontologia; o EN2.3 da ontologia é outra entrada (G5).
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.3, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.7, entradasInfraestruturaFisica:EN4.2, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.6
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.3, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.7, entradasInfraestruturaFisica:EN4.2, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.3
 		canvas:executa atividadeChave:AC8, atividadeChave:AC9, atividadeChave:AC10, atividadeChave:AC11, atividadeChave:AC12, atividadeChave:AC13, atividadeChave:AC14, atividadeChave:AC15, atividadeChave:AC16, atividadeChave:AC17, atividadeChave:AC18
 		canvas:geraSaidas saida:SA12, saida:SA13, saida:SA14, saida:SA15, saida:SA16, saida:SA17
 		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.LP1, RE.LP2, RE.LP3, RE.LP4, RE.LP5

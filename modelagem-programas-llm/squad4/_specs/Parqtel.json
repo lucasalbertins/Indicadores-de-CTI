@@ -241,10 +241,7 @@
   {
    "code": "EN2.3",
    "local": "EN2.3",
-   "doc": "Outros sistemas de informações",
-   "pend": "G5",
-   "texto": "o EN2.3 do catálogo (Outros sistemas de informações) não tem instância na ontologia, onde o EN2.3 é Plataformas Tecnológicas (G5).",
-   "excluir": true
+   "doc": "Outros sistemas de informações"
   }
  ],
  "atividades": [
@@ -1396,14 +1393,8 @@
     "descricao": "Quantidade de projetos multicêntricos e redes de pesquisa e inovação nacionais e internacionais dos quais o C.A.T. PARQTEL participa formalmente como instituição executora ou parceira associada, desagregado por: ano, abrangência (nacional ou internacional) e área tecnológica.",
     "fontes": [
      "FI2.8",
-     "FI2.9"
-    ],
-    "pend": [
-     {
-      "id": "G6",
-      "texto": "o FI3.8 (DGP, CNPq/MCTI) do plano fica fora do temFonte até a instância existir na ontologia.",
-      "excluir": false
-     }
+     "FI2.9",
+     "FI3.8"
     ]
    },
    {
@@ -1496,7 +1487,7 @@
    ],
    "doc": "Canvas",
    "onde": "Entradas EN6 (competências das ICTs parceiras) e EN8 (programas de incentivo à inovação); público indireto \"cadeias econômicas industriais\"",
-   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10) viraram EN2.3 Outros sistemas de informações, do catálogo, que também ficou fora do .oml: na ontologia, o EN2.3 é outra entrada (divergência G5).",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10), que viraram EN2.3 Outros sistemas de informações, do catálogo, entraram no .oml depois do alinhamento da G5.",
    "acao": "A equipe de modelagem cria os códigos que fizerem sentido; o squad decide se o EN6 (que repete os parceiros) fica no canvas.",
    "quem": "Modelagem",
    "gravidade": "impede",
@@ -1547,6 +1538,6 @@
   "canvas": true,
   "plano": true,
   "rotulo": "Parqtel",
-  "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano ainda não tem instância na ontologia (G6)."
+  "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano entrou na ontologia depois (G6, resolvida)."
  }
 }

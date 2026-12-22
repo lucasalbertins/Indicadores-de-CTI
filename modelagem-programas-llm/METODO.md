@@ -134,7 +134,7 @@ Regras:
 Pendências gerais entre o catálogo e a ontologia, que afetam qualquer programa que use esses códigos (detalhes em `geral.json`):
 
 - **G1** PC1.10–PC1.18, **G2** PC2.10, **G3** PC3.1 e **G4** PU1.17 e PU1.18: resolvidas em 21/12/2026. A ontologia passou a seguir o catálogo, e os programas que usavam o sentido antigo foram apontados para o código de mesmo sentido;
-- **G5** EN2.3–EN2.7 e EN5.7: numeração diferente (ressalva), ainda aberta.
+- **G5** EN2.3–EN2.7 e EN5.7 e **G6** FI3.8: resolvidas em 22/12/2026. EN2.3 a EN2.6 ganharam os textos do catálogo, o EN2.7 e o FI3.8 foram criados e o EN5.7, que o catálogo deixa sem texto, saiu da ontologia (o sentido dele passou ao EN2.5).
 
 A ontologia também tem o EN1.7 Orçamento federal - FNDCT/Finep, criado em 21/12/2026 para o Tecnova, que ainda precisa entrar no catálogo.
 

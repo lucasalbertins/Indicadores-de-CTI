@@ -934,7 +934,7 @@
    "canvas": true,
    "plano": true,
    "rotulo": "Parqtel",
-   "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano ainda não tem instância na ontologia (G6).",
+   "nota": "Novo na ontologia. O canvas usava numeração própria e foi padronizado pela equipe de modelagem, com alterações controladas e um relatório \"como estava e como ficou\"; entraram também as respostas do líder sobre os fatores externos. As atividades e quase todas as saídas ficaram fora do .oml, por falta de instância de mesmo sentido na ontologia (P115). O plano já seguia o catálogo; a padronização trocou o PR1 (que é o PBPG) pelo PR32 nos colchetes e numerou as limitações. O FI3.8 (DGP) do plano entrou na ontologia depois (G6, resolvida).",
    "sigla": "Parqtel",
    "nome": "C.A.T. Parqtel",
    "pr": "PR32",
@@ -954,7 +954,7 @@
     {
      "secao": "Entradas",
      "doc": 8,
-     "oml": 5,
+     "oml": 6,
      "grupo": "Canvas"
     },
     {
@@ -1255,10 +1255,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "EN2.3 a EN2.7 e EN5.7",
    "problema": "O catálogo e a ontologia numeram as entradas de dados e sistemas de outro jeito. No catálogo: EN2.3 Outros sistemas de informações, EN2.4 Dados e informações, EN2.5 Documentos, propostas e projetos dos proponentes, EN2.6 Desafios governamentais, EN2.7 Sistema SISC&T do Ministério da Saúde, e o EN5.7 está sem texto. Na ontologia: EN2.3 Plataformas Tecnológicas, EN2.4 Dados, EN2.5 Desafios governamentais, EN2.6 Sistemas de monitoramento dos espaços/projetos, sem EN2.7, e EN5.7 Proposta preliminar e detalhada de projetos elaborados pelos proponentes. No Solano Trindade, o EN2.5 do canvas foi ligado ao EN5.7 da ontologia, que tem o mesmo sentido.",
-   "acao": "Alinhar o arquivo de entradas de dados e sistemas e o de instrumentos legais da ontologia ao catálogo, revisando os programas já modelados que usam EN2.5, EN2.6 e EN5.7.",
+   "acao": "Alinhar o arquivo de entradas de dados e sistemas e o de instrumentos legais da ontologia ao catálogo, revisando os programas já modelados que usam EN2.5, EN2.6 e EN5.7. Feito em 22/12/2026: EN2.3 a EN2.6 com os textos do catálogo (Outros sistemas de informações, Dados e informações, Documentos, propostas e projetos dos proponentes, Desafios governamentais), EN2.7 Sistema SISC&T do Ministério da Saúde criado e EN5.7 retirado. A proposta preliminar e detalhada dos proponentes, que estava no EN5.7, passou ao EN2.5 no Cientista Arretado e no Solano Trindade; os sistemas de monitoramento do Espaços CRIA passaram ao EN2.3, e os softwares do Parqtel entraram como EN2.3. O Pernambucanas Inovadoras continua no EN2.5, que no canvas dele já era Documentos, propostas e projetos dos proponentes.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "G6",
@@ -1269,10 +1269,10 @@
    "doc": "Catálogo × ontologia",
    "onde": "FI3.8",
    "problema": "O FI3.8 (DGP, CNPq/MCTI) está no catálogo de 07/07/2026, mas não tem instância no arquivo de fontes de bases acadêmicas, científicas e educacionais da ontologia. A PA9.ME3 do Parqtel o usa; no .oml, a métrica fica com as outras fontes.",
-   "acao": "Criar a instância FI3.8 no arquivo de fontes da ontologia e incluí-la na PA9.ME3 do Parqtel.",
+   "acao": "Criar a instância FI3.8 no arquivo de fontes da ontologia e incluí-la na PA9.ME3 do Parqtel. Feito em 22/12/2026: criado o FI3.8 DGP (CNPq/MCTI) em fontesBasesAcademicasCientificasEducacionais.oml; a PA9.ME3 do Parqtel passou a ligá-lo.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
-   "situacao": "aberta"
+   "situacao": "resolvida"
   },
   {
    "id": "P58",
@@ -2815,7 +2815,7 @@
    ],
    "doc": "Canvas",
    "onde": "Entradas EN6 (competências das ICTs parceiras) e EN8 (programas de incentivo à inovação); público indireto \"cadeias econômicas industriais\"",
-   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10) viraram EN2.3 Outros sistemas de informações, do catálogo, que também ficou fora do .oml: na ontologia, o EN2.3 é outra entrada (divergência G5).",
+   "problema": "Estes itens não têm código no catálogo de 07/07/2026 nem na ontologia e ficaram fora do .oml; os colchetes das atividades deixaram de citar essas entradas. Os softwares (EN9 e EN10), que viraram EN2.3 Outros sistemas de informações, do catálogo, entraram no .oml depois do alinhamento da G5.",
    "acao": "A equipe de modelagem cria os códigos que fizerem sentido; o squad decide se o EN6 (que repete os parceiros) fica no canvas.",
    "quem": "Modelagem",
    "gravidade": "impede",

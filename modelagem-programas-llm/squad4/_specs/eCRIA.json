@@ -115,11 +115,9 @@
    "doc": "Sistema de gerenciamento de dados (AgilFAP)"
   },
   {
-   "code": "EN2.6",
+   "code": "EN2.3",
    "local": "EN2.3",
-   "doc": "Sistemas de monitoramento dos espaços/projetos",
-   "pend": "G5",
-   "texto": "o EN2.3 do canvas (sistemas de monitoramento) é o EN2.6 da ontologia; o EN2.3 da ontologia é outra entrada (G5)."
+   "doc": "Sistemas de monitoramento dos espaços/projetos"
   }
  ],
  "atividades": [

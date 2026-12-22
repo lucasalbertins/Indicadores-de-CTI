@@ -371,12 +371,11 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "PA9.ME2 - Parqtel"
 		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.4
 	]
-	// RESSALVA (G6): o FI3.8 (DGP, CNPq/MCTI) do plano fica fora do temFonte até a instância existir na ontologia.
 	instance PA9.ME3 : metricas:metrica [
 		base:nome "Projetos Redes Nacionais Internacionais CTI"
 		base:descricao "Quantidade de projetos multicêntricos e redes de pesquisa e inovação nacionais e internacionais dos quais o C.A.T. PARQTEL participa formalmente como instituição executora ou parceira associada, desagregado por: ano, abrangência (nacional ou internacional) e área tecnológica."
 		base:id "PA9.ME3 - Parqtel"
-		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.8
 	]
 	// Fórmula: Taxa_Coautoria_Redes_{ano,area,abr} = ( Publicacoes_Coautoria_Redes_Nacionais_Internacionais_{ano,area,abr} / Publicacoes_Cientificas_Projetos_PARQTEL_{ano,area} ) × 100
 	instance PA9.ME4 : metricas:metrica [

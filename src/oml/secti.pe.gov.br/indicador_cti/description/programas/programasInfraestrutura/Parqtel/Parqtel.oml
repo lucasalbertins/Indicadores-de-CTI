@@ -2,6 +2,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 
 	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/Parqtel/PA_Parqtel#> as PA_Parqtel
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
@@ -39,8 +40,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		// PENDENTE (P112): sem código Competências científicas e tecnológicas das ICTs parceiras: fica fora até existir o código.
 		// RESSALVA (P111): EN5.4 rede de parceiros institucionais ligada ao EN5.4 Acordos de Cooperação Técnica.
 		// PENDENTE (P112): sem código Programas de incentivo à inovação e ao empreendedorismo tecnológico: fica fora até existir o código.
-		// PENDENTE (G5): EN2.3 o EN2.3 do catálogo (Outros sistemas de informações) não tem instância na ontologia, onde o EN2.3 é Plataformas Tecnológicas (G5).
-		canvas:recebeEntradas entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.2, entradasOrcamentoFinanciamento:EN1.2, entradasInstrumentosLegaisNormativos:EN5.6, entradasInstrumentosLegaisNormativos:EN5.4
+		canvas:recebeEntradas entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.2, entradasOrcamentoFinanciamento:EN1.2, entradasInstrumentosLegaisNormativos:EN5.6, entradasInstrumentosLegaisNormativos:EN5.4, entradasDadosSistemasPlataformas:EN2.3
 		// PENDENTE (P115): AC1 sem atividade de mesmo sentido na ontologia.
 		// PENDENTE (P115): AC2 sem atividade de mesmo sentido na ontologia.
 		// PENDENTE (P115): AC3 sem atividade de mesmo sentido na ontologia.

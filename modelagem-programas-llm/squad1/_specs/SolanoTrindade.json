@@ -30,7 +30,7 @@
  "entradas": [
   {"code": "EN1.1", "doc": "Orçamento estadual - FACEPE"},
   {"code": "EN2.1", "doc": "Sistema AgilFAP"},
-  {"code": "EN5.7", "local": "EN2.5", "pend": "G5", "doc": "Documentos, propostas e projetos dos proponentes", "texto": "Documentos, propostas e projetos dos proponentes: é o EN2.5 do catálogo, mas na ontologia esse sentido está no EN5.7 (o EN2.5 da ontologia é Desafios governamentais)."},
+  {"code": "EN2.5", "local": "EN2.5", "doc": "Documentos, propostas e projetos dos proponentes"},
   {"code": "EN4.3", "doc": "Infraestrutura de apoio à CT&I (contrapartida não-financeira das instituições proponentes)"},
   {"code": "EN3.1", "doc": "RH FACEPE"},
   {"code": "EN3.7", "doc": "Avaliadores externos e ad-hoc"},

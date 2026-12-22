@@ -35,7 +35,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		canvas:condicionadoPor fatoresCenarioTecnologico:FE3.OP1, fatoresCenarioSocialEducacional:FE4.OP2, fatoresCenarioEconomico:FE1.AM2, 
 		fatoresCenarioEconomico:FE1.AM3, fatoresCenarioTecnologico:FE3.AM1, fatoresCenarioSocialEducacional:FE4.AM1
 		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, 
-		entradasDadosSistemasPlataformas:EN2.4, entradasCapitalHumano:EN3.5, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.7
+		entradasDadosSistemasPlataformas:EN2.4, entradasCapitalHumano:EN3.5, entradasInstrumentosLegaisNormativos:EN5.1, entradasDadosSistemasPlataformas:EN2.5
 		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC5, atividadeChave:AC6, atividadeChave:AC7
 		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA5, saida:SA6, saida:SA7, saida:SA8, saida:SA9, saida:SA10, saida:SA11, saida:SA12
 		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.MP1, RE.MP2, RE.MP3, RE.LP1, RE.LP2

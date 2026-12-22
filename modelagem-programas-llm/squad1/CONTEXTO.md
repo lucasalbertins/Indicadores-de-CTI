@@ -21,7 +21,7 @@ O usuário nomeia as pastas de documentos como `PRnn. Nome` (não pela sigla, co
 
 | Pasta dos documentos | Programa | PR | Sigla da spec / pasta no src | Fase | Documentos usados |
 |---|---|---|---|---|---|
-| `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`), novo em 15/12 | **1. Gerado, com pendências** (`7c6ceff`). Pendências P58–P72 + G5 (a G3 foi resolvida em 21/12) | canvas e plano (v2) consolidados |
+| `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`), novo em 15/12 | **1. Gerado, com pendências** (`7c6ceff`). Pendências P58–P72 (a G3 foi resolvida em 21/12, e a G5 em 22/12) | canvas e plano (v2) consolidados |
 
 Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da geração (fase 1) ou da finalização (fase 4). No painel, as fases 1 a 3 aparecem como `pendente`.
 

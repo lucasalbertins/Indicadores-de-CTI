@@ -12,21 +12,23 @@ description <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasD
 		base:id "EN2.2"
 	]
 	instance EN2.3 : canvas:Entrada [
-		base:nome "Plataformas Tecnológicas"
+		base:nome "Outros sistemas de informações"
 		base:id "EN2.3"
 	]
 	instance EN2.4 : canvas:Entrada [
-		base:nome "Dados"
+		base:nome "Dados e informações"
 		base:id "EN2.4"
 	]
 	instance EN2.5 : canvas:Entrada [
-		base:nome "Desafios governamentais"
+		base:nome "Documentos, propostas e projetos dos proponentes"
 		base:id "EN2.5"
 	]
-	
-	//Falta validação
 	instance EN2.6 : canvas:Entrada [
-		base:nome "Sistemas de monitoramento dos espaços/projetos"
+		base:nome "Desafios governamentais"
 		base:id "EN2.6"
+	]
+	instance EN2.7 : canvas:Entrada [
+		base:nome "Sistema SISC&T do Ministério da Saúde"
+		base:id "EN2.7"
 	]
 }
