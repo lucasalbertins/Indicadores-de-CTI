@@ -27,18 +27,6 @@
  "linhas": [
   {
    "grupo": "Oportunidades (OP)",
-   "codigo_antigo": "FE5.OP2",
-   "texto_antigo": "Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade.",
-   "codigo_novo": "FE.OP2",
-   "texto_novo": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade",
-   "categoria": "Grupo 1 · Cenário econômico",
-   "marcas": [
-    "detalhe sai da linha"
-   ],
-   "justificativa": "Decisão de 21/12: pela explicação dada na call (fomento à inovação e à competitividade das empresas), o fator é a demanda do mercado por inovação."
-  },
-  {
-   "grupo": "Oportunidades (OP)",
    "codigo_antigo": "FE2.OP1",
    "texto_antigo": "Aprimoramento do arcabouço legal de inovação;",
    "codigo_novo": "FE.OP3",
@@ -48,6 +36,18 @@
     "mesmo item"
    ],
    "justificativa": "Mesmo fator: \"de inovação\" vira \"de CT&I\"."
+  },
+  {
+   "grupo": "Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP2",
+   "texto_antigo": "Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade.",
+   "codigo_novo": "FE.OP4",
+   "texto_novo": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I",
+   "categoria": "Grupo 2 · Cenário institucional/legal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "A tabela lista \"integração do fomento a atividades econômicas estratégicas\" entre os sinônimos do FE.OP4."
   },
   {
    "grupo": "Oportunidades (OP)",

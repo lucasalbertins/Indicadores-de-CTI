@@ -26,7 +26,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "C-PR28"
 		base:versao "V3"
 		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.5, parceirosEmpresas:PC4.3, parceirosAcademiaICTs:PC3.1, parceirosAgenciasFomento:PC2.3, parceirosAmbientesInovacao:PC5.9, parceirosEmpresas:PC4.7, parceirosAmbientesInovacao:PC5.2
-		canvas:condicionadoPor fatoresExternos:FE.OP2, fatoresExternos:FE.OP3, fatoresExternos:FE.OP5, fatoresExternos:FE.OP14, fatoresExternos:FE.AM2
+		canvas:condicionadoPor fatoresExternos:FE.OP3, fatoresExternos:FE.OP4, fatoresExternos:FE.OP5, fatoresExternos:FE.OP14, fatoresExternos:FE.AM2
 		// RESSALVA (P76): sem código Orçamento Federal (FNDCT via Finep): ligado ao EN1.7, criado para ela (P48).
 		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasCapitalHumano:EN3.1, entradasDadosSistemasPlataformas:EN2.1, entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.7, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5
 		// RESSALVA (P51): AC1 aproximado: Gestão de parcerias com entes públicos e privados.

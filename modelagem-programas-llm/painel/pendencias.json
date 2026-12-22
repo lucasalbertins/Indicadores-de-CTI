@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "squads": [
   {
    "id": "squad1",
@@ -523,7 +523,7 @@
    "situacao": "pendente",
    "canvas": true,
    "plano": true,
-   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas entrou inteiro: a FE5.OP2 passou ao FE.OP2 (P50, resolvida), e a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
+   "nota": "Novo na ontologia: PR28 (o número dos documentos, livre na ontologia), em programasEmpreendedorismoInovacao/Tecnova. O canvas entrou inteiro: a FE5.OP2 passou ao FE.OP4 (P50, resolvida), e a entrada sem código foi ligada ao EN1.7, criado para ela (P48, resolvida). O plano entrou inteiro (7 perguntas, 24 métricas), mas com alterações controladas da revisão ainda não aceitas e vários problemas de unidade (empresa × projeto) e de fórmula.",
    "sigla": "TECNOVA",
    "nome": "Tecnova",
    "pr": "PR28",
@@ -1651,7 +1651,7 @@
    "doc": "Canvas",
    "onde": "FE5.OP2",
    "problema": "\"Integração do fomento a atividades econômicas consideradas estratégicas para a sociedade\" não tem item claro na tabela de fatores externos. Ficou fora do .oml.",
-   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar. Decidido em 21/12/2026: pela explicação dada na call (fomento à inovação e à competitividade das empresas), o fator é o FE.OP2 Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade. Já está na versão [FE da tabela final] do canvas e no .oml.",
+   "acao": "Escolher o item da tabela (o mais próximo parece FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa) ou retirar. Decidido em 21/12/2026 e corrigido em 22/12/2026: o fator é o FE.OP4 Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I, cuja descrição na tabela já lista \"integração do fomento a atividades econômicas estratégicas\" entre os sinônimos (a primeira escolha, FE.OP2, não seguia a tabela). Já está na versão [FE da tabela final] do canvas e no .oml.",
    "quem": "Squad",
    "gravidade": "impede",
    "situacao": "resolvida"
