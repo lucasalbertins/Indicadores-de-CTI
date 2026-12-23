@@ -1,0 +1,1346 @@
+{
+ "pr": "PR14",
+ "nome": "Programa Pesquisa para o SUS: gestão compartilhada em saúde (PPSUS) – Pernambuco",
+ "nome_doc": "Programa Pesquisa para o SUS: gestão compartilhada em saúde (PPSUS) – Pernambuco",
+ "nome_programa": "PPSUS",
+ "pasta": "PPSUS",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "PPSUS-PE: fortalece a capacidade de pesquisa e desenvolvimento tecnológico em saúde em Pernambuco, para gerar conhecimentos e inovações que respondam aos problemas prioritários do SUS e melhorem a gestão e a atenção à saúde pública.",
+ "fonte_canvas": "squad1/PR14. PPSUS/Canvas da Estratégia – PPSUS versão final [padronizado] [FE atualizados].docx (versão final [padronizado], fatores externos atualizados).",
+ "fonte_plano": "squad1/PR14. PPSUS/Plano de Avaliação - PPSUS-PE versão final [padronizado].docx.",
+ "canvas_versao": "versão final [padronizado], fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC1.4",
+   "doc": "SES-PE"
+  },
+  {
+   "code": "PC1.14",
+   "doc": "Ministério da Saúde"
+  },
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC2.7",
+   "doc": "CNPq/MCTI"
+  },
+  {
+   "code": "PC3.1",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PC4.1",
+   "doc": "Empresas públicas que executem atividades de pesquisa"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"
+  },
+  {
+   "code": "FE.OP10",
+   "doc": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+  },
+  {
+   "code": "FE.OP18",
+   "local": "FE.OP18",
+   "doc": "Existência de polos de negócios setoriais e regionais no estado",
+   "pend": "P145",
+   "texto": "texto do documento: Existência de polos de negócios setoriais e regionais no estado."
+  },
+  {
+   "code": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual – FACEPE"
+  },
+  {
+   "code": "EN1.3",
+   "doc": "Orçamento estadual – SES-PE"
+  },
+  {
+   "code": "EN1.6",
+   "doc": "Orçamento federal - Ministério da Saúde"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP (FACEPE)"
+  },
+  {
+   "code": "EN2.5",
+   "doc": "Documentos, propostas e projetos dos proponentes"
+  },
+  {
+   "code": "EN2.7",
+   "doc": "Sistema SISC&T (Ministério da Saúde)"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.6",
+   "doc": "Comitê Gestor (do Programa)"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad hoc"
+  },
+  {
+   "code": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I (laboratórios de pesquisa, equipamentos técnicos, salas de treinamento, coworking, entre outras)"
+  },
+  {
+   "code": "EN5.2",
+   "doc": "Marco Legal Nacional de CT&I"
+  },
+  {
+   "code": "EN5.6",
+   "doc": "Convênios"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC5",
+   "local": "AC1",
+   "doc": "Articulação e negociação com os parceiros (FACEPE, CNPq e SES-PE)"
+  },
+  {
+   "code": "AC32",
+   "local": "AC2",
+   "doc": "Definição das prioridades de pesquisa em saúde a partir das demandas do SUS e da atenção à saúde do estado (parceiros FACEPE, SES-PE, CNPq e Ministério da Saúde)"
+  },
+  {
+   "code": "AC1",
+   "local": "AC3",
+   "doc": "Elaboração, pactuação, lançamento e divulgação do edital PPSUS-PE"
+  },
+  {
+   "code": "AC38",
+   "local": "AC4",
+   "doc": "Submissão eletrônica das propostas no SISC&T e no AgilFAP"
+  },
+  {
+   "code": "AC26",
+   "local": "AC5",
+   "doc": "Análise de enquadramento técnico, documental e institucional das propostas",
+   "pend": "P147",
+   "texto": "Análise de enquadramento técnico, documental e institucional das propostas ligado ao AC26 Submissão da proposta e análise de enquadramento técnico e documental (aproximação)."
+  },
+  {
+   "code": "AC33",
+   "local": "AC6",
+   "doc": "Avaliação de mérito técnico-científico por consultores ad hoc"
+  },
+  {
+   "code": "AC34",
+   "local": "AC7",
+   "doc": "Avaliação de mérito técnico e relevância socio sanitária pela comissão de especialistas"
+  },
+  {
+   "code": "AC35",
+   "local": "AC8",
+   "doc": "Homologação de resultado/processo seletivo pelo Comitê Gestor do PPSUS-PE"
+  },
+  {
+   "code": "AC27",
+   "local": "AC9",
+   "doc": "Contratação dos projetos aprovados por Termo de Outorga"
+  },
+  {
+   "code": "AC28",
+   "local": "AC10",
+   "doc": "Gestão financeira: desembolso dos recursos financeiros e implementação dos projetos"
+  },
+  {
+   "code": "AC29",
+   "local": "AC11",
+   "doc": "Acompanhamento técnico, monitoramento e avaliação da execução dos projetos"
+  },
+  {
+   "code": "AC31",
+   "local": "AC12",
+   "doc": "Avaliação de relatórios técnicos finais e da prestação de contas"
+  },
+  {
+   "code": "AC36",
+   "local": "AC13",
+   "doc": "Seminário de apresentação dos resultados finais"
+  },
+  {
+   "code": "AC37",
+   "local": "AC14",
+   "doc": "implementação de soluções tecnológicas e inovação no sistema de saúde"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA5",
+   "local": "SA1",
+   "doc": "Celebração do convênio com os parceiros (FACEPE, CNPq e SES-PE)"
+  },
+  {
+   "code": "SA41",
+   "local": "SA2",
+   "doc": "Prioridades temáticas de pesquisa em saúde definidas"
+  },
+  {
+   "code": "SA35",
+   "local": "SA3",
+   "doc": "Edital PPSUS-PE lançado e divulgado (chamada pública)"
+  },
+  {
+   "code": "SA42",
+   "local": "SA4",
+   "doc": "Resultado do enquadramento (propostas enquadradas e desenquadradas) publicado"
+  },
+  {
+   "code": "SA43",
+   "local": "SA5",
+   "doc": "Pareceres ad hoc emitidos"
+  },
+  {
+   "code": "SA44",
+   "local": "SA6",
+   "doc": "Pareceres do mérito técnico e relevância socio sanitária pelos especialistas"
+  },
+  {
+   "code": "SA45",
+   "local": "SA7",
+   "doc": "Resultado preliminar da análise e julgamento publicado"
+  },
+  {
+   "code": "SA36",
+   "local": "SA8",
+   "doc": "Resultado final homologado"
+  },
+  {
+   "code": "SA46",
+   "local": "SA9",
+   "doc": "Termos de Outorga assinados"
+  },
+  {
+   "code": "SA47",
+   "local": "SA10",
+   "doc": "Seminário Marco Zero com apresentação dos projetos aprovados à comunidade científica, equipe técnica da saúde e sociedade civil"
+  },
+  {
+   "code": "SA37",
+   "local": "SA11",
+   "doc": "Recursos financeiros aplicados e bolsas concedidas em projetos de CT&I na área da saúde conforme edital"
+  },
+  {
+   "code": "SA15",
+   "local": "SA12",
+   "doc": "Execução dos projetos de pesquisa de CT&I na área da saúde conforme edital"
+  },
+  {
+   "code": "SA40",
+   "local": "SA13",
+   "doc": "Relatórios técnicos parciais e finais e prestação de contas técnica e financeira aprovadas",
+   "pend": "P147",
+   "texto": "Relatórios técnicos parciais e finais e prestação de contas técnica e financeira aprovadas ligado ao SA40 Relatório final técnico e financeiro aprovado (aproximação)."
+  },
+  {
+   "code": "SA39",
+   "local": "SA14",
+   "doc": "Seminários parciais e final de produtos científicos, tecnológicos, metodológicos e/ou organizacionais gerados pelos projetos",
+   "pend": "P147",
+   "texto": "Seminários parciais e final de produtos científicos, tecnológicos, metodológicos e/ou organizacionais gerados pelos projetos ligado ao SA39 Projetos apresentados em eventos de avaliação (aproximação)."
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "doc": "Pesquisadores com doutorado"
+  },
+  {
+   "code": "PU1.7",
+   "tipo": "direto",
+   "doc": "Profissionais técnicos de instituições científicas, tecnológicas, educacionais e de saúde"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação stricto sensu"
+  },
+  {
+   "code": "PU1.13",
+   "tipo": "direto",
+   "doc": "Grupos de pesquisa"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "doc": "ICTs"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "direto",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU2.1",
+   "tipo": "direto",
+   "doc": "Servidores públicos, técnicos e gestores do SUS"
+  },
+  {
+   "code": "PU2.4",
+   "tipo": "direto",
+   "doc": "Hospitais, unidades de saúde e serviços públicos de saúde"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU2.3",
+   "tipo": "indireto",
+   "doc": "Órgãos dos governos municipais"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "doc": "Cidadãos e sociedade em geral",
+   "local": "PU.IN4.1",
+   "pend": "P144",
+   "texto": "PU.IN4.1 ligado ao PU5.1 (Cidadão e sociedade em geral)."
+  },
+  {
+   "code": "PU5.4",
+   "tipo": "indireto",
+   "doc": "Grupos sociais em situação de vulnerabilidade",
+   "local": "PU.IN4.4",
+   "pend": "P144",
+   "texto": "PU.IN4.4 ligado ao PU5.4 (Grupo sociais em situação de vulnerabilidade)."
+  }
+ ],
+ "og": "Fortalecer a capacidade de pesquisa e desenvolvimento tecnológico na área da saúde para gerar conhecimentos e inovações que respondam aos problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção à saúde pública",
+ "oe": {
+  "OB.ES1": "Apoiar o desenvolvimento científico no Ecossistema de CT&I da Saúde de Pernambuco",
+  "OB.ES2": "Fomentar o desenvolvimento de soluções tecnológicas e inovadoras nas áreas prioritárias da saúde pública do estado",
+  "OB.ES3": "Apoiar a formação e fixação de recursos humanos nas áreas prioritárias do SUS",
+  "OB.ES4": "Promover a inclusão de pessoa com deficiência (PCD) e a equidade de gênero e étnico-racial na ciência em saúde",
+  "OB.ES5": "Reduzir as desigualdades regionais em C&TI na área da saúde no contexto do Brasil",
+  "OB.ES6": "Estimular a aplicação dos resultados dos projetos na gestão e/ou atenção à saúde no SUS",
+  "OB.ES7": "Impulsionar a cooperação dos pesquisadores e grupos de pesquisa dentro e fora do estado",
+  "OB.ES8": "Reduzir as disparidades territoriais para a CT&I na área da saúde pública do estado, em especial, da RMR e com o interior"
+ },
+ "janelas": {
+  "curto": "(0 a 2 anos)",
+  "médio": "(2 a 3 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Fortalecimento dos grupos de pesquisa locais voltados para as áreas da saúde"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Ampliação do número de pesquisadores atuando em temas prioritários para o SUS em Pernambuco"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Ampliação da inclusão de PCD e da equidade de gênero e étnico-racial nos projetos de pesquisa na área da saúde"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Articulação e cooperação entre pesquisadores/grupos de pesquisa de diferentes instituições dentro e fora do estado"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Produção científica e tecnológica no contexto das áreas prioritária do SUS"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Tecnologias e inovações aplicáveis às áreas prioritárias da saúde pública"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Formação e fixação de profissionais qualificados no Ecossistema de CT&I da Saúde estadual"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Disseminação de conhecimentos técnicos e científico para gestores e profissionais da saúde pública do estado"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Incorporação de evidências científicas e novas tecnologias nos protocolos de gestão do SUS e na qualidade da atenção à saúde pública"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Redução de desigualdades regionais no Ecossistema de CT&I da Saúde, em especial de Pernambuco em relação ao Brasil"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "RELP2. Redução das disparidades territoriais para a CT&I na área da saúde pública no estado, em especial entre a RMR e o interior",
+   "pend": "P146",
+   "texto": "grafia do documento: None."
+  }
+ ],
+ "plano": {
+  "versao": "versão final [padronizado]",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução da demanda bruta (propostas/projetos submetidos) no PPSUS em Pernambuco?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1"
+    ],
+    "es": "Mensurar a evolução da quantidade de projetos submetidos no PPSUS em Pernambuco (demanda, potencial)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução do número de grupos de pesquisa locais apoiados pelo Programa?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1"
+    ],
+    "es": "Mensurar a evolução dos grupos de pesquisa apoiados através dos projetos contemplados pelo PPSUS",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução do volume de recursos investidos nos projetos apoiados pelo programa?",
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2"
+    ],
+    "es": "Mensurar a evolução dos grupos de pesquisa apoiados através dos recursos investidos nos projetos contemplados pelo PPSUS",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a produção científica gerada pelos pesquisadores (integrantes dos projetos) apoiados pelo Programa, até 2 anos após o encerramento do projeto?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2"
+    ],
+    "es": "Quantificar o resultado da produção científica gerada pelo Programa a partir dos projetos apoiados",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA5",
+    "nome": "Em que medida os projetos apoiados pelo PPSUS-PE geraram tecnologias e inovações aplicáveis ao contexto das áreas prioritária da saúde pública (em até 2 anos após o encerramento do projeto)?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2"
+    ],
+    "es": "Mensurar o desenvolvimento de tecnologias e inovação geradas a partir dos projetos financiados pelo PPSUS-PE, segundo categorias selecionadas (em anexo)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A identificação de uma solução gerada não significa sua imediata absorção pela rede de saúde pública"
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Quantos produtos de propriedade intelectual foram gerados a partir dos projetos apoiados pelo PPSUS-PE?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2"
+    ],
+    "es": "Mediar a quantidade de produtos com direito a propriedade intelectual gerada por meio dos projetos apoiados pelo PPSUS-PE sinaliza estágio de amadurecimento da tecnologia ou inovação desenvolvida",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA7",
+    "nome": "O programa conseguiu ampliar o número de pesquisadores e outros profissionais atuando em temas prioritários para o SUS em Pernambuco?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2"
+    ],
+    "es": "Medir o número de pesquisadores atuantes nas áreas prioritárias da saúde pública de Pernambuco",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "O indicador pode apontar um número técnico muito subestimado em relação ao total de pesquisadores existentes e atuantes no estado, pois existem outras fontes de recursos e fomento à pesquisa na área da saúde"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a taxa de formação de recursos humanos de alto nível a partir dos projetos e nas áreas prioritárias da saúde de Pernambuco?",
+    "re": [
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2"
+    ],
+    "es": "Medir a expansão de pesquisadores nas áreas prioritárias da saúde pública de Pernambuco",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA9",
+    "nome": "Qual a taxa de fixação de profissionais qualificados pelo PPSUS no Sistema de Atenção de Saúde de Pernambuco?",
+    "re": [
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA9.ME1"
+    ],
+    "es": "Mensurar a retenção de inteligência científica e técnica e a mitigação da \"fuga de cérebros\" no setor de saúde pública do estado",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "o cálculo das métricas depende do acesso aos microdados identificados (número do CPF dos integrantes dos projetos apoiados pelo Programa) da base da RAIS/CAGED (MTE) e Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS)"
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Como os critérios de inclusão social estão sendo aplicados no Programa?",
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2"
+    ],
+    "es": "Avaliar a eficácia dos critérios de diversidade social do programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Subnotificação ou erro na autodeclaração das proponentes"
+    ]
+   },
+   {
+    "code": "PA11",
+    "nome": "Qual a participação das mulheres nos projetos apoiados pelo Programa?",
+    "metricas": [],
+    "es": "Avaliar a eficácia dos critérios de equidade de gênero do programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "pend": [
+     {
+      "id": "P153",
+      "texto": "pergunta sem métrica com fonte (as métricas dela não têm fonte) no plano.",
+      "excluir": true
+     }
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Como os critérios de equidade étnico-racial estão sendo aplicados no Programa?",
+    "metricas": [
+     "PA12.ME1",
+     "PA12.ME2"
+    ],
+    "es": "Avaliar a eficácia dos critérios de equidade étnico-racial do Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Subnotificação ou erro na autodeclaração das proponentes"
+    ]
+   },
+   {
+    "code": "PA13",
+    "nome": "Em que medida o PPSUS contribuiu para ampliar a participação de Pernambuco em relação ao cenário nacional?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA13.ME1"
+    ],
+    "es": "Medir a capacidade de impulsionar a descentralização regional da pesquisa em saúde no âmbito nacional em favor do estado de Pernambuco",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "A redução de assimetrias depende de fatores estruturais mais amplos extrapolando o alcance isolado do PPSUS"
+    ]
+   },
+   {
+    "code": "PA14",
+    "nome": "Os conhecimentos técnicos e evidências científicas gerados foram efetivamente disseminados para gestores e profissionais do SUS?",
+    "re": [
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA14.ME1"
+    ],
+    "es": "Espera-se mapear a capacidade de difusão do conhecimento do Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O recebimento, a disseminação ou a disponibilidade do conhecimento não comprovam que a evidência foi compreendida ou considerada na tomada de decisão de forma permanente"
+    ]
+   },
+   {
+    "code": "PA15",
+    "nome": "Qual a taxa de incorporação efetiva das evidências científicas e tecnologias nos protocolos de gestão e atenção do SUS-PE após 2 anos de encerramento dos projetos?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA15.ME1"
+    ],
+    "es": "Espera-se comprovar os resultados de longo prazo do programa: a alteração e melhoria das práticas assistenciais e gerenciais do SUS local",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O ciclo de incorporação tecnológica em saúde é longo e sofre influência de fatores políticos, orçamentários e regulatórios"
+    ]
+   },
+   {
+    "code": "PA16",
+    "nome": "Em que medida o Programa contribuiu para ampliar a articulação e a cooperação entre pesquisadores e grupos de pesquisa dentro de Pernambuco?",
+    "metricas": [
+     "PA16.ME1",
+     "PA16.ME2"
+    ],
+    "es": "Identificar, quantificar e caracterizar a contribuição do PPSUS para a formação de redes de colaboração científica entre pesquisadores e grupos de pesquisa de instituições localizadas em Pernambuco",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA17",
+    "nome": "Em que medida o Programa contribuiu para ampliar a articulação e a cooperação entre pesquisadores e grupos de pesquisa de Pernambuco com outros estados?",
+    "metricas": [
+     "PA17.ME1",
+     "PA17.ME2"
+    ],
+    "es": "Identificar, quantificar e caracterizar a contribuição do PPSUS para a formação de redes de colaboração científica entre pesquisadores e grupos de pesquisa de instituições pernambucanas e de outros estados",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA18",
+    "nome": "Qual a participação dos projetos apoiados pelo Programa no interior de Pernambuco?",
+    "metricas": [
+     "PA18.ME1",
+     "PA18.ME2",
+     "PA18.ME3",
+     "PA18.ME4"
+    ],
+    "es": "Espera-se quantificar a participação de projetos e grupos de pesquisa de instituições localizadas no interior de Pernambuco, no PPSUS-PE",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Propostas Submetidas",
+    "descricao": "Quantidade de propostas/projetos de pesquisa submetidos no PPSUS em Pernambuco por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Quantidade Grupos de Pesquisa Apoiados",
+    "descricao": "Quantidade de projetos de pesquisa (grupos de pesquisa) apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Volume Recursos Aprovados",
+    "descricao": "Volume de recursos aprovados para os projetos apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P151",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Volume Recursos Executados",
+    "descricao": "Volume de recursos executados pelos projetos apoiados ao final de execução por edital/ano e eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P151",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Publicações Científicas Geradas",
+    "descricao": "Total anual e acumulado da produção científica resultante dos projetos (até 2 anos após o encerramento do projeto), por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "TCC Dissertações e Teses Geradas",
+    "descricao": "Total anual e acumulado de TCC, dissertações e teses defendidas resultantes dos projetos apoiados pelo Programa, até 2 anos após o encerramento do projeto, por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Tecnologias e inovações geradas",
+    "descricao": "Número de tecnologias e inovações (produtos, processos, serviços) geradas a partir dos projetos apoiados pelo PPSUS-PE, por edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE), segundo categorias selecionadas",
+    "fontes": [
+     "FI1.1",
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P149",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa de inovação por edital/ano",
+    "descricao": "número de projetos que geraram tecnologias e inovações (produto, processo e serviço) em relação ao total de projetos apoiados pelo programa por edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "TIₑ,ₓ,ᵣ = (PIₑ,ₓ,ᵣ / PTₑ,ₓ,ᵣ) × 100"
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Quantidade PI geradas",
+    "descricao": "Número de produtos de Propriedade Intelectual (PI) gerados pelos projetos apoiados pelo PPSUS-PE por tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, etc.), por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Taxa de PI geradas",
+    "descricao": "proporção de projetos que geraram produtos de Propriedade Intelectual (PI) por tipo da propriedade intelectual (patente, programa de computador, desenho industrial, marca, cultivares, partituras etc.) em relação ao total de projetos apoiados pelo PPSUS-PE, por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Pesquisadores Relacionados por Edital",
+    "descricao": "Número de integrantes dos projetos apoiados pelo Programa segundo a função/posição no projeto, desagregado por nacionalidade (brasileiro ou estrangeiro), edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Pesquisadores Relacionados Acumulado",
+    "descricao": "Número de integrantes dos projetos apoiados pelo Programa, segundo a qualificação técnica no projeto [pesquisador – coordenador e pesquisador - integrante, aluno e/ou técnico], acumulado por edital/ano, considerando diferentes CPF, eixos temático e desagregado por Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Quantidade Estudantes Pós-Graduação",
+    "descricao": "Número total de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Quantidade Estudantes Titulados",
+    "descricao": "Número de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa que foram titulados até 2 anos após o encerramento do projeto por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI3.1"
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Quantidade Total Integrantes",
+    "descricao": "Número total de integrantes dos projetos apoiados pelo Programa, por edital/ano e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P151",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Quantidade Projetos com PCD",
+    "descricao": "Número de projetos que contemplam PCD por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Taxa de Inclusão de PCD",
+    "descricao": "Número de projetos apoiados com integrantes PCD em relação ao total de projetos apoiados, por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Quantidade Projetos com Equidade Étnico-Racial",
+    "descricao": "Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA12.ME2",
+    "nome": "Taxa de Equidade Étnico-Racial",
+    "descricao": "Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas em relação ao total de projetos apoiados, por edital/ano e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Taxa Participação de Pernambuco no PPSUS Brasil",
+    "descricao": "número de projetos apoiados em Pernambuco em relação ao total de projetos apoiados no Brasil (somatório de todos os estados participantes do PPSUS), por edital/ano e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.12"
+    ]
+   },
+   {
+    "code": "PA14.ME1",
+    "nome": "Índice de Disseminação Técnica",
+    "descricao": "Quantidade de notas técnicas, cartilhas operacionais, workshops institucionais e capacitações executadas direcionadas ao corpo técnico do SUS, por edital/ano, e Região de Desenvolvimento do Estado (RDE)",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P150",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA15.ME1",
+    "nome": "Índice de Incorporação de Resultados",
+    "descricao": "Proporção resultados de projetos concluídos que se transformaram em insumos de novos protocolos clínicos, diretrizes terapêuticas ou rotinas administrativas homologadas pelo SUS até após 2 anos de encerramento dos projetos",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA16.ME1",
+    "nome": "Número instituição (IES, ICT, empresas e outras) localizadas em Pernambuco articuladas nos projetos",
+    "descricao": "Número instituição (IES, ICT, empresas e outras) localizadas em Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1",
+     "FI2.9",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P154",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA16.ME2",
+    "nome": "Taxa Articulação Intraestadual",
+    "descricao": "Percentual de projetos apoiados que envolveram mais de uma instituição (IES, ICT, empresas e outras) localizadas em Pernambuco em relação ao total de projetos apoiados, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1",
+     "FI2.9",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA17.ME1",
+    "nome": "Número instituição (IES, ICT, empresas e outras) localizadas FORA de Pernambuco articuladas nos",
+    "descricao": "Número instituição (IES, ICT, empresas e outras) localizadas FORA de Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e UF de origem",
+    "fontes": [
+     "FI2.1",
+     "FI2.9",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P154",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME2",
+    "nome": "Taxa Articulação Interestadual",
+    "descricao": "Percentual de projetos apoiados que envolveram pelo menos uma instituição de fora do estado, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1",
+     "FI2.9",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA18.ME1",
+    "nome": "Número de projeto apoiados pelo Programa total e por localização da instituição proponente, na RMR",
+    "descricao": "Número de projeto apoiados pelo Programa total e por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P154",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA18.ME2",
+    "nome": "Participação Projetos no Interior",
+    "descricao": "Percentual de projetos vinculados a instituições localizadas no interior do estado, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA18.ME3",
+    "nome": "Volume Recursos por Localização",
+    "descricao": "Volume de recursos financeiros alocados nos projetos por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA18.ME4",
+    "nome": "Participação Recursos no Interior",
+    "descricao": "Percentual do volume de recursos alocados em projetos no interior do estado, por edital/ano e eixo temático",
+    "fontes": [
+     "FI2.1"
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "PPSUS",
+  "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 11 pendências (2 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P144",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "Públicos PU.IN4.1 e PU.IN4.4",
+   "problema": "\"Cidadãos e sociedade em geral\" está como PU.IN4.1 e \"Grupos sociais em situação de vulnerabilidade\" como PU.IN4.4, mas no catálogo esses códigos são Parques Tecnológicos e ITEP. Os textos correspondem ao PU5.1 e ao PU5.4. O .oml ligou pelo texto.",
+   "acao": "Trocar os códigos para PU.IN5.1 e PU.IN5.4.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P145",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "FE.OP18",
+   "problema": "O Polo Médico foi classificado como FE.OP18 (Existência de polos de negócios setoriais e regionais no estado) na atualização dos fatores externos. A tabela final tirou \"projetos\" da descrição desse fator.",
+   "acao": "Confirmar a classificação ou indicar outro fator da tabela final.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P146",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.LP2",
+   "problema": "O resultado está escrito \"RELP2.\" (sem os pontos). O .oml usou RE.LP2.",
+   "acao": "Corrigir a grafia no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P147",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "AC5, SA13 e SA14",
+   "problema": "Três itens foram ligados por aproximação: AC5 Análise de enquadramento técnico, documental e institucional ao AC26 Submissão da proposta e análise de enquadramento; SA13 Relatórios técnicos parciais e finais e prestação de contas aprovadas ao SA40 Relatório final técnico e financeiro aprovado; SA14 Seminários parciais e final de produtos ao SA39 Projetos apresentados em eventos de avaliação.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P148",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA8.ME3 Taxa Formação RH Alto Nível; PA9.ME2 Integrantes com Vínculo Formal SUS; PA9.ME3 Taxa Fixação RH Qualificados; PA11.ME1 Taxa Participação de Mulheres. Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P149",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com numeração local",
+   "problema": "O plano usa numeração local de fontes (FI1, FI2 por métrica), anterior ao catálogo. O .oml ligou pelo texto: PA5.ME1: AgilFAP (FACEPE) = FI2.1.",
+   "acao": "Usar os códigos FI do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P150",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA14.ME1.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P151",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA3.ME1 (rotulada PA2.ME1); PA3.ME2 (rotulada PA2.ME1); PA9.ME1 (rotulada PA7.ME2).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P152",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas sem resultado",
+   "problema": "Perguntas sem resultado esperado associado (colchetes [PRnn.RE.xx]): PA3; PA10; PA11; PA12; PA16; PA17; PA18. Entraram sem a ligação.",
+   "acao": "Indicar o resultado de cada pergunta.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P153",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA11 sem métrica com fonte (as métricas dela não têm fonte). Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P154",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA16.ME1; PA17.ME1; PA18.ME1. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

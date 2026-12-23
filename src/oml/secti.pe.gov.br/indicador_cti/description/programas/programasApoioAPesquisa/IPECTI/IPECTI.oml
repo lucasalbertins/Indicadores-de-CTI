@@ -1,0 +1,267 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/IPECTI#> as IPECTI {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/PA_IPECTI#> as PA_IPECTI
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: squad1/PR18. IPECTI/Canvas da Estratégia – IPECTI versão final [padronizado] [FE atualizados].docx (versão final [padronizado], fatores externos atualizados).
+	instance CanvasPR18 : canvas:canvas [
+		base:nome "Canvas do Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)"
+		base:id "C-PR18"
+		base:versao "versão final [padronizado], fatores externos atualizados"
+		// RESSALVA (P155): PC3.6 texto do documento: ICT / NITs organizações sem fins lucrativos sociedade civil.
+		// RESSALVA (P155): C5.9 C5.9 ligado ao PC5.9 (Ambientes promotores de inovação de forma geral).
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosGoverno:PC1.10, parceirosGoverno:PC1.18, parceirosAgenciasFomento:PC2.1, parceirosAcademiaICTs:PC3.1, parceirosAcademiaICTs:PC3.6, parceirosEmpresas:PC4.1, parceirosEmpresas:PC4.2, parceirosEmpresas:PC4.6, parceirosAmbientesInovacao:PC5.9
+		canvas:condicionadoPor fatoresExternos:FE.OP1, fatoresExternos:FE.OP3, fatoresExternos:FE.OP6, fatoresExternos:FE.OP10, fatoresExternos:FE.OP19, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM13, fatoresExternos:FE.AM15, fatoresExternos:FE.AM16, fatoresExternos:FE.AM23, fatoresExternos:FE.AM28
+		// PENDENTE (P156): EN5.7 Estratégia Nacional de CT&I.
+		// PENDENTE (P156): EN5.8 Políticas nacionais de CT&I.
+		// PENDENTE (P156): EN5.9 Políticas nacionais transversais a CT&I.
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.6, entradasCapitalHumano:EN3.7, entradasInfraestruturaFisica:EN4.3, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2
+		// RESSALVA (P158): AC2 Análise de enquadramento Comissão Técnica da FACEPE ligado ao AC26 Submissão da proposta e análise de enquadramento técnico e documental (aproximação).
+		// PENDENTE (P159): AC3 Julgamento de mérito/impacto pela Comissão Avaliadora: fica fora (ver a pendência).
+		// RESSALVA (P158): AC4 Homologação dos resultados pela FACEPE e divulgação pública ligado ao AC35 Homologação do resultado/processo seletivo pelo Comitê Gestor (aproximação).
+		// PENDENTE (P159): AC6 Constituição e funcionamento do Comitê Gestor: fica fora (ver a pendência).
+		// RESSALVA (P158): AC8 Seminários de acompanhamento e avaliação ligado ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação).
+		// RESSALVA (P158): AC9 Avaliação final técnica (relatório final e metas) ligado ao AC17 Monitoramento e avaliação dos projetos (aproximação).
+		canvas:executa atividadeChave:AC1, atividadeChave:AC26, atividadeChave:AC35, atividadeChave:AC27, atividadeChave:AC29, atividadeChave:AC36, atividadeChave:AC17, atividadeChave:AC31, atividadeChave:AC7
+		// RESSALVA (P158): SA2 Pareceres técnico-científicos e atas de julgamento ligado ao SA43 Pareceres ad hoc emitidos (aproximação).
+		// PENDENTE (P159): SA5 Redes interinstitucionais de pesquisa estruturadas e em funcionamento: fica fora (ver a pendência).
+		canvas:geraSaidas saida:SA35, saida:SA43, saida:SA36, saida:SA46, saida:SA37, saida:SA2, saida:SA3, saida:SA40
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.LP1, RE.LP2
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6, OB.ES7, OB.ES8, OB.ES9, OB.ES10
+	]
+
+	instance PR18 : programa:programaCTI [
+		base:nome "IPECTI"
+		base:descricao "IPECTI: apoia redes interinstitucionais e multidisciplinares que integram grupos de excelência em pesquisa e inovação, por meio de projetos de alto impacto que consolidam competências e fazem avançar o conhecimento científico, tecnológico e de inovação em Pernambuco."
+		base:id "PR18"
+		programa:temCanvas CanvasPR18
+		programa:temPlanoAvaliacao PA_IPECTI:PAV1
+	]
+
+	// Relações IPECTI --> Público-alvo
+	relation instance PR18.direcionadoA.PU1.1 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.1
+		base:tipo "direto"
+	]
+	// RESSALVA (P155): PUDI1.2 PUDI1.2 ligado ao PU1.2 (Pesquisadores com doutorado).
+	relation instance PR18.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.7 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.7
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.11 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.11
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU1.15 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosAcademiaICTs:PU1.15
+		base:tipo "direto"
+	]
+	relation instance PR18.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU2.3 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosGovernoInstituicoesPublicas:PU2.3
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU3.1 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosEmpresasEmpreendedores:PU3.1
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU3.5 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosEmpresasEmpreendedores:PU3.5
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+	relation instance PR18.direcionadoA.PU5.4 : canvas:direcionadoA [
+		from CanvasPR18
+		to publicosSociedadeTerceiroSetor:PU5.4
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Apoiar atividades que integrem grupos de excelência em pesquisa e inovação para formação de redes interinstitucionais, de forma sinérgica e multidisciplinar, a partir do fomento à projeto de alto impacto para consolidação de competências e avanço do conhecimento científico, tecnológico e de inovação na área temáticas estratégicas prioritárias para Pernambuco e Brasil"
+		base:id "OB.GE - IPECTI"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Fomentar a formação de redes interinstitucionais e multidisciplinares de pesquisa e inovação (integração de grupos de pesquisa de excelência, de forma sinérgica e multidisciplinar)"
+		base:id "OB.ES1 - IPECTI"
+		canvas:buscaAtingir RE.CP1
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar o desenvolvimento de pesquisas na fronteira do conhecimento"
+		base:id "OB.ES2 - IPECTI"
+		canvas:buscaAtingir RE.MP1
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Promover inovação tecnológica frente aos desafios contemporâneos"
+		base:id "OB.ES3 - IPECTI"
+		canvas:buscaAtingir RE.MP2
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a transferência de conhecimentos e tecnologias para o governo, empresas, sociedade e/ou meios ambiente"
+		base:id "OB.ES4 - IPECTI"
+		canvas:buscaAtingir RE.MP3
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Contribuir para o aprimoramento de políticas públicas estaduais e nacionais vinculadas aos temas estratégicos para Pernambuco"
+		base:id "OB.ES5 - IPECTI"
+		canvas:buscaAtingir RE.MP4
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular a internacionalização da pesquisa pernambucana"
+		base:id "OB.ES6 - IPECTI"
+		canvas:buscaAtingir RE.LP1
+	]
+	instance OB.ES7 : canvas:ObjetivoEspecifico [
+		base:nome "Qualificar e formar recursos humanos de alto nível, retendo talentos em Pernambuco"
+		base:id "OB.ES7 - IPECTI"
+		canvas:buscaAtingir RE.CP2
+	]
+	instance OB.ES8 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a difusão científica e estratégias de extensão em temas prioritários para o estado"
+		base:id "OB.ES8 - IPECTI"
+		canvas:buscaAtingir RE.MP5
+	]
+	instance OB.ES9 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar a competitividade dos IPECTI (redes interinstitucionais e multidisciplinares de pesquisa e inovação) para captação de recursos em diferentes fontes nacionais e internacionais"
+		base:id "OB.ES9 - IPECTI"
+		canvas:buscaAtingir RE.LP2
+	]
+	instance OB.ES10 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar a redução das assimetrias territoriais e promover a inclusão étnico-racial e equidade de gênero no Sistema de CT&I de Pernambuco"
+		base:id "OB.ES10 - IPECTI"
+		canvas:buscaAtingir RE.CP3, RE.CP4, RE.CP5
+	]
+
+	// Resultados Esperados
+	// Curto Prazo durante a vigência do projeto (até 5 anos)
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Formação de redes interinstitucionais e multidisciplinares de pesquisa e inovação estabelecidas em Pernambuco em temas estratégicos para o estado"
+		base:id "RE.CP1 - IPECTI"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Formação de recursos humanos de alto nível em temas estratégicos para o estado"
+		base:id "RE.CP2 - IPECTI"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Redução das assimetrias territoriais da Sistema de CT&I de Pernambuco com maior participação do interior do estado"
+		base:id "RE.CP3 - IPECTI"
+		canvas:prazo "curto"
+	]
+	instance RE.CP4 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da diversidade étnico-racial nos projetos de pesquisa de Pernambuco"
+		base:id "RE.CP4 - IPECTI"
+		canvas:prazo "curto"
+	]
+	instance RE.CP5 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento da participação das mulheres nos projetos de pesquisa de Pernambuco"
+		base:id "RE.CP5 - IPECTI"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo até 2 anos após o encerramento do projeto (até 6 a 7 anos)
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da produção científica na fronteira do conhecimento"
+		base:id "RE.MP1 - IPECTI"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Desenvolvimento de soluções tecnológicas inovadoras alinhadas aos desafios contemporâneos"
+		base:id "RE.MP2 - IPECTI"
+		canvas:prazo "médio"
+	]
+	instance RE.MP3 : canvas:ResultadoEsperado [
+		base:nome "Evolução das transferências de conhecimento científico e desenvolvimento de produtos de base tecnológica para o governo, empresas, sociedade e/ou meios ambiente"
+		base:id "RE.MP3 - IPECTI"
+		canvas:prazo "médio"
+	]
+	instance RE.MP4 : canvas:ResultadoEsperado [
+		base:nome "Implementação de soluções tecnológicas inovadoras desenvolvidas pelos IPECTIs para o aprimoramento de políticas públicas estaduais e nacionais"
+		base:id "RE.MP4 - IPECTI"
+		canvas:prazo "médio"
+	]
+	instance RE.MP5 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da difusão científica e de ações de extensão para o governo, empresas, sociedade e/ou meios ambiente em temas prioritários para Pernambuco"
+		base:id "RE.MP5 - IPECTI"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo até 8 a 10 anos após o encerramento do projeto
+	// RESSALVA (P157): grafia do documento: RE.LP1.
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação da participação pernambucana em redes internacionais de pesquisa"
+		base:id "RE.LP1 - IPECTI"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Captação de recursos para ciência pernambucana em diferentes fontes nacionais e internacionais por meios dos IPECTIs"
+		base:id "RE.LP2 - IPECTI"
+		canvas:prazo "longo"
+	]
+}

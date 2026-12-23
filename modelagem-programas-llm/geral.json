@@ -5,10 +5,16 @@
    "nome": "Squad 1",
    "pasta": "squad1",
    "ordem": [
-    "SolanoTrindade"
+    "SolanoTrindade",
+    "PernambucanasInovadoras",
+    "PPSUS",
+    "IPECTI",
+    "CientistaArretado",
+    "LabMultiusuarios",
+    "APQUniversal"
    ],
    "programas": [],
-   "nota": "Primeiro programa recebido em 15/12/2026 (Solano Trindade); os demais documentos ainda vão chegar. Os documentos do Squad 1 não passaram pela revisão de padronização."
+   "nota": "Sete programas. Solano Trindade gerado em 15/12/2026; Pernambucanas Inovadoras, PPSUS, IPECTI, Cientista Arretado, Lab. Multiusuários e APQ Universal gerados em 23/12/2026, com os canvas de fatores externos atualizados pela equipe de modelagem e os planos da oficina. Os documentos do Squad 1 não passaram pela revisão de padronização."
   },
   {
    "id": "squad3",

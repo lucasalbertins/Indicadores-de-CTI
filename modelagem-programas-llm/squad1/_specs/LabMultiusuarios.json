@@ -1,0 +1,1679 @@
+{
+ "pr": "PR2",
+ "nome": "Programa de Apoio aos Laboratórios Multiusuários e Acervos Científicos",
+ "nome_doc": "Programa de Apoio aos Laboratórios Multiusuários e Acervos Científicos",
+ "nome_programa": "Lab. Multiusuários",
+ "pasta": "LabMultiusuarios",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "Lab. Multiusuários: incentiva e apoia a implantação, recuperação, conservação, manutenção e disponibilização de laboratórios multiusuários e acervos científicos em Pernambuco.",
+ "fonte_canvas": "squad1/PR2. Laboratórios Multiusuários/1. Canvas da Estratégia – Lab. Multiusuários (V5) homologado e padronizado [FE atualizados].docx (V5 (revisado em 24/09/2026), fatores externos atualizados).",
+ "fonte_plano": "squad1/PR2. Laboratórios Multiusuários/2. Plano de Avaliação - Laboratório Multiusuário e Acervos (V5) homologado e padronizado.docx.",
+ "canvas_versao": "V5 (revisado em 24/09/2026), fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC3.1",
+   "doc": "ICT em geral"
+  },
+  {
+   "code": "PC3.2",
+   "doc": "IES em geral"
+  },
+  {
+   "code": "PC3.6",
+   "doc": "ICT / NITs"
+  },
+  {
+   "code": "PC3.8",
+   "doc": "Laboratórios Multiusuários"
+  },
+  {
+   "code": "PC3.9",
+   "doc": "Acervos Científicos"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP1",
+   "doc": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I"
+  },
+  {
+   "code": "FE.OP3",
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
+  },
+  {
+   "code": "FE.OP6",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"
+  },
+  {
+   "code": "FE.OP17",
+   "doc": "Crescente interesse em parcerias envolvendo academia, governo, indústria e sociedade civil no estado"
+  },
+  {
+   "code": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM7",
+   "doc": "Variação cambial que encarece importações e despesas no exterior"
+  },
+  {
+   "code": "FE.AM16",
+   "doc": "Limitação da cota de importação nacional de equipamentos e insumos de pesquisa"
+  },
+  {
+   "code": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual – FACEPE"
+  },
+  {
+   "code": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceira e proponentes"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN2.5",
+   "doc": "Documentos, propostas e projetos dos proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.6",
+   "doc": "Comitê gestor"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Elaboração e lançamento do edital"
+  },
+  {
+   "code": "AC26",
+   "local": "AC2",
+   "doc": "Submissão das propostas no AgilFAP"
+  },
+  {
+   "local": "AC3",
+   "excluir": true,
+   "pend": "P178",
+   "texto": "Análise e julgamento das propostas: fica fora (ver a pendência)."
+  },
+  {
+   "code": "AC35",
+   "local": "AC4",
+   "doc": "Aprovação, homologação e divulgação das propostas aprovadas",
+   "pend": "P178",
+   "texto": "Aprovação, homologação e divulgação das propostas aprovadas ligado ao AC35 Homologação do resultado/processo seletivo pelo Comitê Gestor (aproximação)."
+  },
+  {
+   "code": "AC27",
+   "local": "AC5",
+   "doc": "Contratação dos projetos aprovados"
+  },
+  {
+   "code": "AC28",
+   "local": "AC6",
+   "doc": "Gestão de recursos financeiros",
+   "pend": "P178",
+   "texto": "Gestão de recursos financeiros ligado ao AC28 Desembolso de recursos (aproximação)."
+  },
+  {
+   "code": "AC29",
+   "local": "AC7",
+   "doc": "Monitoramento contínuo através de relatórios técnicos parciais, visitas in loco e seminários de acompanhamento"
+  },
+  {
+   "code": "AC31",
+   "local": "AC8",
+   "doc": "Avaliação final técnica e financeira com prestação de contas"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA35",
+   "local": "SA1",
+   "doc": "Edital lançado"
+  },
+  {
+   "local": "SA2",
+   "excluir": true,
+   "pend": "P179",
+   "texto": "Propostas submetidas no AgilFAP:: fica fora (ver a pendência)."
+  },
+  {
+   "code": "SA36",
+   "local": "SA3",
+   "doc": "Resultados publicados (projetos aprovados)"
+  },
+  {
+   "code": "SA46",
+   "local": "SA4",
+   "doc": "Termos de Outorga assinados"
+  },
+  {
+   "code": "SA37",
+   "local": "SA5",
+   "doc": "Recursos depositados na conta dos proponentes"
+  },
+  {
+   "code": "SA15",
+   "local": "SA6",
+   "doc": "Execução dos projetos"
+  },
+  {
+   "code": "SA38",
+   "local": "SA7",
+   "doc": "Relatórios técnicos parciais"
+  },
+  {
+   "code": "SA40",
+   "local": "SA8",
+   "doc": "Seminários, relatórios técnicos finais e prestações de contas financeiras aprovados",
+   "pend": "P178",
+   "texto": "Seminários, relatórios técnicos finais e prestações de contas financeiras aprovados ligado ao SA40 Relatório final técnico e financeiro aprovado (aproximação)."
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "doc": "Pesquisadores com doutorado"
+  },
+  {
+   "code": "PU1.6",
+   "tipo": "direto",
+   "doc": "Professores de pós-graduação"
+  },
+  {
+   "code": "PU1.7",
+   "tipo": "direto",
+   "doc": "Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação stricto sensu"
+  },
+  {
+   "code": "PU1.13",
+   "tipo": "direto",
+   "doc": "Grupos de Pesquisa"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU3.1",
+   "tipo": "direto",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "direto",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Incentivar e apoiar a implantação, recuperação, conservação, manutenção e disponibilização de laboratórios multiusuários e acervos científicos no estado de Pernambuco",
+ "oe": {
+  "OB.ES1": "Promover o avanço estadual em CT&I através da universalização do acesso aos laboratórios multiusuários e acervos científicos",
+  "OB.ES2": "Ampliar e diversificar os serviços prestados pelos laboratórios multiusuários e acervos científicos",
+  "OB.ES3": "Maximizar os benefícios das estruturas laboratoriais e acervos científicos",
+  "OB.ES4": "Estimular o uso compartilhado de equipamentos, laboratórios e acervos científicos com maior interação, integração, intercâmbio de conhecimento",
+  "OB.ES5": "Prover recursos para aquisição, manutenção e atualização de equipamentos especializados, assegurando a continuidade, o uso compartilhado e a sustentabilidade técnica da infraestrutura de pesquisa",
+  "OB.ES6": "Interiorizar a infraestrutura laboratorial e de acervos científicos",
+  "OB.ES7": "Apoiar a acreditação e certificação dos laboratórios em Pernambuco",
+  "OB.ES8": "Incentivar uma melhor gestão e sustentabilidade dos laboratórios multiusuários e acervos científicos",
+  "OB.ES9": "Apoiar a formação, capacitação de recursos humanos"
+ },
+ "janelas": {
+  "curto": "1 a 2 anos",
+  "médio": "3 a 5 anos",
+  "longo": "5 a 10 anos"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Infraestrutura de pesquisa ampliada a partir dos laboratórios multiusuários e acervos científicos recuperados, implantados, mantidos e operacionais em Pernambuco"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Aumento no acesso a serviços especializados a partir dos laboratórios multiusuários e acervos para os pernambucanos"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Aumento e diversificação dos serviços prestados pelos laboratórios multiusuários e acervos científicos"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Ampliação e diversificação dos equipamentos especializados para prestação de serviços e pesquisa"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Fortalecimento da pesquisa e serviços especializados no interior do estado"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "Planejamento e sustentabilidade financeira e da gestão dos laboratórios e acervos científicos"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES9"
+   ],
+   "nome": "Recursos humanos mais qualificado através do uso dos laboratórios multiusuários e acervos científicos apoiados"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES8",
+    "OB.ES7"
+   ],
+   "nome": "Maior número de laboratórios multiusuários de Pernambuco com sistemas de gestão da qualidade implementados e certificados, promovendo maior confiabilidade, rastreabilidade e reconhecimento técnico-científico dos serviços",
+   "pend": "P177",
+   "texto": "grafia do documento: RE.MP4."
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Ampliação das redes, parcerias e alianças estratégicas entre instituições a partir dos laboratórios multiusuários e acervos científicos"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Geração de novos conhecimentos e inovações através do uso maximizado das estruturas e equipamentos apoiados"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Aumento da produção científica e tecnológica a partir dos laboratórios multiusuários apoiados e acervos científicos"
+  }
+ ],
+ "plano": {
+  "versao": "V5",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução do número de Laboratórios Multiusuários apoiados pelo Programa em Pernambuco por edital?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1"
+    ],
+    "es": "Identificar e quantificar de Laboratórios Multiusuários apoiados no estado de Pernambuco por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução da participação dos Laboratórios Multiusuários apoiados pelo Programa no total de Laboratórios Multiusuários existentes em Pernambuco por edital?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Identificar a participação dos Laboratórios Multiusuários apoiados em relação ao total de Laboratórios Multiusuários existentes no estado por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "A PNIPE pode não dispor do universo dos Laboratórios Multiusuários e Acervos Científicos, pois alguns laboratórios/acervos existentes podem não se encontrar cadastrados na PNIPE, o que pode comprometer o resultado da análise. Inclusive, as ICT privadas que não tem obrigação de cadastrar seus laboratórios no PNIPE/MCTI"
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução no número de Acervos Científicos apoiados pelo Programa em Pernambuco por edital?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Identificar e quantificar de Acervos Científicos apoiados no estado de Pernambuco por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a evolução da participação dos Acervos Científicos apoiados pelo Programa no total Acervos Científicos existentes de Pernambuco por edital?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3"
+    ],
+    "es": "Identificar a participação dos Acervos Científicos apoiados pelo Programa em relação ao total de Acervos Científicos existentes no estado por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "A PNIPE pode não dispor do universo dos Laboratórios Multiusuários e Acervos Científicos, pois alguns laboratórios/acervos existentes podem não se encontrar cadastrados na PNIPE, o que pode comprometer o resultado da análise. Acrescenta-se o fato da PNIPE não possuir a classificação de “acervo científico” pré-definida na base de dados, o que requer um esforço maior de identificação dos mesmos a partir da análise das informações existentes na Plataforma pelo analista"
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução do número de usuários segundo o tipo e categoria de usuário (pesquisadores, empresas, outros) atendidos pelos Laboratórios Multiusuários apoiados por edital?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3"
+    ],
+    "es": "Identificar e quantificar o número de usuários dos Laboratórios Multiusuários apoiados pelo programa segundo tipo e categoria, por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam mensurar os usuários dos Laboratórios Multiusuários anteriormente ao início do projeto, assim essa métrica poderá ser subestimada"
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução do número de usuários segundo o tipo e categoria de usuário (pesquisadores, empresas, outros) atendidos pelos Acervos Científicos apoiados por edital?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3"
+    ],
+    "es": "Identificar e quantificar o número de usuários dos Laboratórios Multiusuários apoiados pelo programa segundo tipo e categoria, por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam mensurar os usuários dos Acervos Científicos anteriormente ao início do projeto, assim essa métrica poderá ser subestimada"
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a evolução da quantidade dos serviços prestados pelos Laboratórios Multiusuários apoiados pelo Programa?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME2",
+     "PA7.ME3",
+     "PA7.ME4"
+    ],
+    "es": "Identificar e quantificar o volume e o crescimento de serviços prestados pelos Laboratórios Multiusuários apoiados por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam mensurar o volume dos serviços prestados pelos Laboratórios Multiusuários anteriormente ao início do projeto, assim essa métrica poderá ser subestimada"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a evolução da quantidade dos serviços prestados pelos Acervos Científicos apoiados pelo Programa?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2",
+     "PA8.ME3",
+     "PA8.ME4"
+    ],
+    "es": "Identificar e quantificar a evolução do volume e o crescimento de serviços prestados pelos Acervos Científicos apoiados por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam mensurar o volume de serviços prestados pelos e Acervos Científicos anteriormente ao início do projeto, assim essa métrica poderá ser subestimada"
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Qual a evolução da diversidade dos serviços prestados pelos Laboratórios Multiusuários apoiados?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2",
+     "PA9.ME3",
+     "PA9.ME4"
+    ],
+    "es": "Identificar e quantificar a evolução do número de tipos de serviços prestados pelos Laboratórios Multiusuários apoiados por edital/ano",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual a evolução da diversidade dos serviços prestados pelos Acervos Científicos apoiados?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2",
+     "PA10.ME3",
+     "PA10.ME4"
+    ],
+    "es": "Identificar e quantificar a evolução do número de tipos de serviços prestados pelos Acervos Científicos apoiados por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA11",
+    "nome": "Em que medida os Laboratórios Multiusuários e Acervos Científicos apoiados contribuem para a evolução da publicação científica em Pernambuco?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA11.ME1",
+     "PA11.ME2"
+    ],
+    "es": "Identificar e quantificar o número de pesquisas e resultados de pesquisas na forma de publicação científica desenvolvidas com o suporte dos serviços prestados pelos Laboratórios Multiusuários e Acervos Científicos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A análise identifica correlação, mas não garante a causalidade direta entre a utilização dos laboratórios multiusuários e acervos científicos e a produção científica dos pesquisadores no período de referência de análise dos projetos, pois existem outros fatores que influenciam a produção científica"
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Em que medida os Laboratórios Multiusuários e Acervos Científicos apoiados contribuem para o desenvolvimento de tecnologias e inovações (produtos e processos) em Pernambuco?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA12.ME1"
+    ],
+    "es": "Identificar e quantificar a contribuição dos Laboratórios Multiusuários e Acervos Científicos apoiados no desenvolvimento de tecnologias e inovações (produtos e processos) e tipo",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam identificar e mensurar o desenvolvimento de tecnologias e inovações a partir da utilização dos Laboratórios Multiusuários e Acervos Científicos apoiados, assim essa métrica pode ser subestimada"
+    ]
+   },
+   {
+    "code": "PA13",
+    "nome": "Em que medida os Laboratórios Multiusuários e Acervos Científicos apoiados contribuem para a evolução do pedido de propriedades intelectual (patente)?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA13.ME1",
+     "PA13.ME2",
+     "PA13.ME3",
+     "PA13.ME4"
+    ],
+    "es": "Identificar e quantificar a capacidade de contribuição dos Laboratórios Multiusuários e Acervos Científicos nos pedido de propriedades intelectual (patente)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam identificar e mensurar os pedidos de patentes derivados da utilização dos Laboratórios Multiusuários e Acervos Científicos apoiados, assim essa métrica pode ser subestimada"
+    ]
+   },
+   {
+    "code": "PA14",
+    "nome": "Qual a evolução das parcerias formais entre os principais atores do Sistema Pernambucano de Inovação (governo, academia, empresa, API e sociedade) estabelecidas a partir dos Laboratórios Multiusuários e Acervos Científicos apoiados?",
+    "re": [
+     "RE.MP5"
+    ],
+    "metricas": [
+     "PA14.ME1",
+     "PA14.ME2"
+    ],
+    "es": "Identificar e quantificar a contribuição dos Laboratórios Multiusuários e Acervos Científicos na realização de acordos multi-institucionais",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Talvez o AgilFap não contenha todos os dados necessários para responder a essa pergunta. A articulação para as parcerias institucionais poderão iniciar na vigência do contrato, mas serem efetivamente formalizadas após finalização do projeto"
+    ]
+   },
+   {
+    "code": "PA15",
+    "nome": "Qual a evolução do número de equipamentos especializados em condições operacionais nos Laboratórios Multiusuários apoiados?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA15.ME1",
+     "PA15.ME2"
+    ],
+    "es": "Identificar e quantificar a disponibilidade de equipamentos especializados em operação nos Laboratórios Multiusuários",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Há sempre riscos envolvidos na pesquisa primária junto aos coordenadores que podem não fornecer todos os dados necessários para o cálculo das métricas"
+    ]
+   },
+   {
+    "code": "PA16",
+    "nome": "Qual a evolução do número de Laboratórios Multiusuários e Acervos Científicos apoiados no interior do estado vs. RMR por edital?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA16.ME1",
+     "PA16.ME2"
+    ],
+    "es": "Mensurar a interiorização dos Laboratórios Multiusuários apoiados pelo Programa por edital",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA17",
+    "nome": "Qual a proporção de investimentos alocados para Laboratórios Multiusuários e Acervos Científicos no interior vs. RMR por edital?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA17.ME1",
+     "PA17.ME2"
+    ],
+    "es": "Verificar a distribuição regional dos investimentos alocados nos Laboratórios Multiusuários e Acervos Científicos apoiados pelo Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA18",
+    "nome": "Como evoluiu a participação de usuários dos Laboratórios Multiusuários e Acervos Científicos do interior após a implementação do Programa?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA18.ME1",
+     "PA18.ME2",
+     "PA18.ME3"
+    ],
+    "es": ": verificar o número usuários atendidos do interior do estado nos Laboratórios Multiusuários após políticas de acesso subsidiado",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os coordenadores dos projetos talvez não consigam mensurar os usuários dos Acervos Científicos anteriormente ao início do projeto, assim essa métrica poderá ser subestimada"
+    ]
+   },
+   {
+    "code": "PA19",
+    "nome": "Qual a proporção de Laboratórios Multiusuários apoiados que implementaram sistemas de gestão da qualidade certificados (ex.: ISO/IEC 17025 ou equivalentes) dos serviços laboratoriais em Pernambuco?",
+    "re": [
+     "RE.MP4"
+    ],
+    "metricas": [
+     "PA19.ME1",
+     "PA19.ME2",
+     "PA19.ME3"
+    ],
+    "es": ": verificar a implementação de sistemas de gestão da qualidade nos Laboratórios Multiusuários apoiados",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA20",
+    "nome": "Qual a evolução do percentual de Laboratórios Multiusuários com planos de sustentabilidade financeira implementados?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA20.ME1",
+     "PA20.ME2",
+     "PA20.ME3"
+    ],
+    "es": "Verificar a sustentabilidade financeira dos Laboratórios Multiusuários apoiados",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA21",
+    "nome": "Qual a evolução do número de Laboratórios Multiusuários e Acervos Científicos apoiados que oferecem capacitação/treinamento por edital?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA21.ME1",
+     "PA21.ME2",
+     "PA21.ME3"
+    ],
+    "es": "Verificar a articulação dos Laboratórios Multiusuários apoiados com a formação de recursos humanos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA22",
+    "nome": "Qual a evolução do número de Programas de Pós-graduação (PPG) relacionados com Laboratórios Multiusuários e Acervos Científicos?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA22.ME1",
+     "PA22.ME2",
+     "PA22.ME3",
+     "PA22.ME4",
+     "PA22.ME5"
+    ],
+    "es": "Verificar a articulação dos Laboratórios Multiusuários e Acervos Científicos apoiados com PPGs do estado",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos Laboratórios Multiusuários e Acervos Científicos apoiados"
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Laboratórios Multiusuários apoiados",
+    "descricao": "somatório do número de Laboratórios Multiusuários apoiados pelo Programa no estado, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P181",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Laboratórios Multiusuários apoiados",
+    "descricao": "somatório do número de Laboratórios Multiusuários apoiados pelo Programa no estado, por edital/ano",
+    "fontes": [
+     "FI4.1"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Total de Laboratórios Multiusuários no Estado",
+    "descricao": "somatório do número de Laboratórios Multiusuários existentes no estado cadastrados na PNIPE/MCTI, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Contribuição do programa para o ecossistema de Laboratórios Multiusuários do Estado",
+    "descricao": "participação percentual de Laboratórios Multiusuários apoiados pelo Programa em relação ao total de Laboratórios Multiusuários existentes em Pernambuco, por edital/ano",
+    "fontes": [
+     "FI2.1",
+     "FI4.1"
+    ],
+    "formula": "t⟧ = ano de referência do resultado do edital"
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Acervos Científicos apoiados",
+    "descricao": "somatório do número de Acervos Científicos apoiados pelo Programa, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Acervos Científicos apoiados",
+    "descricao": "somatório do número de Acervos Científicos apoiados pelo Programa, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Total de Acervos Científicos no Estado",
+    "descricao": "somatório do número de Acervos Científicos existentes em Pernambuco cadastrados na PNIPE/CNPq, por edital/ano",
+    "fontes": [
+     "FI4.1"
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Contribuição do Programa para o ecossistema de Acervos Científicos do Estado",
+    "descricao": "participação percentual dos Acervos Científicos apoiados pelo Programa em relação ao total de Acervos Científicos existentes no estado, por edital/ano",
+    "fontes": [
+     "FI2.1",
+     "FI4.1"
+    ],
+    "formula": "∑LTPE_e⟧= Somatório do número total de Acervos Científicos existentes em Pernambuco cadastrados na Plataforma Nacional de Infraestrutura de Pesquisa (PNIPE/MCTI) por edital/ano ⟦(t)⟧",
+    "pend": [
+     {
+      "id": "P181",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Número de usuários atendidos pelos Laboratórios Multiusuários apoiados antes da execução do projeto, por edital ano",
+    "descricao": "somatório do número de usuários atendido nos Laboratórios Multiusuários apoiados nos 12 meses anteriores à assinatura do contrato, por edital/ano (somatório dos diferentes CPF e CNPJ)",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Número de usuários atendido nos Laboratórios Multiusuários apoiados após 12 meses da execução do projeto, por edital/ano, categoria e tipo de usuários",
+    "descricao": "somatório do número de usuários atendido nos Laboratórios Multiusuários apoiados após 12 meses da assinatura do contrato, por edital/ano, categorias e tipos de usuários",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Número de usuários atendido nos Laboratórios Multiusuários apoiados ao final do contrato, por edital/ano, categorias e tipos de usuários",
+    "descricao": "somatório do número de usuários atendido nos Laboratórios Multiusuários apoiados no segundo ano de execução do projeto (entre os meses 13 e 24 da assinatura do contrato), por edital/ano, categorias e tipos de usuários",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Número total de usuários atendido pelos Acervos Científicos apoiados antes da execução do projeto",
+    "descricao": "somatório do número de usuários atendido nos Acervos Científicos apoiados nos 12 meses anteriores à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Número de usuários atendido pelos Acervos Científicos apoiados após 12 meses da execução do projeto, por edital/ano, categorias e tipos de usuários",
+    "descricao": "somatório do número de usuários atendido nos Acervos Científicos apoiados após 12 meses da assinatura do contrato, por edital/ano, categorias e tipos de usuários",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Número de usuários atendido nos Acervos Científicos apoiados ao final da execução do projeto, por edital/ano, categorias e tipos de usuários",
+    "descricao": "somatório do número de usuários atendido nos Acervos Científicos apoiados no segundo ano de execução do projeto (entre os meses 13 e 24 da assinatura do contrato), por edital/ano, categorias e tipos de usuários",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Volume de serviços prestados pelos Laboratórios Multiusuários apoiados antes da execução do projeto, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Laboratórios Multiusuários apoiados nos 12 meses anteriores à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA7.ME2",
+    "nome": "Volume de serviços prestados pelos Laboratórios Multiusuários apoiados após 12 meses da execução do projeto, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Laboratórios Multiusuários apoiados nos 12 primeiros meses após à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Volume de serviços prestados pelos Laboratórios Multiusuários apoiados ao final da execução do projeto, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Laboratórios Multiusuários apoiados no segundo ano de execução do projeto, entre o 13º e 24º mês da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA7.ME4",
+    "nome": "Crescimento do volume de serviços prestados pelos Laboratórios Multiusuários apoiados",
+    "descricao": "taxa de crescimento anual do volume de serviços prestados após a execução do projeto, por edital/ano. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses"
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Volume de serviços prestados pelos Acervos Científicos apoiados antes da execução do projeto, nos 12 meses anteriores à assinatura do contrato, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Acervos Científicos apoiados nos 12 meses anteriores à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Volume de serviços prestados pelos Acervos Científicos apoiados após 12 meses da execução do projeto, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Acervos Científicos apoiados após 12 meses da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA8.ME3",
+    "nome": "Volume de serviços prestados pelos Acervos Científicos apoiados ao final da execução do projeto, por edital/ano",
+    "descricao": "somatório dos serviços especializados prestados pelos Acervos Científicos apoiados no segundo ano de execução do projeto, entre o 13º e 24º mês da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA8.ME4",
+    "nome": "Crescimento do volume de serviços prestados pelos Acervos Científicos apoiados",
+    "descricao": "taxa de crescimento anual do volume de serviços prestados após a execução do projeto, por edital/ano. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses da assinatura do contrato"
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Tipos de serviços especializados prestados pelos Laboratórios Multiusuários apoiados antes da execução do projeto, por edital/ano",
+    "descricao": "somatório dos diferentes tipos de serviços especializados prestados pelos Laboratórios Multiusuários apoiados antes da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Tipos de serviços prestados pelos Laboratórios Multiusuários apoiados após a execução do projeto, por edital/ano",
+    "descricao": "somatório dos tipos serviços especializados prestados pelos Laboratórios Multiusuários apoiados 12 meses após à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA9.ME3",
+    "nome": "Tipos de serviços prestados pelos Laboratórios Multiusuários apoiados ao final da execução do projeto, por edital/ano",
+    "descricao": "somatório dos tipos de serviços especializados prestados pelos Laboratórios Multiusuários apoiados após 24 meses da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA9.ME4",
+    "nome": "Taxa de Crescimento anual dos tipos de serviços prestados pelos Laboratórios Multiusuários apoiados por edital/ano",
+    "descricao": "taxa de crescimento anual do número de tipos de serviços prestados pelos Laboratórios Multiusuários apoiados após a execução do projeto, por edital/ano. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses",
+    "pend": [
+     {
+      "id": "P181",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Tipos de serviços especializados prestados pelos Acervos Científicos apoiados antes da execução do projeto, por edital/ano",
+    "descricao": "somatório dos diferentes tipos de serviços especializados prestados pelos Acervos Científicos apoiados antes da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Tipos de serviços prestados pelos Acervos Científicos apoiados após a execução do projeto, por edital/ano",
+    "descricao": "somatório dos tipos serviços especializados prestados pelos Acervos Científicos apoiados 12 meses após à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA10.ME3",
+    "nome": "Tipos de serviços prestados pelos Acervos Científicos apoiados ao final da execução do projeto, por edital/ano",
+    "descricao": "somatório dos tipos de serviços especializados prestados pelos Acervos Científicos apoiados após 24 meses da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P182",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME4",
+    "nome": "Taxa de Crescimento anual dos tipos de serviços prestados pelos Acervos Científicos apoiados por edital/ano",
+    "descricao": "taxa de crescimento anual do número de tipos de serviços prestados pelos Acervos Científicos apoiados após a execução do projeto, por edital/ano. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses",
+    "pend": [
+     {
+      "id": "P181",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA11.ME1",
+    "nome": "Número de pesquisas por pesquisadores/usuários desenvolvidas com o suporte dos serviços prestados",
+    "descricao": "Número de pesquisas por pesquisadores/usuários desenvolvidas com o suporte dos serviços prestados pelos Laboratórios Multiusuários e Acervos Científicos apoiados pelo Programa, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA11.ME2",
+    "nome": "Produção Científica derivada diretamente da utilização dos Laboratórios Multiusuários e Acervos Científicos",
+    "descricao": "Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos, e mais dissertações e teses defendidas, pelos pesquisadores/usuários que utilizaram as infraestruturas dos Laboratórios Multiusuários e Acervos Científicos, durante a vigência do projeto e até 2 anos após o encerramento do projeto",
+    "fontes": [
+     "FI1.1",
+     "FI3.1",
+     "FI3.2",
+     "FI3.3"
+    ]
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Número de soluções tecnológicas e inovações geradas a partir da utilização dos Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "Contagem de soluções tecnológicas desenvolvidas a partir da utilização dos serviços prestados pelos Laboratórios Multiusuários e Acervos Científicos, por categoria de inovação (produto ou processo), tipo e edital/ano",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13.ME2",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados que contribuíram com pedido de",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados que contribuíram com pedido de propriedades intelectual (patente), por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13.ME3",
+    "nome": "Taxa de participação dos Laboratórios Multiusuários e Acervos Científicos apoiados na geração de propriedade intelectual (patentes)",
+    "descricao": "Participação percentual do somatório dos Laboratórios Multiusuários e Acervos Científicos apoiados que relacionaram apoio nos pedidos de propriedades intelectual em relação ao total de Laboratórios Multiusuários e Acervos Científicos apoiados. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "∑LACT_e⟧= Total dos Laboratórios Multiusuários e Acervos Científicos apoiados pelo Programa, por edital/ano ⟦e⟧"
+   },
+   {
+    "code": "PA13.ME4",
+    "nome": "Número de pedidos de patentes registrados a partir do uso direto dos Laboratórios Multiusuários e",
+    "descricao": "Número de pedidos de patentes registrados a partir do uso direto dos Laboratórios Multiusuários e Acervos Científicos apoiados, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA14.ME1",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados com acordos",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados com acordos multi-institucionais firmados, antes da execução do projeto, por tipo de instituição parceira, edital/ano",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA14.ME2",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados com acordos",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados com acordos multi-institucionais firmados, durante ou após a execução do projeto, por tipo de instituição parceira, por edital/ano",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA15.ME1",
+    "nome": "Número de equipamentos especializados",
+    "descricao": "Número de equipamentos especializados segundo condições operacionais nos Laboratórios Multiusuários apoiados, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA15.ME2",
+    "nome": "Índice de disponibilidade técnica dos equipamentos",
+    "descricao": "número de equipamentos em operação em relação ao total de equipamentos existente nos Laboratórios Multiusuários apoiado, por edital/ano. Valores expressos em percentual (%)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "∑ET_e⟧= Somatório do número total de equipamentos existentes nos Laboratórios Multiusuários apoiados, por edital/ano e"
+   },
+   {
+    "code": "PA16.ME1",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados segundo o município de localização, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA16.ME2",
+    "nome": "Taxa de interiorização dos Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "taxa de participação percentual dos Laboratórios Multiusuários e Acervos Científicos apoiados no interior do estado (municípios fora da RMR) em relação ao total de Laboratórios Multiusuários e Acervos Científicos apoiados no estado, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "LACT_e⟧= Número total de Laboratórios Multiusuários e Acervos Científicos apoiados no estado pelo Programa, por edital/ano ⟦e⟧"
+   },
+   {
+    "code": "PA17.ME1",
+    "nome": "Volume de recursos financeiros alocados nos Laboratórios Multiusuários e Acervos Científicos",
+    "descricao": "Volume de recursos financeiros alocados nos Laboratórios Multiusuários e Acervos Científicos segundo o município de localização, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME2",
+    "nome": "Taxa de interiorização dos recursos",
+    "descricao": "taxa de participação percentual do volume de recursos financeiros alocados nos Laboratórios Multiusuários e Acervos Científicos localizados no interior do estado (municípios fora da RMR) em relação ao total no estado, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "∑VRFT_e⟧= Somatório do volume de recursos financeiros alocados nos Laboratórios Multiusuários e Acervos Científicos apoiados no total do estado, por edital/ano ⟦e"
+   },
+   {
+    "code": "PA18.ME1",
+    "nome": "Número de usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, antes da execução do projeto, por edital/ano",
+    "descricao": "somatório dos usuários dos Laboratórios Multiusuários e Acervos Científicos apoiados nos 12 meses anteriores à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA18.ME2",
+    "nome": "Número de usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, no primeiro ano da execução do projeto, por edital/ano",
+    "descricao": "somatório dos usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, nos 12 primeiros meses após à assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA18.ME3",
+    "nome": "Número de usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, ao final da execução do projeto, por edital/ano",
+    "descricao": "somatório dos usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, entre o 13º e 24º mês da assinatura do contrato, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses",
+    "pend": [
+     {
+      "id": "P182",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA19.ME1",
+    "nome": "Número total de Laboratórios Multiusuários apoiados",
+    "descricao": "Número total de Laboratórios Multiusuários apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA19.ME2",
+    "nome": "Número de Laboratórios Multiusuários com sistemas de gestão da qualidade implementado com",
+    "descricao": "Número de Laboratórios Multiusuários com sistemas de gestão da qualidade implementado com certificação ISO/IEC 17025 e outras certificações específicas, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA19.ME3",
+    "nome": "Taxa de gestão da qualidade",
+    "descricao": "Taxa de participação percentual de Laboratórios Multiusuários apoiados com certificado de gestão de qualidade em relação ao total de Laboratórios Multiusuários apoiados, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "∑LT_e⟧= Somatório do número total de Laboratórios Multiusuários apoiados, por edital/ano ⟦e⟧"
+   },
+   {
+    "code": "PA20.ME1",
+    "nome": "Número total de Laboratórios Multiusuários apoiados",
+    "descricao": "Número total de Laboratórios Multiusuários apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA20.ME2",
+    "nome": "Número de Laboratórios Multiusuários apoiados com planos de sustentabilidade financeira",
+    "descricao": "Número de Laboratórios Multiusuários apoiados com planos de sustentabilidade financeira implementados, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA20.ME3",
+    "nome": "Taxa de implementação de planos de sustentabilidade dos Laboratórios Multiusuários",
+    "descricao": "Taxa de participação percentual de Laboratórios Multiusuários com planos de sustentabilidade financeira implementados em relação ao total de Laboratórios Multiusuários apoiados, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "∑LT_e⟧= Somatório do número total de Laboratórios Multiusuários apoiados pelo Programa no edital/ano ⟦e⟧",
+    "pend": [
+     {
+      "id": "P183",
+      "texto": "no plano está como PA20.ME2, código repetido; o .oml usou PA20.ME3.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA21.ME1",
+    "nome": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA21.ME2",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados que oferecem programas de",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos apoiados que oferecem programas de capacitação/treinamento aos seus usuários, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA21.ME3",
+    "nome": "Taxa de contribuição para capacitação ou treinamento dos usuários dos Laboratórios Multiusuários e Acervos Científicos",
+    "descricao": "Taxa de participação percentual dos Laboratórios Multiusuários e Acervos Científicos apoiados que oferecem programas de capacitação/treinamento aos seus usuários em relação ao total de Laboratórios Multiusuários e Acervos Científicos apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "formula": "∑LTT_e⟧= Número total de Laboratórios Multiusuários e Acervos Científicos apoiados pelo Programa no edital/ano ⟦e⟧"
+   },
+   {
+    "code": "PA22.ME1",
+    "nome": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados",
+    "descricao": "Número total de Laboratórios Multiusuários e Acervos Científicos apoiados, por edital/ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA22.ME2",
+    "nome": "Número de Laboratórios Multiusuários e Acervos Científicos que atendem a Programas de Pós-Graduação",
+    "descricao": "Número de Laboratórios Multiusuários e Acervos Científicos que atendem a Programas de Pós-Graduação (PPG), por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA22.ME3",
+    "nome": "Número total de Programas de Pós-Graduação",
+    "descricao": "Número total de Programas de Pós-Graduação (PPG) vinculados a CAPES/MEC em Pernambuco, por edital/ano",
+    "fontes": [
+     "FI3.1"
+    ],
+    "pend": [
+     {
+      "id": "P184",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA22.ME4",
+    "nome": "Taxa de articulação dos Laboratórios Multiusuários e Acervos Científico com PPGs",
+    "descricao": "Taxa de participação percentual de Laboratórios Multiusuários Acervos Científicos que atendem a PPGs do estado, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "TLAC⟧= Número total de Laboratórios Multiusuários e Acervos Científicos apoiados no edital/ano ⟦e⟧"
+   },
+   {
+    "code": "PA22.ME5",
+    "nome": "Taxa de PPGs beneficiados pelo Programa",
+    "descricao": "Percentual de PPGs de Pernambuco atendidos por Laboratórios multiusuários e Acervos Científicos apoiados pelo Programa, por edital/ano",
+    "fontes": [
+     "FI1.1",
+     "FI3.1"
+    ],
+    "formula": "PPGT⟧= Total de PPGs existentes em Pernambuco no edital/ano e"
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "Lab. Multiusuários",
+  "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 62 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P177",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "OB.ES7 e RE.MP4",
+   "problema": "O OB.ES7 Apoiar a acreditação e certificação dos laboratórios não tem resultado associado. Pelo sentido, o .oml ligou a ele o RE.MP4 (laboratórios com sistemas de gestão da qualidade implementados e certificados), que no canvas está com [OB.ES8].",
+   "acao": "Pôr [OB.ES7] no RE.MP4 (junto do OB.ES8, se for o caso).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P178",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3, AC4, AC6 e SA8",
+   "problema": "Itens ligados por aproximação: AC4 Aprovação, homologação e divulgação ao AC35 Homologação do resultado pelo Comitê Gestor; AC6 Gestão de recursos financeiros ao AC28 Desembolso de recursos; SA8 Seminários, relatórios técnicos finais e prestações de contas aprovados ao SA40 Relatório final técnico e financeiro aprovado. O AC3 Análise e julgamento das propostas ficou fora porque o AC1 (ciclo de vida do edital) e o AC26 (submissão e análise de enquadramento) já o cobrem.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P179",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "SA2",
+   "problema": "A saída SA2 Propostas submetidas no AgilFAP não tem equivalente na ontologia. Ficou fora do .oml.",
+   "acao": "Criar a saída no arquivo de saídas da ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P180",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA5.ME4 Crescimento do número de usuários dos Laboratórios Multiusuários; PA6.ME4 Taxa de crescimento anual do número de usuários dos Acervos… Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P181",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA1.ME1; PA4.ME3; PA9.ME4; PA10.ME4.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P182",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3); PA18.ME3 (rotulada PA18.ME4).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P183",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Códigos de métrica repetidos",
+   "problema": "Duas métricas com o mesmo código na mesma pergunta. A segunda foi renumerada no .oml: PA20.ME2 (Taxa de implementação de planos de sustentabilidade dos…) → PA20.ME3 (a fonte dela já está rotulada PA20.ME3).",
+   "acao": "Renumerar no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P184",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA11.ME1; PA13.ME1; PA13.ME2; PA13.ME4; PA14.ME1; PA14.ME2; PA15.ME1; PA16.ME1; PA17.ME1; PA19.ME1; PA19.ME2; PA20.ME1; PA20.ME2; PA21.ME1 e mais 4. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

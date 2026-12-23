@@ -70,6 +70,10 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PernambucanasInovadoras/PA_PernambucanasInovadoras#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/SolanoTrindade#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/SolanoTrindade/PA_SolanoTrindade#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/IPECTI#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/PA_IPECTI#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/APQUniversal/APQUniversal#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/APQUniversal/PA_APQUniversal#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/Museus/Museus#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PBPG/PA-PBPG#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PBPG/PBPG#>

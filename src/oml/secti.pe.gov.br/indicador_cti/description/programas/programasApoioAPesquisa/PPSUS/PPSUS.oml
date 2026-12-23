@@ -1,59 +1,124 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PPSUS/PPSUS#> as PPSUS {
-	
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioEconomico#> as fatoresCenarioEconomico
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioSocialEducacional#> as fatoresCenarioSocialEducacional
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresDinamicaEcossistema#> as fatoresDinamicaEcossistema
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioInstitucionalLegal#> as fatoresCenarioInstitucionalLegal
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/PPSUS/PA_PPSUS#> as PA_PPSUS
 	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
 	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
-	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PBPG/PA-PBPG#> as PA-PBPG
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
-	uses <http://www.w3.org/2001/XMLSchema#> as xsd
-	
+
+	// Fonte: squad1/PR14. PPSUS/Canvas da Estratégia – PPSUS versão final [padronizado] [FE atualizados].docx (versão final [padronizado], fatores externos atualizados).
 	instance CanvasPR14 : canvas:canvas [
-		base:nome "Canvas do Programa Pesquisa para o SUS"
+		base:nome "Canvas do Programa Pesquisa para o SUS: gestão compartilhada em saúde (PPSUS) – Pernambuco"
 		base:id "C-PR14"
-		base:versao "V1-Homologado"
-		base:dataCriacao "2026-03-24T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.4, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.7, parceirosGoverno:PC1.14, parceirosAcademiaICTs:PC3.1,
-		parceirosEmpresas:PC4.1
-		canvas:condicionadoPor  fatoresCenarioEconomico:FE1.OP1, fatoresDinamicaEcossistema:FE5.OP2, fatoresDinamicaEcossistema:FE5.OP3, 
-		fatoresCenarioEconomico:FE1.AM1, fatoresCenarioEconomico:FE1.AM2, fatoresCenarioSocialEducacional:FE4.AM1, fatoresCenarioInstitucionalLegal:FE2.AM6
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, 
-		entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.5, entradasInstrumentosLegaisNormativos:EN5.1
-		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC5, atividadeChave:AC38, atividadeChave:AC26, atividadeChave:AC27, atividadeChave:AC28, 
-		atividadeChave:AC29, atividadeChave:AC31, atividadeChave:AC31, atividadeChave:AC32, atividadeChave:AC33, atividadeChave:AC34, atividadeChave:AC35,
-		atividadeChave:AC36, atividadeChave:AC37
-		canvas:geraSaidas saida:SA5, saida:SA41, saida:SA35, saida:SA42, saida:SA43, saida:SA44, saida:SA45, saida:SA36, saida:SA46, saida:SA47, saida:SA37,
-		saida:SA2, saida:SA15, saida:SA3, saida:SA40, saida:SA8
+		base:versao "versão final [padronizado], fatores externos atualizados"
+		canvas:possuiParceiros parceirosGoverno:PC1.4, parceirosGoverno:PC1.14, parceirosAgenciasFomento:PC2.1, parceirosAgenciasFomento:PC2.7, parceirosAcademiaICTs:PC3.1, parceirosEmpresas:PC4.1
+		// RESSALVA (P145): FE.OP18 texto do documento: Existência de polos de negócios setoriais e regionais no estado.
+		canvas:condicionadoPor fatoresExternos:FE.OP5, fatoresExternos:FE.OP10, fatoresExternos:FE.OP18, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM13, fatoresExternos:FE.AM23
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.3, entradasOrcamentoFinanciamento:EN1.6, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.5, entradasDadosSistemasPlataformas:EN2.7, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.6, entradasCapitalHumano:EN3.7, entradasInfraestruturaFisica:EN4.3, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.6
+		// RESSALVA (P147): AC5 Análise de enquadramento técnico, documental e institucional das propostas ligado ao AC26 Submissão da proposta e análise de enquadramento técnico e documental (aproximação).
+		canvas:executa atividadeChave:AC5, atividadeChave:AC32, atividadeChave:AC1, atividadeChave:AC38, atividadeChave:AC26, atividadeChave:AC33, atividadeChave:AC34, atividadeChave:AC35, atividadeChave:AC27, atividadeChave:AC28, atividadeChave:AC29, atividadeChave:AC31, atividadeChave:AC36, atividadeChave:AC37
+		// RESSALVA (P147): SA13 Relatórios técnicos parciais e finais e prestação de contas técnica e financeira aprovadas ligado ao SA40 Relatório final técnico e financeiro aprovado (aproximação).
+		// RESSALVA (P147): SA14 Seminários parciais e final de produtos científicos, tecnológicos, metodológicos e/ou organizacionais gerados pelos projetos ligado ao SA39 Projetos apresentados em eventos de avaliação (aproximação).
+		canvas:geraSaidas saida:SA5, saida:SA41, saida:SA35, saida:SA42, saida:SA43, saida:SA44, saida:SA45, saida:SA36, saida:SA46, saida:SA47, saida:SA37, saida:SA15, saida:SA40, saida:SA39
 		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.MP5, RE.LP1, RE.LP2
 		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6, OB.ES7, OB.ES8
 	]
-	
+
 	instance PR14 : programa:programaCTI [
-		base:nome "Programa de Bolsas de Pós-Graduação"
-		base:descricao "Foi criado para fomentar o desenvolvimento científico e tecnológico do estado de Pernambuco, oferecendo bolsas de estudo para alunos de 
-pós-graduação"
+		base:nome "PPSUS"
+		base:descricao "PPSUS-PE: fortalece a capacidade de pesquisa e desenvolvimento tecnológico em saúde em Pernambuco, para gerar conhecimentos e inovações que respondam aos problemas prioritários do SUS e melhorem a gestão e a atenção à saúde pública."
 		base:id "PR14"
 		programa:temCanvas CanvasPR14
-		programa:temPlanoAvaliacao PA-PBPG:PAV1
+		programa:temPlanoAvaliacao PA_PPSUS:PAV1
 	]
-	
+
+	// Relações PPSUS --> Público-alvo
+	relation instance PR14.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.7 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.7
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU1.15 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosAcademiaICTs:PU1.15
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU2.1 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosGovernoInstituicoesPublicas:PU2.1
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU2.4 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosGovernoInstituicoesPublicas:PU2.4
+		base:tipo "direto"
+	]
+	relation instance PR14.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+	relation instance PR14.direcionadoA.PU2.3 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosGovernoInstituicoesPublicas:PU2.3
+		base:tipo "indireto"
+	]
+	// RESSALVA (P144): PU.IN4.1 PU.IN4.1 ligado ao PU5.1 (Cidadão e sociedade em geral).
+	relation instance PR14.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+	// RESSALVA (P144): PU.IN4.4 PU.IN4.4 ligado ao PU5.4 (Grupo sociais em situação de vulnerabilidade).
+	relation instance PR14.direcionadoA.PU5.4 : canvas:direcionadoA [
+		from CanvasPR14
+		to publicosSociedadeTerceiroSetor:PU5.4
+		base:tipo "indireto"
+	]
+
 	// Objetivo Geral
 	instance OB.GE : canvas:ObjetivoGeral [
-		base:nome "Fortalecer a capacidade de pesquisa e desenvolvimento tecnológico na área da saúde para gerar conhecimentos e inovações que respondam aos 
-problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção à saúde pública"
+		base:nome "Fortalecer a capacidade de pesquisa e desenvolvimento tecnológico na área da saúde para gerar conhecimentos e inovações que respondam aos problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção à saúde pública"
 		base:id "OB.GE - PPSUS"
 	]
 
@@ -98,10 +163,9 @@ problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção
 		base:id "OB.ES8 - PPSUS"
 		canvas:buscaAtingir RE.LP2
 	]
-	
-	// Resultados Esperados
 
-	// Curto Prazo
+	// Resultados Esperados
+	// Curto Prazo (0 a 2 anos)
 	instance RE.CP1 : canvas:ResultadoEsperado [
 		base:nome "Fortalecimento dos grupos de pesquisa locais voltados para as áreas da saúde"
 		base:id "RE.CP1 - PPSUS"
@@ -122,10 +186,9 @@ problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção
 		base:id "RE.CP4 - PPSUS"
 		canvas:prazo "curto"
 	]
-
-	// Médio Prazo
+	// Médio Prazo (2 a 3 anos)
 	instance RE.MP1 : canvas:ResultadoEsperado [
-		base:nome "Produção científica e tecnológica no contexto das áreas prioritárias do SUS"
+		base:nome "Produção científica e tecnológica no contexto das áreas prioritária do SUS"
 		base:id "RE.MP1 - PPSUS"
 		canvas:prazo "médio"
 	]
@@ -140,7 +203,7 @@ problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção
 		canvas:prazo "médio"
 	]
 	instance RE.MP4 : canvas:ResultadoEsperado [
-		base:nome "Disseminação de conhecimentos técnicos e científicos para gestores e profissionais da saúde pública do estado"
+		base:nome "Disseminação de conhecimentos técnicos e científico para gestores e profissionais da saúde pública do estado"
 		base:id "RE.MP4 - PPSUS"
 		canvas:prazo "médio"
 	]
@@ -149,17 +212,15 @@ problemas prioritários do SUS em Pernambuco, melhorando a gestão e a atenção
 		base:id "RE.MP5 - PPSUS"
 		canvas:prazo "médio"
 	]
-
-	// Longo Prazo
 	instance RE.LP1 : canvas:ResultadoEsperado [
 		base:nome "Redução de desigualdades regionais no Ecossistema de CT&I da Saúde, em especial de Pernambuco em relação ao Brasil"
 		base:id "RE.LP1 - PPSUS"
-		canvas:prazo "longo"
+		canvas:prazo "médio"
 	]
+	// RESSALVA (P146): grafia do documento: None.
 	instance RE.LP2 : canvas:ResultadoEsperado [
-		base:nome "Redução das disparidades territoriais para a CT&I na área da saúde pública no estado, em especial entre a RMR e o interior"
+		base:nome "RELP2. Redução das disparidades territoriais para a CT&I na área da saúde pública no estado, em especial entre a RMR e o interior"
 		base:id "RE.LP2 - PPSUS"
-		canvas:prazo "longo"
+		canvas:prazo "médio"
 	]
-	
 }

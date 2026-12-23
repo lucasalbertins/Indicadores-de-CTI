@@ -1,0 +1,955 @@
+{
+ "pr": "PR10",
+ "nome": "Programa Pernambucanas Inovadoras",
+ "nome_doc": "Programa Pernambucanas Inovadoras",
+ "nome_programa": "Pernambucanas Inovadoras",
+ "pasta": "PernambucanasInovadoras",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "Pernambucanas Inovadoras: apoia pesquisadoras vinculadas às ICT de Pernambuco em projetos de pesquisa que se convertam em soluções inovadoras de impacto social e econômico, fortalecendo o protagonismo feminino no empreendedorismo inovador do estado.",
+ "fonte_canvas": "squad1/Pernambucana Inovadoras/Canvas da Estratégia – Pernambucanas Inovadoras - versão final [padronizado] [FE atualizados].docx (versão final [padronizado], fatores externos atualizados).",
+ "fonte_plano": "squad1/Pernambucana Inovadoras/Plano de Avaliação - Pernambucanas Inovadoras - versão final - [padronizado].docx.",
+ "canvas_versao": "versão final [padronizado], fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC1.6",
+   "doc": "SEDEPE"
+  },
+  {
+   "code": "PC1.7",
+   "doc": "SECMULHER-PE"
+  },
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC2.3",
+   "doc": "AGE"
+  },
+  {
+   "code": "PC3.1",
+   "local": "PC3.1",
+   "doc": "ICT (exceto IES)",
+   "pend": "P139",
+   "texto": "texto do documento: ICT (exceto IES)."
+  },
+  {
+   "code": "PC3.3",
+   "doc": "ICT / IES – Federais e Estaduais (UFPE, UFRPE, UPE, UNIVASF, )"
+  },
+  {
+   "code": "PC3.4",
+   "doc": "ICT / IES – Autarquias Municipais"
+  },
+  {
+   "code": "PC3.5",
+   "doc": "ICT / IES – Privadas (UNICAP, Uninassau,...)"
+  },
+  {
+   "code": "PC3.6",
+   "doc": "ICT / NITs"
+  },
+  {
+   "code": "PC4.3",
+   "doc": "Empresas privadas – MPEs"
+  },
+  {
+   "code": "PC4.5",
+   "doc": "Empresas de base tecnológica e startups"
+  },
+  {
+   "code": "PC4.6",
+   "doc": "Cooperativas, associações e outras organizações da sociedade civil"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM14",
+   "doc": "Restrições e mudanças desfavoráveis no arcabouço legal e tributário"
+  },
+  {
+   "code": "FE.AM25",
+   "doc": "Barreiras culturais e desigualdades sociais nos territórios do estado"
+  },
+  {
+   "code": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
+   "code": "FE.OP4",
+   "doc": "Existência ou fortalecimento de políticas públicas relacionadas ao programa de CT&I"
+  },
+  {
+   "local": "(sem código)",
+   "excluir": true,
+   "pend": "P141",
+   "texto": "Alinhamento do Programa com os Objetivos de Desenvolvimento Sustentável (ODS) da ONU."
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual – FACEPE"
+  },
+  {
+   "code": "EN1.4",
+   "doc": "Orçamento Estadual - Fundo Inovar-PE"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN2.5",
+   "doc": "Documentos, propostas e projetos dos proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE (equipe de apoio técnico, gerencial, jurídico, administrativo e de comunicação e outras)"
+  },
+  {
+   "code": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I (laboratórios de pesquisa, equipamentos técnicos, salas de treinamento, coworking, entre outras)"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Elaboração, lançamento e divulgação do edital"
+  },
+  {
+   "code": "AC26",
+   "local": "AC2",
+   "doc": "Submissão da proposta e análise de enquadramento técnico e documental"
+  },
+  {
+   "code": "AC27",
+   "local": "AC3",
+   "doc": "Contratação via Termos de Outorga"
+  },
+  {
+   "code": "AC28",
+   "local": "AC4",
+   "doc": "Desembolso de recursos"
+  },
+  {
+   "code": "AC29",
+   "local": "AC5",
+   "doc": "Acompanhamento técnico e monitoramento"
+  },
+  {
+   "code": "AC30",
+   "local": "AC6",
+   "doc": "Apresentação dos resultados finais e prestação de contas (técnica e financeira)"
+  },
+  {
+   "code": "AC31",
+   "local": "AC7",
+   "doc": "Análise da prestação de contas (técnica e financeira)"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA35",
+   "local": "SA1",
+   "doc": "Edital de lançamento"
+  },
+  {
+   "code": "SA36",
+   "local": "SA2",
+   "doc": "Homologação e publicação dos resultados finais"
+  },
+  {
+   "code": "SA37",
+   "local": "SA3",
+   "doc": "Recursos financeiros aplicados"
+  },
+  {
+   "code": "SA38",
+   "local": "SA4",
+   "doc": "Relatórios técnicos parciais"
+  },
+  {
+   "code": "SA39",
+   "local": "SA5",
+   "doc": "Projetos apresentados em eventos de avaliação"
+  },
+  {
+   "code": "SA40",
+   "local": "SA6",
+   "doc": "Relatório final técnico e financeiro aprovado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.16",
+   "tipo": "direto",
+   "doc": "Mulheres pesquisadoras doutoras"
+  },
+  {
+   "code": "PU3.8",
+   "tipo": "direto",
+   "doc": "Mulheres empreendedoras",
+   "local": "PU.DI3.7",
+   "pend": "P140",
+   "texto": "PU.DI3.7 ligado ao PU3.8 (Mulheres empreendedoras)."
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.11",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação",
+   "local": "PU.DI1.11",
+   "pend": "P140",
+   "texto": "PU.DI1.11 ligado ao PU1.11 (Estudantes de pós-graduação lato sensu)."
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "doc": "ICTs",
+   "local": "PUDI1.14",
+   "pend": "P140",
+   "texto": "PUDI1.14 ligado ao PU1.14 (ICTs)."
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "indireto",
+   "doc": "Empresas de base tecnológica e startups"
+  },
+  {
+   "code": "PU3.7",
+   "tipo": "indireto",
+   "doc": "Cooperativas, associações e outras organizações afins",
+   "local": "PUIN3.6",
+   "pend": "P140",
+   "texto": "PUIN3.6 ligado ao PU3.7 (Cooperativas e associações e outras organizações afins)."
+  },
+  {
+   "code": "PU4.1",
+   "tipo": "indireto",
+   "doc": "Parques Tecnológicos"
+  },
+  {
+   "code": "PU4.5",
+   "tipo": "indireto",
+   "doc": "Comunidades de startups (Manguezal, Sete Colinas, ACIC, Tapioca Valley, Caroá Hub; São Francisco Valley, etc)"
+  }
+ ],
+ "og": "Apoiar pesquisadoras vinculadas às ICT-PE em projetos de pesquisa que se convertam em soluções inovadoras de impacto social e/ou econômico, fortalecendo o protagonismo feminino em iniciativas de empreendedorismo no Sistema de CT&I de Pernambuco",
+ "oe": {
+  "OB.ES1": "Incentivar o protagonismo feminino e reduzir disparidades de gênero em projetos de inovação no Sistema Estadual de CT&I",
+  "OB.ES2": "Promover a liderança feminina em startups, spin-offs e empresas de base tecnológica no Ecossitema de Inovação do Estado",
+  "OB.ES3": "Promover maior integração entre academia (ICTs) e demais agentes do Sistema Estadual de CT&I (empresa, governo, associações...) a partir das pesquisadoras atuantes no estado",
+  "OB.ES4": "Apoiar o desenvolvimento de inovações (protótipo, piloto, novos produtos, serviços e processos) por meio das pesquisadoras beneficiadas pelo Programa",
+  "OB.ES5": "Preparar as pesquisadoras beneficiadas para progredir na esteira/trilha dos programas de empreendedorismo inovador do estado, ampliando a probabilidade de sucesso (avançar) nessa esteira/trilha",
+  "OB.ES6": "Ampliar a diversidade social (com maior participação das mulheres pretas, indígenas, trans, travestis e/ou PCDs) nas políticas de CT&I do estado",
+  "OB.ES7": "Fomentar os projetos de inovação liderados por mulheres nas ICT-PE do interior do estado"
+ },
+ "janelas": {
+  "curto": "(0 a 1 ano)",
+  "médio": "(De 1 a 2 anos)",
+  "longo": "(acima de 2 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação do número de projetos de inovação liderados por mulheres em Pernambuco"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Redução da desigualdade de gênero e das disparidades de representatividade no Sistema Estadual de CT&I",
+   "pend": "P142",
+   "texto": "grafia do documento: RE."
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Integração de pesquisadoras em projetos de inovação realizado em parceria entre as ICT-PE com os demais atores do sistema de CT&I"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Ampliação da diversidade social (mulheres pretas, indígenas, trans, travestis e PCD) nos projetos de inovação do estado"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Aumento da capilaridade regional do programa, com crescimento no número de projetos aprovados coordenados por pesquisadoras vinculadas às ICT-PE fora da Região Metropolitana do Recife (RMR)"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Novos produtos, serviços ou processos em desenvolvimento (piloto ou protótipo), resultantes da transformação do conhecimento científico em solução inovadoras"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Aumento de startups, spinoff e empresas de base tecnológica lideradas por mulheres"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do sucesso (participação) das pesquisadoras beneficiadas pelo PPI na esteira/trilha dos programas de empreendedorismo inovador do estado"
+  }
+ ],
+ "plano": {
+  "versao": "versão final [padronizado]",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução do número de projetos de inovação liderados/coordenados por mulheres na FACEPE?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1"
+    ],
+    "es": "Identificar o aumento do número de projetos de inovação sob a liderança/ coordenação de mulheres no total de projetos da FACEPE (projetos de inovação na Diretoria de Inovação), por ano",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução da Taxa de Liderança Feminina nos projetos de inovação na FACEPE?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Identificar o aumento da participação de projetos de inovação sob a liderança/coordenação de mulheres no total de projetos da FACEPE (projetos de inovação na Diretoria de inovação), por ano",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução do número de mulheres na liderança/chefia de startups, spin-offs e empresas de base tecnológica no Ecossitema de Inovação do Estado?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Avaliar a ascensão profissional e o protagonismo feminino nas startups, spin-offs e empresas de base tecnológica dos projetos apoiados pelo programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária"
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a evolução da relação das pesquisadoras das ICTs com os demais agentes do Sistema de CT&I?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2"
+    ],
+    "es": "Avaliar a capacidade das pesquisadoras de articulação entre a academia e os demais agentes do Sistema Estadual de CT&I",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA5",
+    "nome": "Em que medida os projetos apoiados pelo Programa resultaram em inovações em seus diferentes estágios?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3",
+     "PA5.ME4"
+    ],
+    "es": "Verificar a conversão de conhecimento acadêmico em soluções comerciais ou sociais de impacto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Avaliação de resultados técnicos e subjetivos. Somatório anual dos resultados ao longo do tempo"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O ciclo de desenvolvimento técnico pode ser superior ao tempo do projeto. Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária"
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a probabilidade de uma beneficiária do PPI progredir na esteira/trilha dos programas de empreendedorismo inovador da FACEPE/SECTI?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2",
+     "PA6.ME3",
+     "PA6.ME4",
+     "PA6.ME5",
+     "PA6.ME6",
+     "PA6.ME7"
+    ],
+    "es": "Verificar a taxa de sucesso das pesquisadoras beneficiadas pelo programa na esteira (trilha) dos programas de empreendedorismo inovador do estado",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA7",
+    "nome": "Como os critérios de diversidade estão sendo efetivamente aplicados na seleção?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA7.ME1"
+    ],
+    "es": "Avaliar a eficácia das políticas de inclusão e interseccionalidade no ecossistema de inovação",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Há possobilidades de subnotificação ou erro na declaração etnico-racial e social dos proponentes"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a evolução da taxa de interiorização de projetos de inovação coordenados por mulheres alcançada pelo programa?",
+    "re": [
+     "RE.CP5"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2"
+    ],
+    "es": "Mensurar a redução de disparidades territoriais no Sistema de CT&I estadual",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Quantidade Projetos Liderados por Mulheres",
+    "descricao": "Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Quantidade Projetos Liderados por Mulheres",
+    "descricao": "Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Quantidade Total Projetos de Inovação",
+    "descricao": "Total de projetos de inovação aprovados na FACEPE, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa Liderança Feminina",
+    "descricao": "participação percentual de projetos de inovação coordeando por mulheres no total de projetos de inovação da FACEPE, por ano e e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "TLFᵣ,ₜ = (PFᵣ,ₜ / PTᵣ,ₜ) × 100",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Quantidade Mulheres em Liderança Startups",
+    "descricao": "Número de mulheres na liderança/chefia de startups, spin-offs e empresas de base tecnológica dos projetos apoiados pelo programa, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Quantidade Agentes CT&I Relacionados",
+    "descricao": "Número total de agentes do Sistema Estadual de CT&I diferentes (CNPJ) relacionados nos projetos apoiados no Programa, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Adensamento institucional",
+    "descricao": "Número médio de agentes diferentes (CNPJ) do Sistema Estadual de CT&I relacionados nos projetos apoiados no Programa por projeto, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "AIᵣ,ₜ = (Σᵢ₌₁ⁿ Aᵢ,ᵣ,ₜ) / Pᵣ,ₜ",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Quantidade Total Projetos Aprovados",
+    "descricao": "Número total de projetos aprovados, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Quantidade Projetos com Resultado Técnico",
+    "descricao": "Número de projetos com protótipo, piloto, prova de conceito (PoC), novos produtos e/ou processos finalizados e aprovados ao final do contrato, por tipo de resultado, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Participação Percentual Tipos de Resultado",
+    "descricao": "Participação percentual dos tipos de resultados dos projetos apoiados pelo Programa em relação ao total de resultados, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "PTRₖ,ᵣ,ₜ = (Rₖ,ᵣ,ₜ / RTᵣ,ₜ) × 100",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME4",
+    "nome": "Taxa de Inovação dos Projetos",
+    "descricao": "percentual de novos produtos, serviços e/ou processos finalizado e aprovados, como resultados dos projetos apoiados, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "TIPᵣ,ₜ = (NFAᵣ,ₜ / NTRᵣ,ₜ) × 100",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Beneficiadas Pernambucanas Inovadoras",
+    "descricao": "CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras (a partir de 2022), por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Beneficiadas Pró-Startups Mulheres",
+    "descricao": "CPF (nome) de todas as mulheres beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022) por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME3",
+    "nome": "Beneficiadas COMPET Mulheres",
+    "descricao": "CPF (nome) de todas as mulheres beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME4",
+    "nome": "Beneficiadas Demais Programas Empreendedorismo",
+    "descricao": "CPF (nome) de todas as mulheres beneficiadas em todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME5",
+    "nome": "Sobreposição Pernambucanas x Pró-Startups Mulheres",
+    "descricao": "Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME6",
+    "nome": "Sobreposição Pernambucanas x COMPET Mulheres",
+    "descricao": "Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME7",
+    "nome": "Sobreposição Pernambucanas x Demais Programas",
+    "descricao": "Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto de todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Taxa Diversidade Social dos Projetos",
+    "descricao": "percentual de integrantes dos projetos apoiados declaradas negras, indígenas, trans ou PCD em relação ao total de integrantes, por ano e Região de Desenvolvimento de Pernambuco (RDE)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "TDSᵣ,ₜ = (IDᵣ,ₜ / ITᵣ,ₜ) × 100",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Quantidade Projetos por Município",
+    "descricao": "Número total de projetos apoiados pelo Programa, por ano e município de localização da ICT de vinculação da coordenadora do projeto",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Taxa de Interiorização dos Projetos",
+    "descricao": "percentual de projetos coordenados por mulheres vinculadas a ICTs no interior do estado em relação ao total de projeto apoiados em todo o estado, por ano",
+    "fontes": [
+     "FI2.1"
+    ],
+    "formula": "TIₜ = (PMIₜ / PTₜ) × 100",
+    "pend": [
+     {
+      "id": "P143",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "Pernambucanas Inovadoras",
+  "nota": "Refeito: PR10, em programasApoioAPesquisa/PernambucanasInovadoras, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\". O plano entrou com 8 perguntas e 21 métricas. 5 pendências (1 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P139",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "PC3.1",
+   "problema": "O parceiro PC3.1 está como \"ICT (exceto IES)\", sentido antigo. No catálogo de 07/07/2026 o PC3.1 é ICT em geral (as IES estão no PC3.2 e nos PC3.3 a PC3.5). O .oml ligou o PC3.1.",
+   "acao": "Atualizar o texto do PC3.1 no canvas para \"ICT em geral\".",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P140",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "Públicos PU.DI3.7, PUIN3.6, PUDI1.14 e PU.DI1.11",
+   "problema": "Dois códigos de público estão trocados: \"Mulheres empreendedoras\" está como PU.DI3.7, mas no catálogo é o PU3.8 (o PU3.7 é Cooperativas e associações); \"Cooperativas, associações e outras organizações afins\" está como PUIN3.6, mas é o PU3.7 (o PU3.6 é Empreendedores inovadores). PUDI1.14 e PUIN3.6 estão sem o ponto. \"Estudantes de pós-graduação\" usa o PU1.11, que no catálogo é só lato sensu (o stricto sensu é o PU1.12). O .oml ligou pelo texto.",
+   "acao": "Trocar os códigos para PU.DI3.8 e PU.IN3.7, corrigir a grafia e dizer se a pós-graduação é lato (PU1.11), stricto (PU1.12) ou as duas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P141",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: Alinhamento com os ODS",
+   "problema": "\"Alinhamento do Programa com os Objetivos de Desenvolvimento Sustentável (ODS) da ONU\" está no campo de fatores externos, sem código. Pela tabela final, não é fator externo: é escolha do próprio programa. Ficou fora do .oml.",
+   "acao": "Retirar a linha do campo de fatores externos (ou levá-la para os objetivos, se fizer sentido).",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P142",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.CP2",
+   "problema": "O resultado está escrito \"RE CP2.\" (sem o ponto entre RE e CP2). O .oml usou RE.CP2.",
+   "acao": "Corrigir a grafia no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P143",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA1.ME1; PA2.ME1; PA2.ME2; PA2.ME3; PA3.ME1; PA4.ME1; PA4.ME2; PA5.ME1; PA5.ME2; PA5.ME3; PA5.ME4; PA6.ME1; PA6.ME2; PA6.ME3 e mais 7.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

@@ -1,0 +1,1345 @@
+{
+ "pr": "PR6",
+ "nome": "Programa Cientista Arretado",
+ "nome_doc": "Programa Cientista Arretado",
+ "nome_programa": "Cientista Arretado",
+ "pasta": "CientistaArretado",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "Cientista Arretado: fomenta a cooperação entre o governo do estado e pesquisadores das ICT pernambucanas para desenvolver inovações e tecnologias que resolvam desafios da gestão pública estadual.",
+ "fonte_canvas": "squad1/Cientista Arretado/Canvas da Estratégia – Programa Cientista Arretado -VERSÃO FINAL 23.02.2025 [FE atualizados].docx (versão final de 23/02/2025, fatores externos atualizados).",
+ "fonte_plano": "squad1/Cientista Arretado/Plano de Avaliação - Programa Cientista Arretado VERSÃO FINAL 23.02.2026 (1).docx.",
+ "canvas_versao": "versão final de 23/02/2025, fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC2.1",
+   "local": "PC1",
+   "doc": "FACEPE",
+   "pend": "P166",
+   "texto": "PC1 ligado ao PC2.1 (FACEPE)."
+  },
+  {
+   "code": "PC1.1",
+   "local": "PC2",
+   "doc": "SECTI-PE",
+   "pend": "P166",
+   "texto": "PC2 ligado ao PC1.1 (SECTI-PE)."
+  },
+  {
+   "code": "PC1.2",
+   "local": "PC3",
+   "doc": "SEPLAG-PE",
+   "pend": "P166",
+   "texto": "PC3 ligado ao PC1.2 (SEPLAG-PE)."
+  },
+  {
+   "code": "PC1.10",
+   "local": "PC4",
+   "doc": "Órgãos da administração pública direta do Estado",
+   "pend": "P166",
+   "texto": "PC4 ligado ao PC1.10 (Secretarias e órgãos do governo estadual)."
+  },
+  {
+   "code": "PC3.1",
+   "local": "PC5",
+   "doc": "ICT de Pernambuco",
+   "pend": "P166",
+   "texto": "PC5 ligado ao PC3.1 (ICT em geral)."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP6",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"
+  },
+  {
+   "code": "FE.OP10",
+   "doc": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+  },
+  {
+   "code": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM18",
+   "doc": "Indisponibilidade, dispersão, divergência e escassez de dados governamentais necessários para projetos de CT&I"
+  },
+  {
+   "code": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN5.1",
+   "local": "EN1",
+   "doc": "Estratégia estadual de CT&I",
+   "pend": "P166",
+   "texto": "EN1 ligado ao EN5.1 (Estratégia Estadual CT&I)."
+  },
+  {
+   "code": "EN1.1",
+   "local": "EN2",
+   "doc": "Orçamento estadual - LOA FACEPE",
+   "pend": "P166",
+   "texto": "EN2 ligado ao EN1.1 (Orçamento estadual - FACEPE)."
+  },
+  {
+   "code": "EN2.1",
+   "local": "EN3",
+   "doc": "Sistema de informação (AgilFAP)",
+   "pend": "P166",
+   "texto": "EN3 ligado ao EN2.1 (AgilFAP)."
+  },
+  {
+   "code": "EN3.5",
+   "local": "EN4",
+   "doc": "Câmaras da FACEPE e comissões de julgamento",
+   "pend": "P166",
+   "texto": "EN4 ligado ao EN3.5 (Câmaras de assessoramento da FACEPE)."
+  },
+  {
+   "code": "EN2.5",
+   "local": "EN5",
+   "doc": "Proposta preliminar e detalhada de projetos elaborados pelos proponentes para as etapas de seleção",
+   "pend": "P166",
+   "texto": "EN5 ligado ao EN2.5 (Documentos, propostas e projetos dos proponentes)."
+  },
+  {
+   "code": "EN4.3",
+   "local": "EN6",
+   "doc": "Contrapartida das instituições executora e receptora (Infraestrutura e apoio técnico)",
+   "pend": "P166",
+   "texto": "EN6 ligado ao EN4.3 (Infraestrutura de CT&I (laboratórios de pesquisa, equipamentos técnicos, salas de treinamento, coworking, entre outras))."
+  },
+  {
+   "code": "EN2.4",
+   "local": "EN7",
+   "doc": "Dados e informações governamentais fornecidos pela instituição demandante",
+   "pend": "P166",
+   "texto": "EN7 ligado ao EN2.4 (Dados e informações)."
+  }
+ ],
+ "atividades": [
+  {
+   "local": "AC1",
+   "excluir": true,
+   "pend": "P170",
+   "texto": "Definição dos desafios estratégicos e desenho das rodadas: fica fora (ver a pendência)."
+  },
+  {
+   "code": "AC1",
+   "local": "AC2",
+   "doc": "Lançamento de edital"
+  },
+  {
+   "local": "AC3",
+   "excluir": true,
+   "pend": "P170",
+   "texto": "Seleção de propostas: fica fora (ver a pendência)."
+  },
+  {
+   "code": "AC35",
+   "local": "AC4",
+   "doc": "Homologação e divulgação dos resultados",
+   "pend": "P169",
+   "texto": "Homologação e divulgação dos resultados ligado ao AC35 Homologação do resultado/processo seletivo pelo Comitê Gestor (aproximação)."
+  },
+  {
+   "code": "AC27",
+   "local": "AC5",
+   "doc": "Contratação dos projetos"
+  },
+  {
+   "code": "AC29",
+   "local": "AC6",
+   "doc": "Execução e acompanhamento do projeto"
+  },
+  {
+   "code": "AC31",
+   "local": "AC7",
+   "doc": "Avaliação final técnica e financeira, com prestação de contas"
+  }
+ ],
+ "saidas": [
+  {
+   "local": "SA1",
+   "excluir": true,
+   "pend": "P170",
+   "texto": "Desafios estratégicos definidos pela SEPLAG: fica fora (ver a pendência)."
+  },
+  {
+   "local": "SA2",
+   "excluir": true,
+   "pend": "P170",
+   "texto": "Desafios específicos definidos pelos órgãos do governo: fica fora (ver a pendência)."
+  },
+  {
+   "code": "SA35",
+   "local": "SA3",
+   "doc": "Edital lançado e rodadas publicadas"
+  },
+  {
+   "code": "SA45",
+   "local": "SA4",
+   "doc": "Resultado da 1ª fase publicado (pré-projetos, carta-convite)",
+   "pend": "P169",
+   "texto": "Resultado da 1ª fase publicado (pré-projetos, carta-convite) ligado ao SA45 Resultado preliminar da análise e julgamento publicado (aproximação)."
+  },
+  {
+   "local": "SA5",
+   "excluir": true,
+   "pend": "P169",
+   "texto": "Resultado da 2ª fase publicado (projetos completos, carta de anuência): fica fora (ver a pendência)."
+  },
+  {
+   "code": "SA36",
+   "local": "SA6",
+   "doc": "Resultado final publicado e homologado (projetos completos aprovados pelos avaliadores externos)"
+  },
+  {
+   "code": "SA46",
+   "local": "SA7",
+   "doc": "Termo de outorga assinado (formalizando o apoio financeiro aos projetos)"
+  },
+  {
+   "code": "SA38",
+   "local": "SA8",
+   "doc": "Relatório técnico preliminar de atividades"
+  },
+  {
+   "code": "SA40",
+   "local": "SA9",
+   "doc": "Relatório técnico final de atividades e prestações de contas"
+  },
+  {
+   "code": "SA9",
+   "local": "SA10",
+   "doc": "Soluções tecnológicas e inovadoras desenvolvidas"
+  },
+  {
+   "code": "SA10",
+   "local": "SA11",
+   "doc": "Novas estruturas governamentais e instrumentos de gestão criados/aplicados a partir do desenvolvimento das soluções aos desafios postos"
+  },
+  {
+   "code": "SA11",
+   "local": "SA12",
+   "doc": "Capacitação e treinamento dos gestores/servidores públicos para o uso e aplicação das soluções desenvolvidas (quando for o caso)"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "doc": "Cientistas sêniores e pesquisadores vinculados a ICTs-PE",
+   "local": "PU.DI1",
+   "pend": "P166",
+   "texto": "PU.DI1 ligado ao PU1.2 (Pesquisadores com doutorado)."
+  },
+  {
+   "code": "PU2.1",
+   "tipo": "direto",
+   "doc": "Servidores e empregados públicos vinculados às instituições demandantes/receptoras",
+   "local": "PU.DI2",
+   "pend": "P166",
+   "texto": "PU.DI2 ligado ao PU2.1 (Servidores públicos (técnicos, gestores, analistas, funcionários públicos))."
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Bolsistas de graduação e pós-graduação",
+   "local": "PU.DI3",
+   "pend": "P166",
+   "texto": "PU.DI3 ligado ao PU1.10 (Estudantes de graduação)."
+  },
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "doc": "Bolsistas de graduação e pós-graduação",
+   "local": "PU.DI3",
+   "pend": "P166",
+   "texto": "PU.DI3 ligado ao PU1.12 (Estudantes de pós-graduação stricto sensu)."
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "direto",
+   "doc": "Cidadãos que se beneficiam do resultado direto dos projetos nos órgãos e secretarias estaduais",
+   "local": "PU.DI4",
+   "pend": "P166",
+   "texto": "PU.DI4 ligado ao PU5.1 (Cidadão e sociedade em geral)."
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "direto",
+   "doc": "Empresas que se beneficiam do resultado direto dos projetos nos órgãos e secretarias estaduais",
+   "local": "PU.DI5",
+   "pend": "P166",
+   "texto": "PU.DI5 ligado ao PU3.2 (Empresas privadas em geral)."
+  },
+  {
+   "local": "PU.IN1",
+   "tipo": "indireto",
+   "excluir": true,
+   "pend": "P166",
+   "texto": "População de Pernambuco: o PU5.1 já está ligado como público direto (Cidadãos que se beneficiam do resultado dos projetos)."
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "doc": "Governo de Pernambuco",
+   "local": "PU.IN2",
+   "pend": "P166",
+   "texto": "PU.IN2 ligado ao PU2.2 (Órgãos do governo estadual (secretarias, autarquias,...))."
+  }
+ ],
+ "og": "Fomentar a cooperação entre o governo do estado e pesquisadores de ICTs pernambucanas para o desenvolvimento de inovações e tecnologias que solucionem desafios no âmbito governamental",
+ "oe": {
+  "OB.ES1": "Fomentar a inovação na gestão pública estadual",
+  "OB.ES2": "Apoiar a articulação entre o governo do estado e pesquisadores de ICTs-PE",
+  "OB.ES3": "Ampliar a efetividade dos serviços públicos prestados à sociedade",
+  "OB.ES4": "Promover a eficiência da gestão pública estadual",
+  "OB.ES5": "Fortalecer o Sistema Estadual de Ciência, Tecnologia e Inovação com maior interação, integração, intercâmbio de conhecimento e alianças estratégicas entre ICTs e o governo do estado"
+ },
+ "janelas": {
+  "curto": "(de 1 a 2 anos)",
+  "médio": "(3 a 5 anos)",
+  "longo": "(6 a 10 anos)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [],
+   "nome": "Desenvolvimento de soluções inovadoras para os desafios do setor público",
+   "pend": "P168",
+   "texto": "grafia do documento: RE.CP1."
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Maior integração entre os pesquisadores pernambucanos e o governo do estado"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Criação de novas estruturas governamentais e instrumentos de gestão a partir das soluções inovadoras desenvolvidas"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Geração de novos conhecimentos e inovações no Sistema Estadual de CT&I"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Recursos humanos do governo (técnico, servidores, gestores públicos) mais capacitados para o desenvolvimento, uso e aplicação das soluções desenvolvidas"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Ampliação da efetividade dos serviços públicos prestados à sociedade (diretamente nos órgãos demandantes)"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Eficiência da gestão pública estadual (fazer mais com menos recursos – tempo, pessoas e orçamento) com base nas soluções implementadas"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Garantia, sem ônus, do direito de propriedade, uso e posse dos resultados desenvolvidos (dados, códigos fonte, tecnologias, documentos) para os órgãos e entidades da administração pública estadual"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Ampliação da capacidade de resposta em temas/desafios estratégicos para o estado de Pernambuco"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Consolidação de alianças estratégicas entre ICTs e o governo do estado (redes e intercâmbio de conhecimento)"
+  }
+ ],
+ "plano": {
+  "versao": "versão final de 23/02/2026",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução do número de projetos apoiados em cada edital (em todas as rodadas)?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1"
+    ],
+    "es": "Quantificar o número direto de projetos apoiados em cada edital (ou seja, pelo programa) em termos absoluto. Esse valor será utilizado como base e referência para calcular outras variáveis e indicadores de avaliação do programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE)"
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução do número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto) em cada edital (todas as rodadas)?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1"
+    ],
+    "es": "Quantificar o número soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a proporção de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes após a finalização dos projetos?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2"
+    ],
+    "es": "Verificar a capacidade dos projetos desenvolverem efetivamente soluções implementadas nos órgãos demandantes",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Quais as ICTs-PE envolvidas como instituições executoras nos projetos por edital (todas as rodadas)?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA4.ME1"
+    ],
+    "es": "Medir a articulação entre governo e academia a partir do número de instituições vinculadas ao Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE)"
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual o número de pesquisadores vinculados às ICTs e envolvidos nos projetos aprovados por edital (todas as rodadas)?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA5.ME1"
+    ],
+    "es": "Medir a articulação entre governo e academia a partir do número de pesquisadores vinculados ao Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE)"
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual o número de órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandantes)?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA6.ME1"
+    ],
+    "es": "Medir a articulação entre governo e academia a partir do número de órgãos da administração pública (direta ou indireta) envolvidos ao programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE)"
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Qual a evolução do número de servidores/empregados públicos envolvidos como contrapartida ou equipe de apoio nos projetos nos órgãos demandantes?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA7.ME1"
+    ],
+    "es": "Medir a integração do corpo técnico do governo com a execução dos projetos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a evolução da diversidade de áreas/temas estratégicos cobertos pelos projetos apoiados (Ex: Saúde, Segurança, Gestão Hídrica)?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2",
+     "PA8.ME3",
+     "PA8.ME4"
+    ],
+    "es": "Mapear a aderência do programa à diversidade de temas, áreas e desafios governamentais. Áreas do conhecimento do CNPq e temas estratégicos estão listados nos anexos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE)"
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Quais instrumentos de gestão ou estruturas (ex: portais de dados, núcleos de análise, etc.) foram criados ou aprimorados a partir dos projetos?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2"
+    ],
+    "es": "Quantificar as entregas de médio prazo com potencial de institucionalização",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual o número de produção científica ou tecnológica publicações científicas e/ou trabalhos técnicos (artigos, TCC, dissertações e teses) gerados diretamente a partir dos projetos apoiados?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA10.ME1",
+     "PA10.ME2"
+    ],
+    "es": "Mensurar a produção científica e trabalhos técnicos gerados e de amplo acesso, a partir dos projetos apoiados",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA11",
+    "nome": "Qual o número de servidores/gestores públicos capacitados/treinados para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes?",
+    "metricas": [
+     "PA11.ME1"
+    ],
+    "es": "Medir o desenvolvimento de capital humano no setor público para absorver inovação",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Em que medida as soluções resultantes dos projetos demonstraram melhoria resposta/entrega de serviços nos órgãos demandantes?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA12.ME1"
+    ],
+    "es": "Quantificar o número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA13",
+    "nome": "Qual a redução de recursos (tempo, pessoas, custos e/ou outras variáveis) utilizados na execução das atividades relacionadas aos projetos apoiados nos órgãos demandantes após a implementação das soluções?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA13.ME1",
+     "PA13.ME2"
+    ],
+    "es": "Medir o resultado direto na redução dos recursos (tempo, pessoas, custos e/ou outras variáveis) na das atividades relacionadas aos projetos apoiados, nos órgãos demandantes (eficiência da gestão pública)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA14",
+    "nome": "Qual a proporção de projetos que tiveram suas soluções (conhecimento, códigos, tecnologias, dados, etc.) transferidas (direito de propriedade, uso ou posse) para o órgão demandante?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA14.ME1"
+    ],
+    "es": "Verificar a sustentabilidade das soluções desenvolvidas e o direito de propriedade, uso ou posse das soluções para uso contínuo pelo Estado sem ônus",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA16",
+    "nome": "As soluções apoiadas contribuíram para a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA16.ME1"
+    ],
+    "es": "Quantificar o resultado direto da capacidade de resposta (serviços prestados à sociedade) das soluções desenvolvidas a partir do Programa em temas/desafios estratégicos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "A resposta para ela pergunta é sim ou não. Relacionar os dados dos projetos com as respostas da pesquisa primária. Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ]
+   },
+   {
+    "code": "PA15",
+    "nome": "Quantas novas alianças estratégicas formais (acordos e/ou convênios) foram estabelecidas entre órgãos do governo e ICTs a partir dos projetos?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [],
+    "es": "Quantificar novas alianças estratégicas e a formalização da colaboração no longo prazo a partir dos projetos apoiados (acordos e termos de colaboração podem durar mais de um ano o que pode somar um alcance de mais de 5 anos do início do projeto apoiado, longo prazo)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise longitudinal e descritiva"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes"
+    ],
+    "pend": [
+     {
+      "id": "P174",
+      "texto": "pergunta sem métrica com fonte (as métricas dela não têm fonte) no plano.",
+      "excluir": true
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Número de projetos apoiados em cada edital",
+    "descricao": "Número de projetos apoiados em cada edital (em todas as rodadas)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Número de soluções validadas ao final do período do projeto",
+    "descricao": "Número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Número total de projetos aprovados a partir dos editais e rodadas",
+    "descricao": "Número total de projetos aprovados a partir dos editais e rodadas",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Número de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes",
+    "descricao": "Número de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Nome de ICTs-PE participantes",
+    "descricao": "Nome de ICTs-PE participantes (diferentes CNPJs) por edital",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Número de pesquisadores envolvidos (bolsistas, diferentes CPFs) e participantes por grau de instrução",
+    "descricao": "ensino médio, técnico, graduação, mestre, doutor, pós-doutor)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Nome dos órgãos da administração pública",
+    "descricao": "Nome dos órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandante)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Número de servidores/empregados públicos",
+    "descricao": "Número de servidores/empregados públicos (diferentes CPFs) envolvidos nos projetos",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Áreas do conhecimento (classificação do CNPq) abordadas nos projetos apoiados",
+    "descricao": "Áreas do conhecimento (classificação do CNPq) abordadas nos projetos apoiados",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Número de áreas do conhecimento",
+    "descricao": "Número de áreas do conhecimento (classificação do CNPq) abordados nos projetos apoiados",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME3",
+    "nome": "Temas estratégicos definidos nos Editais/Rodadas",
+    "descricao": "Temas estratégicos definidos nos Editais/Rodadas",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME4",
+    "nome": "Número de temas estratégicos definidos nos Editais/Rodadas",
+    "descricao": "Número de temas estratégicos definidos nos Editais/Rodadas (acumulado)",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Instrumentos/estruturas criadas ou aprimoradas ao final do período do projeto (ex",
+    "descricao": "portais de dados, núcleos de análise, modelos, etc.)",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Número de novos instrumentos/estruturas criadas/aprimoradas ao final do período do projeto",
+    "descricao": "Número de novos instrumentos/estruturas criadas/aprimoradas ao final do período do projeto",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Número total de publicações científicas em periódicos, anais de conferências, etc. gerados",
+    "descricao": "Número total de publicações científicas em periódicos, anais de conferências, etc. gerados diretamente a partir de insumos dos projetos apoiados",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA10.ME2",
+    "nome": "Número total de TCC, dissertações e teses geradas a partir de insumos dos projetos apoiados",
+    "descricao": "Número total de TCC, dissertações e teses geradas a partir de insumos dos projetos apoiados",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA11.ME1",
+    "nome": "Número total de pessoas (servidores/gestores públicos) treinadas/capacitadas para o uso ou gestão",
+    "descricao": "Número total de pessoas (servidores/gestores públicos) treinadas/capacitadas para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas a",
+    "descricao": "Número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas a partir dos projetos apoiados",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Indicadores de utilização de recursos",
+    "descricao": "Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, antes da implementação das soluções",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA13.ME2",
+    "nome": "Indicadores de utilização de recursos",
+    "descricao": "Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, após da implementação das soluções",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA14.ME1",
+    "nome": "Número de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado",
+    "descricao": "Número de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado",
+    "fontes": [
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA16.ME1",
+    "nome": "Número de soluções apoiadas que contribuíram para ampliar a capacidade de resposta",
+    "descricao": "Número de soluções apoiadas que contribuíram para ampliar a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P172",
+      "texto": "fonte ligada com suposição (ver a pendência).",
+      "excluir": false
+     },
+     {
+      "id": "P176",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "Cientista Arretado",
+  "nota": "Refeito: PR6, em programasApoioAPesquisa/CientistaArretado, a partir do canvas \"VERSÃO FINAL\" de 23/02/2025 com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"VERSÃO FINAL\" de 23/02/2026 (o canvas traz 2025 no nome do arquivo). Os dois são anteriores ao catálogo de códigos. O plano entrou com 16 perguntas e 22 métricas (6 métricas sem fonte ficaram fora). 11 pendências (3 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P166",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros, entradas e públicos",
+   "problema": "O canvas não usa os códigos do catálogo de 07/07/2026 (PC1 a PC5, EN1 a EN7, PU.DI1 a PU.DI5, PU.IN1 e PU.IN2 são numeração local). O .oml ligou cada item pelo texto: PC1 FACEPE = PC2.1, PC2 SECTI-PE = PC1.1, PC3 SEPLAG-PE = PC1.2, PC4 Órgãos da administração pública direta = PC1.10, PC5 ICT de Pernambuco = PC3.1; EN1 = EN5.1, EN2 = EN1.1, EN3 = EN2.1, EN4 Câmaras e comissões de julgamento = EN3.5, EN5 Propostas = EN2.5, EN6 Contrapartida (infraestrutura e apoio técnico) = EN4.3, EN7 Dados e informações governamentais = EN2.4; PU.DI1 Cientistas e pesquisadores = PU1.2, PU.DI2 Servidores = PU2.1, PU.DI3 Bolsistas = PU1.10 e PU1.12, PU.DI4 Cidadãos = PU5.1, PU.DI5 Empresas = PU3.2, PU.IN2 Governo de Pernambuco = PU2.2. A PU.IN1 População de Pernambuco ficou fora porque o PU5.1 já entrou como direto.",
+   "acao": "Padronizar o canvas com os códigos do catálogo (a equipe de modelagem pode entregar o canvas já padronizado, como fez com o squad 4).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P167",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Número do programa",
+   "problema": "Nem o canvas nem o plano trazem o número do programa. O .oml usa o PR6, que já é o do Cientista Arretado na ontologia.",
+   "acao": "Pôr o PR6 no título dos dois documentos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P168",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.CP1",
+   "problema": "O RE.CP1 Desenvolvimento de soluções inovadoras para os desafios do setor público está ligado ao objetivo geral [OB.GE], e não a um objetivo específico. O .oml o declarou sem objetivo específico.",
+   "acao": "Ligar o RE.CP1 a um objetivo específico (o OB.ES1 Fomentar a inovação na gestão pública estadual parece o mais próximo).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P169",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "AC4, SA4 e SA5",
+   "problema": "Itens ligados por aproximação: AC4 Homologação e divulgação dos resultados ao AC35 Homologação do resultado pelo Comitê Gestor; SA4 Resultado da 1ª fase publicado ao SA45 Resultado preliminar da análise e julgamento publicado. O SA5 Resultado da 2ª fase publicado ficou fora para não repetir o SA45.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P170",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "AC1, AC3, SA1 e SA2",
+   "problema": "Sem equivalente na ontologia: AC1 Definição dos desafios estratégicos e desenho das rodadas, SA1 Desafios estratégicos definidos pela SEPLAG e SA2 Desafios específicos definidos pelos órgãos do governo. O AC3 Seleção de propostas ficou fora porque o AC1 da ontologia (ciclo de vida do edital, ligado ao AC2 Lançamento de edital) já cobre a seleção.",
+   "acao": "Criar as instâncias no arquivo de atividades-chave e no de saídas da ontologia, ou confirmar que ficam cobertas por outras.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P171",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA4.ME2 Localização de ICTs-PE participantes; PA4.ME3 Número de ICTs-PE participantes; PA6.ME2 Número dos órgãos da administração pública; PA13.ME3 Variação percentual das variáveis e indicadores de utilização de… (a fonte indicada é PA13.ME1 e PA13.ME2, métricas de onde ela é calculada); PA14.ME2 Percentual de projetos com documentos, Termo de Cessão, Transferência…; PA15.ME1 Número de acordos ou convênios interinstitucionais firmados entre… Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P172",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com numeração local",
+   "problema": "O plano usa numeração local de fontes (FI1, FI2 por métrica), anterior ao catálogo. O .oml ligou pelo texto: PA1.ME1: AgilFAP [FACEPE] = FI2.1; PA2.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA3.ME1: AgilFAP [FACEPE] = FI2.1; PA3.ME2: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA4.ME1: AgilFAP [FACEPE] = FI2.1; PA5.ME1: AgilFAP [FACEPE] = FI2.1; PA6.ME1: AgilFAP [FACEPE] = FI2.1; PA7.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA8.ME1: AgilFAP [FACEPE] = FI2.1; PA8.ME2: AgilFAP [FACEPE] = FI2.1; PA8.ME3: AgilFAP [FACEPE] = FI2.1; PA8.ME4: AgilFAP [FACEPE] = FI2.1; PA9.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA9.ME2: Pesquisa primária junto aos órgãos demandantes = FI1.1 e mais 9.",
+   "acao": "Usar os códigos FI do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P173",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados citados que não existem",
+   "problema": "Perguntas que citam resultado que não existe no canvas: PA11 cita RE.MP4. O .oml não fez a ligação.",
+   "acao": "Corrigir o resultado citado (ou incluí-lo no canvas).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P174",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA15 sem métrica com fonte (as métricas dela não têm fonte). Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P175",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Métodos sem código",
+   "problema": "O método de avaliação não tem código (está como \"PAn.MA: Análise longitudinal e descritiva\") em PA1; PA2; PA3; PA4; PA5; PA6; PA7; PA8; PA9; PA10; PA11; PA12; PA13; PA14 e mais 2. O .oml usou o MA1 Análise Descritiva: Método Longitudinal.",
+   "acao": "Usar os códigos MA do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P176",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA1.ME1; PA2.ME1; PA3.ME1; PA3.ME2; PA4.ME1; PA4.ME2; PA4.ME3; PA6.ME1; PA6.ME2; PA7.ME1; PA8.ME1; PA8.ME2; PA8.ME3; PA8.ME4 e mais 12. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

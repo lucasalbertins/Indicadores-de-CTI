@@ -1,13 +1,19 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "squads": [
   {
    "id": "squad1",
    "nome": "Squad 1",
    "pasta": "squad1",
-   "nota": "Primeiro programa recebido em 15/12/2026 (Solano Trindade); os demais documentos ainda vão chegar. Os documentos do Squad 1 não passaram pela revisão de padronização.",
+   "nota": "Sete programas. Solano Trindade gerado em 15/12/2026; Pernambucanas Inovadoras, PPSUS, IPECTI, Cientista Arretado, Lab. Multiusuários e APQ Universal gerados em 23/12/2026, com os canvas de fatores externos atualizados pela equipe de modelagem e os planos da oficina. Os documentos do Squad 1 não passaram pela revisão de padronização.",
    "programas": [
-    "SolanoTrindade"
+    "SolanoTrindade",
+    "PernambucanasInovadoras",
+    "PPSUS",
+    "IPECTI",
+    "CientistaArretado",
+    "LabMultiusuarios",
+    "APQUniversal"
    ]
   },
   {
@@ -121,6 +127,504 @@
    "arquivos": [
     "programas/programasApoioAPesquisa/SolanoTrindade/SolanoTrindade.oml",
     "programas/programasApoioAPesquisa/SolanoTrindade/PA_SolanoTrindade.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Pernambucanas Inovadoras",
+   "nota": "Refeito: PR10, em programasApoioAPesquisa/PernambucanasInovadoras, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\". O plano entrou com 8 perguntas e 21 métricas. 5 pendências (1 impedem).",
+   "sigla": "PernambucanasInovadoras",
+   "nome": "Programa Pernambucanas Inovadoras",
+   "pr": "PR10",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 13,
+     "oml": 13,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 6,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 21,
+     "oml": 21,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/PernambucanasInovadoras/PernambucanasInovadoras.oml",
+    "programas/programasApoioAPesquisa/PernambucanasInovadoras/PA_PernambucanasInovadoras.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "PPSUS",
+   "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 11 pendências (2 impedem).",
+   "sigla": "PPSUS",
+   "nome": "Programa Pesquisa para o SUS: gestão compartilhada em saúde (PPSUS) – Pernambuco",
+   "pr": "PR14",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 13,
+     "oml": 13,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 14,
+     "oml": 14,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 13,
+     "oml": 13,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 18,
+     "oml": 18,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 18,
+     "oml": 17,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 30,
+     "oml": 30,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/PPSUS/PPSUS.oml",
+    "programas/programasApoioAPesquisa/PPSUS/PA_PPSUS.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "IPECTI",
+   "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 11 pendências (3 impedem).",
+   "sigla": "IPECTI",
+   "nome": "Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)",
+   "pr": "PR18",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 12,
+     "oml": 12,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 13,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 11,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 9,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 16,
+     "oml": 16,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 12,
+     "oml": 12,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 24,
+     "oml": 24,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 24,
+     "oml": 24,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 41,
+     "oml": 41,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/IPECTI/IPECTI.oml",
+    "programas/programasApoioAPesquisa/IPECTI/PA_IPECTI.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Cientista Arretado",
+   "nota": "Refeito: PR6, em programasApoioAPesquisa/CientistaArretado, a partir do canvas \"VERSÃO FINAL\" de 23/02/2025 com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"VERSÃO FINAL\" de 23/02/2026 (o canvas traz 2025 no nome do arquivo). Os dois são anteriores ao catálogo de códigos. O plano entrou com 16 perguntas e 22 métricas (6 métricas sem fonte ficaram fora). 11 pendências (3 impedem).",
+   "sigla": "CientistaArretado",
+   "nome": "Programa Cientista Arretado",
+   "pr": "PR6",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 7,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 12,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 8,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 16,
+     "oml": 16,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 16,
+     "oml": 15,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 22,
+     "oml": 22,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/CientistaArretado/CientistaArretado.oml",
+    "programas/programasApoioAPesquisa/CientistaArretado/PA_CientistaArretado.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Lab. Multiusuários",
+   "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 62 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem).",
+   "sigla": "LabMultiusuarios",
+   "nome": "Programa de Apoio aos Laboratórios Multiusuários e Acervos Científicos",
+   "pr": "PR2",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 8,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 8,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 22,
+     "oml": 22,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 22,
+     "oml": 22,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 62,
+     "oml": 62,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/LabMultiusuarios/LabMultiusuarios.oml",
+    "programas/programasApoioAPesquisa/LabMultiusuarios/PA_LabMultiusuarios.oml"
+   ],
+   "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "APQ Universal",
+   "nota": "Novo na ontologia: PR22, em programasApoioAPesquisa/APQUniversal, a partir do canvas v2 (28/10/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano v1 (27/10/2026). Os dois ainda são rascunho, com itens em vermelho e perguntas em aberto. O plano entrou com 10 perguntas e 25 métricas. 9 pendências (4 impedem).",
+   "sigla": "APQUniversal",
+   "nome": "Programa APQ Universal",
+   "pr": "PR22",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 11,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 10,
+     "oml": 9,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 25,
+     "oml": 25,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasApoioAPesquisa/APQUniversal/APQUniversal.oml",
+    "programas/programasApoioAPesquisa/APQUniversal/PA_APQUniversal.oml"
    ],
    "squad": "squad1"
   },
@@ -1466,6 +1970,721 @@
    "problema": "As perguntas PA1, PA2, PA3 e PA5 têm o rótulo da limitação sem texto. Entraram sem limitação.",
    "acao": "Escrever as limitações ou apagar os rótulos vazios.",
    "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P139",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "PC3.1",
+   "problema": "O parceiro PC3.1 está como \"ICT (exceto IES)\", sentido antigo. No catálogo de 07/07/2026 o PC3.1 é ICT em geral (as IES estão no PC3.2 e nos PC3.3 a PC3.5). O .oml ligou o PC3.1.",
+   "acao": "Atualizar o texto do PC3.1 no canvas para \"ICT em geral\".",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P140",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "Públicos PU.DI3.7, PUIN3.6, PUDI1.14 e PU.DI1.11",
+   "problema": "Dois códigos de público estão trocados: \"Mulheres empreendedoras\" está como PU.DI3.7, mas no catálogo é o PU3.8 (o PU3.7 é Cooperativas e associações); \"Cooperativas, associações e outras organizações afins\" está como PUIN3.6, mas é o PU3.7 (o PU3.6 é Empreendedores inovadores). PUDI1.14 e PUIN3.6 estão sem o ponto. \"Estudantes de pós-graduação\" usa o PU1.11, que no catálogo é só lato sensu (o stricto sensu é o PU1.12). O .oml ligou pelo texto.",
+   "acao": "Trocar os códigos para PU.DI3.8 e PU.IN3.7, corrigir a grafia e dizer se a pós-graduação é lato (PU1.11), stricto (PU1.12) ou as duas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P141",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos: Alinhamento com os ODS",
+   "problema": "\"Alinhamento do Programa com os Objetivos de Desenvolvimento Sustentável (ODS) da ONU\" está no campo de fatores externos, sem código. Pela tabela final, não é fator externo: é escolha do próprio programa. Ficou fora do .oml.",
+   "acao": "Retirar a linha do campo de fatores externos (ou levá-la para os objetivos, se fizer sentido).",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P142",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.CP2",
+   "problema": "O resultado está escrito \"RE CP2.\" (sem o ponto entre RE e CP2). O .oml usou RE.CP2.",
+   "acao": "Corrigir a grafia no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P143",
+   "programas": [
+    "PernambucanasInovadoras"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA1.ME1; PA2.ME1; PA2.ME2; PA2.ME3; PA3.ME1; PA4.ME1; PA4.ME2; PA5.ME1; PA5.ME2; PA5.ME3; PA5.ME4; PA6.ME1; PA6.ME2; PA6.ME3 e mais 7.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P144",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "Públicos PU.IN4.1 e PU.IN4.4",
+   "problema": "\"Cidadãos e sociedade em geral\" está como PU.IN4.1 e \"Grupos sociais em situação de vulnerabilidade\" como PU.IN4.4, mas no catálogo esses códigos são Parques Tecnológicos e ITEP. Os textos correspondem ao PU5.1 e ao PU5.4. O .oml ligou pelo texto.",
+   "acao": "Trocar os códigos para PU.IN5.1 e PU.IN5.4.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P145",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "FE.OP18",
+   "problema": "O Polo Médico foi classificado como FE.OP18 (Existência de polos de negócios setoriais e regionais no estado) na atualização dos fatores externos. A tabela final tirou \"projetos\" da descrição desse fator.",
+   "acao": "Confirmar a classificação ou indicar outro fator da tabela final.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P146",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.LP2",
+   "problema": "O resultado está escrito \"RELP2.\" (sem os pontos). O .oml usou RE.LP2.",
+   "acao": "Corrigir a grafia no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P147",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Canvas",
+   "onde": "AC5, SA13 e SA14",
+   "problema": "Três itens foram ligados por aproximação: AC5 Análise de enquadramento técnico, documental e institucional ao AC26 Submissão da proposta e análise de enquadramento; SA13 Relatórios técnicos parciais e finais e prestação de contas aprovadas ao SA40 Relatório final técnico e financeiro aprovado; SA14 Seminários parciais e final de produtos ao SA39 Projetos apresentados em eventos de avaliação.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P148",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA8.ME3 Taxa Formação RH Alto Nível; PA9.ME2 Integrantes com Vínculo Formal SUS; PA9.ME3 Taxa Fixação RH Qualificados; PA11.ME1 Taxa Participação de Mulheres. Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P149",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com numeração local",
+   "problema": "O plano usa numeração local de fontes (FI1, FI2 por métrica), anterior ao catálogo. O .oml ligou pelo texto: PA5.ME1: AgilFAP (FACEPE) = FI2.1.",
+   "acao": "Usar os códigos FI do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P150",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA14.ME1.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P151",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA3.ME1 (rotulada PA2.ME1); PA3.ME2 (rotulada PA2.ME1); PA9.ME1 (rotulada PA7.ME2).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P152",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas sem resultado",
+   "problema": "Perguntas sem resultado esperado associado (colchetes [PRnn.RE.xx]): PA3; PA10; PA11; PA12; PA16; PA17; PA18. Entraram sem a ligação.",
+   "acao": "Indicar o resultado de cada pergunta.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P153",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA11 sem métrica com fonte (as métricas dela não têm fonte). Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P154",
+   "programas": [
+    "PPSUS"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA16.ME1; PA17.ME1; PA18.ME1. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P155",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "PC3.6, C5.9 e PUDI1.2",
+   "problema": "O PC3.6 traz o texto \"ICT / NITs organizações sem fins lucrativos sociedade civil\": a segunda parte não é do PC3.6 (ICT/NITs) e parece outro parceiro (no catálogo, o PC4.6 é Cooperativas, associações e outras organizações sociais afins). \"C5.9\" está sem o P (é o PC5.9) e \"PUDI1.2\" sem o ponto. O .oml ligou PC3.6, PC5.9 e PU1.2.",
+   "acao": "Separar o PC3.6 do outro parceiro (com o código dele) e corrigir a grafia de PC5.9 e PU.DI1.2.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P156",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "EN5.7, EN5.8 e EN5.9",
+   "problema": "As entradas EN5.7 Estratégia Nacional de CT&I, EN5.8 Políticas nacionais de CT&I e EN5.9 Políticas nacionais transversais a CT&I não existem no catálogo de 07/07/2026 (o EN5.7 está sem texto) nem na ontologia. É o mesmo caso da P59, do Solano Trindade. Ficaram fora do .oml.",
+   "acao": "Criar os códigos no catálogo e na ontologia (grupo EN5), junto com a P59.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P157",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.LP1",
+   "problema": "O RE.LP1 Ampliação da participação pernambucana em redes internacionais de pesquisa não indica objetivo. Pelo sentido, o .oml o ligou ao OB.ES6 Estimular a internacionalização da pesquisa pernambucana, que não tinha outro resultado.",
+   "acao": "Pôr o objetivo entre parênteses no RE.LP1, como nos demais.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P158",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "AC2, AC4, AC8, AC9 e SA2",
+   "problema": "Cinco itens foram ligados por aproximação: AC2 Análise de enquadramento ao AC26 Submissão da proposta e análise de enquadramento; AC4 Homologação dos resultados ao AC35 Homologação do resultado pelo Comitê Gestor; AC8 Seminários de acompanhamento e avaliação ao AC36 Seminário de apresentação dos resultados finais; AC9 Avaliação final técnica ao AC17 Monitoramento e avaliação dos projetos; SA2 Pareceres técnico-científicos e atas de julgamento ao SA43 Pareceres ad hoc emitidos.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P159",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3, AC6 e SA5",
+   "problema": "Sem equivalente na ontologia: AC3 Julgamento de mérito/impacto pela Comissão Avaliadora (o AC1, ciclo de vida do edital, já cobre o julgamento em parte), AC6 Constituição e funcionamento do Comitê Gestor e SA5 Redes interinstitucionais de pesquisa estruturadas e em funcionamento. Ficaram fora do .oml.",
+   "acao": "Criar as instâncias no arquivo de atividades-chave e no de saídas da ontologia, ou confirmar que ficam cobertas por outras.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P160",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA2.ME3 Taxa de ampliação das articulações interinstitucionais (TAI); PA23.ME2 Taxa de evolução do adensamento das redes. Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P161",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA4.ME1 (rotulada PA4.ME2); PA7.ME1 (rotulada PA7.ME2); PA8.ME1 (rotulada PA8.ME2); PA16.ME1 (rotulada PA16.ME3).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P162",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Códigos de métrica repetidos",
+   "problema": "Duas métricas com o mesmo código na mesma pergunta. A segunda foi renumerada no .oml: PA19.ME1 (Participação de mulheres bolsistas) → PA19.ME2.",
+   "acao": "Renumerar no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P163",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados citados que não existem",
+   "problema": "Perguntas que citam resultado que não existe no canvas: PA10 cita RE.LP3; PA11 cita RE.LP3. O .oml não fez a ligação.",
+   "acao": "Corrigir o resultado citado (ou incluí-lo no canvas).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P164",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas sem resultado",
+   "problema": "Perguntas sem resultado esperado associado (colchetes [PRnn.RE.xx]): PA1; PA16. Entraram sem a ligação.",
+   "acao": "Indicar o resultado de cada pergunta.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P165",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA1.ME1; PA14.ME1; PA17.ME1; PA17.ME2; PA17.ME3; PA17.ME4; PA18.ME1. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P166",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros, entradas e públicos",
+   "problema": "O canvas não usa os códigos do catálogo de 07/07/2026 (PC1 a PC5, EN1 a EN7, PU.DI1 a PU.DI5, PU.IN1 e PU.IN2 são numeração local). O .oml ligou cada item pelo texto: PC1 FACEPE = PC2.1, PC2 SECTI-PE = PC1.1, PC3 SEPLAG-PE = PC1.2, PC4 Órgãos da administração pública direta = PC1.10, PC5 ICT de Pernambuco = PC3.1; EN1 = EN5.1, EN2 = EN1.1, EN3 = EN2.1, EN4 Câmaras e comissões de julgamento = EN3.5, EN5 Propostas = EN2.5, EN6 Contrapartida (infraestrutura e apoio técnico) = EN4.3, EN7 Dados e informações governamentais = EN2.4; PU.DI1 Cientistas e pesquisadores = PU1.2, PU.DI2 Servidores = PU2.1, PU.DI3 Bolsistas = PU1.10 e PU1.12, PU.DI4 Cidadãos = PU5.1, PU.DI5 Empresas = PU3.2, PU.IN2 Governo de Pernambuco = PU2.2. A PU.IN1 População de Pernambuco ficou fora porque o PU5.1 já entrou como direto.",
+   "acao": "Padronizar o canvas com os códigos do catálogo (a equipe de modelagem pode entregar o canvas já padronizado, como fez com o squad 4).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P167",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Número do programa",
+   "problema": "Nem o canvas nem o plano trazem o número do programa. O .oml usa o PR6, que já é o do Cientista Arretado na ontologia.",
+   "acao": "Pôr o PR6 no título dos dois documentos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P168",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.CP1",
+   "problema": "O RE.CP1 Desenvolvimento de soluções inovadoras para os desafios do setor público está ligado ao objetivo geral [OB.GE], e não a um objetivo específico. O .oml o declarou sem objetivo específico.",
+   "acao": "Ligar o RE.CP1 a um objetivo específico (o OB.ES1 Fomentar a inovação na gestão pública estadual parece o mais próximo).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P169",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "AC4, SA4 e SA5",
+   "problema": "Itens ligados por aproximação: AC4 Homologação e divulgação dos resultados ao AC35 Homologação do resultado pelo Comitê Gestor; SA4 Resultado da 1ª fase publicado ao SA45 Resultado preliminar da análise e julgamento publicado. O SA5 Resultado da 2ª fase publicado ficou fora para não repetir o SA45.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P170",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Canvas",
+   "onde": "AC1, AC3, SA1 e SA2",
+   "problema": "Sem equivalente na ontologia: AC1 Definição dos desafios estratégicos e desenho das rodadas, SA1 Desafios estratégicos definidos pela SEPLAG e SA2 Desafios específicos definidos pelos órgãos do governo. O AC3 Seleção de propostas ficou fora porque o AC1 da ontologia (ciclo de vida do edital, ligado ao AC2 Lançamento de edital) já cobre a seleção.",
+   "acao": "Criar as instâncias no arquivo de atividades-chave e no de saídas da ontologia, ou confirmar que ficam cobertas por outras.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P171",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA4.ME2 Localização de ICTs-PE participantes; PA4.ME3 Número de ICTs-PE participantes; PA6.ME2 Número dos órgãos da administração pública; PA13.ME3 Variação percentual das variáveis e indicadores de utilização de… (a fonte indicada é PA13.ME1 e PA13.ME2, métricas de onde ela é calculada); PA14.ME2 Percentual de projetos com documentos, Termo de Cessão, Transferência…; PA15.ME1 Número de acordos ou convênios interinstitucionais firmados entre… Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P172",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com numeração local",
+   "problema": "O plano usa numeração local de fontes (FI1, FI2 por métrica), anterior ao catálogo. O .oml ligou pelo texto: PA1.ME1: AgilFAP [FACEPE] = FI2.1; PA2.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA3.ME1: AgilFAP [FACEPE] = FI2.1; PA3.ME2: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA4.ME1: AgilFAP [FACEPE] = FI2.1; PA5.ME1: AgilFAP [FACEPE] = FI2.1; PA6.ME1: AgilFAP [FACEPE] = FI2.1; PA7.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA8.ME1: AgilFAP [FACEPE] = FI2.1; PA8.ME2: AgilFAP [FACEPE] = FI2.1; PA8.ME3: AgilFAP [FACEPE] = FI2.1; PA8.ME4: AgilFAP [FACEPE] = FI2.1; PA9.ME1: Pesquisa primária junto aos órgãos demandantes = FI1.1; PA9.ME2: Pesquisa primária junto aos órgãos demandantes = FI1.1 e mais 9.",
+   "acao": "Usar os códigos FI do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P173",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados citados que não existem",
+   "problema": "Perguntas que citam resultado que não existe no canvas: PA11 cita RE.MP4. O .oml não fez a ligação.",
+   "acao": "Corrigir o resultado citado (ou incluí-lo no canvas).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P174",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA15 sem métrica com fonte (as métricas dela não têm fonte). Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P175",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Métodos sem código",
+   "problema": "O método de avaliação não tem código (está como \"PAn.MA: Análise longitudinal e descritiva\") em PA1; PA2; PA3; PA4; PA5; PA6; PA7; PA8; PA9; PA10; PA11; PA12; PA13; PA14 e mais 2. O .oml usou o MA1 Análise Descritiva: Método Longitudinal.",
+   "acao": "Usar os códigos MA do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P176",
+   "programas": [
+    "CientistaArretado"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA1.ME1; PA2.ME1; PA3.ME1; PA3.ME2; PA4.ME1; PA4.ME2; PA4.ME3; PA6.ME1; PA6.ME2; PA7.ME1; PA8.ME1; PA8.ME2; PA8.ME3; PA8.ME4 e mais 12. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P177",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "OB.ES7 e RE.MP4",
+   "problema": "O OB.ES7 Apoiar a acreditação e certificação dos laboratórios não tem resultado associado. Pelo sentido, o .oml ligou a ele o RE.MP4 (laboratórios com sistemas de gestão da qualidade implementados e certificados), que no canvas está com [OB.ES8].",
+   "acao": "Pôr [OB.ES7] no RE.MP4 (junto do OB.ES8, se for o caso).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P178",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3, AC4, AC6 e SA8",
+   "problema": "Itens ligados por aproximação: AC4 Aprovação, homologação e divulgação ao AC35 Homologação do resultado pelo Comitê Gestor; AC6 Gestão de recursos financeiros ao AC28 Desembolso de recursos; SA8 Seminários, relatórios técnicos finais e prestações de contas aprovados ao SA40 Relatório final técnico e financeiro aprovado. O AC3 Análise e julgamento das propostas ficou fora porque o AC1 (ciclo de vida do edital) e o AC26 (submissão e análise de enquadramento) já o cobrem.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P179",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Canvas",
+   "onde": "SA2",
+   "problema": "A saída SA2 Propostas submetidas no AgilFAP não tem equivalente na ontologia. Ficou fora do .oml.",
+   "acao": "Criar a saída no arquivo de saídas da ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P180",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA5.ME4 Crescimento do número de usuários dos Laboratórios Multiusuários; PA6.ME4 Taxa de crescimento anual do número de usuários dos Acervos… Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P181",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes por pergunta",
+   "problema": "As fontes estão rotuladas por pergunta (PAn.FIx.y) e não por métrica (PAn.MEm.FIx.y). O .oml deu a cada métrica as fontes da pergunta: PA1.ME1; PA4.ME3; PA9.ME4; PA10.ME4.",
+   "acao": "Rotular cada fonte com o código da métrica (PAn.MEm.FIx.y).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P182",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3); PA18.ME3 (rotulada PA18.ME4).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P183",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Códigos de métrica repetidos",
+   "problema": "Duas métricas com o mesmo código na mesma pergunta. A segunda foi renumerada no .oml: PA20.ME2 (Taxa de implementação de planos de sustentabilidade dos…) → PA20.ME3 (a fonte dela já está rotulada PA20.ME3).",
+   "acao": "Renumerar no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P184",
+   "programas": [
+    "LabMultiusuarios"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA11.ME1; PA13.ME1; PA13.ME2; PA13.ME4; PA14.ME1; PA14.ME2; PA15.ME1; PA16.ME1; PA17.ME1; PA19.ME1; PA19.ME2; PA20.ME1; PA20.ME2; PA21.ME1 e mais 4. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P185",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "Itens em vermelho",
+   "problema": "O canvas tem itens em vermelho, ainda em edição: PC4.12, EN4.3, EN5.2, EN5.3, EN5.7, OB.ES6, PU1.15, PU1.19, PU3.2, um resultado de médio prazo sem código e a segunda tabela de objetivos e resultados. O .oml incluiu os que têm código válido.",
+   "acao": "Confirmar o que fica, tirar a cor e apagar o que sai.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P186",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "PC4.11, PC4.12 e PU1.19",
+   "problema": "PC4.11 Empresas públicas que executem atividades de pesquisa em CT&I, PC4.12 Empresas privadas que executem atividades de pesquisa em CT&I e PU1.19 Estudantes de ensino médio e técnico profissional não existem no catálogo de 07/07/2026. O catálogo tem equivalentes: PC4.1 Empresas públicas em geral, PC4.2 Empresas privadas em geral e PU1.9 Estudantes da educação básica (ensino fundamental e médio). O .oml ligou esses.",
+   "acao": "Trocar os códigos no canvas para PC4.1, PC4.2 e PU.DI1.9.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P187",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "EN5.7",
+   "problema": "A entrada EN5.7 Estratégia Nacional de CT&I não existe no catálogo de 07/07/2026 (o código está sem texto) nem na ontologia. É o mesmo caso da P59, do Solano Trindade. Ficou fora do .oml.",
+   "acao": "Criar o código no catálogo e na ontologia (grupo EN5), junto com a P59.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P188",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "OB.ES6 e resultados",
+   "problema": "O OB.ES6 Fortalecer a popularização e difusão do conhecimento (em vermelho) não tem resultado na lista principal; só a segunda tabela, abaixo do canvas, liga a ele um RE.CP2 diferente do RE.CP2 da lista (Desenvolvimento de ações de popularização × Renovação científica com jovens pesquisadores). A segunda tabela também muda textos e ligações de outros resultados (RE.CP3, RE.CP4, RE.MP1). Há ainda um resultado de médio prazo sem código (Fortalecimento da trajetória em CT&I de pesquisadores jovens e emergentes). O .oml seguiu a lista principal e deixou fora o OB.ES6 e o resultado sem código.",
+   "acao": "Manter uma só versão dos objetivos e resultados, com código em todos e cada objetivo ligado a pelo menos um resultado.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P189",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3 e AC5",
+   "problema": "Atividades ligadas por aproximação, como no Solano Trindade (P63): AC3 Liberação de recursos financeiros e concessão de bolsas ao AC28 Desembolso de recursos; AC5 Seminários de acompanhamento e avaliação ao AC36 Seminário de apresentação dos resultados finais.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P190",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "SA5",
+   "problema": "A saída SA5 Bens de capital (equipamentos e materiais) adquiridos, tombados e incorporados ao patrimônio das ICT-PE não tem equivalente na ontologia. Ficou fora do .oml.",
+   "acao": "Criar a saída no arquivo de saídas da ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P191",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA5.ME2 (rotulada PA7.ME2); PA6.ME2 (rotulada PA4.ME2).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P192",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA6 sem escopo, método, custo, risco. Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P193",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA4.ME2. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
    "gravidade": "ressalva",
    "situacao": "aberta"
   },

@@ -1,0 +1,1632 @@
+{
+ "pr": "PR18",
+ "nome": "Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)",
+ "nome_doc": "Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)",
+ "nome_programa": "IPECTI",
+ "pasta": "IPECTI",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "IPECTI: apoia redes interinstitucionais e multidisciplinares que integram grupos de excelência em pesquisa e inovação, por meio de projetos de alto impacto que consolidam competências e fazem avançar o conhecimento científico, tecnológico e de inovação em Pernambuco.",
+ "fonte_canvas": "squad1/PR18. IPECTI/Canvas da Estratégia – IPECTI versão final [padronizado] [FE atualizados].docx (versão final [padronizado], fatores externos atualizados).",
+ "fonte_plano": "squad1/PR18. IPECTI/Plano de Avaliacao - IPECTI versão final [padronizado].docx.",
+ "canvas_versao": "versão final [padronizado], fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual"
+  },
+  {
+   "code": "PC1.18",
+   "doc": "Agências públicas de regulação e controle (ANEEL, ANP, ANVISA, ANM...)"
+  },
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC3.1",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PC3.6",
+   "local": "PC3.6",
+   "doc": "ICT / NITs organizações sem fins lucrativos sociedade civil",
+   "pend": "P155",
+   "texto": "texto do documento: ICT / NITs organizações sem fins lucrativos sociedade civil."
+  },
+  {
+   "code": "PC4.1",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PC4.6",
+   "doc": "Cooperativas, associações e outras organizações sociais afins"
+  },
+  {
+   "code": "PC5.9",
+   "local": "C5.9",
+   "doc": "Ambientes Promotores de Inovação em geral",
+   "pend": "P155",
+   "texto": "C5.9 ligado ao PC5.9 (Ambientes promotores de inovação de forma geral)."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP1",
+   "doc": "Disponibilidade orçamentária e financeira do poder público para os programas de CT&I"
+  },
+  {
+   "code": "FE.OP3",
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
+  },
+  {
+   "code": "FE.OP6",
+   "doc": "Surgimento e difusão de novas tecnologias e suas aplicações"
+  },
+  {
+   "code": "FE.OP10",
+   "doc": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+  },
+  {
+   "code": "FE.OP19",
+   "doc": "Articulação e formação de redes cooperativas no sistema estadual de CT&I"
+  },
+  {
+   "code": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM3",
+   "doc": "Crises e instabilidades político-econômicas nacionais e internacionais"
+  },
+  {
+   "code": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM15",
+   "doc": "Mudanças de prioridades da gestão estadual e descontinuidade das políticas públicas do estado"
+  },
+  {
+   "code": "FE.AM16",
+   "doc": "Limitação da cota de importação nacional de equipamentos e insumos de pesquisa"
+  },
+  {
+   "code": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  },
+  {
+   "code": "FE.AM28",
+   "doc": "Fragilidade na governança e na articulação institucional entre atores do ecossistema de CT&I nos territórios do estado"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN1.5",
+   "doc": "Contrapartida financeira de instituições parceira e proponentes"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN2.5",
+   "doc": "Documentos, propostas e projetos dos proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.6",
+   "doc": "Comitê gestor"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I (laboratórios, equipamentos, salas, bases de dados, plataformas computacionais, infraestrutura institucional e apoio técnico das instituições integrantes)"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "code": "EN5.2",
+   "doc": "Marco Legal Nacional de CT&I"
+  },
+  {
+   "local": "EN5.7",
+   "excluir": true,
+   "pend": "P156",
+   "texto": "Estratégia Nacional de CT&I."
+  },
+  {
+   "local": "EN5.8",
+   "excluir": true,
+   "pend": "P156",
+   "texto": "Políticas nacionais de CT&I."
+  },
+  {
+   "local": "EN5.9",
+   "excluir": true,
+   "pend": "P156",
+   "texto": "Políticas nacionais transversais a CT&I."
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Elaboração e lançamento dos editais temáticos"
+  },
+  {
+   "code": "AC26",
+   "local": "AC2",
+   "doc": "Análise de enquadramento Comissão Técnica da FACEPE",
+   "pend": "P158",
+   "texto": "Análise de enquadramento Comissão Técnica da FACEPE ligado ao AC26 Submissão da proposta e análise de enquadramento técnico e documental (aproximação)."
+  },
+  {
+   "local": "AC3",
+   "excluir": true,
+   "pend": "P159",
+   "texto": "Julgamento de mérito/impacto pela Comissão Avaliadora: fica fora (ver a pendência)."
+  },
+  {
+   "code": "AC35",
+   "local": "AC4",
+   "doc": "Homologação dos resultados pela FACEPE e divulgação pública",
+   "pend": "P158",
+   "texto": "Homologação dos resultados pela FACEPE e divulgação pública ligado ao AC35 Homologação do resultado/processo seletivo pelo Comitê Gestor (aproximação)."
+  },
+  {
+   "code": "AC27",
+   "local": "AC5",
+   "doc": "Assinatura dos Termos de Outorga e contratação dos projetos aprovados"
+  },
+  {
+   "local": "AC6",
+   "excluir": true,
+   "pend": "P159",
+   "texto": "Constituição e funcionamento do Comitê Gestor: fica fora (ver a pendência)."
+  },
+  {
+   "code": "AC29",
+   "local": "AC7",
+   "doc": "Monitoramento contínuo através de relatórios técnicos parciais,"
+  },
+  {
+   "code": "AC36",
+   "local": "AC8",
+   "doc": "Seminários de acompanhamento e avaliação",
+   "pend": "P158",
+   "texto": "Seminários de acompanhamento e avaliação ligado ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação)."
+  },
+  {
+   "code": "AC17",
+   "local": "AC9",
+   "doc": "Avaliação final técnica (relatório final e metas)",
+   "pend": "P158",
+   "texto": "Avaliação final técnica (relatório final e metas) ligado ao AC17 Monitoramento e avaliação dos projetos (aproximação)."
+  },
+  {
+   "code": "AC31",
+   "local": "AC.10",
+   "doc": "Análise de prestação de contas financeira"
+  },
+  {
+   "code": "AC7",
+   "local": "AC.11",
+   "doc": "Avaliação do Programa como um todo após o encerramento dos projetos"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA35",
+   "local": "SA1",
+   "doc": "Editais IPECTI publicados"
+  },
+  {
+   "code": "SA43",
+   "local": "SA2",
+   "doc": "Pareceres técnico-científicos e atas de julgamento",
+   "pend": "P158",
+   "texto": "Pareceres técnico-científicos e atas de julgamento ligado ao SA43 Pareceres ad hoc emitidos (aproximação)."
+  },
+  {
+   "code": "SA36",
+   "local": "SA3",
+   "doc": "Divulgação dos resultados de aprovação"
+  },
+  {
+   "code": "SA46",
+   "local": "SA4",
+   "doc": "Termos de Outorga assinados"
+  },
+  {
+   "local": "SA5",
+   "excluir": true,
+   "pend": "P159",
+   "texto": "Redes interinstitucionais de pesquisa estruturadas e em funcionamento: fica fora (ver a pendência)."
+  },
+  {
+   "code": "SA37",
+   "local": "SA6",
+   "doc": "Recursos financeiros descentralizados/depositados"
+  },
+  {
+   "code": "SA2",
+   "local": "SA7",
+   "doc": "Bolsas de Fomento à Inovação (BFI) implementadas"
+  },
+  {
+   "code": "SA3",
+   "local": "SA8",
+   "doc": "Relatórios técnicos parciais e relatórios finais analisados"
+  },
+  {
+   "code": "SA40",
+   "local": "SA9",
+   "doc": "Prestações de contas analisados"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.1",
+   "tipo": "direto",
+   "doc": "Pesquisadores sem doutorado"
+  },
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "doc": "Pesquisadores com doutorado",
+   "local": "PUDI1.2",
+   "pend": "P155",
+   "texto": "PUDI1.2 ligado ao PU1.2 (Pesquisadores com doutorado)."
+  },
+  {
+   "code": "PU1.7",
+   "tipo": "direto",
+   "doc": "Profissionais técnicos de instituições de caráter educativo, cultural, científico ou tecnológico (técnicos de laboratório, especialistas de campo, analistas de dados, profissionais de apoio científico e tecnológico)"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.11",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação lato sensu"
+  },
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação stricto sensu"
+  },
+  {
+   "code": "PU1.13",
+   "tipo": "direto",
+   "doc": "Grupos de Pesquisa"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "direto",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "indireto",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU2.3",
+   "tipo": "indireto",
+   "doc": "Órgãos dos governos municipais"
+  },
+  {
+   "code": "PU3.1",
+   "tipo": "indireto",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "indireto",
+   "doc": "Startups"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "doc": "Cidadão e sociedade em geral"
+  },
+  {
+   "code": "PU5.4",
+   "tipo": "indireto",
+   "doc": "Grupos sociais em situação de vulnerabilidade"
+  }
+ ],
+ "og": "Apoiar atividades que integrem grupos de excelência em pesquisa e inovação para formação de redes interinstitucionais, de forma sinérgica e multidisciplinar, a partir do fomento à projeto de alto impacto para consolidação de competências e avanço do conhecimento científico, tecnológico e de inovação na área temáticas estratégicas prioritárias para Pernambuco e Brasil",
+ "oe": {
+  "OB.ES1": "Fomentar a formação de redes interinstitucionais e multidisciplinares de pesquisa e inovação (integração de grupos de pesquisa de excelência, de forma sinérgica e multidisciplinar)",
+  "OB.ES2": "Apoiar o desenvolvimento de pesquisas na fronteira do conhecimento",
+  "OB.ES3": "Promover inovação tecnológica frente aos desafios contemporâneos",
+  "OB.ES4": "Promover a transferência de conhecimentos e tecnologias para o governo, empresas, sociedade e/ou meios ambiente",
+  "OB.ES5": "Contribuir para o aprimoramento de políticas públicas estaduais e nacionais vinculadas aos temas estratégicos para Pernambuco",
+  "OB.ES6": "Estimular a internacionalização da pesquisa pernambucana",
+  "OB.ES7": "Qualificar e formar recursos humanos de alto nível, retendo talentos em Pernambuco",
+  "OB.ES8": "Promover a difusão científica e estratégias de extensão em temas prioritários para o estado",
+  "OB.ES9": "Ampliar a competitividade dos IPECTI (redes interinstitucionais e multidisciplinares de pesquisa e inovação) para captação de recursos em diferentes fontes nacionais e internacionais",
+  "OB.ES10": "Apoiar a redução das assimetrias territoriais e promover a inclusão étnico-racial e equidade de gênero no Sistema de CT&I de Pernambuco"
+ },
+ "janelas": {
+  "curto": "durante a vigência do projeto (até 5 anos)",
+  "médio": "até 2 anos após o encerramento do projeto (até 6 a 7 anos)",
+  "longo": "até 8 a 10 anos após o encerramento do projeto"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Formação de redes interinstitucionais e multidisciplinares de pesquisa e inovação estabelecidas em Pernambuco em temas estratégicos para o estado"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES7"
+   ],
+   "nome": "Formação de recursos humanos de alto nível em temas estratégicos para o estado"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES10"
+   ],
+   "nome": "Redução das assimetrias territoriais da Sistema de CT&I de Pernambuco com maior participação do interior do estado"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES10"
+   ],
+   "nome": "Ampliação da diversidade étnico-racial nos projetos de pesquisa de Pernambuco"
+  },
+  {
+   "code": "RE.CP5",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES10"
+   ],
+   "nome": "Fortalecimento da participação das mulheres nos projetos de pesquisa de Pernambuco"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Ampliação da produção científica na fronteira do conhecimento"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Desenvolvimento de soluções tecnológicas inovadoras alinhadas aos desafios contemporâneos"
+  },
+  {
+   "code": "RE.MP3",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Evolução das transferências de conhecimento científico e desenvolvimento de produtos de base tecnológica para o governo, empresas, sociedade e/ou meios ambiente"
+  },
+  {
+   "code": "RE.MP4",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Implementação de soluções tecnológicas inovadoras desenvolvidas pelos IPECTIs para o aprimoramento de políticas públicas estaduais e nacionais"
+  },
+  {
+   "code": "RE.MP5",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES8"
+   ],
+   "nome": "Ampliação da difusão científica e de ações de extensão para o governo, empresas, sociedade e/ou meios ambiente em temas prioritários para Pernambuco"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES6"
+   ],
+   "nome": "Ampliação da participação pernambucana em redes internacionais de pesquisa",
+   "pend": "P157",
+   "texto": "grafia do documento: RE.LP1."
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES9"
+   ],
+   "nome": "Captação de recursos para ciência pernambucana em diferentes fontes nacionais e internacionais por meios dos IPECTIs"
+  }
+ ],
+ "plano": {
+  "versao": "versão final [padronizado]",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Como evoluíram os investimentos financeiros do Programa efetivamente aplicados nos IPECTI ao longo dos anos?",
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Mensurar a capacidade de execução dos investimentos e o perfil desse investimento dos IPECTIs ao longo do tempo para, posteriormente, correlacionar com outros indicadores de desempenho",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a evolução da taxa de articulação interinstitucional?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2"
+    ],
+    "es": "Mensurar a amplitude e a diversidade institucional das redes apoiadas, durante a vigência e até 2 anos após o projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "O vínculo formal não garante a intensidade, continuidade ou qualidade da articulação e cooperação"
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual a evolução da produção científica das redes IPECTI?",
+    "re": [
+     "RE.CP1",
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4"
+    ],
+    "es": "Quantificar volume, produtividade e qualidade da produção durante a vigência e até 2 anos após o encerramento do projeto, exigindo menção ao apoio ou validação do coordenador",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel (quando houver série individual)"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Homônimos, variações de afiliação e defasagem de indexação podem impactar no resultado da métrica"
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Quantos trabalhos acadêmicos foram produzidos no âmbito dos projetos apoiados?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA4.ME1"
+    ],
+    "es": "Mensurar a contribuição científico-formativa dos projetos durante a vigência e até 2 anos após o encerramento do projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "TCCs não possuem base nacional padronizada"
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Em que medida os projetos geraram soluções tecnológicas e inovações alinhadas aos desafios estratégicos de Pernambuco?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2"
+    ],
+    "es": "Mensurar a geração de soluções concluídas e funcionais até 2 anos após o encerramento do projeto, por estágios de maturidade (TRL)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Heterogeneidade temática e descrições genéricas dificultam classificação e comparação; solução gerada não equivale a inovação adotada"
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Quantos ativos de propriedade intelectual foram gerados pelos projetos apoiados?",
+    "re": [
+     "RE.MP2"
+    ],
+    "metricas": [
+     "PA6.ME1"
+    ],
+    "es": "Medir a proteção formal dos resultados durante a vigência e até dois anos após o encerramento do projeto, separando pedido, registro e concessão",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Sigilo anterior à publicação, titularidade compartilhada, defasagem de concessão e ativos não registráveis podem subestimar resultados"
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Em que medida conhecimentos e tecnologias dos projetos foram transferidos para organizações usuárias?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA7.ME1"
+    ],
+    "es": "Mensurar transferências formalizadas durante a vigência e até três anos após o projeto, por destinatário e instrumento",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Cláusulas de confidencialidade e informalidade podem reduzir observação"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "O IPECTI estimulou a criação de empreendimentos inovadores?",
+    "re": [
+     "RE.MP3"
+    ],
+    "metricas": [
+     "PA8.ME1"
+    ],
+    "es": "Identificar empreendimentos inovadores formalmente constituídos durante a vigência e até 2 anos após o encerramento do projeto, com nexo documentado com o apoio",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Sobrevivência e desempenho de startups e spin-off dependem de fatores externos ao Programa"
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Quantas tecnologias ou soluções transferidas foram efetivamente adotadas pelos destinatários?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA9.ME1",
+     "PA9.ME2"
+    ],
+    "es": "Verificar adoção até 2 anos após o encerramento do projeto mediante evidência documental e confirmação do usuário",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Adoção pode ocorrer após a janela de avaliação e depende de orçamento, regulação, capacidade organizacional e mercado"
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Quais contribuições dos projetos subsidiaram políticas públicas, normas ou instrumentos de gestão?",
+    "metricas": [
+     "PA10.ME1"
+    ],
+    "es": "Mapear contribuições documentadas até 5 anos após o projeto, identificando órgão, instrumento, tipo de contribuição e estágio decisório",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Processos decisórios são multicausais e documentos oficiais nem sempre citam a pesquisa utilizada"
+    ]
+   },
+   {
+    "code": "PA11",
+    "nome": "Em que medida as soluções do IPECTI foram implementadas para enfrentar desafios estratégicos de Pernambuco?",
+    "metricas": [
+     "PA11.ME1"
+    ],
+    "es": "Verificar implementação e continuidade entre três e cinco anos após o projeto, por desafio, órgão, território e estágio de operação",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Implementação depende de decisões políticas, orçamento, contratação, regulação e capacidade do órgão usuário"
+    ]
+   },
+   {
+    "code": "PA12",
+    "nome": "Qual a taxa de internacionalização dos projetos apoiados pelo Programa?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA12.ME1",
+     "PA12.ME2",
+     "PA12.ME3"
+    ],
+    "es": "Mensurar parcerias, coautorias e mobilidade internacional durante a vigência e até 3 anos após o projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Médio",
+    "li": [
+     "Parceria declarada pode não produzir atividade; indexação e afiliação institucional apresentam defasagens"
+    ]
+   },
+   {
+    "code": "PA13",
+    "nome": "Quantos mestres e doutores foram titulados por meio dos IPECTI nos temas estratégicos?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA13.ME1"
+    ],
+    "es": "Mensurar a formação e qualificação de recursos humanos de alto nível durante a vigência e titulação até três anos após o encerramento do projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Mobilidade entre projetos podem gerar dupla contagem"
+    ]
+   },
+   {
+    "code": "PA14",
+    "nome": "Quantos estágios pós-doutoral foram promovidos por meio dos IPECTI nos temas estratégicos?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA14.ME1"
+    ],
+    "es": "Mensurar a formação e qualificação de recursos humanos de alto nível durante a vigência do projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA15",
+    "nome": "Qual foi o alcance das ações de difusão científica e extensão implementadas pelos Institutos?",
+    "re": [
+     "RE.MP5"
+    ],
+    "metricas": [
+     "PA15.ME1",
+     "PA15.ME2",
+     "PA15.ME3"
+    ],
+    "es": "Mensurar oferta, alcance social e cobertura territorial das ações durante a vigência e até dois anos após o projeto",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio",
+    "li": [
+     "Participação não comprova aprendizagem ou mudança social; ações digitais podem gerar dupla contagem"
+    ]
+   },
+   {
+    "code": "PA16",
+    "nome": "Em que medida o Programa ampliou a captar recursos financeiros em outras fontes de fomento nacionais e internacionais?",
+    "metricas": [
+     "PA16.ME1"
+    ],
+    "es": "Mensurar a evolução da capacidade de captação de recursos dos grupos de pesquisa apoiados pelos IPECTIs",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método econométrico com dados em painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "A captação depende de fatores externos, como disponibilidade orçamentária, abertura de editais, prioridades das agências, redes anteriores e condições macroeconômicas. Recursos aprovados não correspondem necessariamente a recursos contratados, liberados ou executados. A taxa de sucesso pode ser superestimada quando não existem registros completos das propostas rejeitadas"
+    ]
+   },
+   {
+    "code": "PA17",
+    "nome": "Em que medida o IPECTI estimulou a redução das assimetrias territoriais?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA17.ME1",
+     "PA17.ME2",
+     "PA17.ME3",
+     "PA17.ME4"
+    ],
+    "es": "Avaliar da participação das instituições do interior das redes IPECTI",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA18",
+    "nome": "Como se distribuem os bolsistas segundo pertencimento étnico-racial?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA18.ME1",
+     "PA18.ME2"
+    ],
+    "es": "Avaliar inclusão e desigualdades de participação dos bolsistas negros, indígenas e/ou quilombolas",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Subnotificação, autodeclaração inconsistente e pequenos grupos afetam precisão"
+    ]
+   },
+   {
+    "code": "PA19",
+    "nome": "Como se distribuem os bolsistas segundo gênero?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA19.ME1",
+     "PA19.ME2"
+    ],
+    "es": "Avaliar inclusão e desigualdades de participação das mulheres",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA20",
+    "nome": "Em que medida o Programa apoiou a formação de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA20.ME1"
+    ],
+    "es": "Avaliar a amplitude (tamanho da rede, quantidade de pesquisadores conectado) da rede IPECTI",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA21",
+    "nome": "Em que medida o Programa apoiou a ampliação/expansão de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA21.ME1"
+    ],
+    "es": "Avaliar o crescimento da amplitude da rede IPECTI (tamanho da rede, quantidade de pesquisadores conectado)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA22",
+    "nome": "Em que medida o Programa apoiou a diversidade de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA22.ME1"
+    ],
+    "es": "Avaliar a densidade institucional da rede IPECTI (combinações diferentes entre as diferentes instituições na rede)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA23",
+    "nome": "Em que medida o Programa apoiou o adensamento de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA23.ME1"
+    ],
+    "es": "Avaliar o crescimento da densidade institucional da rede IPECTI (combinações diferentes entre as diferentes instituições na rede)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   },
+   {
+    "code": "PA24",
+    "nome": "Como evoluiu o grau de centralidade das redes IPECTI?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA24.ME1",
+     "PA24.ME2"
+    ],
+    "es": "Avaliar o grau de centralidade da rede IPECTI, ou seja, se ela está, ou não, concentrada em poucos pesquisadores",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto"
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Volume financeiro investido",
+    "descricao": "Volume financeiro investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Taxa de execução financeira do projeto",
+    "descricao": "percentual do volume financeiro efetivamente investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município em relação ao total previsto no projeto inicial aprovado",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Número de instituições articuladas incialmente",
+    "descricao": "Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede na proposta inicial e ao final do projeto, desagregado por instituto e município de localização das instituições articuladas",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Número de instituições articuladas ao final do projeto",
+    "descricao": "Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede ao final do projeto, desagregado por instituto e município de localização das instituições articuladas",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Número total de PRODUÇÃO CIENTÍFICAS das redes IPECTI",
+    "descricao": "Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes das respectivas redes IPECTI, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Número de PUBLICAÇÕES CIENTÍFICAS em coautoria interinstitucionais e multidisciplinares",
+    "descricao": "Contagem de publicações em coautoria de pesquisadores integrantes da rede, com os autores desagregado por instituição, área de conhecimento primário e IPECTI, durante a vigência do projeto e até 2 anos do encerramento",
+    "fontes": [
+     "FI1.1",
+     "FI2.9",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Produtividade científica média",
+    "descricao": "relação do número de publicações científica por pesquisador integrante da rede, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento",
+    "fontes": [
+     "FI2.1",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Percentual de artigos em periódicos de alto impacto",
+    "descricao": "proporção dos artigos publicados em periódicos de alto impacto no total de artigos indexados",
+    "fontes": [
+     "FI2.1",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Número de trabalhos de conclusão de curso, dissertações e teses gerados a partir da rede IPECTI",
+    "descricao": "Contagem de TCCs, dissertações e teses defendidos por integrantes vinculados aos projetos apoiados, por área o conhecimento da FACEPE e IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI1.1",
+     "FI2.9",
+     "FI3.1",
+     "FI3.2"
+    ],
+    "pend": [
+     {
+      "id": "P161",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Número de soluções tecnológicas e inovações geradas",
+    "descricao": "Contagem de produtos, processos, serviços, métodos, protótipos, plataformas, bases de dados e sistemas, por tipo de solução, por estágio de maturidade e instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa de inovação das redes IPECTI",
+    "descricao": "proporção de projetos que geraram ao menos uma solução concluída e funcional (em operação/validado) até dois anos após o projeto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ],
+    "formula": "(projetos com ao menos uma solução concluída em operação/validado ÷ total de projetos concluídos) × 100"
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Número de ativos de propriedade intelectual gerados por tipo",
+    "descricao": "Contagem de depósitos de patentes, programas de computador, desenhos industriais, marcas, cultivares, topografias de circuitos, indicações geográficas e demais modalidades pertinentes",
+    "fontes": [
+     "FI2.9",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Número de transferências de conhecimento e tecnologia",
+    "descricao": "Contagem de licenciamentos, cessões, contratos de transferência, acordos de cooperação para uso e capacitações técnicas por empresas, governos ou sociedade civil, desagregado por tipo de transferência e instituto",
+    "fontes": [
+     "FI2.1",
+     "FI1.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P161",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Número de startups e spin-offs criadas",
+    "descricao": "Contagem de startups e spin-off constituídas a partir de conhecimentos, equipes ou ativos dos projetos apoiados, desagregado por tipo, instituto estratégico, município de localização",
+    "fontes": [
+     "FI2.1",
+     "FI1.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P161",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Número de soluções adotadas",
+    "descricao": "Contagem de soluções em uso comprovado por empresa, órgão público ou organização social, por instituto, tipo de usuário, finalidade e municípios de localização do usuário",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA9.ME2",
+    "nome": "Taxa de adoção das soluções transferidas",
+    "descricao": "proporção de soluções desenvolvidas que foram transferidas e efetivamente adotadas pelos usuários (empresas, governo e/ou sociedade) no total de soluções transferidas",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Número de políticas públicas apoiadas",
+    "descricao": "Contagem de políticas, programas, planos ou ações governamentais cuja formulação, implementação ou avaliação utilizou soluções desenvolvidas pelos projetos, desagregado por instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.3",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA11.ME1",
+    "nome": "Número de soluções implementadas em políticas ou serviços públicos",
+    "descricao": "Contagem de tecnologias, sistemas, métodos ou processos em operação comprovada em órgãos ou serviços públicos. Unidade: solução implementada",
+    "fontes": [
+     "FI1.1",
+     "FI2.8",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA12.ME1",
+    "nome": "Número de instituições estrangeiras parceiras",
+    "descricao": "Contagem de instituições estrangeiras distintas com cooperação comprovada, por país e instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA12.ME2",
+    "nome": "Taxa de internacionalização dos IPECTI",
+    "descricao": "proporção de publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira em relação ao total de publicações indexadas pelos pesquisadores dos IPECTI",
+    "fontes": [
+     "FI1.1",
+     "FI2.9",
+     "FI3.4"
+    ],
+    "formula": "(publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira ÷ total de publicações indexadas pelos pesquisadores dos IPECTI) × 100"
+   },
+   {
+    "code": "PA12.ME3",
+    "nome": "Número de pesquisadores e estudantes em mobilidade internacional",
+    "descricao": "Contagem de pessoas em missão, estágio ou intercâmbio internacional vinculados aos projetos, desagregado por país e instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA13.ME1",
+    "nome": "Número de graduados, mestres e doutores titulados",
+    "descricao": "Contagem de integrantes titulados no mestrado ou doutorado com trabalho vinculado ao projeto (nos temas estratégicos), desagregado por modalidade acadêmica e instituto e IPECTI",
+    "fontes": [
+     "FI1.1",
+     "FI3.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA14.ME1",
+    "nome": "Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para",
+    "descricao": "Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para Pernambuco, desagregado por IPECTI",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA15.ME1",
+    "nome": "Número de ações de difusão e extensão",
+    "descricao": "Contagem de cursos, oficinas, seminários, exposições, materiais, cartilhas, capacitações, atividades comunitárias e outras ações de divulgação científica, desagregado por público, municípios de realização da ação e instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA15.ME2",
+    "nome": "Número de pessoas alcançadas",
+    "descricao": "Contagem de participantes ou beneficiários diretos, desagregada por gênero, raça/cor, condição de vulnerabilidade e municípios de realização da ação",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA15.ME3",
+    "nome": "Alcance territorial dos projetos",
+    "descricao": "Número de municípios e Regiões de Desenvolvimento com ao menos uma ação de difusão científica e/ou extensão geradas pelos institutos, desagregado por instituto",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA16.ME1",
+    "nome": "Volume de recursos financeiros captados",
+    "descricao": "Valor total dos recursos financeiros captados pelos participantes dos IPECTIs, por meio de projetos aprovados após o início do apoio do Programa até 2 anos após o encerramento, desagregado por fonte nacional ou internacional; agência ou instituição financiadora; instituição executora; IPECTI e ano da captação",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P161",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME1",
+    "nome": "Número de instituições integrantes do IPECTI localizadas no interior do estado",
+    "descricao": "Número de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME2",
+    "nome": "Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado",
+    "descricao": "Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME3",
+    "nome": "Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado",
+    "descricao": "Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado, desagregado por instituto",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA17.ME4",
+    "nome": "Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior",
+    "descricao": "Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior do estado em relação ao total de bolsistas, desagregado por instituto",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA18.ME1",
+    "nome": "Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa",
+    "descricao": "Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa desagregado por instituto e instituição",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI2.9"
+    ],
+    "pend": [
+     {
+      "id": "P165",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA18.ME2",
+    "nome": "Índice de paridade representativa",
+    "descricao": "Razão entre a participação de bolsistas negras, indígenas e/ou quilombola no IPECTI e sua participação na população de referência do estado; valor 1 indica paridade",
+    "fontes": [
+     "FI1.1",
+     "FI2.1",
+     "FI5.3"
+    ]
+   },
+   {
+    "code": "PA19.ME1",
+    "nome": "Número de mulheres bolsistas",
+    "descricao": "Contagem de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+    "fontes": [
+     "FI1.1",
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA19.ME2",
+    "nome": "Participação de mulheres bolsistas",
+    "descricao": "proporção de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P162",
+      "texto": "no plano está como PA19.ME1, código repetido; o .oml usou PA19.ME2.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA20.ME1",
+    "nome": "Taxa de amplitude da rede",
+    "descricao": "número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA21.ME1",
+    "nome": "Taxa de evolução da amplitude da rede",
+    "descricao": "taxa de crescimento do número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador ao final do projeto em relação ao início do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA22.ME1",
+    "nome": "Índice de Diversidade Institucional da rede",
+    "descricao": "número de combinação de tipos de instituições nas conexões da rede no início e ao final do projeto, desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA23.ME1",
+    "nome": "Taxa de adensamento das redes",
+    "descricao": "número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA24.ME1",
+    "nome": "Grau de centralidade do pesquisador",
+    "descricao": "número de conexões diretas (pesquisadores diferentes em coautoria) que cada pesquisador possui, desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA24.ME2",
+    "nome": "Grau de centralidade da rede",
+    "descricao": "centralização de grau de Freeman (indica quanto a rede inteira está concentrada em torno de um ou poucos pesquisadores), desagregado por IPECTI",
+    "fontes": [
+     "FI2.1",
+     "FI3.2"
+    ],
+    "formula": "(N-1)(N-2)⟧= valor máximo possível da soma das diferenças em uma rede não direcionada com ⟦N⟧integrantes"
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "IPECTI",
+  "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 11 pendências (3 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P155",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "PC3.6, C5.9 e PUDI1.2",
+   "problema": "O PC3.6 traz o texto \"ICT / NITs organizações sem fins lucrativos sociedade civil\": a segunda parte não é do PC3.6 (ICT/NITs) e parece outro parceiro (no catálogo, o PC4.6 é Cooperativas, associações e outras organizações sociais afins). \"C5.9\" está sem o P (é o PC5.9) e \"PUDI1.2\" sem o ponto. O .oml ligou PC3.6, PC5.9 e PU1.2.",
+   "acao": "Separar o PC3.6 do outro parceiro (com o código dele) e corrigir a grafia de PC5.9 e PU.DI1.2.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P156",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "EN5.7, EN5.8 e EN5.9",
+   "problema": "As entradas EN5.7 Estratégia Nacional de CT&I, EN5.8 Políticas nacionais de CT&I e EN5.9 Políticas nacionais transversais a CT&I não existem no catálogo de 07/07/2026 (o EN5.7 está sem texto) nem na ontologia. É o mesmo caso da P59, do Solano Trindade. Ficaram fora do .oml.",
+   "acao": "Criar os códigos no catálogo e na ontologia (grupo EN5), junto com a P59.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P157",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "RE.LP1",
+   "problema": "O RE.LP1 Ampliação da participação pernambucana em redes internacionais de pesquisa não indica objetivo. Pelo sentido, o .oml o ligou ao OB.ES6 Estimular a internacionalização da pesquisa pernambucana, que não tinha outro resultado.",
+   "acao": "Pôr o objetivo entre parênteses no RE.LP1, como nos demais.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P158",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "AC2, AC4, AC8, AC9 e SA2",
+   "problema": "Cinco itens foram ligados por aproximação: AC2 Análise de enquadramento ao AC26 Submissão da proposta e análise de enquadramento; AC4 Homologação dos resultados ao AC35 Homologação do resultado pelo Comitê Gestor; AC8 Seminários de acompanhamento e avaliação ao AC36 Seminário de apresentação dos resultados finais; AC9 Avaliação final técnica ao AC17 Monitoramento e avaliação dos projetos; SA2 Pareceres técnico-científicos e atas de julgamento ao SA43 Pareceres ad hoc emitidos.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P159",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3, AC6 e SA5",
+   "problema": "Sem equivalente na ontologia: AC3 Julgamento de mérito/impacto pela Comissão Avaliadora (o AC1, ciclo de vida do edital, já cobre o julgamento em parte), AC6 Constituição e funcionamento do Comitê Gestor e SA5 Redes interinstitucionais de pesquisa estruturadas e em funcionamento. Ficaram fora do .oml.",
+   "acao": "Criar as instâncias no arquivo de atividades-chave e no de saídas da ontologia, ou confirmar que ficam cobertas por outras.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P160",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Métricas sem fonte de informação no plano (o .oml exige pelo menos uma): PA2.ME3 Taxa de ampliação das articulações interinstitucionais (TAI); PA23.ME2 Taxa de evolução do adensamento das redes. Ficaram fora do .oml.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo). Se for uma taxa calculada de outras métricas, citar as fontes delas.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P161",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA4.ME1 (rotulada PA4.ME2); PA7.ME1 (rotulada PA7.ME2); PA8.ME1 (rotulada PA8.ME2); PA16.ME1 (rotulada PA16.ME3).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P162",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Códigos de métrica repetidos",
+   "problema": "Duas métricas com o mesmo código na mesma pergunta. A segunda foi renumerada no .oml: PA19.ME1 (Participação de mulheres bolsistas) → PA19.ME2.",
+   "acao": "Renumerar no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P163",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Resultados citados que não existem",
+   "problema": "Perguntas que citam resultado que não existe no canvas: PA10 cita RE.LP3; PA11 cita RE.LP3. O .oml não fez a ligação.",
+   "acao": "Corrigir o resultado citado (ou incluí-lo no canvas).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P164",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas sem resultado",
+   "problema": "Perguntas sem resultado esperado associado (colchetes [PRnn.RE.xx]): PA1; PA16. Entraram sem a ligação.",
+   "acao": "Indicar o resultado de cada pergunta.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P165",
+   "programas": [
+    "IPECTI"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA1.ME1; PA14.ME1; PA17.ME1; PA17.ME2; PA17.ME3; PA17.ME4; PA18.ME1. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

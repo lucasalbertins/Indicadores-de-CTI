@@ -1,0 +1,914 @@
+{
+ "pr": "PR22",
+ "nome": "Programa APQ Universal",
+ "nome_doc": "Programa APQ Universal",
+ "nome_programa": "APQ Universal",
+ "pasta": "APQUniversal",
+ "categoria": "programasApoioAPesquisa",
+ "descricao": "APQ Universal: apoia projetos de pesquisa que contribuam para o desenvolvimento científico, tecnológico e de inovação de Pernambuco, nas diferentes áreas do conhecimento.",
+ "fonte_canvas": "squad1/PR22. Universal/Canvas Estrategia APQ-Universal (v2) [FE atualizados].docx (v2 (28/10/2026), fatores externos atualizados).",
+ "fonte_plano": "squad1/PR22. Universal/Plano Avaliacao APQ Universal (v1).docx.",
+ "canvas_versao": "v2 (28/10/2026), fatores externos atualizados",
+ "parceiros": [
+  {
+   "code": "PC1.1",
+   "doc": "SECTI-PE"
+  },
+  {
+   "code": "PC2.1",
+   "doc": "FACEPE"
+  },
+  {
+   "code": "PC3.1",
+   "doc": "ICT em geral"
+  },
+  {
+   "code": "PC4.1",
+   "local": "PC4.11",
+   "doc": "Empresas públicas, que executem atividades de pesquisa em CT&I",
+   "pend": "P186",
+   "texto": "PC4.11 ligado ao PC4.1 (Empresas públicas (SUAPE, Compesa, Copergás, Serpro....))."
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.12",
+   "doc": "Empresas privadas, que executem atividades de pesquisa em CT&I",
+   "pend": "P186",
+   "texto": "PC4.12 ligado ao PC4.2 (Empresas privadas em geral)."
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP5",
+   "doc": "Integração com políticas, estratégias e agendas nacionais e internacionais"
+  },
+  {
+   "code": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.OP10",
+   "doc": "Existência de massa crítica de pesquisadores e de pessoal qualificado no estado"
+  },
+  {
+   "code": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM7",
+   "doc": "Variação cambial que encarece importações e despesas no exterior"
+  },
+  {
+   "code": "FE.AM9",
+   "doc": "Burocracia e morosidade nos processos administrativos e jurídicos para parcerias e contratações"
+  },
+  {
+   "code": "FE.AM13",
+   "doc": "Limitações da infraestrutura técnica e de RH do órgão executor para gerenciar o programa de CT&I"
+  },
+  {
+   "code": "FE.AM23",
+   "doc": "Crises e emergências sanitárias, ambientais, climáticas ou sociais"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN1.1",
+   "doc": "Orçamento estadual - FACEPE"
+  },
+  {
+   "code": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceiras e proponentes"
+  },
+  {
+   "code": "EN4.3",
+   "doc": "Infraestrutura de apoio à CT&I"
+  },
+  {
+   "code": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  },
+  {
+   "code": "EN2.5",
+   "doc": "Documentos, propostas e projetos dos proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.7",
+   "doc": "Avaliadores externos e ad-hoc"
+  },
+  {
+   "code": "EN5.1",
+   "doc": "Estratégia Estadual de CT&I"
+  },
+  {
+   "code": "EN5.2",
+   "doc": "Marco Legal Nacional de CT&I"
+  },
+  {
+   "code": "EN5.3",
+   "doc": "Marco Legal Estadual de CT&I"
+  },
+  {
+   "local": "EN5.7",
+   "excluir": true,
+   "pend": "P187",
+   "texto": "Estratégia Nacional de CT&I."
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida do Edital APQ: elaboração, divulgação, julgamento e publicação de resultados"
+  },
+  {
+   "code": "AC27",
+   "local": "AC2",
+   "doc": "Contratação das propostas aprovadas"
+  },
+  {
+   "code": "AC28",
+   "local": "AC3",
+   "doc": "Liberação de recursos financeiros e concessão de bolsas",
+   "pend": "P189",
+   "texto": "Liberação de recursos financeiros e concessão de bolsas ligado ao AC28 Desembolso de recursos (aproximação)."
+  },
+  {
+   "code": "AC29",
+   "local": "AC4",
+   "doc": "Acompanhamento técnico e fiscalização da execução dos projetos"
+  },
+  {
+   "code": "AC36",
+   "local": "AC5",
+   "doc": "Realização de seminários de acompanhamento e avaliação parcial e/ou final dos projetos",
+   "pend": "P189",
+   "texto": "Realização de seminários de acompanhamento e avaliação parcial e/ou final dos projetos ligado ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação)."
+  },
+  {
+   "code": "AC31",
+   "local": "AC6",
+   "doc": "Avaliação dos relatórios técnicos finais e das prestações de contas financeiras"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA35",
+   "local": "SA1",
+   "doc": "Publicação do Edital APQ Universal"
+  },
+  {
+   "code": "SA46",
+   "local": "SA2",
+   "doc": "Projetos contratados e Termos de Outorga assinados"
+  },
+  {
+   "code": "SA2",
+   "local": "SA3",
+   "doc": "Auxílios financeiros pagos e bolsas implementadas de acordo com a programação financeira"
+  },
+  {
+   "code": "SA3",
+   "local": "SA4",
+   "doc": "Relatórios parciais e finais analisados e avaliados"
+  },
+  {
+   "local": "SA5",
+   "excluir": true,
+   "pend": "P190",
+   "texto": "Bens de capital (equipamentos e materiais) adquiridos, tombados e incorporados ao patrimônio das ICT-PE: fica fora (ver a pendência)."
+  },
+  {
+   "code": "SA40",
+   "local": "SA6",
+   "doc": "Prestações de contas financeiras aprovadas"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.2",
+   "tipo": "direto",
+   "doc": "Pesquisadores com doutorado"
+  },
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.12",
+   "tipo": "direto",
+   "doc": "Estudantes de pós-graduação stricto"
+  },
+  {
+   "code": "PU1.13",
+   "tipo": "direto",
+   "doc": "Grupos de Pesquisa"
+  },
+  {
+   "code": "PU1.9",
+   "tipo": "direto",
+   "doc": "Estudantes de ensino médio e técnico profissional",
+   "local": "PU1.19",
+   "pend": "P186",
+   "texto": "PU1.19 ligado ao PU1.9 (Estudantes da educação básica (ensino fundamental e médio))."
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "indireto",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU3.1",
+   "tipo": "indireto",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "indireto",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "indireto",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do Estado de Pernambuco, nas diferentes áreas do conhecimento",
+ "oe": {
+  "OB.ES1": "Fomentar equipes de pesquisa organizadas em grupos consolidados, grupos emergentes e grupos de jovens pesquisadores",
+  "OB.ES2": "Apoiar o desenvolvimento de pesquisa, tecnologias e inovações nas mais diversas áreas do conhecimento",
+  "OB.ES3": "Promover a formação de recursos humanos qualificados",
+  "OB.ES4": "Contribuir para a nucleação e a consolidação de grupos de pesquisa no interior do Estado",
+  "OB.ES5": "Ampliar a produção de conhecimento científico, tecnológicos e inovação em áreas estratégicas para o Estado e alinhadas aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU"
+ },
+ "janelas": {
+  "curto": "[durante o período de execução do projeto, até 24 meses]",
+  "médio": "[de 2 a 4 anos depois do encerramento do projeto]",
+  "longo": "[5 anos após o encerramento do projeto]"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação e fortalecimento de grupos de pesquisa de excelência no Estado"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Renovação científica com a liderança de jovens pesquisadores em projetos de pesquisa no estado"
+  },
+  {
+   "code": "RE.CP3",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Participação de estudantes de graduação e pós-graduação em atividades de pesquisa científica e tecnológica"
+  },
+  {
+   "code": "RE.CP4",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Melhoria e adequação da infraestrutura laboratorial e de pesquisa nas instituições executoras"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Fortalecimento de grupos de pesquisa no estado, com destaque para aqueles fora da Região Metropolitana do Recife (interiorização)"
+  },
+  {
+   "code": "RE.MP2",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Formação de recursos humanos qualificados para o desenvolvimento de pesquisas, tecnologias e inovações no estado"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Aumento da produção científica, tecnológica e inovações, em áreas estratégicas para Pernambuco"
+  }
+ ],
+ "plano": {
+  "versao": "v1 (27/10/2026)",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual a evolução do número de projetos de pesquisa apoiados e a taxa de atendimento do Programa APQ Universal?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2",
+     "PA1.ME3"
+    ],
+    "es": "Identificar e mensurar a evolução da demanda bruta e capacidade de atendimento do Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo"
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual a taxa de execução financeira dos projetos de pesquisa apoiados pelo Programa APQ Universal?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2",
+     "PA2.ME3"
+    ],
+    "es": "Verificar a eficiência da execução financeira dos projetos contratados por edital, faixa de concorrência, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Possível defasagem temporal devido a prorrogações de vigência dos termos"
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Em que medida o Programa APQ Universal tem apoiado a renovação de quadros científicos por meio da liderança de jovens pesquisadores doutores em Pernambuco?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA3.ME1",
+     "PA3.ME2",
+     "PA3.ME3",
+     "PA3.ME4"
+    ],
+    "es": "Mensurar o espaço ocupado por recém-doutores na coordenação de projetos",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Avalia a liderança formal no fomento, mas não captura diretamente a fixação de longo prazo"
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual a probabilidade de um jovem pesquisador apoiado pelo Programa evoluir profissionalmente para a formação de grupos de pesquisa emergentes no Estado no médio e longo prazo?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2",
+     "PA4.ME3"
+    ],
+    "es": "Estimar a capacidade do Programa de incentivar jovens pesquisadores, participantes dos projetos apoiados e não apenas coordenadores, a evoluírem na carreira como pesquisadores em grupos de pesquisa emergentes e consolidados no médio e longo prazo",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "O Jovens Pesquisador pode, ao longo do tempo, migrar para outros programas da FACEPE, para programas de outras instituições de Fomento ou para outra Unidade da Federação"
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual a evolução da participação de estudantes de graduação e pós-graduação stricto sensu vinculados aos projetos apoiados pelo Programa?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2"
+    ],
+    "es": "Quantificar a capacidade de engajar e formar estudantes pelo Programa",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Médio"
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual a evolução da formação de recursos humanos qualificados vinculados aos projetos apoiados pelo Programa?",
+    "re": [
+     "RE.CP4"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2"
+    ],
+    "ma": [],
+    "custo": "",
+    "risco": "",
+    "pend": [
+     {
+      "id": "P192",
+      "texto": "pergunta sem escopo, método, custo, risco no plano.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7",
+    "nome": "Em que medida os recursos de capital do Programa têm contribuído para a melhoria e modernização da infraestrutura laboratorial e de pesquisa das ICTs executoras?",
+    "re": [
+     "RE.CP3"
+    ],
+    "metricas": [
+     "PA7.ME1",
+     "PA7.ME3"
+    ],
+    "es": "Quantificar o aporte patrimonial e a atualização tecnológica proporcionada às ICTs",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "Flutuação cambial e burocracia de importação podem dificultar e atrasar aquisições ou tombamentos"
+    ]
+   },
+   {
+    "code": "PA8",
+    "nome": "Qual a evolução da interiorização do fomento à pesquisa e o seu efeito na consolidação de grupos de pesquisa fora da Região Metropolitana do Recife (RMR)?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA8.ME1",
+     "PA8.ME2",
+     "PA8.ME3",
+     "PA8.ME4"
+    ],
+    "es": "Avaliar a desconcentração espacial do fomento e a capacidade de nuclear grupos no interior no médio prazo (2 a 5 anos)",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Baixo",
+    "risco": "Baixo",
+    "li": [
+     "Pesquisadores com sede institucional na capital, mas lotados em campi do interior, exigem desagregação detalhada"
+    ]
+   },
+   {
+    "code": "PA9",
+    "nome": "Qual o impacto do Programa APQ Universal sobre a produção científica dos pesquisadores contemplados em áreas estratégicas e alinhadas aos ODS da ONU?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA9.ME1"
+    ],
+    "es": "Mensurar a produção científica relacionada às pesquisas apoiadas pelo Programa, alinhada aos ODS",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     },
+     {
+      "code": "MA4",
+      "nome": "Método Econométrico: Dados em Painel"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Homônimos, variações de afiliação e atrasos na publicação dos artigos e outras produções científicas podem impactar negativamente no resultado da métrica"
+    ]
+   },
+   {
+    "code": "PA10",
+    "nome": "Qual o impacto do Programa APQ Universal para a produção de tecnologias e inovações em áreas estratégicas e alinhadas aos ODS da ONU?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA10.ME1"
+    ],
+    "es": "Mensurar o desenvolvimento de tecnologias e inovações relacionada às pesquisas apoiadas pelo Programa, alinhada aos ODS",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O projeto pode representar uma parte ou uma etapa do processo de produção de uma tecnologia ou inovação, e por isso não ser computado no Programa"
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Propostas submetidas ao Programa",
+    "descricao": "somatório do número absoluto de propostas de pesquisa submetidas ao edital APQ Universal, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Propostas aprovadas e contratadas pelo Programa",
+    "descricao": "somatório do número absoluto de propostas aprovadas (Termos de Outorga assinados), por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA1.ME3",
+    "nome": "Taxa de Atendimento da Demanda do Programa",
+    "descricao": "participação percentual de propostas aprovadas em relação às submetidas, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Volume de recursos financeiros programados",
+    "descricao": "valor do orçamento previsto e contratado nos Termos de Outorga, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Volume de recursos financeiros executados",
+    "descricao": "valor desembolsado e comprovado em 24 meses, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA2.ME3",
+    "nome": "Taxa de Execução Financeira do Programa",
+    "descricao": "proporção entre recursos executados e programados, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Projetos coordenados por Jovens Pesquisadores",
+    "descricao": "somatório de projetos contratados na Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME2",
+    "nome": "Volume financeiro alocado em Jovens Pesquisadores",
+    "descricao": "somatório de recursos financeiro alocados/contratados para a Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME3",
+    "nome": "Taxa de Projetos Apoiados para Renovação da Liderança Científica",
+    "descricao": "participação percentual do número de projetos contratados na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA3.ME4",
+    "nome": "Taxa de Apoio Financeiro à Renovação da Liderança Científica",
+    "descricao": "participação percentual do volume financeiro alocado/contratado na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Nº de Jovens Pesquisadores apoiados pelo Programa",
+    "descricao": "somatório dos jovens pesquisadores (diferentes CPF dos doutores recém-formados) integrantes dos projetos de pesquisa contratados, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Nº de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes",
+    "descricao": "Nº de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P193",
+      "texto": "nome tirado do início da definição.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME3",
+    "nome": "Taxa de Renovação (evolução ou progressão) dos Pesquisadores",
+    "descricao": "Participação percentual de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes e consolidados (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Estudantes integrantes das equipes de pesquisa",
+    "descricao": "somatório de bolsistas de graduação e pós-graduação cadastrados nos projetos apoiados, por edital/ano, faixa (A, B, C), modalidade acadêmica (graduação, mestrado, doutorado e pós-doutorado), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Volume financeiro investido em infraestrutura (Capital)",
+    "descricao": "somatório de recursos executados em capital, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ],
+    "pend": [
+     {
+      "id": "P191",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Formação de Recursos Humanos",
+    "descricao": "somatório de TCCs, dissertações e teses defendidas, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1",
+     "FI2.9",
+     "FI3.2"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Taxa de formação de Recursos Humanos",
+    "descricao": "participação percentual do número de TCCs, dissertações e teses defendidas em relação ao total de estudantes cadastrados nos projetos apoiados, até 2 anos após o encerramento do projeto, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.9",
+     "FI3.2"
+    ],
+    "pend": [
+     {
+      "id": "P191",
+      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
+      "excluir": false
+     }
+    ]
+   },
+   {
+    "code": "PA7.ME1",
+    "nome": "Bens de capital adquiridos e tombados",
+    "descricao": "somatório de equipamentos incorporados ao patrimônio, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1",
+     "FI2.9"
+    ]
+   },
+   {
+    "code": "PA7.ME3",
+    "nome": "Taxa de Investimento em Infraestrutura Física (Capital)",
+    "descricao": "proporção dos recursos executados em capital sobre o total, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA8.ME1",
+    "nome": "Número dos projetos apoiados no interior",
+    "descricao": "somatório do número de projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA8.ME2",
+    "nome": "Volume de recursos financeiros alocados no interior (em R$)",
+    "descricao": "somatório do volume recursos alocados nos projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA8.ME3",
+    "nome": "Taxa de Interiorização dos Projetos",
+    "descricao": "participação percentual dos projetos apoiados localizados fora da RMR em relação ao número total de projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA8.ME4",
+    "nome": "Taxa de Interiorização dos Recursos Financeiros",
+    "descricao": "participação percentual do volume de recursos financeiros alocados nos projetos apoiados localizados fora da RMR em relação ao volume de recursos financeiro total dos projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento",
+    "fontes": [
+     "FI2.1"
+    ]
+   },
+   {
+    "code": "PA9.ME1",
+    "nome": "Número total de PRODUÇÃO CIENTÍFICAS resultante dos projetos apoiados",
+    "descricao": "Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes dos projetos apoiados, até 2 anos do encerramento, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI2.9",
+     "FI3.2",
+     "FI3.4"
+    ]
+   },
+   {
+    "code": "PA10.ME1",
+    "nome": "Número de tecnologias e inovações geradas a partir do Programa",
+    "descricao": "Contagem de tecnologias, produtos, processos, métodos, protótipos, plataformas, bases de dados e sistemas desenvolvidos a partir dos projetos apoiados, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado",
+    "fontes": [
+     "FI1.1",
+     "FI2.9"
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "APQ Universal",
+  "nota": "Novo na ontologia: PR22, em programasApoioAPesquisa/APQUniversal, a partir do canvas v2 (28/10/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano v1 (27/10/2026). Os dois ainda são rascunho, com itens em vermelho e perguntas em aberto. O plano entrou com 10 perguntas e 25 métricas. 9 pendências (4 impedem)."
+ },
+ "pendencias": [
+  {
+   "id": "P185",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "Itens em vermelho",
+   "problema": "O canvas tem itens em vermelho, ainda em edição: PC4.12, EN4.3, EN5.2, EN5.3, EN5.7, OB.ES6, PU1.15, PU1.19, PU3.2, um resultado de médio prazo sem código e a segunda tabela de objetivos e resultados. O .oml incluiu os que têm código válido.",
+   "acao": "Confirmar o que fica, tirar a cor e apagar o que sai.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P186",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "PC4.11, PC4.12 e PU1.19",
+   "problema": "PC4.11 Empresas públicas que executem atividades de pesquisa em CT&I, PC4.12 Empresas privadas que executem atividades de pesquisa em CT&I e PU1.19 Estudantes de ensino médio e técnico profissional não existem no catálogo de 07/07/2026. O catálogo tem equivalentes: PC4.1 Empresas públicas em geral, PC4.2 Empresas privadas em geral e PU1.9 Estudantes da educação básica (ensino fundamental e médio). O .oml ligou esses.",
+   "acao": "Trocar os códigos no canvas para PC4.1, PC4.2 e PU.DI1.9.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P187",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "EN5.7",
+   "problema": "A entrada EN5.7 Estratégia Nacional de CT&I não existe no catálogo de 07/07/2026 (o código está sem texto) nem na ontologia. É o mesmo caso da P59, do Solano Trindade. Ficou fora do .oml.",
+   "acao": "Criar o código no catálogo e na ontologia (grupo EN5), junto com a P59.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P188",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "OB.ES6 e resultados",
+   "problema": "O OB.ES6 Fortalecer a popularização e difusão do conhecimento (em vermelho) não tem resultado na lista principal; só a segunda tabela, abaixo do canvas, liga a ele um RE.CP2 diferente do RE.CP2 da lista (Desenvolvimento de ações de popularização × Renovação científica com jovens pesquisadores). A segunda tabela também muda textos e ligações de outros resultados (RE.CP3, RE.CP4, RE.MP1). Há ainda um resultado de médio prazo sem código (Fortalecimento da trajetória em CT&I de pesquisadores jovens e emergentes). O .oml seguiu a lista principal e deixou fora o OB.ES6 e o resultado sem código.",
+   "acao": "Manter uma só versão dos objetivos e resultados, com código em todos e cada objetivo ligado a pelo menos um resultado.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P189",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "AC3 e AC5",
+   "problema": "Atividades ligadas por aproximação, como no Solano Trindade (P63): AC3 Liberação de recursos financeiros e concessão de bolsas ao AC28 Desembolso de recursos; AC5 Seminários de acompanhamento e avaliação ao AC36 Seminário de apresentação dos resultados finais.",
+   "acao": "Confirmar as ligações ou criar instâncias novas na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P190",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Canvas",
+   "onde": "SA5",
+   "problema": "A saída SA5 Bens de capital (equipamentos e materiais) adquiridos, tombados e incorporados ao patrimônio das ICT-PE não tem equivalente na ontologia. Ficou fora do .oml.",
+   "acao": "Criar a saída no arquivo de saídas da ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P191",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes com rótulo de outra métrica",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA5.ME2 (rotulada PA7.ME2); PA6.ME2 (rotulada PA4.ME2).",
+   "acao": "Corrigir os rótulos das fontes no plano.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P192",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Perguntas incompletas",
+   "problema": "Perguntas com campos em branco: PA6 sem escopo, método, custo, risco. Entraram só com o que têm.",
+   "acao": "Completar os campos no plano.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P193",
+   "programas": [
+    "APQUniversal"
+   ],
+   "doc": "Plano",
+   "onde": "Nomes das métricas",
+   "problema": "Métricas sem nome curto no plano (a definição vem sem \"nome: descrição\"): PA4.ME2. O .oml usou o início da definição como nome; a descrição é a do plano.",
+   "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

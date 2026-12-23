@@ -1,100 +1,118 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/CientistaArretado/CientistaArretado#> as CientistaArretado {
-	
+
 	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/CientistaArretado/PA_CientistaArretado#> as PA_CientistaArretado
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioEconomico#> as fatoresCenarioEconomico
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioTecnologico#> as fatoresCenarioTecnologico
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioSocialEducacional#> as fatoresCenarioSocialEducacional
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
-	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
-	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
-	uses <http://www.w3.org/2001/XMLSchema#> as xsd
-	
-	
-	
-	
+
+	// Fonte: squad1/Cientista Arretado/Canvas da Estratégia – Programa Cientista Arretado -VERSÃO FINAL 23.02.2025 [FE atualizados].docx (versão final de 23/02/2025, fatores externos atualizados).
 	instance CanvasPR6 : canvas:canvas [
 		base:nome "Canvas do Programa Cientista Arretado"
 		base:id "C-PR6"
-		base:versao "V1-Homologado"
-		base:dataCriacao "2026-03-11T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosGoverno:PC1.2, parceirosGoverno:PC1.10, parceirosAgenciasFomento:PC2.1, 
-		parceirosAcademiaICTs:PC3.3, parceirosAcademiaICTs:PC3.5, parceirosAcademiaICTs:PC3.6
-		canvas:condicionadoPor fatoresCenarioTecnologico:FE3.OP1, fatoresCenarioSocialEducacional:FE4.OP2, fatoresCenarioEconomico:FE1.AM2, 
-		fatoresCenarioEconomico:FE1.AM3, fatoresCenarioTecnologico:FE3.AM1, fatoresCenarioSocialEducacional:FE4.AM1
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, 
-		entradasDadosSistemasPlataformas:EN2.4, entradasCapitalHumano:EN3.5, entradasInstrumentosLegaisNormativos:EN5.1, entradasDadosSistemasPlataformas:EN2.5
-		canvas:executa atividadeChave:AC1, atividadeChave:AC2, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC5, atividadeChave:AC6, atividadeChave:AC7
-		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA5, saida:SA6, saida:SA7, saida:SA8, saida:SA9, saida:SA10, saida:SA11, saida:SA12
+		base:versao "versão final de 23/02/2025, fatores externos atualizados"
+		// RESSALVA (P166): PC1 PC1 ligado ao PC2.1 (FACEPE).
+		// RESSALVA (P166): PC2 PC2 ligado ao PC1.1 (SECTI-PE).
+		// RESSALVA (P166): PC3 PC3 ligado ao PC1.2 (SEPLAG-PE).
+		// RESSALVA (P166): PC4 PC4 ligado ao PC1.10 (Secretarias e órgãos do governo estadual).
+		// RESSALVA (P166): PC5 PC5 ligado ao PC3.1 (ICT em geral).
+		canvas:possuiParceiros parceirosAgenciasFomento:PC2.1, parceirosGoverno:PC1.1, parceirosGoverno:PC1.2, parceirosGoverno:PC1.10, parceirosAcademiaICTs:PC3.1
+		canvas:condicionadoPor fatoresExternos:FE.OP6, fatoresExternos:FE.OP10, fatoresExternos:FE.AM1, fatoresExternos:FE.AM3, fatoresExternos:FE.AM18, fatoresExternos:FE.AM23
+		// RESSALVA (P166): EN1 EN1 ligado ao EN5.1 (Estratégia Estadual CT&I).
+		// RESSALVA (P166): EN2 EN2 ligado ao EN1.1 (Orçamento estadual - FACEPE).
+		// RESSALVA (P166): EN3 EN3 ligado ao EN2.1 (AgilFAP).
+		// RESSALVA (P166): EN4 EN4 ligado ao EN3.5 (Câmaras de assessoramento da FACEPE).
+		// RESSALVA (P166): EN5 EN5 ligado ao EN2.5 (Documentos, propostas e projetos dos proponentes).
+		// RESSALVA (P166): EN6 EN6 ligado ao EN4.3 (Infraestrutura de CT&I (laboratórios de pesquisa, equipamentos técnicos, salas de treinamento, coworking, entre outras)).
+		// RESSALVA (P166): EN7 EN7 ligado ao EN2.4 (Dados e informações).
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.1, entradasDadosSistemasPlataformas:EN2.1, entradasCapitalHumano:EN3.5, entradasDadosSistemasPlataformas:EN2.5, entradasInfraestruturaFisica:EN4.3, entradasDadosSistemasPlataformas:EN2.4
+		// PENDENTE (P170): AC1 Definição dos desafios estratégicos e desenho das rodadas: fica fora (ver a pendência).
+		// PENDENTE (P170): AC3 Seleção de propostas: fica fora (ver a pendência).
+		// RESSALVA (P169): AC4 Homologação e divulgação dos resultados ligado ao AC35 Homologação do resultado/processo seletivo pelo Comitê Gestor (aproximação).
+		canvas:executa atividadeChave:AC1, atividadeChave:AC35, atividadeChave:AC27, atividadeChave:AC29, atividadeChave:AC31
+		// PENDENTE (P170): SA1 Desafios estratégicos definidos pela SEPLAG: fica fora (ver a pendência).
+		// PENDENTE (P170): SA2 Desafios específicos definidos pelos órgãos do governo: fica fora (ver a pendência).
+		// RESSALVA (P169): SA4 Resultado da 1ª fase publicado (pré-projetos, carta-convite) ligado ao SA45 Resultado preliminar da análise e julgamento publicado (aproximação).
+		// PENDENTE (P169): SA5 Resultado da 2ª fase publicado (projetos completos, carta de anuência): fica fora (ver a pendência).
+		canvas:geraSaidas saida:SA35, saida:SA45, saida:SA36, saida:SA46, saida:SA38, saida:SA40, saida:SA9, saida:SA10, saida:SA11
 		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.CP5, RE.MP1, RE.MP2, RE.MP3, RE.LP1, RE.LP2
 		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5
 	]
-	
+
 	instance PR6 : programa:programaCTI [
 		base:nome "Cientista Arretado"
-		base:descricao "Financia pesquisas aplicadas para resolver desafios da gestão pública estadual. Com foco em inovação, aproxima pesquisadores sêniores de ICTs das demandas de secretarias, oferecendo bolsas e recursos para projetos que gerem impacto social e soluções baseadas em evidências"
+		base:descricao "Cientista Arretado: fomenta a cooperação entre o governo do estado e pesquisadores das ICT pernambucanas para desenvolver inovações e tecnologias que resolvam desafios da gestão pública estadual."
 		base:id "PR6"
 		programa:temCanvas CanvasPR6
 		programa:temPlanoAvaliacao PA_CientistaArretado:PAV1
 	]
-	
-	// Relações Cientista Arretado --> Público-Alvo
-	relation instance CanvasPR6.direcionadoA.PU1.2 : canvas:direcionadoA [
+
+	// Relações CientistaArretado --> Público-alvo
+	// RESSALVA (P166): PU.DI1 PU.DI1 ligado ao PU1.2 (Pesquisadores com doutorado).
+	relation instance PR6.direcionadoA.PU1.2 : canvas:direcionadoA [
 		from CanvasPR6
 		to publicosAcademiaICTs:PU1.2
 		base:tipo "direto"
 	]
-	relation instance CanvasPR6.direcionadoA.PU1.10 : canvas:direcionadoA [
-		from CanvasPR6
-		to publicosAcademiaICTs:PU1.10
-		base:tipo "direto"
-	]
-	relation instance CanvasPR6.direcionadoA.PU1.12 : canvas:direcionadoA [
-		from CanvasPR6
-		to publicosAcademiaICTs:PU1.12
-		base:tipo "direto"
-	]
-	relation instance CanvasPR6.direcionadoA.PU2.1 : canvas:direcionadoA [
+	// RESSALVA (P166): PU.DI2 PU.DI2 ligado ao PU2.1 (Servidores públicos (técnicos, gestores, analistas, funcionários públicos)).
+	relation instance PR6.direcionadoA.PU2.1 : canvas:direcionadoA [
 		from CanvasPR6
 		to publicosGovernoInstituicoesPublicas:PU2.1
 		base:tipo "direto"
 	]
-	relation instance CanvasPR6.direcionadoA.PU2.2 : canvas:direcionadoA [
+	// RESSALVA (P166): PU.DI3 PU.DI3 ligado ao PU1.10 (Estudantes de graduação).
+	relation instance PR6.direcionadoA.PU1.10 : canvas:direcionadoA [
 		from CanvasPR6
-		to publicosGovernoInstituicoesPublicas:PU2.2
-		base:tipo "indireto"
-	]
-	relation instance CanvasPR6.direcionadoA.PU3.2 : canvas:direcionadoA [
-		from CanvasPR6
-		to publicosEmpresasEmpreendedores:PU3.2
+		to publicosAcademiaICTs:PU1.10
 		base:tipo "direto"
 	]
-	relation instance CanvasPR6.direcionadoA.PU5.1 : canvas:direcionadoA [
+	// RESSALVA (P166): PU.DI3 PU.DI3 ligado ao PU1.12 (Estudantes de pós-graduação stricto sensu).
+	relation instance PR6.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR6
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	// RESSALVA (P166): PU.DI4 PU.DI4 ligado ao PU5.1 (Cidadão e sociedade em geral).
+	relation instance PR6.direcionadoA.PU5.1 : canvas:direcionadoA [
 		from CanvasPR6
 		to publicosSociedadeTerceiroSetor:PU5.1
 		base:tipo "direto"
 	]
-	
+	// RESSALVA (P166): PU.DI5 PU.DI5 ligado ao PU3.2 (Empresas privadas em geral).
+	relation instance PR6.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR6
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "direto"
+	]
+	// PENDENTE (P166): PU.IN1 População de Pernambuco: o PU5.1 já está ligado como público direto (Cidadãos que se beneficiam do resultado dos projetos).
+	// RESSALVA (P166): PU.IN2 PU.IN2 ligado ao PU2.2 (Órgãos do governo estadual (secretarias, autarquias,...)).
+	relation instance PR6.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR6
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+
 	// Objetivo Geral
 	instance OB.GE : canvas:ObjetivoGeral [
 		base:nome "Fomentar a cooperação entre o governo do estado e pesquisadores de ICTs pernambucanas para o desenvolvimento de inovações e tecnologias que solucionem desafios no âmbito governamental"
 		base:id "OB.GE - CientistaArretado"
-		canvas:buscaAtingir RE.CP1
 	]
-	
+
 	// Objetivos Específicos
 	instance OB.ES1 : canvas:ObjetivoEspecifico [
 		base:nome "Fomentar a inovação na gestão pública estadual"
@@ -102,7 +120,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		canvas:buscaAtingir RE.CP3
 	]
 	instance OB.ES2 : canvas:ObjetivoEspecifico [
-		base:nome "Apoiar a articulação entre o governo do estado e pesquisadores de ICTs"
+		base:nome "Apoiar a articulação entre o governo do estado e pesquisadores de ICTs-PE"
 		base:id "OB.ES2 - CientistaArretado"
 		canvas:buscaAtingir RE.CP2
 	]
@@ -121,10 +139,10 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "OB.ES5 - CientistaArretado"
 		canvas:buscaAtingir RE.CP4, RE.LP2
 	]
-	
+
 	// Resultados Esperados
-	
-	// Curto Prazo
+	// Curto Prazo (de 1 a 2 anos)
+	// RESSALVA (P168): grafia do documento: RE.CP1.
 	instance RE.CP1 : canvas:ResultadoEsperado [
 		base:nome "Desenvolvimento de soluções inovadoras para os desafios do setor público"
 		base:id "RE.CP1 - CientistaArretado"
@@ -150,8 +168,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "RE.CP5 - CientistaArretado"
 		canvas:prazo "curto"
 	]
-	
-	// Médio Prazo
+	// Médio Prazo (3 a 5 anos)
 	instance RE.MP1 : canvas:ResultadoEsperado [
 		base:nome "Ampliação da efetividade dos serviços públicos prestados à sociedade (diretamente nos órgãos demandantes)"
 		base:id "RE.MP1 - CientistaArretado"
@@ -167,8 +184,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "RE.MP3 - CientistaArretado"
 		canvas:prazo "médio"
 	]
-	
-	// Longo Prazo
+	// Longo Prazo (6 a 10 anos)
 	instance RE.LP1 : canvas:ResultadoEsperado [
 		base:nome "Ampliação da capacidade de resposta em temas/desafios estratégicos para o estado de Pernambuco"
 		base:id "RE.LP1 - CientistaArretado"

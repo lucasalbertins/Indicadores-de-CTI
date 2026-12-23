@@ -1,0 +1,177 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/APQUniversal/APQUniversal#> as APQUniversal {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/APQUniversal/PA_APQUniversal#> as PA_APQUniversal
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: squad1/PR22. Universal/Canvas Estrategia APQ-Universal (v2) [FE atualizados].docx (v2 (28/10/2026), fatores externos atualizados).
+	instance CanvasPR22 : canvas:canvas [
+		base:nome "Canvas do Programa APQ Universal"
+		base:id "C-PR22"
+		base:versao "v2 (28/10/2026), fatores externos atualizados"
+		// RESSALVA (P186): PC4.11 PC4.11 ligado ao PC4.1 (Empresas públicas (SUAPE, Compesa, Copergás, Serpro....)).
+		// RESSALVA (P186): PC4.12 PC4.12 ligado ao PC4.2 (Empresas privadas em geral).
+		canvas:possuiParceiros parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.1, parceirosAcademiaICTs:PC3.1, parceirosEmpresas:PC4.1, parceirosEmpresas:PC4.2
+		canvas:condicionadoPor fatoresExternos:FE.OP5, fatoresExternos:FE.OP9, fatoresExternos:FE.OP10, fatoresExternos:FE.AM1, fatoresExternos:FE.AM7, fatoresExternos:FE.AM9, fatoresExternos:FE.AM13, fatoresExternos:FE.AM23
+		// PENDENTE (P187): EN5.7 Estratégia Nacional de CT&I.
+		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasInfraestruturaFisica:EN4.3, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.7, entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasInstrumentosLegaisNormativos:EN5.3
+		// RESSALVA (P189): AC3 Liberação de recursos financeiros e concessão de bolsas ligado ao AC28 Desembolso de recursos (aproximação).
+		// RESSALVA (P189): AC5 Realização de seminários de acompanhamento e avaliação parcial e/ou final dos projetos ligado ao AC36 Seminário de apresentação dos resultados finais dos projetos (aproximação).
+		canvas:executa atividadeChave:AC1, atividadeChave:AC27, atividadeChave:AC28, atividadeChave:AC29, atividadeChave:AC36, atividadeChave:AC31
+		// PENDENTE (P190): SA5 Bens de capital (equipamentos e materiais) adquiridos, tombados e incorporados ao patrimônio das ICT-PE: fica fora (ver a pendência).
+		canvas:geraSaidas saida:SA35, saida:SA46, saida:SA2, saida:SA3, saida:SA40
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.CP4, RE.MP1, RE.MP2, RE.LP1
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5
+	]
+
+	instance PR22 : programa:programaCTI [
+		base:nome "APQ Universal"
+		base:descricao "APQ Universal: apoia projetos de pesquisa que contribuam para o desenvolvimento científico, tecnológico e de inovação de Pernambuco, nas diferentes áreas do conhecimento."
+		base:id "PR22"
+		programa:temCanvas CanvasPR22
+		programa:temPlanoAvaliacao PA_APQUniversal:PAV1
+	]
+
+	// Relações APQUniversal --> Público-alvo
+	relation instance PR22.direcionadoA.PU1.2 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.2
+		base:tipo "direto"
+	]
+	relation instance PR22.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	relation instance PR22.direcionadoA.PU1.12 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.12
+		base:tipo "direto"
+	]
+	relation instance PR22.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "direto"
+	]
+	// RESSALVA (P186): PU1.19 PU1.19 ligado ao PU1.9 (Estudantes da educação básica (ensino fundamental e médio)).
+	relation instance PR22.direcionadoA.PU1.9 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.9
+		base:tipo "direto"
+	]
+	relation instance PR22.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "indireto"
+	]
+	relation instance PR22.direcionadoA.PU3.1 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosEmpresasEmpreendedores:PU3.1
+		base:tipo "indireto"
+	]
+	relation instance PR22.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+	relation instance PR22.direcionadoA.PU1.15 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosAcademiaICTs:PU1.15
+		base:tipo "indireto"
+	]
+	relation instance PR22.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR22
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do Estado de Pernambuco, nas diferentes áreas do conhecimento"
+		base:id "OB.GE - APQUniversal"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Fomentar equipes de pesquisa organizadas em grupos consolidados, grupos emergentes e grupos de jovens pesquisadores"
+		base:id "OB.ES1 - APQUniversal"
+		canvas:buscaAtingir RE.CP1, RE.CP2
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar o desenvolvimento de pesquisa, tecnologias e inovações nas mais diversas áreas do conhecimento"
+		base:id "OB.ES2 - APQUniversal"
+		canvas:buscaAtingir RE.CP4
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a formação de recursos humanos qualificados"
+		base:id "OB.ES3 - APQUniversal"
+		canvas:buscaAtingir RE.CP3, RE.MP2
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Contribuir para a nucleação e a consolidação de grupos de pesquisa no interior do Estado"
+		base:id "OB.ES4 - APQUniversal"
+		canvas:buscaAtingir RE.MP1
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar a produção de conhecimento científico, tecnológicos e inovação em áreas estratégicas para o Estado e alinhadas aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU"
+		base:id "OB.ES5 - APQUniversal"
+		canvas:buscaAtingir RE.LP1
+	]
+
+	// Resultados Esperados
+	// Curto Prazo [durante o período de execução do projeto, até 24 meses]
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação e fortalecimento de grupos de pesquisa de excelência no Estado"
+		base:id "RE.CP1 - APQUniversal"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Renovação científica com a liderança de jovens pesquisadores em projetos de pesquisa no estado"
+		base:id "RE.CP2 - APQUniversal"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Participação de estudantes de graduação e pós-graduação em atividades de pesquisa científica e tecnológica"
+		base:id "RE.CP3 - APQUniversal"
+		canvas:prazo "curto"
+	]
+	instance RE.CP4 : canvas:ResultadoEsperado [
+		base:nome "Melhoria e adequação da infraestrutura laboratorial e de pesquisa nas instituições executoras"
+		base:id "RE.CP4 - APQUniversal"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo [de 2 a 4 anos depois do encerramento do projeto]
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Fortalecimento de grupos de pesquisa no estado, com destaque para aqueles fora da Região Metropolitana do Recife (interiorização)"
+		base:id "RE.MP1 - APQUniversal"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Formação de recursos humanos qualificados para o desenvolvimento de pesquisas, tecnologias e inovações no estado"
+		base:id "RE.MP2 - APQUniversal"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo [5 anos após o encerramento do projeto]
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Aumento da produção científica, tecnológica e inovações, em áreas estratégicas para Pernambuco"
+		base:id "RE.LP1 - APQUniversal"
+		canvas:prazo "longo"
+	]
+}

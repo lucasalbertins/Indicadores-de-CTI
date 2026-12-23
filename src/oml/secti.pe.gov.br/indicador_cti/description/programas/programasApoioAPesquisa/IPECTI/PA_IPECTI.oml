@@ -1,0 +1,832 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/PA_IPECTI#> as PA_IPECTI {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesBasesAcademicasCientificasEducacionais#> as fontesBasesAcademicasCientificasEducacionais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosSocioeconomicosTerritoriais#> as fontesDadosSocioeconomicosTerritoriais
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesInfraestruturaAtivosCTI#> as fontesInfraestruturaAtivosCTI
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasApoioAPesquisa/IPECTI/IPECTI#> as IPECTI
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: squad1/PR18. IPECTI/Plano de Avaliacao - IPECTI versão final [padronizado].docx.
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)"
+		base:id "PA-PR18"
+		base:versao "versão final [padronizado]"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9, PA10, PA11, PA12, PA13, PA14, PA15, PA16, PA17, PA18, PA19, PA20, PA21, PA22, PA23, PA24
+	]
+
+	// Perguntas de Avaliação (PA)
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como evoluíram os investimentos financeiros do Programa efetivamente aplicados nos IPECTI ao longo dos anos?"
+		base:id "PA1 - IPECTI"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+	]
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da taxa de articulação interinstitucional?"
+		base:id "PA2 - IPECTI"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a evolução da produção científica das redes IPECTI?"
+		base:id "PA3 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA3.ME1, PA3.ME2, PA3.ME3, PA3.ME4
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1, PA3.MA4
+		planoAvaliacao:temLimitacao PA3.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP1
+	]
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantos trabalhos acadêmicos foram produzidos no âmbito dos projetos apoiados?"
+		base:id "PA4 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA4.ME1
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP1
+	]
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida os projetos geraram soluções tecnológicas e inovações alinhadas aos desafios estratégicos de Pernambuco?"
+		base:id "PA5 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:temLimitacao PA5.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP2
+	]
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantos ativos de propriedade intelectual foram gerados pelos projetos apoiados?"
+		base:id "PA6 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA6.ME1
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:temLimitacao PA6.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP2
+	]
+	instance PA7 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida conhecimentos e tecnologias dos projetos foram transferidos para organizações usuárias?"
+		base:id "PA7 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA7.ME1
+		planoAvaliacao:temEscopo PA7.ES
+		planoAvaliacao:temMetodologia PA7.MA1
+		planoAvaliacao:temLimitacao PA7.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP1
+	]
+	instance PA8 : planoAvaliacao:questaoAvaliacao [
+		base:nome "O IPECTI estimulou a criação de empreendimentos inovadores?"
+		base:id "PA8 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA8.ME1
+		planoAvaliacao:temEscopo PA8.ES
+		planoAvaliacao:temMetodologia PA8.MA1
+		planoAvaliacao:temLimitacao PA8.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP3
+	]
+	instance PA9 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantas tecnologias ou soluções transferidas foram efetivamente adotadas pelos destinatários?"
+		base:id "PA9 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA9.ME1, PA9.ME2
+		planoAvaliacao:temEscopo PA9.ES
+		planoAvaliacao:temMetodologia PA9.MA1
+		planoAvaliacao:temLimitacao PA9.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP1
+	]
+	instance PA10 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quais contribuições dos projetos subsidiaram políticas públicas, normas ou instrumentos de gestão?"
+		base:id "PA10 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA10.ME1
+		planoAvaliacao:temEscopo PA10.ES
+		planoAvaliacao:temMetodologia PA10.MA1
+		planoAvaliacao:temLimitacao PA10.LI1
+	]
+	instance PA11 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida as soluções do IPECTI foram implementadas para enfrentar desafios estratégicos de Pernambuco?"
+		base:id "PA11 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA11.ME1
+		planoAvaliacao:temEscopo PA11.ES
+		planoAvaliacao:temMetodologia PA11.MA1
+		planoAvaliacao:temLimitacao PA11.LI1
+	]
+	instance PA12 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual a taxa de internacionalização dos projetos apoiados pelo Programa?"
+		base:id "PA12 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA12.ME1, PA12.ME2, PA12.ME3
+		planoAvaliacao:temEscopo PA12.ES
+		planoAvaliacao:temMetodologia PA12.MA1
+		planoAvaliacao:temLimitacao PA12.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.LP1
+	]
+	instance PA13 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantos mestres e doutores foram titulados por meio dos IPECTI nos temas estratégicos?"
+		base:id "PA13 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA13.ME1
+		planoAvaliacao:temEscopo PA13.ES
+		planoAvaliacao:temMetodologia PA13.MA1
+		planoAvaliacao:temLimitacao PA13.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP2
+	]
+	instance PA14 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Quantos estágios pós-doutoral foram promovidos por meio dos IPECTI nos temas estratégicos?"
+		base:id "PA14 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA14.ME1
+		planoAvaliacao:temEscopo PA14.ES
+		planoAvaliacao:temMetodologia PA14.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP2
+	]
+	instance PA15 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi o alcance das ações de difusão científica e extensão implementadas pelos Institutos?"
+		base:id "PA15 - IPECTI"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA15.ME1, PA15.ME2, PA15.ME3
+		planoAvaliacao:temEscopo PA15.ES
+		planoAvaliacao:temMetodologia PA15.MA1
+		planoAvaliacao:temLimitacao PA15.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.MP5
+	]
+	instance PA16 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa ampliou a captar recursos financeiros em outras fontes de fomento nacionais e internacionais?"
+		base:id "PA16 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA16.ME1
+		planoAvaliacao:temEscopo PA16.ES
+		planoAvaliacao:temMetodologia PA16.MA1, PA16.MA4
+		planoAvaliacao:temLimitacao PA16.LI1
+	]
+	instance PA17 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o IPECTI estimulou a redução das assimetrias territoriais?"
+		base:id "PA17 - IPECTI"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA17.ME1, PA17.ME2, PA17.ME3, PA17.ME4
+		planoAvaliacao:temEscopo PA17.ES
+		planoAvaliacao:temMetodologia PA17.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP3
+	]
+	instance PA18 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como se distribuem os bolsistas segundo pertencimento étnico-racial?"
+		base:id "PA18 - IPECTI"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA18.ME1, PA18.ME2
+		planoAvaliacao:temEscopo PA18.ES
+		planoAvaliacao:temMetodologia PA18.MA1
+		planoAvaliacao:temLimitacao PA18.LI1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP4
+	]
+	instance PA19 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como se distribuem os bolsistas segundo gênero?"
+		base:id "PA19 - IPECTI"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA19.ME1, PA19.ME2
+		planoAvaliacao:temEscopo PA19.ES
+		planoAvaliacao:temMetodologia PA19.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP3
+	]
+	instance PA20 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa apoiou a formação de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?"
+		base:id "PA20 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA20.ME1
+		planoAvaliacao:temEscopo PA20.ES
+		planoAvaliacao:temMetodologia PA20.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+	instance PA21 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa apoiou a ampliação/expansão de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?"
+		base:id "PA21 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA21.ME1
+		planoAvaliacao:temEscopo PA21.ES
+		planoAvaliacao:temMetodologia PA21.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+	instance PA22 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa apoiou a diversidade de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?"
+		base:id "PA22 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA22.ME1
+		planoAvaliacao:temEscopo PA22.ES
+		planoAvaliacao:temMetodologia PA22.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+	instance PA23 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Em que medida o Programa apoiou o adensamento de redes interinstitucional, intrainstitucionais e multidisciplinares de pesquisa em temas estratégicos para Pernambuco?"
+		base:id "PA23 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA23.ME1
+		planoAvaliacao:temEscopo PA23.ES
+		planoAvaliacao:temMetodologia PA23.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+	instance PA24 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como evoluiu o grau de centralidade das redes IPECTI?"
+		base:id "PA24 - IPECTI"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA24.ME1, PA24.ME2
+		planoAvaliacao:temEscopo PA24.ES
+		planoAvaliacao:temMetodologia PA24.MA1
+		planoAvaliacao:alinhaComResultado IPECTI:RE.CP1
+	]
+
+	// Métricas - PA1
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Volume financeiro investido"
+		base:descricao "Volume financeiro investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município"
+		base:id "PA1.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Taxa de execução financeira do projeto"
+		base:descricao "percentual do volume financeiro efetivamente investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município em relação ao total previsto no projeto inicial aprovado"
+		base:id "PA1.ME2 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Número de instituições articuladas incialmente"
+		base:descricao "Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede na proposta inicial e ao final do projeto, desagregado por instituto e município de localização das instituições articuladas"
+		base:id "PA2.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Número de instituições articuladas ao final do projeto"
+		base:descricao "Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede ao final do projeto, desagregado por instituto e município de localização das instituições articuladas"
+		base:id "PA2.ME2 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Número total de PRODUÇÃO CIENTÍFICAS das redes IPECTI"
+		base:descricao "Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes das respectivas redes IPECTI, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento"
+		base:id "PA3.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+	instance PA3.ME2 : metricas:metrica [
+		base:nome "Número de PUBLICAÇÕES CIENTÍFICAS em coautoria interinstitucionais e multidisciplinares"
+		base:descricao "Contagem de publicações em coautoria de pesquisadores integrantes da rede, com os autores desagregado por instituição, área de conhecimento primário e IPECTI, durante a vigência do projeto e até 2 anos do encerramento"
+		base:id "PA3.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+	instance PA3.ME3 : metricas:metrica [
+		base:nome "Produtividade científica média"
+		base:descricao "relação do número de publicações científica por pesquisador integrante da rede, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento"
+		base:id "PA3.ME3 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+	instance PA3.ME4 : metricas:metrica [
+		base:nome "Percentual de artigos em periódicos de alto impacto"
+		base:descricao "proporção dos artigos publicados em periódicos de alto impacto no total de artigos indexados"
+		base:id "PA3.ME4 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+
+	// Métricas - PA4
+	// RESSALVA (P161): fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Número de trabalhos de conclusão de curso, dissertações e teses gerados a partir da rede IPECTI"
+		base:descricao "Contagem de TCCs, dissertações e teses defendidos por integrantes vinculados aos projetos apoiados, por área o conhecimento da FACEPE e IPECTI"
+		base:id "PA4.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Número de soluções tecnológicas e inovações geradas"
+		base:descricao "Contagem de produtos, processos, serviços, métodos, protótipos, plataformas, bases de dados e sistemas, por tipo de solução, por estágio de maturidade e instituto"
+		base:id "PA5.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: (projetos com ao menos uma solução concluída em operação/validado ÷ total de projetos concluídos) × 100
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Taxa de inovação das redes IPECTI"
+		base:descricao "proporção de projetos que geraram ao menos uma solução concluída e funcional (em operação/validado) até dois anos após o projeto"
+		base:id "PA5.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA6
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Número de ativos de propriedade intelectual gerados por tipo"
+		base:descricao "Contagem de depósitos de patentes, programas de computador, desenhos industriais, marcas, cultivares, topografias de circuitos, indicações geográficas e demais modalidades pertinentes"
+		base:id "PA6.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.9, fontesInfraestruturaAtivosCTI:FI4.2
+	]
+
+	// Métricas - PA7
+	// RESSALVA (P161): fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.
+	instance PA7.ME1 : metricas:metrica [
+		base:nome "Número de transferências de conhecimento e tecnologia"
+		base:descricao "Contagem de licenciamentos, cessões, contratos de transferência, acordos de cooperação para uso e capacitações técnicas por empresas, governos ou sociedade civil, desagregado por tipo de transferência e instituto"
+		base:id "PA7.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA8
+	// RESSALVA (P161): fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.
+	instance PA8.ME1 : metricas:metrica [
+		base:nome "Número de startups e spin-offs criadas"
+		base:descricao "Contagem de startups e spin-off constituídas a partir de conhecimentos, equipes ou ativos dos projetos apoiados, desagregado por tipo, instituto estratégico, município de localização"
+		base:id "PA8.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA9
+	instance PA9.ME1 : metricas:metrica [
+		base:nome "Número de soluções adotadas"
+		base:descricao "Contagem de soluções em uso comprovado por empresa, órgão público ou organização social, por instituto, tipo de usuário, finalidade e municípios de localização do usuário"
+		base:id "PA9.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA9.ME2 : metricas:metrica [
+		base:nome "Taxa de adoção das soluções transferidas"
+		base:descricao "proporção de soluções desenvolvidas que foram transferidas e efetivamente adotadas pelos usuários (empresas, governo e/ou sociedade) no total de soluções transferidas"
+		base:id "PA9.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA10
+	instance PA10.ME1 : metricas:metrica [
+		base:nome "Número de políticas públicas apoiadas"
+		base:descricao "Contagem de políticas, programas, planos ou ações governamentais cuja formulação, implementação ou avaliação utilizou soluções desenvolvidas pelos projetos, desagregado por instituto"
+		base:id "PA10.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.3, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA11
+	instance PA11.ME1 : metricas:metrica [
+		base:nome "Número de soluções implementadas em políticas ou serviços públicos"
+		base:descricao "Contagem de tecnologias, sistemas, métodos ou processos em operação comprovada em órgãos ou serviços públicos. Unidade: solução implementada"
+		base:id "PA11.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.8, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA12
+	instance PA12.ME1 : metricas:metrica [
+		base:nome "Número de instituições estrangeiras parceiras"
+		base:descricao "Contagem de instituições estrangeiras distintas com cooperação comprovada, por país e instituto"
+		base:id "PA12.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	// Fórmula: (publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira ÷ total de publicações indexadas pelos pesquisadores dos IPECTI) × 100
+	instance PA12.ME2 : metricas:metrica [
+		base:nome "Taxa de internacionalização dos IPECTI"
+		base:descricao "proporção de publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira em relação ao total de publicações indexadas pelos pesquisadores dos IPECTI"
+		base:id "PA12.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9, fontesBasesAcademicasCientificasEducacionais:FI3.4
+	]
+	instance PA12.ME3 : metricas:metrica [
+		base:nome "Número de pesquisadores e estudantes em mobilidade internacional"
+		base:descricao "Contagem de pessoas em missão, estágio ou intercâmbio internacional vinculados aos projetos, desagregado por país e instituto"
+		base:id "PA12.ME3 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA13
+	instance PA13.ME1 : metricas:metrica [
+		base:nome "Número de graduados, mestres e doutores titulados"
+		base:descricao "Contagem de integrantes titulados no mestrado ou doutorado com trabalho vinculado ao projeto (nos temas estratégicos), desagregado por modalidade acadêmica e instituto e IPECTI"
+		base:id "PA13.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesBasesAcademicasCientificasEducacionais:FI3.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA14
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA14.ME1 : metricas:metrica [
+		base:nome "Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para"
+		base:descricao "Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para Pernambuco, desagregado por IPECTI"
+		base:id "PA14.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA15
+	instance PA15.ME1 : metricas:metrica [
+		base:nome "Número de ações de difusão e extensão"
+		base:descricao "Contagem de cursos, oficinas, seminários, exposições, materiais, cartilhas, capacitações, atividades comunitárias e outras ações de divulgação científica, desagregado por público, municípios de realização da ação e instituto"
+		base:id "PA15.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA15.ME2 : metricas:metrica [
+		base:nome "Número de pessoas alcançadas"
+		base:descricao "Contagem de participantes ou beneficiários diretos, desagregada por gênero, raça/cor, condição de vulnerabilidade e municípios de realização da ação"
+		base:id "PA15.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA15.ME3 : metricas:metrica [
+		base:nome "Alcance territorial dos projetos"
+		base:descricao "Número de municípios e Regiões de Desenvolvimento com ao menos uma ação de difusão científica e/ou extensão geradas pelos institutos, desagregado por instituto"
+		base:id "PA15.ME3 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA16
+	// RESSALVA (P161): fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.
+	instance PA16.ME1 : metricas:metrica [
+		base:nome "Volume de recursos financeiros captados"
+		base:descricao "Valor total dos recursos financeiros captados pelos participantes dos IPECTIs, por meio de projetos aprovados após o início do apoio do Programa até 2 anos após o encerramento, desagregado por fonte nacional ou internacional; agência ou instituição financiadora; instituição executora; IPECTI e ano da captação"
+		base:id "PA16.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+
+	// Métricas - PA17
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA17.ME1 : metricas:metrica [
+		base:nome "Número de instituições integrantes do IPECTI localizadas no interior do estado"
+		base:descricao "Número de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto"
+		base:id "PA17.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA17.ME2 : metricas:metrica [
+		base:nome "Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado"
+		base:descricao "Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto"
+		base:id "PA17.ME2 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA17.ME3 : metricas:metrica [
+		base:nome "Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado"
+		base:descricao "Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado, desagregado por instituto"
+		base:id "PA17.ME3 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA17.ME4 : metricas:metrica [
+		base:nome "Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior"
+		base:descricao "Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior do estado em relação ao total de bolsistas, desagregado por instituto"
+		base:id "PA17.ME4 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA18
+	// RESSALVA (P165): nome tirado do início da definição.
+	instance PA18.ME1 : metricas:metrica [
+		base:nome "Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa"
+		base:descricao "Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa desagregado por instituto e instituição"
+		base:id "PA18.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.9
+	]
+	instance PA18.ME2 : metricas:metrica [
+		base:nome "Índice de paridade representativa"
+		base:descricao "Razão entre a participação de bolsistas negras, indígenas e/ou quilombola no IPECTI e sua participação na população de referência do estado; valor 1 indica paridade"
+		base:id "PA18.ME2 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.1, fontesDadosSocioeconomicosTerritoriais:FI5.3
+	]
+
+	// Métricas - PA19
+	instance PA19.ME1 : metricas:metrica [
+		base:nome "Número de mulheres bolsistas"
+		base:descricao "Contagem de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE"
+		base:id "PA19.ME1 - IPECTI"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.1
+	]
+	// RESSALVA (P162): no plano está como PA19.ME1, código repetido; o .oml usou PA19.ME2.
+	instance PA19.ME2 : metricas:metrica [
+		base:nome "Participação de mulheres bolsistas"
+		base:descricao "proporção de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE"
+		base:id "PA19.ME2 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA20
+	instance PA20.ME1 : metricas:metrica [
+		base:nome "Taxa de amplitude da rede"
+		base:descricao "número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI"
+		base:id "PA20.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA21
+	instance PA21.ME1 : metricas:metrica [
+		base:nome "Taxa de evolução da amplitude da rede"
+		base:descricao "taxa de crescimento do número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador ao final do projeto em relação ao início do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI"
+		base:id "PA21.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA22
+	instance PA22.ME1 : metricas:metrica [
+		base:nome "Índice de Diversidade Institucional da rede"
+		base:descricao "número de combinação de tipos de instituições nas conexões da rede no início e ao final do projeto, desagregado por IPECTI"
+		base:id "PA22.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA23
+	instance PA23.ME1 : metricas:metrica [
+		base:nome "Taxa de adensamento das redes"
+		base:descricao "número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI"
+		base:id "PA23.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Métricas - PA24
+	instance PA24.ME1 : metricas:metrica [
+		base:nome "Grau de centralidade do pesquisador"
+		base:descricao "número de conexões diretas (pesquisadores diferentes em coautoria) que cada pesquisador possui, desagregado por IPECTI"
+		base:id "PA24.ME1 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+	// Fórmula: (N-1)(N-2)⟧= valor máximo possível da soma das diferenças em uma rede não direcionada com ⟦N⟧integrantes
+	instance PA24.ME2 : metricas:metrica [
+		base:nome "Grau de centralidade da rede"
+		base:descricao "centralização de grau de Freeman (indica quanto a rede inteira está concentrada em torno de um ou poucos pesquisadores), desagregado por IPECTI"
+		base:id "PA24.ME2 - IPECTI"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesBasesAcademicasCientificasEducacionais:FI3.2
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a capacidade de execução dos investimentos e o perfil desse investimento dos IPECTIs ao longo do tempo para, posteriormente, correlacionar com outros indicadores de desempenho"
+		base:id "PA1.ES - IPECTI"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - IPECTI"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a amplitude e a diversidade institucional das redes apoiadas, durante a vigência e até 2 anos após o projeto"
+		base:id "PA2.ES - IPECTI"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - IPECTI"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Quantificar volume, produtividade e qualidade da produção durante a vigência e até 2 anos após o encerramento do projeto, exigindo menção ao apoio ou validação do coordenador"
+		base:id "PA3.ES - IPECTI"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - IPECTI"
+	]
+	instance PA3.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método Econométrico: Dados em Painel (quando houver série individual)"
+		base:id "PA3.MA4 - IPECTI"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a contribuição científico-formativa dos projetos durante a vigência e até 2 anos após o encerramento do projeto"
+		base:id "PA4.ES - IPECTI"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - IPECTI"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a geração de soluções concluídas e funcionais até 2 anos após o encerramento do projeto, por estágios de maturidade (TRL)"
+		base:id "PA5.ES - IPECTI"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - IPECTI"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Medir a proteção formal dos resultados durante a vigência e até dois anos após o encerramento do projeto, separando pedido, registro e concessão"
+		base:id "PA6.ES - IPECTI"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - IPECTI"
+	]
+	instance PA7.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar transferências formalizadas durante a vigência e até três anos após o projeto, por destinatário e instrumento"
+		base:id "PA7.ES - IPECTI"
+	]
+	instance PA7.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA7.MA1 - IPECTI"
+	]
+	instance PA8.ES : planoAvaliacao:escopo [
+		base:descricao "Identificar empreendimentos inovadores formalmente constituídos durante a vigência e até 2 anos após o encerramento do projeto, com nexo documentado com o apoio"
+		base:id "PA8.ES - IPECTI"
+	]
+	instance PA8.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA8.MA1 - IPECTI"
+	]
+	instance PA9.ES : planoAvaliacao:escopo [
+		base:descricao "Verificar adoção até 2 anos após o encerramento do projeto mediante evidência documental e confirmação do usuário"
+		base:id "PA9.ES - IPECTI"
+	]
+	instance PA9.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA9.MA1 - IPECTI"
+	]
+	instance PA10.ES : planoAvaliacao:escopo [
+		base:descricao "Mapear contribuições documentadas até 5 anos após o projeto, identificando órgão, instrumento, tipo de contribuição e estágio decisório"
+		base:id "PA10.ES - IPECTI"
+	]
+	instance PA10.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA10.MA1 - IPECTI"
+	]
+	instance PA11.ES : planoAvaliacao:escopo [
+		base:descricao "Verificar implementação e continuidade entre três e cinco anos após o projeto, por desafio, órgão, território e estágio de operação"
+		base:id "PA11.ES - IPECTI"
+	]
+	instance PA11.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA11.MA1 - IPECTI"
+	]
+	instance PA12.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar parcerias, coautorias e mobilidade internacional durante a vigência e até 3 anos após o projeto"
+		base:id "PA12.ES - IPECTI"
+	]
+	instance PA12.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA12.MA1 - IPECTI"
+	]
+	instance PA13.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a formação e qualificação de recursos humanos de alto nível durante a vigência e titulação até três anos após o encerramento do projeto"
+		base:id "PA13.ES - IPECTI"
+	]
+	instance PA13.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA13.MA1 - IPECTI"
+	]
+	instance PA14.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a formação e qualificação de recursos humanos de alto nível durante a vigência do projeto"
+		base:id "PA14.ES - IPECTI"
+	]
+	instance PA14.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA14.MA1 - IPECTI"
+	]
+	instance PA15.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar oferta, alcance social e cobertura territorial das ações durante a vigência e até dois anos após o projeto"
+		base:id "PA15.ES - IPECTI"
+	]
+	instance PA15.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA15.MA1 - IPECTI"
+	]
+	instance PA16.ES : planoAvaliacao:escopo [
+		base:descricao "Mensurar a evolução da capacidade de captação de recursos dos grupos de pesquisa apoiados pelos IPECTIs"
+		base:id "PA16.ES - IPECTI"
+	]
+	instance PA16.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA16.MA1 - IPECTI"
+	]
+	instance PA16.MA4 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Método econométrico com dados em painel"
+		base:id "PA16.MA4 - IPECTI"
+	]
+	instance PA17.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar da participação das instituições do interior das redes IPECTI"
+		base:id "PA17.ES - IPECTI"
+	]
+	instance PA17.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA17.MA1 - IPECTI"
+	]
+	instance PA18.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar inclusão e desigualdades de participação dos bolsistas negros, indígenas e/ou quilombolas"
+		base:id "PA18.ES - IPECTI"
+	]
+	instance PA18.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA18.MA1 - IPECTI"
+	]
+	instance PA19.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar inclusão e desigualdades de participação das mulheres"
+		base:id "PA19.ES - IPECTI"
+	]
+	instance PA19.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA19.MA1 - IPECTI"
+	]
+	instance PA20.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a amplitude (tamanho da rede, quantidade de pesquisadores conectado) da rede IPECTI"
+		base:id "PA20.ES - IPECTI"
+	]
+	instance PA20.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA20.MA1 - IPECTI"
+	]
+	instance PA21.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o crescimento da amplitude da rede IPECTI (tamanho da rede, quantidade de pesquisadores conectado)"
+		base:id "PA21.ES - IPECTI"
+	]
+	instance PA21.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA21.MA1 - IPECTI"
+	]
+	instance PA22.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a densidade institucional da rede IPECTI (combinações diferentes entre as diferentes instituições na rede)"
+		base:id "PA22.ES - IPECTI"
+	]
+	instance PA22.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA22.MA1 - IPECTI"
+	]
+	instance PA23.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o crescimento da densidade institucional da rede IPECTI (combinações diferentes entre as diferentes instituições na rede)"
+		base:id "PA23.ES - IPECTI"
+	]
+	instance PA23.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA23.MA1 - IPECTI"
+	]
+	instance PA24.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o grau de centralidade da rede IPECTI, ou seja, se ela está, ou não, concentrada em poucos pesquisadores"
+		base:id "PA24.ES - IPECTI"
+	]
+	instance PA24.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA24.MA1 - IPECTI"
+	]
+
+	// Limitações
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O vínculo formal não garante a intensidade, continuidade ou qualidade da articulação e cooperação"
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Homônimos, variações de afiliação e defasagem de indexação podem impactar no resultado da métrica"
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "TCCs não possuem base nacional padronizada"
+	]
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Heterogeneidade temática e descrições genéricas dificultam classificação e comparação; solução gerada não equivale a inovação adotada"
+	]
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Sigilo anterior à publicação, titularidade compartilhada, defasagem de concessão e ativos não registráveis podem subestimar resultados"
+	]
+	instance PA7.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Cláusulas de confidencialidade e informalidade podem reduzir observação"
+	]
+	instance PA8.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Sobrevivência e desempenho de startups e spin-off dependem de fatores externos ao Programa"
+	]
+	instance PA9.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Adoção pode ocorrer após a janela de avaliação e depende de orçamento, regulação, capacidade organizacional e mercado"
+	]
+	instance PA10.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Processos decisórios são multicausais e documentos oficiais nem sempre citam a pesquisa utilizada"
+	]
+	instance PA11.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Implementação depende de decisões políticas, orçamento, contratação, regulação e capacidade do órgão usuário"
+	]
+	instance PA12.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Parceria declarada pode não produzir atividade; indexação e afiliação institucional apresentam defasagens"
+	]
+	instance PA13.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Mobilidade entre projetos podem gerar dupla contagem"
+	]
+	instance PA15.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Participação não comprova aprendizagem ou mudança social; ações digitais podem gerar dupla contagem"
+	]
+	instance PA16.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A captação depende de fatores externos, como disponibilidade orçamentária, abertura de editais, prioridades das agências, redes anteriores e condições macroeconômicas. Recursos aprovados não correspondem necessariamente a recursos contratados, liberados ou executados. A taxa de sucesso pode ser superestimada quando não existem registros completos das propostas rejeitadas"
+	]
+	instance PA18.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Subnotificação, autodeclaração inconsistente e pequenos grupos afetam precisão"
+	]
+}
