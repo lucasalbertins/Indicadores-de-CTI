@@ -204,7 +204,7 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "PA18 - LabMultiusuarios"
 		planoAvaliacao:custo "Alto"
 		planoAvaliacao:risco "Alto"
-		planoAvaliacao:temMetrica PA18.ME1, PA18.ME2, PA18.ME3
+		planoAvaliacao:temMetrica PA18.ME1, PA18.ME2, PA18.ME3, PA18.ME4
 		planoAvaliacao:temEscopo PA18.ES
 		planoAvaliacao:temMetodologia PA18.MA1
 		planoAvaliacao:temLimitacao PA18.LI1
@@ -593,12 +593,17 @@ description <http://secti.pe.gov.br/indicador_cti/description/programas/programa
 		base:id "PA18.ME2 - LabMultiusuarios"
 		metricas:temFonte fontesDadosPrimarios:FI1.1
 	]
-	// RESSALVA (P182): fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.
-	// Fórmula: a⟧ = período de análise de 12 meses
 	instance PA18.ME3 : metricas:metrica [
 		base:nome "Número de usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, ao final da execução do projeto, por edital/ano"
 		base:descricao "somatório dos usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, entre o 13º e 24º mês da assinatura do contrato, por edital/ano"
 		base:id "PA18.ME3 - LabMultiusuarios"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+	// Fórmula: a⟧ = período de análise de 12 meses
+	instance PA18.ME4 : metricas:metrica [
+		base:nome "Taxa de interiorização dos usuários"
+		base:descricao "taxa de participação percentual dos usuários dos Laboratórios Multiusuários e Acervos Científicos localizados em municípios no interior do estado (fora da RMR) em relação ao total de usuários dos Laboratórios Multiusuários e Acervos Científicos apoiados, antes e depois da execução do projeto, por edital/ano"
+		base:id "PA18.ME4 - LabMultiusuarios"
 		metricas:temFonte fontesDadosPrimarios:FI1.1
 	]
 

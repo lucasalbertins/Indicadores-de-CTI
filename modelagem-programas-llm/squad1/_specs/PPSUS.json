@@ -1196,7 +1196,7 @@
   "canvas": true,
   "plano": true,
   "rotulo": "PPSUS",
-  "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 11 pendências (2 impedem)."
+  "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 12 pendências (2 impedem)."
  },
  "pendencias": [
   {
@@ -1340,6 +1340,19 @@
    "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P194",
+   "doc": "Plano",
+   "onde": "Custo das PA7, PA9, PA16 e PA17",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA7 passou de Baixo a Médio e PA9 de Alto a Médio (duas fontes secundárias); PA16 passou de Médio a Alto e PA17 de Baixo a Alto (têm levantamento primário, FI1.1). O .oml mantém o custo do squad até a confirmação.",
+   "acao": "Confirmar as classes de custo no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "programas": [
+    "PPSUS"
+   ],
    "situacao": "aberta"
   }
  ]

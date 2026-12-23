@@ -1,0 +1,1167 @@
+{
+ "programa": "PPSUS",
+ "squad": "Squad 1",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação - PPSUS-PE versão final [padronizado]",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação - PPSUS-PE versão final [padronizado] [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Quantidade de propostas/projetos de pesquisa submetidos no PPSUS em Pernambuco por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Propostas Submetidas: Quantidade de propostas/projetos de pesquisa submetidos no PPSUS em Pernambuco por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI2.1 Sistema AgilFAP;",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Mensurar a evolução da quantidade de projetos submetidos no PPSUS em Pernambuco (demanda, potencial)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Mensurar a evolução da quantidade de projetos submetidos no PPSUS em Pernambuco (demanda, potencial)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE: Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.RI: Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Quantidade de projetos de pesquisa (grupos de pesquisa) apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Grupos de Pesquisa Apoiados: Quantidade de projetos de pesquisa (grupos de pesquisa) apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1 Sistema AgilFAP;",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Mensurar a evolução dos grupos de pesquisa apoiados através dos projetos contemplados pelo PPSUS. | PA2.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Mensurar a evolução dos grupos de pesquisa apoiados através dos projetos contemplados pelo PPSUS. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE: Baixo.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.RI: Baixo.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Volume de recursos aprovados para os projetos apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Volume Recursos Aprovados: Volume de recursos aprovados para os projetos apoiados por edital/ano, eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Volume de recursos executados pelos projetos apoiados ao final de execução por edital/ano e eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Volume Recursos Executados: Volume de recursos executados pelos projetos apoiados ao final de execução por edital/ano e eixos prioritários, faixas de fomento e Região de Desenvolvimento de Pernambuco (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA2.ME1.FI2.1 Sistema AgilFAP | PA2.ME1.FI2.1 Sistema AgilFAP",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA2.ME1, de outra pergunta; descrição abreviada do catálogo.",
+   "pendencia": "P151"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Mensurar a evolução dos grupos de pesquisa apoiados através dos recursos investidos nos projetos contemplados pelo PPSUS.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Mensurar a evolução dos grupos de pesquisa apoiados através dos recursos investidos nos projetos contemplados pelo PPSUS.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE: Baixo.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.RI: Baixo.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Número de publicações científicas geradas a partir dos projetos apoiados: Total anual e acumulado da produção científica resultante dos projetos (até 2 anos após o encerramento do projeto), por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Publicações Científicas Geradas: Total anual e acumulado da produção científica resultante dos projetos (até 2 anos após o encerramento do projeto), por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Número de publicações científicas geradas a partir dos projetos apoiados» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Número de TCC, dissertações e teses geradas por meio do Programa: Total anual e acumulado de TCC, dissertações e teses defendidas resultantes dos projetos apoiados pelo Programa, até 2 anos após o encerramento do projeto, por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. TCC Dissertações e Teses Geradas: Total anual e acumulado de TCC, dissertações e teses defendidas resultantes dos projetos apoiados pelo Programa, até 2 anos após o encerramento do projeto, por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Número de TCC, dissertações e teses geradas por meio do Programa» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.1. Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1. Sistema AgilFAP (FACEPE) | PA4.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha); linha repetida sai."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Quantificar o resultado da produção científica gerada pelo Programa a partir dos projetos apoiados",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Quantificar o resultado da produção científica gerada pelo Programa a partir dos projetos apoiados",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE: Alto",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.RI: Alto.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Taxa de inovação por edital/ano:  número de projetos que geraram tecnologias e inovações (produto, processo e serviço) em relação ao total de projetos apoiados pelo programa por edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE);",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Taxa de inovação por edital/ano: número de projetos que geraram tecnologias e inovações (produto, processo e serviço) em relação ao total de projetos apoiados pelo programa por edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI1. AgilFAP (FACEPE) | PA5.ME2FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1. AgilFAP (FACEPE)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP (FACEPE)») é o FI2.1 do catálogo; código no padrão PAn.MEm.FIx.y; descrição abreviada do catálogo.",
+   "pendencia": "P149"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Mensurar o desenvolvimento de tecnologias e inovação geradas a partir dos projetos financiados pelo PPSUS-PE, segundo categorias selecionadas (em anexo)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Mensurar o desenvolvimento de tecnologias e inovação geradas a partir dos projetos financiados pelo PPSUS-PE, segundo categorias selecionadas (em anexo)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE: Alto.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.RI:  Alto | PA5.LI1: A identificação de uma solução gerada não significa sua imediata absorção pela rede de saúde pública.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Alto | PA5.LI1. A identificação de uma solução gerada não significa sua imediata absorção pela rede de saúde pública.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.1. AgilFAP (FACEPE) | PA6.ME2.FI2.1. AgilFAP (FACEPE)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Mediar a quantidade de produtos com direito a propriedade intelectual gerada por meio dos projetos apoiados pelo PPSUS-PE sinaliza estágio de amadurecimento da tecnologia ou inovação desenvolvida.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Mediar a quantidade de produtos com direito a propriedade intelectual gerada por meio dos projetos apoiados pelo PPSUS-PE sinaliza estágio de amadurecimento da tecnologia ou inovação desenvolvida.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE: Alto.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.RI:  Alto",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Pesquisadores diretamente relacionados nos projetos por edital/ano: Número de integrantes dos projetos apoiados pelo Programa segundo a função/posição no projeto, desagregado por nacionalidade (brasileiro ou estrangeiro), edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Pesquisadores Relacionados por Edital: Número de integrantes dos projetos apoiados pelo Programa segundo a função/posição no projeto, desagregado por nacionalidade (brasileiro ou estrangeiro), edital/ano, por eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Pesquisadores diretamente relacionados nos projetos por edital/ano» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA7.ME2. Pesquisadores diretamente relacionados nos projetos acumulado no Programa: Número de integrantes dos projetos apoiados pelo Programa, segundo a qualificação técnica no projeto [pesquisador – coordenador e pesquisador - integrante, aluno e/ou técnico], acumulado por edital/ano, considerando diferentes CPF, eixos temático e desagregado por Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Pesquisadores Relacionados Acumulado: Número de integrantes dos projetos apoiados pelo Programa, segundo a qualificação técnica no projeto [pesquisador – coordenador e pesquisador - integrante, aluno e/ou técnico], acumulado por edital/ano, considerando diferentes CPF, eixos temático e desagregado por Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Pesquisadores diretamente relacionados nos projetos acumulado no Programa» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2.1. AgilFAP (FACEPE) | PA7.ME2.FI2.1. AgilFAP (FACEPE)",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA7.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Medir o número de pesquisadores atuantes nas áreas prioritárias da saúde pública de Pernambuco.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Medir o número de pesquisadores atuantes nas áreas prioritárias da saúde pública de Pernambuco.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE: Baixo.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.9) dá Médio (estava Baixo).",
+   "pendencia": "P194"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.RI: Baixo. | PA7.LI1: O indicador pode apontar um número técnico muito subestimado em relação ao total de pesquisadores existentes e atuantes no estado, pois existem outras fontes de recursos e fomento à pesquisa na área da saúde.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Baixo | PA7.LI1. O indicador pode apontar um número técnico muito subestimado em relação ao total de pesquisadores existentes e atuantes no estado, pois existem outras fontes de recursos e fomento à pesquisa na área da saúde.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Número total de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Quantidade Estudantes Pós-Graduação: Número total de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Número de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa que foram titulados até 2 anos após o encerramento do projeto por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Quantidade Estudantes Titulados: Número de estudantes de pós-graduação integrantes dos projetos apoiados pelo Programa que foram titulados até 2 anos após o encerramento do projeto por modalidade acadêmica (mestrado e doutorado), edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME3",
+   "texto_antigo": "PA8.ME3. Taxa de formação de recursos humanos de alto nível no Programa: Percentual de estudantes de pós-graduação integrantes dos projetos apoiados que foram titulados até 2 anos após o encerramento do projeto por modalidade acadêmica (mestrado e doutorado), em relação ao total de integrantes dos projetos, por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA8.ME3",
+   "texto_novo": "PA8.ME3. Taxa Formação RH Alto Nível: Percentual de estudantes de pós-graduação integrantes dos projetos apoiados que foram titulados até 2 anos após o encerramento do projeto por modalidade acadêmica (mestrado e doutorado), em relação ao total de integrantes dos projetos, por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de formação de recursos humanos de alto nível no Programa» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI2.1. AgilFAP (FACEPE) | PA8.ME2.FI2.1. AgilFAP (FACEPE) | PA8.ME2.FI2.1. AgilFAP (FACEPE) | PA8.ME2.FI3.1 Plataforma Sucupira (CAPES/MEC)",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME3.FI3.1 Plataforma Sucupira (CAPES/MEC)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; o rótulo citava PA8.ME2, que não é a métrica da linha; assim a PA8.ME3, que ficou sem fonte no .oml, passa a ter a fonte da linha dela.",
+   "pendencia": "P148"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Medir a expansão de pesquisadores nas áreas prioritárias da saúde pública de Pernambuco.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Medir a expansão de pesquisadores nas áreas prioritárias da saúde pública de Pernambuco.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.CE: Médio",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.CE. Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.RI: Médio",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Número total de integrantes dos projetos apoiados pelo Programa, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Total Integrantes: Número total de integrantes dos projetos apoiados pelo Programa, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2 Número total de integrantes dos projetos apoiados pelo Programa, por edital/ano e Região de Desenvolvimento do Estado (RDE) que possuíam vínculo formal no Sistema de Atenção de Saúde do Estado em Pernambuco, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Integrantes com Vínculo Formal SUS: Número total de integrantes dos projetos apoiados pelo Programa, por edital/ano e Região de Desenvolvimento do Estado (RDE) que possuíam vínculo formal no Sistema de Atenção de Saúde do Estado em Pernambuco, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME3",
+   "texto_antigo": "PA9.ME3. Taxa de Fixação de RH qualificados no Sistema de Atenção de Saúde de Pernambuco: Proporção percentual de integrantes dos projetos que mantinham vínculo formal no Sistema de Atenção de Saúde do Estado em Pernambuco após 2 anos do fim do projeto, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA9.ME3",
+   "texto_novo": "PA9.ME3. Taxa Fixação RH Qualificados: Proporção percentual de integrantes dos projetos que mantinham vínculo formal no Sistema de Atenção de Saúde do Estado em Pernambuco após 2 anos do fim do projeto, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de Fixação de RH qualificados no Sistema de Atenção de Saúde de Pernambuco» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA7.ME2.FI2.1. AgilFAP (FACEPE) | PA9.ME1FI2.1. AgilFAP [FACEPE] | PA9.ME1.Fi2.13 Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS) | PA9.ME1FI2.1. AgilFAP [FACEPE]. | PA9.ME1.Fi2.13 Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS)",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA9.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA9.ME2.FI2.13 Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS) | PA9.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA9.ME3.FI2.13 Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA7.ME2, de outra pergunta; descrição abreviada do catálogo; o rótulo citava PA9.ME1, que não é a métrica da linha; assim a PA9.ME2 e a PA9.ME3, que ficaram sem fonte no .oml, passam a ter as fontes das linhas delas (ver também a P151).",
+   "pendencia": "P148"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA8.ES: Mensurar a retenção de inteligência científica e técnica e a mitigação da \"fuga de cérebros\" no setor de saúde pública do estado. | PA8.MA1. Análise Descritiva: Método Longitudinal. | PA8.MA4. Método Econométrico: Dados em Painel.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ES. Mensurar a retenção de inteligência científica e técnica e a mitigação da \"fuga de cérebros\" no setor de saúde pública do estado. | PA9.MA1. Análise Descritiva: Método Longitudinal | PA9.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA9.ES; código corrigido para PA9.MA1; código corrigido para PA9.MA4."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA8.CE: Alto.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.13) dá Médio (estava Alto).",
+   "pendencia": "P194"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA8.RI: Alto. | PA8.LI: o cálculo das métricas depende do acesso aos microdados identificados (número do CPF dos integrantes dos projetos apoiados pelo Programa) da base da RAIS/CAGED (MTE) e Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS)",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Alto | PA9.LI1. o cálculo das métricas depende do acesso aos microdados identificados (número do CPF dos integrantes dos projetos apoiados pelo Programa) da base da RAIS/CAGED (MTE) e Cadastro Nacional de Estabelecimentos de Saúde (CNES/DATASUS/MS)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; código corrigido para PA9; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de projetos que contemplam PCD por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Projetos com PCD: Número de projetos que contemplam PCD por edital/ano, eixo temático e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME2",
+   "texto_antigo": "PA10.ME2. Taxa de inclusão de PCD nos Projetos: Número de projetos apoiados com integrantes PCD em relação ao total de projetos apoiados, por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA10.ME2",
+   "texto_novo": "PA10.ME2. Taxa de Inclusão de PCD: Número de projetos apoiados com integrantes PCD em relação ao total de projetos apoiados, por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de inclusão de PCD nos Projetos» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ME1.FI2.1. AgilFAP [FACEPE] | PA10.ME2.FI2.1. AgilFAP [FACEPE]",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA10.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ES: Avaliar a eficácia dos critérios de diversidade social do programa.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ES. Avaliar a eficácia dos critérios de diversidade social do programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.CE: Baixo.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.RI: Baixo. | PA10.LI: Subnotificação ou erro na autodeclaração das proponentes.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Baixo | PA10.LI1. Subnotificação ou erro na autodeclaração das proponentes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME1",
+   "texto_antigo": "PA11.ME1. Taxa de proporção média da participação de mulheres nos projetos apoiados pelo Programa, por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA11.ME1",
+   "texto_novo": "PA11.ME1. Taxa Participação de Mulheres: Taxa de proporção média da participação de mulheres nos projetos apoiados pelo Programa, por edital/ano, por eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "P11.ME1.FI2.1. AgilFAP [FACEPE]",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ES: Avaliar a eficácia dos critérios de equidade de gênero do programa.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ES. Avaliar a eficácia dos critérios de equidade de gênero do programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.CE: Baixo.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.RI: Baixo",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME1",
+   "texto_antigo": "PA12.ME1. Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA12.ME1",
+   "texto_novo": "PA12.ME1. Quantidade Projetos com Equidade Étnico-Racial: Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas por edital/ano, eixos temáticos e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME2",
+   "texto_antigo": "PA12.ME2. Taxa de equidade étnico-racial nos Projetos: Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas em relação ao total de projetos apoiados, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA12.ME2",
+   "texto_novo": "PA12.ME2. Taxa de Equidade Étnico-Racial: Número de projetos que contemplam integrantes negros, indígenas e/ou quilombolas em relação ao total de projetos apoiados, por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de equidade étnico-racial nos Projetos» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ME1.FI2.1. AgilFAP [FACEPE] | PA12.ME2.FI2.1. AgilFAP [FACEPE)",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA12.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ES: Avaliar a eficácia dos critérios de equidade étnico-racial do Programa.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ES. Avaliar a eficácia dos critérios de equidade étnico-racial do Programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.CE: Baixo.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.RI: Baixo | PA12.LI: Subnotificação ou erro na autodeclaração das proponentes.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.RI. Baixo | PA12.LI1. Subnotificação ou erro na autodeclaração das proponentes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13. Em que medida o PPSUS contribuiu para ampliar a participação de Pernambuco em relação ao cenário nacional? [RE.LP1]",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13. Em que medida o PPSUS contribuiu para ampliar a participação de Pernambuco em relação ao cenário nacional? [PR14.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR14) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME1",
+   "texto_antigo": "PA13.ME1. Taxa de participação de Pernambuco nos projetos de pesquisa em saúde apoiados pelo PPSUS Brasil: número de projetos apoiados em Pernambuco em relação ao total de projetos apoiados no Brasil (somatório de todos os estados participantes do PPSUS), por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "codigo_novo": "PA13.ME1",
+   "texto_novo": "PA13.ME1. Taxa Participação de Pernambuco no PPSUS Brasil: Taxa de participação de Pernambuco nos projetos de pesquisa em saúde apoiados pelo PPSUS Brasil: número de projetos apoiados em Pernambuco em relação ao total de projetos apoiados no Brasil (somatório de todos os estados participantes do PPSUS), por edital/ano e Região de Desenvolvimento do Estado (RDE).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ME1.FI2.1. AgilFAP [FACEPE)",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ES: Medir a capacidade de impulsionar a descentralização regional da pesquisa em saúde no âmbito nacional em favor do estado de Pernambuco.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ES. Medir a capacidade de impulsionar a descentralização regional da pesquisa em saúde no âmbito nacional em favor do estado de Pernambuco.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.CE: Médio",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.CE. Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.RI: Médio | PA13.LI: A redução de assimetrias depende de fatores estruturais mais amplos extrapolando o alcance isolado do PPSUS.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.RI. Médio | PA13.LI1. A redução de assimetrias depende de fatores estruturais mais amplos extrapolando o alcance isolado do PPSUS.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14. Os conhecimentos técnicos e evidências científicas gerados foram efetivamente disseminados para gestores e profissionais do SUS? [RE.MP4.]",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14. Os conhecimentos técnicos e evidências científicas gerados foram efetivamente disseminados para gestores e profissionais do SUS? [PR14.RE.MP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR14) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA14.FI2.9 Relatórios Técnicos do Programa",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA14.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P150"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ES: Espera-se mapear a capacidade de difusão do conhecimento do Programa",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ES. Espera-se mapear a capacidade de difusão do conhecimento do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.CE: Alto",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.RI: Alto. | PA14.LI1: O recebimento, a disseminação ou a disponibilidade do conhecimento não comprovam que a evidência foi compreendida ou considerada na tomada de decisão de forma permanente.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.RI. Alto | PA14.LI1. O recebimento, a disseminação ou a disponibilidade do conhecimento não comprovam que a evidência foi compreendida ou considerada na tomada de decisão de forma permanente.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15. Qual a taxa de incorporação efetiva das evidências científicas e tecnologias nos protocolos de gestão e atenção do SUS-PE após 2 anos de encerramento dos projetos? [RE.LP2]",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15. Qual a taxa de incorporação efetiva das evidências científicas e tecnologias nos protocolos de gestão e atenção do SUS-PE após 2 anos de encerramento dos projetos? [PR14.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR14) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA15.ME1",
+   "texto_antigo": "PA15.ME1. Índice de Incorporação dos Resultados em Protocolos do SES-PE: Proporção resultados de projetos concluídos que se transformaram em insumos de novos protocolos clínicos, diretrizes terapêuticas ou rotinas administrativas homologadas pelo SUS até após 2 anos de encerramento dos projetos.",
+   "codigo_novo": "PA15.ME1",
+   "texto_novo": "PA15.ME1. Índice de Incorporação de Resultados: Proporção resultados de projetos concluídos que se transformaram em insumos de novos protocolos clínicos, diretrizes terapêuticas ou rotinas administrativas homologadas pelo SUS até após 2 anos de encerramento dos projetos.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Índice de Incorporação dos Resultados em Protocolos do SES-PE» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.ES: Espera-se comprovar os resultados de longo prazo do programa: a alteração e melhoria das práticas assistenciais e gerenciais do SUS local.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.ES. Espera-se comprovar os resultados de longo prazo do programa: a alteração e melhoria das práticas assistenciais e gerenciais do SUS local.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.CE: Alto.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.RI: Alto. | PA15.LI: O ciclo de incorporação tecnológica em saúde é longo e sofre influência de fatores políticos, orçamentários e regulatórios.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.RI. Alto | PA15.LI1. O ciclo de incorporação tecnológica em saúde é longo e sofre influência de fatores políticos, orçamentários e regulatórios.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA16.ME1",
+   "texto_antigo": "PA16.ME1. Número instituição (IES, ICT, empresas e outras) localizadas em Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA16.ME1",
+   "texto_novo": "PA16.ME1. Quantidade Instituições Articuladas em Pernambuco: Número instituição (IES, ICT, empresas e outras) localizadas em Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P154"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA16.ME2",
+   "texto_antigo": "PA16.ME2. Taxa de articulação intraestadual do PPSUS-PE: Percentual de projetos apoiados que envolveram mais de uma instituição (IES, ICT, empresas e outras) localizadas em Pernambuco em relação ao total de projetos apoiados, por edital/ano e eixo temático.",
+   "codigo_novo": "PA16.ME2",
+   "texto_novo": "PA16.ME2. Taxa Articulação Intraestadual: Percentual de projetos apoiados que envolveram mais de uma instituição (IES, ICT, empresas e outras) localizadas em Pernambuco em relação ao total de projetos apoiados, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de articulação intraestadual do PPSUS-PE» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.CE: Médio",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Médio).",
+   "pendencia": "P194"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.RI: Médio",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.RI. Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME1",
+   "texto_antigo": "PA17.ME1. Número instituição (IES, ICT, empresas e outras) localizadas FORA de Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e UF de origem",
+   "codigo_novo": "PA17.ME1",
+   "texto_novo": "PA17.ME1. Quantidade Instituições Articuladas Fora de Pernambuco: Número instituição (IES, ICT, empresas e outras) localizadas FORA de Pernambuco articuladas nos projetos apoiados pelo Programa por edital/ano, eixo temático e UF de origem",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P154"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME2",
+   "texto_antigo": "PA17.ME2. Taxa de articulação interestadual do PPSUS-PE: Percentual de projetos apoiados que envolveram pelo menos uma instituição de fora do estado, por edital/ano e eixo temático.",
+   "codigo_novo": "PA17.ME2",
+   "texto_novo": "PA17.ME2. Taxa Articulação Interestadual: Percentual de projetos apoiados que envolveram pelo menos uma instituição de fora do estado, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de articulação interestadual do PPSUS-PE» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA17.CE: Baixo.",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Baixo).",
+   "pendencia": "P194"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA17.RI: Baixo",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME1",
+   "texto_antigo": "PA18.ME1 Número de projeto apoiados pelo Programa total e por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático.",
+   "codigo_novo": "PA18.ME1",
+   "texto_novo": "PA18.ME1. Quantidade Projetos por Localização: Número de projeto apoiados pelo Programa total e por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P154"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME2",
+   "texto_antigo": "PA18.ME2. Participação dos projetos apoiados no interior do estado: Percentual de projetos vinculados a instituições localizadas no interior do estado, por edital/ano e eixo temático.",
+   "codigo_novo": "PA18.ME2",
+   "texto_novo": "PA18.ME2. Participação Projetos no Interior: Percentual de projetos vinculados a instituições localizadas no interior do estado, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Participação dos projetos apoiados no interior do estado» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME3",
+   "texto_antigo": "PA18.ME3 Volume de recursos financeiros alocados nos projetos por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático.",
+   "codigo_novo": "PA18.ME3",
+   "texto_novo": "PA18.ME3. Volume Recursos por Localização: Volume de recursos financeiros alocados nos projetos por localização da instituição proponente, na RMR e no interior do estado, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME4",
+   "texto_antigo": "PA18.ME4. Participação dos recursos financeiros alocados em projetos no interior do estado:  Percentual do volume de recursos alocados em projetos no interior do estado, por edital/ano e eixo temático.",
+   "codigo_novo": "PA18.ME4",
+   "texto_novo": "PA18.ME4. Participação Recursos no Interior: Percentual do volume de recursos alocados em projetos no interior do estado, por edital/ano e eixo temático.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Participação dos recursos financeiros alocados em projetos no interior do estado» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.CE: Baixo.",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.RI: Baixo.",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 20,
+  "paginas_depois": 20,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 289 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 11, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "As métricas ganharam título em itálico: em 26, o nome que já têm na ontologia; na PA5.ME2, o nome do squad; na PA16.ME1, PA17.ME1 e PA18.ME1, um título proposto pela modelagem (P154).",
+  "As fontes passaram a uma por linha, com o código da métrica e a descrição do catálogo. Rótulos de outra pergunta (PA3, PA9) e o «P11» da PA11 foram corrigidos (P151); o «FI1. AgilFAP» da PA5 ficou FI2.1 (P149); a fonte da PA14, rotulada pela pergunta, passou à PA14.ME1 (P150).",
+  "Pela posição das fontes, a PA8.ME3, a PA9.ME2 e a PA9.ME3, que ficaram sem fonte no .oml, passam a ter as fontes das linhas delas (P148).",
+  "Escopo, método, custo, risco e limitação da PA9 vinham com o código da PA8; passaram a PA9.",
+  "Custos recalculados pelo Quadro 10: PA7 e PA9 Médio, PA16 e PA17 Alto (P194). Riscos sem mudança de classe; limitações numeradas PAn.LIk.",
+  "O número do programa (PR14) entrou nos colchetes da PA13, PA14 e PA15. Sete perguntas continuam sem resultado associado, com comentário (P152)."
+ ]
+}

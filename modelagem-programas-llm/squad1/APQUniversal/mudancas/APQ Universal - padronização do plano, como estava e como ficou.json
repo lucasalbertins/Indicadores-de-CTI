@@ -1,0 +1,669 @@
+{
+ "programa": "APQ Universal",
+ "squad": "Squad 1",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano Avaliacao APQ Universal (v1)",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano Avaliacao APQ Universal (v1) [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1 Qual a evolução do número de projetos de pesquisa apoiados e a taxa de atendimento do Programa APQ Universal?",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Qual a evolução do número de projetos de pesquisa apoiados e a taxa de atendimento do Programa APQ Universal?",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Propostas submetidas ao Programa: somatório do número absoluto de propostas de pesquisa submetidas ao edital APQ Universal, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Propostas Submetidas: somatório do número absoluto de propostas de pesquisa submetidas ao edital APQ Universal, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Propostas submetidas ao Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. Propostas aprovadas e contratadas pelo Programa: somatório do número absoluto de propostas aprovadas (Termos de Outorga assinados), por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Quantidade Propostas Contratadas: somatório do número absoluto de propostas aprovadas (Termos de Outorga assinados), por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Propostas aprovadas e contratadas pelo Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME3",
+   "texto_antigo": "PA1.ME3. Taxa de Atendimento da Demanda do Programa: participação percentual de propostas aprovadas em relação às submetidas, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA1.ME3",
+   "texto_novo": "PA1.ME3. Taxa Atendimento da Demanda: participação percentual de propostas aprovadas em relação às submetidas, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Atendimento da Demanda do Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2 Qual a taxa de execução financeira dos projetos de pesquisa apoiados pelo Programa APQ Universal?",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2. Qual a taxa de execução financeira dos projetos de pesquisa apoiados pelo Programa APQ Universal?",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Volume de recursos financeiros programados: valor do orçamento previsto e contratado nos Termos de Outorga, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Volume Recursos Programados: valor do orçamento previsto e contratado nos Termos de Outorga, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Volume de recursos financeiros programados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Volume de recursos financeiros executados: valor desembolsado e comprovado em 24 meses, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Volume Recursos Executados: valor desembolsado e comprovado em 24 meses, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Volume de recursos financeiros executados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.ME3. Taxa de Execução Financeira do Programa: proporção entre recursos executados e programados, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa Execução Financeira: proporção entre recursos executados e programados, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Execução Financeira do Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.LI. Possível defasagem temporal devido a prorrogações de vigência dos termos.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.LI1. Possível defasagem temporal devido a prorrogações de vigência dos termos.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3 Em que medida o Programa APQ Universal tem apoiado a renovação de quadros científicos por meio da liderança de jovens pesquisadores doutores em Pernambuco? [PR22.RE.CP2]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Em que medida o Programa APQ Universal tem apoiado a renovação de quadros científicos por meio da liderança de jovens pesquisadores doutores em Pernambuco? [PR22.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Projetos coordenados por Jovens Pesquisadores: somatório de projetos contratados na Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Projetos Jovens Pesquisadores: somatório de projetos contratados na Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Projetos coordenados por Jovens Pesquisadores» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Volume financeiro alocado em Jovens Pesquisadores: somatório de recursos financeiro alocados/contratados para a Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Volume Recursos Jovens Pesquisadores: somatório de recursos financeiro alocados/contratados para a Faixa C, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Volume financeiro alocado em Jovens Pesquisadores» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Taxa de Projetos Apoiados para Renovação da Liderança Científica: participação percentual do número de projetos contratados na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Taxa Projetos Jovens Pesquisadores: participação percentual do número de projetos contratados na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Projetos Apoiados para Renovação da Liderança Científica» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Taxa de Apoio Financeiro à Renovação da Liderança Científica: participação percentual do volume financeiro alocado/contratado na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Taxa Recursos Jovens Pesquisadores: participação percentual do volume financeiro alocado/contratado na Faixa C em relação ao total contratado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Apoio Financeiro à Renovação da Liderança Científica» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.LI. Avalia a liderança formal no fomento, mas não captura diretamente a fixação de longo prazo.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.LI1. Avalia a liderança formal no fomento, mas não captura diretamente a fixação de longo prazo.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4 Qual a probabilidade de um jovem pesquisador apoiado pelo Programa evoluir profissionalmente para a formação de grupos de pesquisa emergentes no Estado no médio e longo prazo? [PR22.RE.CP2]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4. Qual a probabilidade de um jovem pesquisador apoiado pelo Programa evoluir profissionalmente para a formação de grupos de pesquisa emergentes no Estado no médio e longo prazo? [PR22.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1 Nº de Jovens Pesquisadores apoiados pelo Programa: somatório dos jovens pesquisadores (diferentes CPF dos doutores recém-formados) integrantes dos projetos de pesquisa contratados, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Quantidade Jovens Pesquisadores Apoiados: somatório dos jovens pesquisadores (diferentes CPF dos doutores recém-formados) integrantes dos projetos de pesquisa contratados, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Nº de Jovens Pesquisadores apoiados pelo Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Nº de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Quantidade Ex-Jovens Pesquisadores em Grupos Emergentes: Nº de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado, por edital/ano, grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME3",
+   "texto_antigo": "PA4.ME3. Taxa de Renovação (evolução ou progressão) dos Pesquisadores: Participação percentual de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes e consolidados (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado.",
+   "codigo_novo": "PA4.ME3",
+   "texto_novo": "PA4.ME3. Taxa Renovação Pesquisadores: Participação percentual de ex-Jovens Pesquisadores do Programa que participam de grupos emergentes e consolidados (participam ou apenas como coordenadores?) após 2, 4 e 6 anos do encerramento da execução do projeto apoiado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Renovação (evolução ou progressão) dos Pesquisadores» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.LI. O Jovens Pesquisador pode, ao longo do tempo, migrar para outros programas da FACEPE, para programas de outras instituições de Fomento ou para outra Unidade da Federação.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.LI1. O Jovens Pesquisador pode, ao longo do tempo, migrar para outros programas da FACEPE, para programas de outras instituições de Fomento ou para outra Unidade da Federação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Estudantes integrantes das equipes de pesquisa: somatório de bolsistas de graduação e pós-graduação cadastrados nos projetos apoiados, por edital/ano, faixa (A, B, C), modalidade acadêmica (graduação, mestrado, doutorado e pós-doutorado), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Estudantes nas Equipes de Pesquisa: somatório de bolsistas de graduação e pós-graduação cadastrados nos projetos apoiados, por edital/ano, faixa (A, B, C), modalidade acadêmica (graduação, mestrado, doutorado e pós-doutorado), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Estudantes integrantes das equipes de pesquisa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.9 Relatórios Técnicos",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Formação de Recursos Humanos: somatório de TCCs, dissertações e teses defendidas, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Quantidade TCC Dissertações e Teses: somatório de TCCs, dissertações e teses defendidas, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Formação de Recursos Humanos» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. Taxa de formação de Recursos Humanos: participação percentual do número de TCCs, dissertações e teses defendidas em relação ao total de estudantes cadastrados nos projetos apoiados, até 2 anos após o encerramento do projeto, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Taxa Formação Recursos Humanos: participação percentual do número de TCCs, dissertações e teses defendidas em relação ao total de estudantes cadastrados nos projetos apoiados, até 2 anos após o encerramento do projeto, por edital/ano, modalidade acadêmica, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de formação de Recursos Humanos» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.9 Relatórios Técnicos | PA6.ME1.FI3.2 Plataforma Lattes | PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.9 Relatórios Técnicos | PA4.ME2.FI3.2 Plataforma Lattes",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.9 Relatórios Técnicos do Programa | PA6.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA6.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME2.FI2.9 Relatórios Técnicos do Programa | PA6.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; as fontes logo depois da PA6.ME2 vinham rotuladas PA6.ME1 e PA4.ME2; pela posição, são da PA6.ME2; o rótulo citava PA4.ME2, de outra pergunta.",
+   "pendencia": "P191"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Bens de capital adquiridos e tombados: somatório de equipamentos incorporados ao patrimônio, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Bens de Capital Tombados: somatório de equipamentos incorporados ao patrimônio, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Bens de capital adquiridos e tombados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA5.ME2. Volume financeiro investido em infraestrutura (Capital): somatório de recursos executados em capital, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Volume Recursos Infraestrutura: somatório de recursos executados em capital, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido para PA7.ME2; o nome «Volume financeiro investido em infraestrutura (Capital)» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME3",
+   "texto_antigo": "PA7.ME3. Taxa de Investimento em Infraestrutura Física (Capital): proporção dos recursos executados em capital sobre o total, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA7.ME3",
+   "texto_novo": "PA7.ME3. Taxa Investimento Infraestrutura: proporção dos recursos executados em capital sobre o total, por edital/ano, faixa (A, B, C), grande área do conhecimento e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Investimento em Infraestrutura Física (Capital)» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2.9 Relatórios Técnicos",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.LI. Flutuação cambial e burocracia de importação podem dificultar e atrasar aquisições ou tombamentos.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.LI1. Flutuação cambial e burocracia de importação podem dificultar e atrasar aquisições ou tombamentos.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Número dos projetos apoiados no interior: somatório do número de projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Quantidade Projetos Interior: somatório do número de projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número dos projetos apoiados no interior» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Volume de recursos financeiros alocados no interior (em R$): somatório do volume recursos alocados nos projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Volume Recursos Interior: somatório do volume recursos alocados nos projetos apoiados localizados fora da RMR, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Volume de recursos financeiros alocados no interior (em R$)» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME3",
+   "texto_antigo": "PA8.ME3. Taxa de Interiorização dos Projetos: participação percentual dos projetos apoiados localizados fora da RMR em relação ao número total de projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "codigo_novo": "PA8.ME3",
+   "texto_novo": "PA8.ME3. Taxa Interiorização Projetos: participação percentual dos projetos apoiados localizados fora da RMR em relação ao número total de projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Interiorização dos Projetos» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME4",
+   "texto_antigo": "PA8.ME4. Taxa de Interiorização dos Recursos Financeiros: participação percentual do volume de recursos financeiros alocados nos projetos apoiados localizados fora da RMR em relação ao volume de recursos financeiro total dos projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "codigo_novo": "PA8.ME4",
+   "texto_novo": "PA8.ME4. Taxa Interiorização Recursos: participação percentual do volume de recursos financeiros alocados nos projetos apoiados localizados fora da RMR em relação ao volume de recursos financeiro total dos projetos contratados, por edital/ano, faixa (A, B, C) e grande área do conhecimento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de Interiorização dos Recursos Financeiros» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME3.FI2.1 Sistema AgilFAP | PA8.ME4.FI2.1 Sistema AgilFAP",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME4.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.MA1. Análise Descritiva: Método Longitudinal. | PA8.MA4. Método Econométrico: Dados em Painel.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.MA1. Análise Descritiva: Método Longitudinal | PA8.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.LI. Pesquisadores com sede institucional na capital, mas lotados em campi do interior, exigem desagregação detalhada.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.LI1. Pesquisadores com sede institucional na capital, mas lotados em campi do interior, exigem desagregação detalhada.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1 Número total de PRODUÇÃO CIENTÍFICAS resultante dos projetos apoiados: Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes dos projetos apoiados, até 2 anos do encerramento, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Produção Científica: Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes dos projetos apoiados, até 2 anos do encerramento, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número total de PRODUÇÃO CIENTÍFICAS resultante dos projetos apoiados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI2.9 Relatórios Técnicos; | PA9.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI); | PA9.ME1.FI3.4 Scopus/SciVal (Elsevier).",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.9 Relatórios Técnicos do Programa | PA9.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA9.ME1.FI3.4 Scopus / SciVal (Elsevier)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.MA1. Análise Descritiva: Método Longitudinal. | PA9.MA4. Método Econométrico: Dados em Painel.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.MA1. Análise Descritiva: Método Longitudinal | PA9.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA.LI. Homônimos, variações de afiliação e atrasos na publicação dos artigos e outras produções científicas podem impactar negativamente no resultado da métrica.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.LI1. Homônimos, variações de afiliação e atrasos na publicação dos artigos e outras produções científicas podem impactar negativamente no resultado da métrica.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA9; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de tecnologias e inovações geradas a partir do Programa: Contagem de tecnologias, produtos, processos, métodos, protótipos, plataformas, bases de dados e sistemas desenvolvidos a partir dos projetos apoiados, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado.",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Tecnologias e Inovações Geradas: Contagem de tecnologias, produtos, processos, métodos, protótipos, plataformas, bases de dados e sistemas desenvolvidos a partir dos projetos apoiados, por edital/ano, faixa (A, B, C), grande área do conhecimento, ODS vinculado e Região de Desenvolvimento do Estado.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de tecnologias e inovações geradas a partir do Programa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P193"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ME1.FI1.1 Levantamento primário; | PA10.ME1.FI2.9 Relatórios Técnicos",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA10.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA.LI. O projeto pode representar uma parte ou uma etapa do processo de produção de uma tecnologia ou inovação, e por isso não ser computado no Programa",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.LI1. O projeto pode representar uma parte ou uma etapa do processo de produção de uma tecnologia ou inovação, e por isso não ser computado no Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA10; limitação numerada no padrão PAn.LIk."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 4,
+  "paginas_depois": 4,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 113 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 1, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "As 25 métricas ganharam título em itálico proposto pela modelagem (P193). A segunda métrica da PA7 vinha como PA5.ME2 e passou a PA7.ME2.",
+  "As fontes logo depois da PA6.ME2 vinham rotuladas PA6.ME1 e PA4.ME2; pela posição, passaram à PA6.ME2 (P191).",
+  "O código das perguntas PA1 a PA4 ganhou o ponto; métodos com o nome do Quadro 9; limitações numeradas PAn.LIk.",
+  "A PA6 continua sem escopo, método, custo e risco, com comentário (P192); pelo Quadro 10, as três fontes dela dariam custo Alto.",
+  "Custos e riscos das demais perguntas já seguiam o Quadro 10; não mudaram."
+ ]
+}

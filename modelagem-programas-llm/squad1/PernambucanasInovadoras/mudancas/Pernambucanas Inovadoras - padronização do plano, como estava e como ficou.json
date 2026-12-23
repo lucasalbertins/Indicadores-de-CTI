@@ -1,0 +1,671 @@
+{
+ "programa": "Pernambucanas Inovadoras",
+ "squad": "Squad 1",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação - Pernambucanas Inovadoras - versão final - [padronizado]",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação - Pernambucanas Inovadoras - versão final - [padronizado] [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1. Qual a evolução do número de projetos de inovação liderados/coordenados por mulheres na FACEPE? [PR10. RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Qual a evolução do número de projetos de inovação liderados/coordenados por mulheres na FACEPE? [PR10.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Projetos Liderados por Mulheres: Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1. MA1. Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE.Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.RI.Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Projetos Liderados por Mulheres: Número de projetos de inovação aprovados na FACEPE liderados/coordenados por mulheres, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Total de projetos de inovação aprovados na FACEPE, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Quantidade Total Projetos de Inovação: Total de projetos de inovação aprovados na FACEPE, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.ME3. Taxa de Liderança Feminina nos projetos de inovação: participação percentual de projetos de inovação coordeando por mulheres no total de projetos de inovação da FACEPE, por ano e e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa Liderança Feminina: participação percentual de projetos de inovação coordeando por mulheres no total de projetos de inovação da FACEPE, por ano e e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de Liderança Feminina nos projetos de inovação» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME3.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE.Baixo.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.RI.Baixo.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Número de mulheres na liderança/chefia de startups, spin-offs e empresas de base tecnológica dos projetos apoiados pelo programa, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Mulheres em Liderança Startups: Número de mulheres na liderança/chefia de startups, spin-offs e empresas de base tecnológica dos projetos apoiados pelo programa, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys).",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE.Alto.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.RI.Alto. | PA3.LI. Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Alto | PA3.LI1. Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Número total de agentes do Sistema Estadual de CT&I diferentes (CNPJ) relacionados nos projetos apoiados no Programa, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Quantidade Agentes CT&I Relacionados: Número total de agentes do Sistema Estadual de CT&I diferentes (CNPJ) relacionados nos projetos apoiados no Programa, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4. FI2.1 Sistema AgilFAP (FACEPE) | PA4. FI2.1 Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA4.MA1."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE.Baixo.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.RI.Baixo.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5. Em que medida os projetos apoiados pelo Programa resultaram em inovações em seus diferentes estágios? [PR10.RE.MP1.]",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5. Em que medida os projetos apoiados pelo Programa resultaram em inovações em seus diferentes estágios? [PR10.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA1: Avaliação de resultados técnicos e subjetivos. Somatório anual dos resultados ao longo do tempo.",
+   "codigo_novo": "PA5",
+   "texto_novo": "Avaliação de resultados técnicos e subjetivos. Somatório anual dos resultados ao longo do tempo.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O texto «PA5.MA1:» descreve o método e repetia o código do MA1, que vem logo abaixo com o nome do Quadro 9; o código sai e o texto fica como explicação do método."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número total de projetos aprovados, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Total Projetos Aprovados: Número total de projetos aprovados, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Número de projetos com protótipo, piloto, prova de conceito (PoC), novos produtos e/ou processos finalizados e aprovados ao final do contrato, por tipo de resultado, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Quantidade Projetos com Resultado Técnico: Número de projetos com protótipo, piloto, prova de conceito (PoC), novos produtos e/ou processos finalizados e aprovados ao final do contrato, por tipo de resultado, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PA5.ME3. Participação percentual dos tipos de resultados dos projetos apoiados pelo Programa em relação ao total de resultados, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Participação Percentual Tipos de Resultado: Participação percentual dos tipos de resultados dos projetos apoiados pelo Programa em relação ao total de resultados, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Verificar a conversão de conhecimento acadêmico em soluções comerciais ou sociais de impacto.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Verificar a conversão de conhecimento acadêmico em soluções comerciais ou sociais de impacto.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE.Alto.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.RI.Alto | PA5.LI. O ciclo de desenvolvimento técnico pode ser superior ao tempo do projeto. Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Alto | PA5.LI1. O ciclo de desenvolvimento técnico pode ser superior ao tempo do projeto. Os dados para os cálculos das métricas dependem dos resultados da pesquisa primária.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PR10.RE.LP1.]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR10.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras (a partir de 2022), por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Beneficiadas Pernambucanas Inovadoras: CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras (a partir de 2022), por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. CPF (nome) de todas as mulheres beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022) por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Beneficiadas Pró-Startups Mulheres: CPF (nome) de todas as mulheres beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022) por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME3",
+   "texto_antigo": "PA6.ME3. CPF (nome) de todas as mulheres beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME3",
+   "texto_novo": "PA6.ME3. Beneficiadas COMPET Mulheres: CPF (nome) de todas as mulheres beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME4",
+   "texto_antigo": "PA6.ME4. CPF (nome) de todas as mulheres beneficiadas em todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME4",
+   "texto_novo": "PA6.ME4. Beneficiadas Demais Programas Empreendedorismo: CPF (nome) de todas as mulheres beneficiadas em todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME5",
+   "texto_antigo": "PA6.ME5. Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME5",
+   "texto_novo": "PA6.ME5. Sobreposição Pernambucanas x Pró-Startups Mulheres: Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa Pró-Startups Mulheres que inovam (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME6",
+   "texto_antigo": "PA6.ME6. Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME6",
+   "texto_novo": "PA6.ME6. Sobreposição Pernambucanas x COMPET Mulheres: Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto do número de CPF das beneficiadas no Programa COMPET Mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME7",
+   "texto_antigo": "PA6.ME7. Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto de todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA6.ME7",
+   "texto_novo": "PA6.ME7. Sobreposição Pernambucanas x Demais Programas: Número de vezes que o CPF (nome) das beneficiadas no Programa Pernambucanas Inovadoras é encontrado no conjunto de todos os programas de fomento ao empreendedorismo inovador da FACEPE/SECTI, exceto os exclusivos para mulheres (a partir de 2022), por ano, acumulado por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.FI2.1 Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME4.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME5.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME6.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME7.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Verificar a taxa de sucesso das pesquisadoras beneficiadas pelo programa na esteira (trilha) dos programas de empreendedorismo inovador do estado.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Verificar a taxa de sucesso das pesquisadoras beneficiadas pelo programa na esteira (trilha) dos programas de empreendedorismo inovador do estado.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE.Baixo.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.RI.Baixo.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Taxa de Diversidade Social dos Projetos: percentual de integrantes dos projetos apoiados declaradas negras, indígenas, trans ou PCD em relação ao total de integrantes, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Taxa Diversidade Social dos Projetos: percentual de integrantes dos projetos apoiados declaradas negras, indígenas, trans ou PCD em relação ao total de integrantes, por ano e Região de Desenvolvimento de Pernambuco (RDE);",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de Diversidade Social dos Projetos» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Avaliar a eficácia das políticas de inclusão e interseccionalidade no ecossistema de inovação.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Avaliar a eficácia das políticas de inclusão e interseccionalidade no ecossistema de inovação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE1.Baixo.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.RI1.Baixo | PA7.LI Há possobilidades de subnotificação ou erro na declaração etnico-racial e social dos proponentes.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Baixo | PA7.LI1. Há possobilidades de subnotificação ou erro na declaração etnico-racial e social dos proponentes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8. Qual a evolução da taxa de interiorização de projetos de inovação coordenados por mulheres alcançada pelo programa? [PR10.RE.CP5.]",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8. Qual a evolução da taxa de interiorização de projetos de inovação coordenados por mulheres alcançada pelo programa? [PR10.RE.CP5]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Número total de projetos apoiados pelo Programa, por ano e município de localização da ICT de vinculação da coordenadora do projeto",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Quantidade Projetos por Município: Número total de projetos apoiados pelo Programa, por ano e município de localização da ICT de vinculação da coordenadora do projeto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Taxa de Interiorização dos projetos: percentual de projetos coordenados por mulheres vinculadas a ICTs no interior do estado em relação ao total de projeto apoiados em todo o estado, por ano",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Taxa de Interiorização dos Projetos: percentual de projetos coordenados por mulheres vinculadas a ICTs no interior do estado em relação ao total de projeto apoiados em todo o estado, por ano",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O nome «Taxa de Interiorização dos projetos» passa ao título em itálico; título em itálico: o nome que a métrica já tem na ontologia; a definição é a do squad."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.FI2.1: Sistema AgilFAP (FACEPE) | PA8.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte rotulada pela pergunta (PAn.FI) passa a ter o código da métrica.",
+   "pendencia": "P143"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Mensurar a redução de disparidades territoriais no Sistema de CT&I estadual.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Mensurar a redução de disparidades territoriais no Sistema de CT&I estadual.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.CE: Baixo.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.RI1: Baixo.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 9,
+  "paginas_depois": 9,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 106 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo também não tem: as sugestões estão nas alterações controladas."
+ },
+ "notas": [
+  "As métricas ganharam título em itálico: os nomes que elas já têm na ontologia; a definição é a do squad.",
+  "As fontes estavam rotuladas pela pergunta (PAn.FIx.y); passaram ao código da métrica da linha (PAn.MEm.FIx.y), com a descrição do catálogo (P143).",
+  "Os colchetes dos resultados ficaram no padrão [PR10.RE.xx] (espaço e ponto final saíram).",
+  "Correções de código: o método da PA4 vinha como PA3.MA1; na PA5, o texto «PA5.MA1:» repetia o código do MA1 e passou a explicação do método.",
+  "Custos e riscos ficaram no padrão PAn.CE. Classe e PAn.RI. Classe; o Quadro 10 confirma os custos do squad. Limitações numeradas PAn.LIk.",
+  "O documento não pede outra resposta do squad além da P143; por isso não tem comentários."
+ ]
+}

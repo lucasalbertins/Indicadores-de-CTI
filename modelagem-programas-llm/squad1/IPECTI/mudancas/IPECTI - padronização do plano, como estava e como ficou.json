@@ -1,0 +1,1771 @@
+{
+ "programa": "IPECTI",
+ "squad": "Squad 1",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliacao - IPECTI versão final [padronizado]",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliacao - IPECTI versão final [padronizado] [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Volume financeiro investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Volume Recursos Investidos por Rubrica: Volume financeiro investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.ME2. Taxa de execução financeira do projeto: percentual do volume financeiro efetivamente investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município em relação ao total previsto no projeto inicial aprovado",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Taxa Execução Financeira: percentual do volume financeiro efetivamente investido por ano segundo as categorias de rubricas (custeio, capital e bolsa), desagregado por anos, IPECTI, instituição e município em relação ao total previsto no projeto inicial aprovado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de execução financeira do projeto» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA1.ME1.FI2.9 Relatórios Técnicos do Programa. | PA1.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA1.ME2.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME1.FI2.9 Relatórios Técnicos do Programa | PA1.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE: Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.9) dá Médio (estava Baixo).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.RI: Baixo.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Número de instituições articuladas incialmente: Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede na proposta inicial e ao final do projeto, desagregado por instituto e município de localização das instituições articuladas.",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Instituições Articuladas Início: Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede na proposta inicial e ao final do projeto, desagregado por instituto e município de localização das instituições articuladas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de instituições articuladas incialmente» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Número de instituições articuladas ao final do projeto: Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede ao final do projeto, desagregado por instituto e município de localização das instituições articuladas.",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Quantidade Instituições Articuladas Final: Contagem de ICTs, IES, empresas, órgãos públicos e organizações da sociedade civil distintas integrantes da rede ao final do projeto, desagregado por instituto e município de localização das instituições articuladas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de instituições articuladas ao final do projeto» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PA2.ME3. Taxa de ampliação das articulações interinstitucionais (TAI): Taxa de crescimento percentual do número de instituições articuladas em torno da rede IPECTI ao final do projeto, desagregado por Instituto.",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa Ampliação Articulações Interinstitucionais: Taxa de crescimento percentual do número de instituições articuladas em torno da rede IPECTI ao final do projeto, desagregado por Instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de ampliação das articulações interinstitucionais (TAI)» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA2.ME1.FI2.9 Relatórios Técnicos do Programa. | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA2.ME2.FI2.9 Relatórios Técnicos do Programa. | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA2.ME2.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.9 Relatórios Técnicos do Programa | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.9 Relatórios Técnicos do Programa | PA2.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha); o rótulo citava PA2.ME2, que não é a métrica da linha; assim a PA2.ME3, que ficou sem fonte no .oml, passa a ter a fonte da linha dela.",
+   "pendencia": "P160"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE: Baixo.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.9) dá Médio (estava Baixo).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.RI: Baixo. | PA2.LI1: O vínculo formal não garante a intensidade, continuidade ou qualidade da articulação e cooperação.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Baixo | PA2.LI1. O vínculo formal não garante a intensidade, continuidade ou qualidade da articulação e cooperação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3. Qual a evolução da produção científica das redes IPECTI? [PR18.RE.CP1; PR18.RE.MP1.]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Qual a evolução da produção científica das redes IPECTI? [PR18.RE.CP1; PR18.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Número total de PRODUÇÃO CIENTÍFICAS das redes IPECTI: Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes das respectivas redes IPECTI, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento.",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Produção Científica: Soma dos artigos completos publicados em revistas técnico-científicas e periódicos especializados, nacionais e internacionais, livros, capítulos de livros e anais de congressos; e demais tipos de produção bibliográfica (partitura musical, tradução, etc.) somada às dissertações e teses defendidas dos pesquisadores integrantes das respectivas redes IPECTI, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número total de PRODUÇÃO CIENTÍFICAS das redes IPECTI» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Número de PUBLICAÇÕES CIENTÍFICAS em coautoria interinstitucionais e multidisciplinares: Contagem de publicações em coautoria de pesquisadores integrantes da rede, com os autores desagregado por instituição, área de conhecimento primário e IPECTI, durante a vigência do projeto e até 2 anos do encerramento.",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Quantidade Publicações Coautoria Interinstitucional: Contagem de publicações em coautoria de pesquisadores integrantes da rede, com os autores desagregado por instituição, área de conhecimento primário e IPECTI, durante a vigência do projeto e até 2 anos do encerramento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de PUBLICAÇÕES CIENTÍFICAS em coautoria interinstitucionais e multidisciplinares» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME3",
+   "texto_antigo": "PA3.ME3. Produtividade científica média: relação do número de publicações científica por pesquisador integrante da rede, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento.",
+   "codigo_novo": "PA3.ME3",
+   "texto_novo": "PA3.ME3. Média Publicações por Pesquisador: relação do número de publicações científica por pesquisador integrante da rede, desagregado por instituto e área o conhecimento da FACEPE, durante a vigência do projeto e até 2 anos do encerramento.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Produtividade científica média» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME4",
+   "texto_antigo": "PA3.ME4. Percentual de artigos em periódicos de alto impacto: proporção dos artigos publicados em periódicos de alto impacto no total de artigos indexados.",
+   "codigo_novo": "PA3.ME4",
+   "texto_novo": "PA3.ME4. Taxa Artigos Periódicos Alto Impacto: proporção dos artigos publicados em periódicos de alto impacto no total de artigos indexados.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Percentual de artigos em periódicos de alto impacto» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.9 Relatórios Técnicos do Programa; | PA3.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI); | PA3.ME1.FI3.4 Scopus/SciVal (Elsevier). | PA3.ME2.FI1.1 Levantamento primário; | PA3.ME2.FI2.9 Relatórios Técnicos do Programa; | PA3.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI); | PA3.ME2.FI3.4 Scopus/SciVal (Elsevier). | PA3.ME3.FI2.1 Sistema AgilFAP (FACEPE); | PA3.ME3.FI3.2 Plataforma Lattes (CNPq/MCTI); | PA3.ME3.FI3.4 Scopus/SciVal (Elsevier). | PA3.ME4.FI2.1 Sistema AgilFAP (FACEPE); | PA3.ME4.FI3.4 Scopus/SciVal (Elsevier).",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.9 Relatórios Técnicos do Programa | PA3.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA3.ME1.FI3.4 Scopus / SciVal (Elsevier) | PA3.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME2.FI2.9 Relatórios Técnicos do Programa | PA3.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA3.ME2.FI3.4 Scopus / SciVal (Elsevier) | PA3.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME3.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA3.ME3.FI3.4 Scopus / SciVal (Elsevier) | PA3.ME4.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME4.FI3.4 Scopus / SciVal (Elsevier)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha); descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.MA1. Análise Descritiva: Método Longitudinal. | PA3.MA4. Método Econométrico: Dados em Painel (quando houver série individual).",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.MA1. Análise Descritiva: Método Longitudinal | PA3.MA4. Método Econométrico: Dados em Painel (quando houver série individual)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE: Alto.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.RI: Alto. | PA3.LI1: Homônimos, variações de afiliação e defasagem de indexação podem impactar no resultado da métrica.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Alto | PA3.LI1. Homônimos, variações de afiliação e defasagem de indexação podem impactar no resultado da métrica.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Número de trabalhos de conclusão de curso, dissertações e teses gerados a partir da rede IPECTI: Contagem de TCCs, dissertações e teses defendidos por integrantes vinculados aos projetos apoiados, por área o conhecimento da FACEPE e IPECTI.",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Quantidade TCC Dissertações e Teses: Número de trabalhos de conclusão de curso, dissertações e teses gerados a partir da rede IPECTI: Contagem de TCCs, dissertações e teses defendidos por integrantes vinculados aos projetos apoiados, por área o conhecimento da FACEPE e IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA4.ME1.FI1.1 Levantamento primário; | PA4.ME1.FI2.9 Relatórios Técnicos do Programa; | PA4.ME1.FI3.1 Plataforma Sucupira (CAPES/MEC); | PA4.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME1.FI2.9 Relatórios Técnicos do Programa | PA4.ME1.FI3.1 Plataforma Sucupira (CAPES/MEC) | PA4.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA4.ME2, que não é a métrica da linha; descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha).",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE: Alto.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.RI: Médio. | PA4.LI1: TCCs não possuem base nacional padronizada;",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Médio | PA4.LI1. TCCs não possuem base nacional padronizada;",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número de soluções tecnológicas e inovações geradas: Contagem de produtos, processos, serviços, métodos, protótipos, plataformas, bases de dados e sistemas, por tipo de solução, por estágio de maturidade e instituto.",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Soluções Tecnológicas Geradas: Contagem de produtos, processos, serviços, métodos, protótipos, plataformas, bases de dados e sistemas, por tipo de solução, por estágio de maturidade e instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de soluções tecnológicas e inovações geradas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PA5.ME2. Taxa de inovação das redes IPECTI: proporção de projetos que geraram ao menos uma solução concluída e funcional (em operação/validado) até dois anos após o projeto.",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Taxa Inovação Projetos: proporção de projetos que geraram ao menos uma solução concluída e funcional (em operação/validado) até dois anos após o projeto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de inovação das redes IPECTI» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI1.1 Levantamento primário; | PA5.ME1.FI2.9 Relatórios Técnicos do Programa. | PA5.ME2.FI1.1 Levantamento primário; | PA5.ME2.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME1.FI2.9 Relatórios Técnicos do Programa | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE: Alto.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.RI: Alto. | PA5.LI1: Heterogeneidade temática e descrições genéricas dificultam classificação e comparação; solução gerada não equivale a inovação adotada.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Alto | PA5.LI1. Heterogeneidade temática e descrições genéricas dificultam classificação e comparação; solução gerada não equivale a inovação adotada.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Número de ativos de propriedade intelectual gerados por tipo: Contagem de depósitos de patentes, programas de computador, desenhos industriais, marcas, cultivares, topografias de circuitos, indicações geográficas e demais modalidades pertinentes.",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Quantidade Ativos PI por Tipo: Contagem de depósitos de patentes, programas de computador, desenhos industriais, marcas, cultivares, topografias de circuitos, indicações geográficas e demais modalidades pertinentes.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de ativos de propriedade intelectual gerados por tipo» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.9 Relatórios Técnicos do Programa; | PA6.ME1.FI4.2 Repositório de Propriedade Intelectual do INPI.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.9 Relatórios Técnicos do Programa | PA6.ME1.FI4.2 Repositório de Propriedade Intelectual do INPI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE: Médio.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Médio",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE: Alto.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.9, FI4.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.RI: Alto. | PA6.LI1: Sigilo anterior à publicação, titularidade compartilhada, defasagem de concessão e ativos não registráveis podem subestimar resultados.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Alto | PA6.LI1. Sigilo anterior à publicação, titularidade compartilhada, defasagem de concessão e ativos não registráveis podem subestimar resultados.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Número de transferências de conhecimento e tecnologia: Contagem de licenciamentos, cessões, contratos de transferência, acordos de cooperação para uso e capacitações técnicas por empresas, governos ou sociedade civil, desagregado por tipo de transferência e instituto.",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Transferências Conhecimento e Tecnologia: Contagem de licenciamentos, cessões, contratos de transferência, acordos de cooperação para uso e capacitações técnicas por empresas, governos ou sociedade civil, desagregado por tipo de transferência e instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de transferências de conhecimento e tecnologia» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA7.ME1.FI1.1 Levantamento primário; | PA7.ME1.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA7.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA7.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA7.ME2, que não é a métrica da linha; descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha).",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA8.CE: Alto.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE: Alto.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.RI: Alto. | PA7.LI1: Cláusulas de confidencialidade e informalidade podem reduzir observação.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Alto | PA7.LI1. Cláusulas de confidencialidade e informalidade podem reduzir observação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Número de startups e spin-offs criadas: Contagem de startups e spin-off constituídas a partir de conhecimentos, equipes ou ativos dos projetos apoiados, desagregado por tipo, instituto estratégico, município de localização.",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Quantidade Startups e Spin-offs Criadas: Contagem de startups e spin-off constituídas a partir de conhecimentos, equipes ou ativos dos projetos apoiados, desagregado por tipo, instituto estratégico, município de localização.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de startups e spin-offs criadas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA8.ME1.FI1.1 Levantamento primário; | PA8.ME1.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA8.ME2, que não é a métrica da linha; descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha).",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.CE: Alto.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.RI: Alto. | PA8.LI1: Sobrevivência e desempenho de startups e spin-off dependem de fatores externos ao Programa.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Alto | PA8.LI1. Sobrevivência e desempenho de startups e spin-off dependem de fatores externos ao Programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Número de soluções adotadas: Contagem de soluções em uso comprovado por empresa, órgão público ou organização social, por instituto, tipo de usuário, finalidade e municípios de localização do usuário.",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Quantidade Soluções Adotadas: Contagem de soluções em uso comprovado por empresa, órgão público ou organização social, por instituto, tipo de usuário, finalidade e municípios de localização do usuário.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de soluções adotadas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2. Taxa de adoção das soluções transferidas: proporção de soluções desenvolvidas que foram transferidas e efetivamente adotadas pelos usuários (empresas, governo e/ou sociedade) no total de soluções transferidas.",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Taxa Adoção Soluções Transferidas: proporção de soluções desenvolvidas que foram transferidas e efetivamente adotadas pelos usuários (empresas, governo e/ou sociedade) no total de soluções transferidas.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de adoção das soluções transferidas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI1.1 Levantamento primário; | PA9.ME1.FI2.9 Relatórios Técnicos do Programa. | PA9.ME2.FI1.1 Levantamento primário; | PA9.ME2.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME1.FI2.9 Relatórios Técnicos do Programa | PA9.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME2.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE: Alto.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.RI: Alto. | PA9.LI1: Adoção pode ocorrer após a janela de avaliação e depende de orçamento, regulação, capacidade organizacional e mercado.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Alto | PA9.LI1. Adoção pode ocorrer após a janela de avaliação e depende de orçamento, regulação, capacidade organizacional e mercado.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número de políticas públicas apoiadas: Contagem de políticas, programas, planos ou ações governamentais cuja formulação, implementação ou avaliação utilizou soluções desenvolvidas pelos projetos, desagregado por instituto.",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Políticas Públicas Apoiadas: Contagem de políticas, programas, planos ou ações governamentais cuja formulação, implementação ou avaliação utilizou soluções desenvolvidas pelos projetos, desagregado por instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de políticas públicas apoiadas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ME1.FI1.1 Levantamento primário; | PA10.ME1.FI2.3 Diário Oficial do Estado (CEPE); | PA10.ME1.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA10.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA10.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.CE: Alto.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.RI: Alto. | PA10.LI1: Processos decisórios são multicausais e documentos oficiais nem sempre citam a pesquisa utilizada.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Alto | PA10.LI1. Processos decisórios são multicausais e documentos oficiais nem sempre citam a pesquisa utilizada.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME1",
+   "texto_antigo": "PA11.ME1. Número de soluções implementadas em políticas ou serviços públicos: Contagem de tecnologias, sistemas, métodos ou processos em operação comprovada em órgãos ou serviços públicos. Unidade: solução implementada.",
+   "codigo_novo": "PA11.ME1",
+   "texto_novo": "PA11.ME1. Quantidade Soluções Implementadas Setor Público: Contagem de tecnologias, sistemas, métodos ou processos em operação comprovada em órgãos ou serviços públicos. Unidade: solução implementada.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de soluções implementadas em políticas ou serviços públicos» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ME1.FI1.1 Levantamento primário; | PA11.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros); | PA11.ME1.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA11.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA11.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.CE: Alto.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.RI: Alto. | PA11.LI1: Implementação depende de decisões políticas, orçamento, contratação, regulação e capacidade do órgão usuário.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.RI. Alto | PA11.LI1. Implementação depende de decisões políticas, orçamento, contratação, regulação e capacidade do órgão usuário.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME1",
+   "texto_antigo": "PA12.ME1. Número de instituições estrangeiras parceiras: Contagem de instituições estrangeiras distintas com cooperação comprovada, por país e instituto.",
+   "codigo_novo": "PA12.ME1",
+   "texto_novo": "PA12.ME1. Quantidade Instituições Estrangeiras Parceiras: Contagem de instituições estrangeiras distintas com cooperação comprovada, por país e instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de instituições estrangeiras parceiras» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME2",
+   "texto_antigo": "PA12.ME2. Taxa de internacionalização dos IPECTI: proporção de publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira em relação ao total de publicações indexadas pelos pesquisadores dos IPECTI",
+   "codigo_novo": "PA12.ME2",
+   "texto_novo": "PA12.ME2. Taxa Internacionalização Publicações: proporção de publicações de pesquisadores integrantes dos IPECTI em coautoria com afiliados a instituição estrangeira em relação ao total de publicações indexadas pelos pesquisadores dos IPECTI",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de internacionalização dos IPECTI» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME3",
+   "texto_antigo": "PA12.ME3. Número de pesquisadores e estudantes em mobilidade internacional: Contagem de pessoas em missão, estágio ou intercâmbio internacional vinculados aos projetos, desagregado por país e instituto.",
+   "codigo_novo": "PA12.ME3",
+   "texto_novo": "PA12.ME3. Quantidade Pessoas Mobilidade Internacional: Contagem de pessoas em missão, estágio ou intercâmbio internacional vinculados aos projetos, desagregado por país e instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de pesquisadores e estudantes em mobilidade internacional» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ME1.FI1.1 Levantamento primário; | PA12.ME1.FI2.9 Relatórios Técnicos do Programa. | PA12.ME2.FI1.1 Levantamento primário; | PA12.ME2.FI2.9 Relatórios Técnicos do Programa. | PA12.ME2.FI3.4 Scopus/SciVal (Elsevier). | PA12.ME3.FI1.1 Levantamento primário; | PA12.ME3.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA12.ME1.FI2.9 Relatórios Técnicos do Programa | PA12.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA12.ME2.FI2.9 Relatórios Técnicos do Programa | PA12.ME2.FI3.4 Scopus / SciVal (Elsevier) | PA12.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA12.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.CE: Alto.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.RI: Médio. | PA12.LI1: Parceria declarada pode não produzir atividade; indexação e afiliação institucional apresentam defasagens.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.RI. Médio | PA12.LI1. Parceria declarada pode não produzir atividade; indexação e afiliação institucional apresentam defasagens.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME1",
+   "texto_antigo": "PA13.ME1. Número de graduados, mestres e doutores titulados: Contagem de integrantes titulados no mestrado ou doutorado com trabalho vinculado ao projeto (nos temas estratégicos), desagregado por modalidade acadêmica e instituto e IPECTI.",
+   "codigo_novo": "PA13.ME1",
+   "texto_novo": "PA13.ME1. Quantidade Titulados: Contagem de integrantes titulados no mestrado ou doutorado com trabalho vinculado ao projeto (nos temas estratégicos), desagregado por modalidade acadêmica e instituto e IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de graduados, mestres e doutores titulados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ME1.FI1.1 Levantamento primário; | PA13.ME1.FI3.1 Plataforma Sucupira (CAPES/MEC); | PA13.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA13.ME1.FI3.1 Plataforma Sucupira (CAPES/MEC) | PA13.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.CE: Alto.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.RI: Alto | PA13.LI1: Mobilidade entre projetos podem gerar dupla contagem",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.RI. Alto | PA13.LI1. Mobilidade entre projetos podem gerar dupla contagem",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA14.ME1",
+   "texto_antigo": "PA14.ME1. Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para Pernambuco, desagregado por IPECTI.",
+   "codigo_novo": "PA14.ME1",
+   "texto_novo": "PA14.ME1. Quantidade Estágios Pós-Doutorado: Número de estágios pós-doutoral promovidos por meio do Programa em temas estratégicos para Pernambuco, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ME1.FI1.1 Levantamento primário; | PA14.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA14.ME1.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA14.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA14.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.CE: Alto.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.RI: Alto",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA15.ME1",
+   "texto_antigo": "PA15.ME1. Número de ações de difusão e extensão: Contagem de cursos, oficinas, seminários, exposições, materiais, cartilhas, capacitações, atividades comunitárias e outras ações de divulgação científica, desagregado por público, municípios de realização da ação e instituto.",
+   "codigo_novo": "PA15.ME1",
+   "texto_novo": "PA15.ME1. Quantidade Ações Difusão e Extensão: Contagem de cursos, oficinas, seminários, exposições, materiais, cartilhas, capacitações, atividades comunitárias e outras ações de divulgação científica, desagregado por público, municípios de realização da ação e instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de ações de difusão e extensão» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA15.ME2",
+   "texto_antigo": "PA15.ME2. Número de pessoas alcançadas: Contagem de participantes ou beneficiários diretos, desagregada por gênero, raça/cor, condição de vulnerabilidade e municípios de realização da ação.",
+   "codigo_novo": "PA15.ME2",
+   "texto_novo": "PA15.ME2. Quantidade Pessoas Alcançadas: Contagem de participantes ou beneficiários diretos, desagregada por gênero, raça/cor, condição de vulnerabilidade e municípios de realização da ação.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de pessoas alcançadas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA15.ME3",
+   "texto_antigo": "PA15.ME3. Alcance territorial dos projetos: Número de municípios e Regiões de Desenvolvimento com ao menos uma ação de difusão científica e/ou extensão geradas pelos institutos, desagregado por instituto.",
+   "codigo_novo": "PA15.ME3",
+   "texto_novo": "PA15.ME3. Quantidade Municípios Alcançados: Número de municípios e Regiões de Desenvolvimento com ao menos uma ação de difusão científica e/ou extensão geradas pelos institutos, desagregado por instituto.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Alcance territorial dos projetos» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.ME1.FI1.1 Levantamento primário; | PA15.ME1.FI2.9 Relatórios Técnicos do Programa. | PA15.ME2.FI1.1 Levantamento primário; | PA15.ME2.FI2.9 Relatórios Técnicos do Programa. | PA15.ME3.FI1.1 Levantamento primário; | PA15.ME3.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA15.ME1.FI2.9 Relatórios Técnicos do Programa | PA15.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA15.ME2.FI2.9 Relatórios Técnicos do Programa | PA15.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA15.ME3.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.CE: Médio.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Médio).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.RI: Médio. | PA15.LI1: Participação não comprova aprendizagem ou mudança social; ações digitais podem gerar dupla contagem.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.RI. Médio | PA15.LI1. Participação não comprova aprendizagem ou mudança social; ações digitais podem gerar dupla contagem.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA16.ME1",
+   "texto_antigo": "PA16.ME1. Volume de recursos financeiros captados: Valor total dos recursos financeiros captados pelos participantes dos IPECTIs, por meio de projetos aprovados após o início do apoio do Programa até 2 anos após o encerramento, desagregado por fonte nacional ou internacional; agência ou instituição financiadora; instituição executora; IPECTI e ano da captação.",
+   "codigo_novo": "PA16.ME1",
+   "texto_novo": "PA16.ME1. Volume Recursos Captados: Valor total dos recursos financeiros captados pelos participantes dos IPECTIs, por meio de projetos aprovados após o início do apoio do Programa até 2 anos após o encerramento, desagregado por fonte nacional ou internacional; agência ou instituição financiadora; instituição executora; IPECTI e ano da captação.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Volume de recursos financeiros captados» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.ME3.FI1.1 Levantamento primário; | PA16.ME3.FI2.9 Relatórios Técnicos do Programa.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA16.ME1.FI2.9 Relatórios Técnicos do Programa",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA16.ME3, que não é a métrica da linha; descrição abreviada do catálogo.",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.MA1. Análise Descritiva: Método Longitudinal. | PA16.MA4.  Método econométrico com dados em painel",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.MA1. Análise Descritiva: Método Longitudinal | PA16.MA4. Método Econométrico: Dados em Painel",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.CE: Alto.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA16.RI: Alto. | PA16.LI: A captação depende de fatores externos, como disponibilidade orçamentária, abertura de editais, prioridades das agências, redes anteriores e condições macroeconômicas. Recursos aprovados não correspondem necessariamente a recursos contratados, liberados ou executados. A taxa de sucesso pode ser superestimada quando não existem registros completos das propostas rejeitadas.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.RI. Alto | PA16.LI1. A captação depende de fatores externos, como disponibilidade orçamentária, abertura de editais, prioridades das agências, redes anteriores e condições macroeconômicas. Recursos aprovados não correspondem necessariamente a recursos contratados, liberados ou executados. A taxa de sucesso pode ser superestimada quando não existem registros completos das propostas rejeitadas.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA17.  Em que medida o IPECTI estimulou a redução das assimetrias territoriais? [PR18.RE.CP3.]",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17. Em que medida o IPECTI estimulou a redução das assimetrias territoriais? [PR18.RE.CP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código; código do resultado no padrão [PRnn.RE.xx]."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME1",
+   "texto_antigo": "PA17.ME1. Número de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+   "codigo_novo": "PA17.ME1",
+   "texto_novo": "PA17.ME1. Quantidade Instituições Interior: Número de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME2",
+   "texto_antigo": "PA17.ME2. Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+   "codigo_novo": "PA17.ME2",
+   "texto_novo": "PA17.ME2. Taxa Instituições Interior: Participação percentual de instituições integrantes do IPECTI localizadas no interior do estado, desagregado por instituto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME3",
+   "texto_antigo": "PA17.ME3. Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado, desagregado por instituto",
+   "codigo_novo": "PA17.ME3",
+   "texto_novo": "PA17.ME3. Quantidade Bolsistas Interior: Número de bolsistas integrantes do IPECTI vinculados à instituições no interior do estado, desagregado por instituto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA17.ME4",
+   "texto_antigo": "PA17.ME4. Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior do estado em relação ao total de bolsistas, desagregado por instituto",
+   "codigo_novo": "PA17.ME4",
+   "texto_novo": "PA17.ME4. Taxa Bolsistas Interior: Participação percentual dos bolsistas integrantes do IPECTI vinculados a instituições no interior do estado em relação ao total de bolsistas, desagregado por instituto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA17.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA17.ME1.FI1.1 Levantamento primário; | PA17.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA17.ME1.FI1.1 Levantamento primário; | PA17.ME3.FI2.1 Sistema AgilFAP (FACEPE); | PA17.ME1.FI1.1 Levantamento primário; | PA17.ME4.FI2.1 Sistema AgilFAP (FACEPE);",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA17.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA17.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA17.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA17.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA17.ME4.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA17.ME4.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha); descrição abreviada do catálogo; o rótulo citava PA17.ME1, que não é a métrica da linha.",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA17.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA15.CE: Baixo.",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Baixo).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA17",
+   "texto_antigo": "PA15.RI: Baixo.",
+   "codigo_novo": "PA17",
+   "texto_novo": "PA17.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME1",
+   "texto_antigo": "PA18.ME1. Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa desagregado por instituto e instituição",
+   "codigo_novo": "PA18.ME1",
+   "texto_novo": "PA18.ME1. Quantidade Bolsistas Negros Indígenas Quilombolas: Número de pessoas negras, indígenas e/ou quilombolas bolsistas do programa desagregado por instituto e instituição",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA18.ME2",
+   "texto_antigo": "PA18.ME2. Índice de paridade representativa: Razão entre a participação de bolsistas negras, indígenas e/ou quilombola no IPECTI e sua participação na população de referência do estado; valor 1 indica paridade.",
+   "codigo_novo": "PA18.ME2",
+   "texto_novo": "PA18.ME2. Índice Paridade Representativa: Razão entre a participação de bolsistas negras, indígenas e/ou quilombola no IPECTI e sua participação na população de referência do estado; valor 1 indica paridade.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Índice de paridade representativa» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.ME1.FI1.1 Levantamento primário; | PA18.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA18.ME1.FI2.9 Relatórios Técnicos do Programa. | PA18.ME2.FI1.1 Levantamento primário; | PA18.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA18.ME2.FI5.3 Base de dados do IBGE.",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA18.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA18.ME1.FI2.9 Relatórios Técnicos do Programa | PA18.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA18.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA18.ME2.FI5.3 Base de dados do IBGE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.CE: Baixo.",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Baixo).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA18",
+   "texto_antigo": "PA18.RI: Baixo. | PA18.LI1: Subnotificação, autodeclaração inconsistente e pequenos grupos afetam precisão;",
+   "codigo_novo": "PA18",
+   "texto_novo": "PA18.RI. Baixo | PA18.LI1. Subnotificação, autodeclaração inconsistente e pequenos grupos afetam precisão;",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA19.ME1",
+   "texto_antigo": "PA19.ME1. Número de mulheres bolsistas: Contagem de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+   "codigo_novo": "PA19.ME1",
+   "texto_novo": "PA19.ME1. Quantidade Mulheres Bolsistas: Contagem de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Número de mulheres bolsistas» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA19.ME2",
+   "texto_antigo": "PA19.ME1. Participação de mulheres bolsistas: proporção de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+   "codigo_novo": "PA19.ME2",
+   "texto_novo": "PA19.ME2. Taxa Mulheres Bolsistas: proporção de mulheres bolsistas, separadamente, entre integrantes e posições de coordenação, desagregado por IPECTI, instituição, município, área do conhecimento da FACEPE",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O código PA19.ME1 já era de outra métrica da pergunta: renumerada para PA19.ME2; título em itálico proposto pela modelagem, a confirmar na P165.",
+   "pendencia": "P162"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA19",
+   "texto_antigo": "PA19.ME1.FI1.1 Levantamento primário; | PA19.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA19.ME1.FI2.1 Sistema AgilFAP (FACEPE);",
+   "codigo_novo": "PA19",
+   "texto_novo": "PA19.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA19.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA19.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Descrição abreviada do catálogo; pontuação do fim retirada (uma fonte por linha); o rótulo citava PA19.ME1, que não é a métrica da linha.",
+   "pendencia": "P161"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA19",
+   "texto_antigo": "PA19.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA19",
+   "texto_novo": "PA19.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA19",
+   "texto_antigo": "PA19.CE: Baixo.",
+   "codigo_novo": "PA19",
+   "texto_novo": "PA19.CE. Alto",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: tem levantamento primário (FI1.1) dá Alto (estava Baixo).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA19",
+   "texto_antigo": "PA19.RI: Baixo.",
+   "codigo_novo": "PA19",
+   "texto_novo": "PA19.RI. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA20.ME1",
+   "texto_antigo": "PA20.ME1 Taxa de amplitude da rede: número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "codigo_novo": "PA20.ME1",
+   "texto_novo": "PA20.ME1. Amplitude Rede: número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de amplitude da rede» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA20",
+   "texto_antigo": "PA20.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA20.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA20",
+   "texto_novo": "PA20.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA20.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA20",
+   "texto_antigo": "PA20.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA20",
+   "texto_novo": "PA20.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA20",
+   "texto_antigo": "PA20.CE: Alto.",
+   "codigo_novo": "PA20",
+   "texto_novo": "PA20.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI3.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA20",
+   "texto_antigo": "PA20.RI: Alto.",
+   "codigo_novo": "PA20",
+   "texto_novo": "PA20.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA21.ME1",
+   "texto_antigo": "PA21.ME1 Taxa de evolução da amplitude da rede: taxa de crescimento do número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador ao final do projeto em relação ao início do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "codigo_novo": "PA21.ME1",
+   "texto_novo": "PA21.ME1. Taxa Evolução Amplitude Rede: taxa de crescimento do número de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador ao final do projeto em relação ao início do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de evolução da amplitude da rede» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA21",
+   "texto_antigo": "PA21.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA21.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA21",
+   "texto_novo": "PA21.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA21.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA21",
+   "texto_antigo": "PA21.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA21",
+   "texto_novo": "PA21.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA21",
+   "texto_antigo": "PA21.CE: Alto.",
+   "codigo_novo": "PA21",
+   "texto_novo": "PA21.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI3.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA21",
+   "texto_antigo": "PA21.RI: Alto.",
+   "codigo_novo": "PA21",
+   "texto_novo": "PA21.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA22.ME1",
+   "texto_antigo": "PA22. Índice de Diversidade Institucional da rede: número de combinação de tipos de instituições nas conexões da rede no início e ao final do projeto, desagregado por IPECTI.",
+   "codigo_novo": "PA22.ME1",
+   "texto_novo": "PA22.ME1. Índice Diversidade Institucional Rede: número de combinação de tipos de instituições nas conexões da rede no início e ao final do projeto, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Índice de Diversidade Institucional da rede» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA22",
+   "texto_antigo": "PA22.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA22.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA22",
+   "texto_novo": "PA22.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA22.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA22",
+   "texto_antigo": "PA22.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA22",
+   "texto_novo": "PA22.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA22",
+   "texto_antigo": "PA22.CE: Alto.",
+   "codigo_novo": "PA22",
+   "texto_novo": "PA22.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI3.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA22",
+   "texto_antigo": "PA22.RI: Alto.",
+   "codigo_novo": "PA22",
+   "texto_novo": "PA22.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA23.ME1",
+   "texto_antigo": "PA23.ME1. Taxa de adensamento das redes: número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "codigo_novo": "PA23.ME1",
+   "texto_novo": "PA23.ME1. Adensamento Rede: número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de adensamento das redes» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA23.ME2",
+   "texto_antigo": "PA23.ME2. Taxa de evolução do adensamento das redes: taxa de crescimento do número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "codigo_novo": "PA23.ME2",
+   "texto_novo": "PA23.ME2. Taxa Evolução Adensamento Rede: taxa de crescimento do número de conexões de pesquisadores distintos que apresentam pelo menos uma conexão com outro pesquisador no início do projeto e ao final do projeto, com os seguintes recortes: mesma instituições, diferentes instituições, mesma área do conhecimento primária do pesquisador, diferentes áreas do conhecimento primária do pesquisador, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Taxa de evolução do adensamento das redes» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA23",
+   "texto_antigo": "PA23.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA23.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI). | PA23.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA23.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA23",
+   "texto_novo": "PA23.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA23.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA23.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA23.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha); o rótulo citava PA23.ME1, que não é a métrica da linha; assim a PA23.ME2, que ficou sem fonte no .oml, passa a ter a fonte da linha dela.",
+   "pendencia": "P160"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA23",
+   "texto_antigo": "PA23.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA23",
+   "texto_novo": "PA23.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA23",
+   "texto_antigo": "PA23.CE: Alto.",
+   "codigo_novo": "PA23",
+   "texto_novo": "PA23.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI3.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA23",
+   "texto_antigo": "PA23.RI: Alto.",
+   "codigo_novo": "PA23",
+   "texto_novo": "PA23.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA24.ME1",
+   "texto_antigo": "PA24.ME1 Grau de centralidade do pesquisador: número de conexões diretas (pesquisadores diferentes em coautoria) que cada pesquisador possui, desagregado por IPECTI.",
+   "codigo_novo": "PA24.ME1",
+   "texto_novo": "PA24.ME1. Grau Centralidade Pesquisador: número de conexões diretas (pesquisadores diferentes em coautoria) que cada pesquisador possui, desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Grau de centralidade do pesquisador» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA24.ME2",
+   "texto_antigo": "PA24.ME2 Grau de centralidade da rede: centralização de grau de Freeman (indica quanto a rede inteira está concentrada em torno de um ou poucos pesquisadores), desagregado por IPECTI.",
+   "codigo_novo": "PA24.ME2",
+   "texto_novo": "PA24.ME2. Grau Centralidade Rede: centralização de grau de Freeman (indica quanto a rede inteira está concentrada em torno de um ou poucos pesquisadores), desagregado por IPECTI.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O nome «Grau de centralidade da rede» passa ao título em itálico; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P165"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA24",
+   "texto_antigo": "PA24.ME1.FI2.1 Sistema AgilFAP (FACEPE); | PA24.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI). | PA24.ME2.FI2.1 Sistema AgilFAP (FACEPE); | PA24.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI).",
+   "codigo_novo": "PA24",
+   "texto_novo": "PA24.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA24.ME1.FI3.2 Plataforma Lattes (CNPq/MCTI) | PA24.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA24.ME2.FI3.2 Plataforma Lattes (CNPq/MCTI)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Pontuação do fim retirada (uma fonte por linha)."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA24",
+   "texto_antigo": "PA24.MA1. Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA24",
+   "texto_novo": "PA24.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA24",
+   "texto_antigo": "PA24.CE: Alto.",
+   "codigo_novo": "PA24",
+   "texto_novo": "PA24.CE. Médio",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI3.2) dá Médio (estava Alto).",
+   "pendencia": "P195"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA24",
+   "texto_antigo": "PA24.RI: Alto.",
+   "codigo_novo": "PA24",
+   "texto_novo": "PA24.RI. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 9,
+  "paginas_depois": 9,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 441 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 16, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "As 43 métricas ganharam título em itálico proposto pela modelagem, no padrão do catálogo (P165). A métrica da PA22 não tinha código e ficou PA22.ME1; a segunda PA19.ME1 passou a PA19.ME2 (P162).",
+  "As fontes perderam o ponto e vírgula do fim e ficaram uma por linha, com a descrição do catálogo. Rótulos de outra métrica foram corrigidos pela posição (P161); assim a PA2.ME3 e a PA23.ME2, que ficaram sem fonte no .oml, passam a ter fonte (P160).",
+  "Métodos com o código e o nome do Quadro 9.",
+  "Custos recalculados pelo Quadro 10 em 12 perguntas: PA1 e PA2 Médio; PA6 e PA20 a PA24 Médio; PA15, PA17, PA18 e PA19 Alto (P195).",
+  "Com comentário: PA1 e PA16 sem resultado associado (P164); PA10 e PA11 citam RE.LP3, que não existe no canvas (P163)."
+ ]
+}

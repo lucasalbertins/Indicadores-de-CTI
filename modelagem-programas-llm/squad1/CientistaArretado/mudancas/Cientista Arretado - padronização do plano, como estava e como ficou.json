@@ -1,0 +1,1369 @@
+{
+ "programa": "Cientista Arretado",
+ "squad": "Squad 1",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação - Programa Cientista Arretado VERSÃO FINAL 23.02.2026",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação - Programa Cientista Arretado VERSÃO FINAL 23.02.2026 (1) [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1. Qual a evolução do número de projetos apoiados em cada edital (em todas as rodadas)? [RE.CP1.]",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Qual a evolução do número de projetos apoiados em cada edital (em todas as rodadas)? [PR6.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.ME1. Número de projetos apoiados em cada edital (em todas as rodadas);",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Projetos Apoiados por Edital: Número de projetos apoiados em cada edital (em todas as rodadas);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI1. AgilFAP [FACEPE].",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Quantificar o número direto de projetos apoiados em cada edital (ou seja, pelo programa) em termos absoluto. Esse valor será utilizado como base e referência para calcular outras variáveis e indicadores de avaliação do programa; | PA1.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Quantificar o número direto de projetos apoiados em cada edital (ou seja, pelo programa) em termos absoluto. Esse valor será utilizado como base e referência para calcular outras variáveis e indicadores de avaliação do programa; | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.CE: baixo;",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.RI: baixos; | PA1.LI: baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE).",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI. Baixo | PA1.LI1. Depende da disponibilidade dos dados no AgilFAP/FACEPE.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a classe («baixas») sai: limitação não tem classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2. Qual a evolução do número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto) em cada edital (todas as rodadas)? [RE.CP1.]",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2. Qual a evolução do número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto) em cada edital (todas as rodadas)? [PR6.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto);",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Soluções Validadas: Número de soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Quantificar o número soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto); | PA2.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Quantificar o número soluções validadas ao final do período do projeto (desenvolvidas ou em fase piloto); | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE: Alto;",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.RI: Altos (de não obter respostas dos órgãos demandantes); | PA2.LI. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI. Alto | PA2.LI1. Risco de não obter respostas dos órgãos demandantes. | PA2.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA2.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3. Qual a proporção de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes após a finalização dos projetos? [RE.CP1.]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Qual a proporção de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes após a finalização dos projetos? [PR6.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Número total de projetos aprovados a partir dos editais e rodadas;",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Total Projetos Aprovados: Número total de projetos aprovados a partir dos editais e rodadas;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.ME2. Número de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes;",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Quantidade Soluções Implementadas Órgãos Demandantes: Número de projetos cujas soluções foram efetivamente implementadas nos órgãos demandantes;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI1. AgilFAP [FACEPE]; | PA3.ME2.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo; FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Verificar a capacidade dos projetos desenvolverem efetivamente soluções implementadas nos órgãos demandantes; | PA3.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Verificar a capacidade dos projetos desenvolverem efetivamente soluções implementadas nos órgãos demandantes; | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE: Alto;",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.RI: Altos (de não obter respostas dos órgãos demandantes); | PA3.LI. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI. Alto | PA3.LI1. Risco de não obter respostas dos órgãos demandantes. | PA3.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA3.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4. Quais as ICTs-PE envolvidas como instituições executoras nos projetos por edital (todas as rodadas)? [RE.CP2.]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4. Quais as ICTs-PE envolvidas como instituições executoras nos projetos por edital (todas as rodadas)? [PR6.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Nome de ICTs-PE participantes (diferentes CNPJs) por edital;",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Listagem ICTs Participantes: Nome de ICTs-PE participantes (diferentes CNPJs) por edital;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Localização de ICTs-PE participantes (diferentes CNPJs) por edital (município, estado e país);",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Localização ICTs Participantes: Localização de ICTs-PE participantes (diferentes CNPJs) por edital (município, estado e país);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME3",
+   "texto_antigo": "PA4.ME3. Número de ICTs-PE participantes (diferentes CNPJs) por edital;",
+   "codigo_novo": "PA4.ME3",
+   "texto_novo": "PA4.ME3. Quantidade ICTs Participantes: Número de ICTs-PE participantes (diferentes CNPJs) por edital;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI1. AgilFAP [FACEPE]. | PA4.ME1.FI2. AgilFAP [FACEPE] | PA4.ME1.FI3. AgilFAP [FACEPE].",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME3.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo; as três fontes da PA4 vinham todas como PA4.ME1 (FI1, FI2 e FI3); pela ordem, a segunda é da PA4.ME2; FI2 é numeração local; pela ordem, a terceira fonte da PA4 é da PA4.ME3; FI3 é numeração local; ver também a P172.",
+   "pendencia": "P171"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Medir a articulação entre governo e academia a partir do número de instituições vinculadas ao Programa; | PA4.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Medir a articulação entre governo e academia a partir do número de instituições vinculadas ao Programa; | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.CE: baixo;",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.RI: baixos; | PA4.LI: baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE).",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI. Baixo | PA4.LI1. Depende da disponibilidade dos dados no AgilFAP/FACEPE.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a classe («baixas») sai: limitação não tem classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5. Qual o número de pesquisadores vinculados às ICTs e envolvidos nos projetos aprovados por edital (todas as rodadas)? [RE.CP2.]",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5. Qual o número de pesquisadores vinculados às ICTs e envolvidos nos projetos aprovados por edital (todas as rodadas)? [PR6.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número de pesquisadores envolvidos (bolsistas, diferentes CPFs) e participantes por grau de instrução: ensino médio, técnico, graduação, mestre, doutor, pós-doutor);",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Pesquisadores Envolvidos: Número de pesquisadores envolvidos (bolsistas, diferentes CPFs) e participantes por grau de instrução: ensino médio, técnico, graduação, mestre, doutor, pós-doutor);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI1. AgilFAP [FACEPE].",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Medir a articulação entre governo e academia a partir do número de pesquisadores vinculados ao Programa; | PA5.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Medir a articulação entre governo e academia a partir do número de pesquisadores vinculados ao Programa; | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE: baixo;",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.RI: baixos; | PA5.LI: baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE).",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI. Baixo | PA5.LI1. Depende da disponibilidade dos dados no AgilFAP/FACEPE.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a classe («baixas») sai: limitação não tem classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6. Qual o número de órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandantes)? [RE.CP2.]",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6. Qual o número de órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandantes)? [PR6.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Nome dos órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandante);",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Listagem Órgãos Demandantes: Nome dos órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandante);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PA6.ME2. Número dos órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandante) CNPJ diferente;",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Quantidade Órgãos Demandantes: Número dos órgãos da administração pública (direta ou indireta) envolvidos na execução dos projetos (demandante) CNPJ diferente;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI1. AgilFAP [FACEPE].",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Medir a articulação entre governo e academia a partir do número de órgãos da administração pública (direta ou indireta) envolvidos ao programa; | PA6.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Medir a articulação entre governo e academia a partir do número de órgãos da administração pública (direta ou indireta) envolvidos ao programa; | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.CE: baixo;",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.RI: baixos; | PA6.LI: baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE).",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI. Baixo | PA6.LI1. Depende da disponibilidade dos dados no AgilFAP/FACEPE.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a classe («baixas») sai: limitação não tem classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7. Qual a evolução do número de servidores/empregados públicos envolvidos como contrapartida ou equipe de apoio nos projetos nos órgãos demandantes? [RE.CP2.]",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7. Qual a evolução do número de servidores/empregados públicos envolvidos como contrapartida ou equipe de apoio nos projetos nos órgãos demandantes? [PR6.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Número de servidores/empregados públicos (diferentes CPFs) envolvidos nos projetos;",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Servidores Envolvidos: Número de servidores/empregados públicos (diferentes CPFs) envolvidos nos projetos;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Medir a integração do corpo técnico do governo com a execução dos projetos. | PA7.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Medir a integração do corpo técnico do governo com a execução dos projetos. | PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.CE: Alto;",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.RI: Altos (de não obter respostas dos órgãos demandantes); | PA7.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI. Alto | PA7.LI1. Risco de não obter respostas dos órgãos demandantes. | PA7.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA7.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8. Qual a evolução da diversidade de áreas/temas estratégicos cobertos pelos projetos apoiados (Ex: Saúde, Segurança, Gestão Hídrica)? [RE.CP3.]",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8. Qual a evolução da diversidade de áreas/temas estratégicos cobertos pelos projetos apoiados (Ex: Saúde, Segurança, Gestão Hídrica)? [PR6.RE.CP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Áreas do conhecimento (classificação do CNPq) abordadas nos projetos apoiados;",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Listagem Áreas do Conhecimento: Áreas do conhecimento (classificação do CNPq) abordadas nos projetos apoiados;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Número de áreas do conhecimento (classificação do CNPq) abordados nos projetos apoiados;",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Quantidade Áreas do Conhecimento: Número de áreas do conhecimento (classificação do CNPq) abordados nos projetos apoiados;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME3",
+   "texto_antigo": "PA8.ME3. Temas estratégicos definidos nos Editais/Rodadas;",
+   "codigo_novo": "PA8.ME3",
+   "texto_novo": "PA8.ME3. Listagem Temas Estratégicos: Temas estratégicos definidos nos Editais/Rodadas;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME4",
+   "texto_antigo": "PA8.ME4. Número de temas estratégicos definidos nos Editais/Rodadas (acumulado);",
+   "codigo_novo": "PA8.ME4",
+   "texto_novo": "PA8.ME4. Quantidade Temas Estratégicos: Número de temas estratégicos definidos nos Editais/Rodadas (acumulado);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI1. AgilFAP [FACEPE]; | PA8.ME2.FI1. AgilFAP [FACEPE]; | PA8.ME3.FI1. AgilFAP [FACEPE]; | PA8.ME4.FI1. AgilFAP [FACEPE].",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA8.ME4.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Mapear a aderência do programa à diversidade de temas, áreas e desafios governamentais. Áreas do conhecimento do CNPq e temas estratégicos estão listados nos anexos; | PA8.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Mapear a aderência do programa à diversidade de temas, áreas e desafios governamentais. Áreas do conhecimento do CNPq e temas estratégicos estão listados nos anexos; | PA8.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.CE: baixo;",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.CE. Baixo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.RI: baixos; | PA8.LI: baixas (depende da disponibilidade dos dados no AgilFAP/FACEPE).",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.RI. Baixo | PA8.LI1. Depende da disponibilidade dos dados no AgilFAP/FACEPE.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a classe («baixas») sai: limitação não tem classe; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9. Quais instrumentos de gestão ou estruturas (ex: portais de dados, núcleos de análise, etc.) foram criados ou aprimorados a partir dos projetos? [RE.CP3.]",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9. Quais instrumentos de gestão ou estruturas (ex: portais de dados, núcleos de análise, etc.) foram criados ou aprimorados a partir dos projetos? [PR6.RE.CP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Instrumentos/estruturas criadas ou aprimoradas ao final do período do projeto (ex: portais de dados, núcleos de análise, modelos, etc.);",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Listagem Instrumentos de Gestão Criados: Instrumentos/estruturas criadas ou aprimoradas ao final do período do projeto (ex: portais de dados, núcleos de análise, modelos, etc.);",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2. Número de novos instrumentos/estruturas criadas/aprimoradas ao final do período do projeto;",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Quantidade Instrumentos de Gestão Criados: Número de novos instrumentos/estruturas criadas/aprimoradas ao final do período do projeto;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI2. Pesquisa primária junto aos órgãos demandantes; | PA9.ME2.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ES: Quantificar as entregas de médio prazo com potencial de institucionalização; | PA9.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ES. Quantificar as entregas de médio prazo com potencial de institucionalização; | PA9.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.CE: Alto;",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.RI: Altos (de não obter respostas dos órgãos demandantes); | PA9.LI. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.RI. Alto | PA9.LI1. Risco de não obter respostas dos órgãos demandantes. | PA9.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA9.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10. Qual o número de produção científica ou tecnológica publicações científicas e/ou trabalhos técnicos (artigos, TCC, dissertações e teses) gerados diretamente a partir dos projetos apoiados? [RE.CP4.]",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10. Qual o número de produção científica ou tecnológica publicações científicas e/ou trabalhos técnicos (artigos, TCC, dissertações e teses) gerados diretamente a partir dos projetos apoiados? [PR6.RE.CP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME1",
+   "texto_antigo": "PA10.ME1. Número total de publicações científicas em periódicos, anais de conferências, etc. gerados diretamente a partir de insumos dos projetos apoiados;",
+   "codigo_novo": "PA10.ME1",
+   "texto_novo": "PA10.ME1. Quantidade Publicações Científicas: Número total de publicações científicas em periódicos, anais de conferências, etc. gerados diretamente a partir de insumos dos projetos apoiados;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA10.ME2",
+   "texto_antigo": "PA10.ME2. Número total de TCC, dissertações e teses geradas a partir de insumos dos projetos apoiados;",
+   "codigo_novo": "PA10.ME2",
+   "texto_novo": "PA10.ME2. Quantidade TCC Dissertações e Teses: Número total de TCC, dissertações e teses geradas a partir de insumos dos projetos apoiados;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ME1.FI2. Pesquisa primária junto aos órgãos demandantes; | PA10.ME2.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA10.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.ES: Mensurar a produção científica e trabalhos técnicos gerados e de amplo acesso, a partir dos projetos apoiados; | PA10.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.ES. Mensurar a produção científica e trabalhos técnicos gerados e de amplo acesso, a partir dos projetos apoiados; | PA10.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.CE: Alto.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA10",
+   "texto_antigo": "PA10.RI: Altos (de não obter respostas dos órgãos demandantes). | PA10.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA10",
+   "texto_novo": "PA10.RI. Alto | PA10.LI1. Risco de não obter respostas dos órgãos demandantes. | PA10.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA10.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11. Qual o número de servidores/gestores públicos capacitados/treinados para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes? [RE.MP4.]",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11. Qual o número de servidores/gestores públicos capacitados/treinados para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes? [PR6.RE.MP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA11.ME1",
+   "texto_antigo": "PA11.ME1. Número total de pessoas (servidores/gestores públicos) treinadas/capacitadas para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes.",
+   "codigo_novo": "PA11.ME1",
+   "texto_novo": "PA11.ME1. Quantidade Servidores Capacitados: Número total de pessoas (servidores/gestores públicos) treinadas/capacitadas para o uso ou gestão das soluções desenvolvidas nos órgãos demandantes.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ME1.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.ES: Medir o desenvolvimento de capital humano no setor público para absorver inovação. | PA12.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.ES. Medir o desenvolvimento de capital humano no setor público para absorver inovação. | PA11.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9; código corrigido para PA11."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.CE: Alto.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA11",
+   "texto_antigo": "PA11.RI: Altos (de não obter respostas dos órgãos demandantes). | PA11.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA11",
+   "texto_novo": "PA11.RI. Alto | PA11.LI1. Risco de não obter respostas dos órgãos demandantes. | PA11.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA11.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12. Em que medida as soluções resultantes dos projetos demonstraram melhoria resposta/entrega de serviços nos órgãos demandantes? [RE.MP1.]",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12. Em que medida as soluções resultantes dos projetos demonstraram melhoria resposta/entrega de serviços nos órgãos demandantes? [PR6.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA12.ME1",
+   "texto_antigo": "PA12.ME1. Número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas a partir dos projetos apoiados.",
+   "codigo_novo": "PA12.ME1",
+   "texto_novo": "PA12.ME1. Quantidade Entregas de Serviços à População: Número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas a partir dos projetos apoiados.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ME1.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.ES: Quantificar o número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas. | PA12.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.ES. Quantificar o número de respostas ou entregas de serviços à população gerados pelas soluções desenvolvidas. | PA12.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.CE: Alto;",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA12",
+   "texto_antigo": "PA12.RI: Altos (de não obter respostas dos órgãos demandantes); | PA12.LI. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA12",
+   "texto_novo": "PA12.RI. Alto | PA12.LI1. Risco de não obter respostas dos órgãos demandantes. | PA12.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA12.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13. Qual a redução de recursos (tempo, pessoas, custos e/ou outras variáveis) utilizados na execução das atividades relacionadas aos projetos apoiados nos órgãos demandantes após a implementação das soluções? [RE.MP2.]",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13. Qual a redução de recursos (tempo, pessoas, custos e/ou outras variáveis) utilizados na execução das atividades relacionadas aos projetos apoiados nos órgãos demandantes após a implementação das soluções? [PR6.RE.MP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME1",
+   "texto_antigo": "PA13.ME1. Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, antes da implementação das soluções;",
+   "codigo_novo": "PA13.ME1",
+   "texto_novo": "PA13.ME1. Indicadores Uso de Recursos Antes da Solução: Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, antes da implementação das soluções;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME2",
+   "texto_antigo": "PA13.ME2. Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, após da implementação das soluções;",
+   "codigo_novo": "PA13.ME2",
+   "texto_novo": "PA13.ME2. Indicadores Uso de Recursos Após a Solução: Indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, após da implementação das soluções;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA13.ME3",
+   "texto_antigo": "PA13.ME3. Variação percentual das variáveis e indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, após da implementação das soluções;",
+   "codigo_novo": "PA13.ME3",
+   "texto_novo": "PA13.ME3. Taxa Variação Uso de Recursos: Variação percentual das variáveis e indicadores de utilização de recursos (tempo, pessoas, custos e/ou outras variáveis) na execução das atividades relacionadas aos projetos apoiados, nos órgãos demandantes, após da implementação das soluções;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ME1.FI2. Pesquisa primária junto aos órgãos demandantes | PA13.ME2.FI2. Pesquisa primária junto aos órgãos demandantes | PA13.ME3.FI3. PA13.ME1 e PA13.ME2",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA13.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA13.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo; a PA13.ME3 é calculada da PA13.ME1 e da PA13.ME2; a fonte delas (FI1.1) passa a ser a dela; ver também a P172.",
+   "pendencia": "P171"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.ES: Medir o resultado direto na redução dos recursos (tempo, pessoas, custos e/ou outras variáveis) na das atividades relacionadas aos projetos apoiados, nos órgãos demandantes (eficiência da gestão pública); | PA13.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.ES. Medir o resultado direto na redução dos recursos (tempo, pessoas, custos e/ou outras variáveis) na das atividades relacionadas aos projetos apoiados, nos órgãos demandantes (eficiência da gestão pública); | PA13.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.CE: Alto.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA13",
+   "texto_antigo": "PA13.RI: Altos (de não obter respostas dos órgãos demandantes). | PA13.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA13",
+   "texto_novo": "PA13.RI. Alto | PA13.LI1. Risco de não obter respostas dos órgãos demandantes. | PA13.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA13.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14. Qual a proporção de projetos que tiveram suas soluções (conhecimento, códigos, tecnologias, dados, etc.) transferidas (direito de propriedade, uso ou posse) para o órgão demandante? [RE.MP3.]",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14. Qual a proporção de projetos que tiveram suas soluções (conhecimento, códigos, tecnologias, dados, etc.) transferidas (direito de propriedade, uso ou posse) para o órgão demandante? [PR6.RE.MP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA14.ME1",
+   "texto_antigo": "PA14.ME1. Número de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado;",
+   "codigo_novo": "PA14.ME1",
+   "texto_novo": "PA14.ME1. Quantidade Projetos com Soluções Transferidas: Número de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado;",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA14.ME2",
+   "texto_antigo": "PA14.ME2. Percentual de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado em relação ao total de projetos desenvolvidos.",
+   "codigo_novo": "PA14.ME2",
+   "texto_novo": "PA14.ME2. Taxa Projetos com Soluções Transferidas: Percentual de projetos com documentos, Termo de Cessão, Transferência Tecnológica entregue ou assinado em relação ao total de projetos desenvolvidos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ME1.FI1. Pesquisa primária junto aos órgãos demandantes",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.ES: Verificar a sustentabilidade das soluções desenvolvidas e o direito de propriedade, uso ou posse das soluções para uso contínuo pelo Estado sem ônus; | PA14.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.ES. Verificar a sustentabilidade das soluções desenvolvidas e o direito de propriedade, uso ou posse das soluções para uso contínuo pelo Estado sem ônus; | PA14.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.CE: Alto.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA14",
+   "texto_antigo": "PA14.RI: Altos (de não obter respostas dos órgãos demandantes). | PA14.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA14",
+   "texto_novo": "PA14.RI. Alto | PA14.LI1. Risco de não obter respostas dos órgãos demandantes. | PA14.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA14.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA10. As soluções apoiadas contribuíram para a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos? [RE.MP1]",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16. As soluções apoiadas contribuíram para a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos? [PR6.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código da pergunta corrigido (estava PA10); número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA16.ME1",
+   "texto_antigo": "PA10. ME1. Número de soluções apoiadas que contribuíram para ampliar a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos.",
+   "codigo_novo": "PA16.ME1",
+   "texto_novo": "PA16.ME1. Quantidade Soluções que Ampliaram a Capacidade de Resposta: Número de soluções apoiadas que contribuíram para ampliar a capacidade de resposta (serviços prestados à sociedade) do Estado em temas/desafios estratégicos.",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código corrigido para PA16.ME1; título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA10.ME1.FI1. AgilFAP [FACEPE]. | PA10.ME1.FI2. Pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA16.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA10.ME1, de outra pergunta; FI1 é numeração local; pelo texto («AgilFAP [FACEPE]») é o FI2.1 do catálogo; FI2 é numeração local; pelo texto («Pesquisa primária junto aos órgãos demandantes») é o FI1.1 do catálogo.",
+   "pendencia": "P172"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA10.ES: Quantificar o resultado direto da capacidade de resposta (serviços prestados à sociedade) das soluções desenvolvidas a partir do Programa em temas/desafios estratégicos. | PA10.MA: A resposta para ela pergunta é sim ou não. Relacionar os dados dos projetos com as respostas da pesquisa primária. Análise longitudinal e descritiva.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.ES. Quantificar o resultado direto da capacidade de resposta (serviços prestados à sociedade) das soluções desenvolvidas a partir do Programa em temas/desafios estratégicos. | PA16.MA1. Análise Descritiva: Método Longitudinal. A resposta para ela pergunta é sim ou não. Relacionar os dados dos projetos com as respostas da pesquisa primária.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA16.ES; código corrigido para PA16 e nome do Quadro 9 («Análise longitudinal e descritiva» é o MA1); o texto do squad segue o nome; código corrigido para PA16."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA10.CE: Alto;",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA16",
+   "texto_antigo": "PA10.RI: Altos (de não obter respostas dos órgãos demandantes); | PA10.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA16",
+   "texto_novo": "PA16.RI. Alto | PA16.LI1. Risco de não obter respostas dos órgãos demandantes. | PA16.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA16.LI1); código corrigido para PA16; limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15. Quantas novas alianças estratégicas formais (acordos e/ou convênios) foram estabelecidas entre órgãos do governo e ICTs a partir dos projetos? [RE.LP2.]",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15. Quantas novas alianças estratégicas formais (acordos e/ou convênios) foram estabelecidas entre órgãos do governo e ICTs a partir dos projetos? [PR6.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao resultado.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA15.ME1",
+   "texto_antigo": "PA15.ME1. Número de acordos ou convênios interinstitucionais firmados entre órgãos do governo e ICTs até 2 anos",
+   "codigo_novo": "PA15.ME1",
+   "texto_novo": "PA15.ME1. Quantidade Acordos Interinstitucionais: Número de acordos ou convênios interinstitucionais firmados entre órgãos do governo e ICTs até 2 anos",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P176"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.ES: Quantificar novas alianças estratégicas e a formalização da colaboração no longo prazo a partir dos projetos apoiados (acordos e termos de colaboração podem durar mais de um ano o que pode somar um alcance de mais de 5 anos do início do projeto apoiado, longo prazo) | PA15.MA: Análise longitudinal e descritiva.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.ES. Quantificar novas alianças estratégicas e a formalização da colaboração no longo prazo a partir dos projetos apoiados (acordos e termos de colaboração podem durar mais de um ano o que pode somar um alcance de mais de 5 anos do início do projeto apoiado, longo prazo) | PA15.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código do escopo no padrão PAn.ES.; método sem código: o texto é o MA1 do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.CE: Alto.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.CE. Alto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.CE. Classe."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA15",
+   "texto_antigo": "PA15.RI: Alto (de não obter respostas dos órgãos demandantes). | PA15.LI1. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.RI. Alto | PA15.LI1. Risco de não obter respostas dos órgãos demandantes. | PA15.LI2. Só é possível obter os dados primários para responder a essa pergunta de avaliação e calcular as métricas a partir de pesquisa primária junto aos órgãos demandantes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no padrão PAn.RI. Classe; a descrição do risco passa a limitação (PA15.LI1); limitação numerada no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "",
+   "texto_antigo": "PLANO DE AVALIAÇÃO – CIENTISTA ARRETADO",
+   "codigo_novo": "",
+   "texto_novo": "PLANO DE AVALIAÇÃO – PR6. CIENTISTA ARRETADO",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Número do programa (PR6) acrescentado ao título.",
+   "pendencia": "P167"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "",
+   "texto_antigo": "",
+   "codigo_novo": "PA15",
+   "texto_novo": "PA15.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "item novo",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "A fonte estava colada no fim da definição da PA15.ME1 («até 2 anos 1quisa primária junto aos órgãos demandantes»), com o texto truncado; separada como FI1.1 (pesquisa primária junto aos órgãos demandantes). O fim da definição falta.",
+   "pendencia": "P171"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 6,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 388 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 7, curtos, nos pontos a conferir; os que pedem resposta do squad levam o id da pendência."
+ },
+ "notas": [
+  "O título do plano e os colchetes dos resultados passaram a citar o número do programa, PR6 (P167). A segunda pergunta numerada PA10 passou a PA16.",
+  "As 28 métricas ganharam título em itálico proposto pela modelagem (P176).",
+  "As fontes usavam numeração local (FI1 = AgilFAP, FI2 = pesquisa primária); passaram a FI2.1 e FI1.1 do catálogo (P172).",
+  "Fontes a confirmar (P171): as três da PA4, todas rotuladas PA4.ME1, foram lidas uma por métrica, pela ordem; a PA13.ME3, calculada da ME1 e da ME2, ficou com a fonte delas (FI1.1); a fonte da PA15.ME1 estava colada no fim da definição, que está incompleta. A PA6.ME2 e a PA14.ME2 continuam sem fonte, com comentário.",
+  "«PAn.MA: Análise longitudinal e descritiva» passou a PAn.MA1. Análise Descritiva: Método Longitudinal (P175). O método da PA11 vinha como PA12.",
+  "Nos riscos «Altos (de não obter respostas dos órgãos demandantes)», a classe ficou no padrão PAn.RI. Alto e a descrição passou a limitação (LI).",
+  "A PA11 cita RE.MP4, que não existe no canvas (P173), com comentário."
+ ]
+}

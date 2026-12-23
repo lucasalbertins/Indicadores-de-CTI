@@ -8,8 +8,10 @@ Criado em 15/12/2026. Desde 21/12/2026 a pasta fica em `modelagem-programas-llm/
 ```
 modelagem-programas-llm/squad1/
 ├── CONTEXTO.md                 este arquivo
-└── _specs/                     SolanoTrindade, PernambucanasInovadoras, PPSUS, IPECTI,
-                                CientistaArretado, LabMultiusuarios, APQUniversal (.json)
+├── _specs/                     SolanoTrindade, PernambucanasInovadoras, PPSUS, IPECTI,
+│                               CientistaArretado, LabMultiusuarios, APQUniversal (.json)
+└── <SIGLA>/mudancas/           relatório "padronização do plano, como estava e como ficou" (.json + .pdf)
+                                dos seis programas de 23/12
 
 modelagem-programas-llm/documentos/squad1/   (fora do git)
 ├── PR26. Solano Trindade/              canvas e plano (v2) consolidados, 18/11/2026, validados com a FACEPE
@@ -30,12 +32,12 @@ Os canvas `[FE atualizados]` são os que a equipe de modelagem devolveu com os f
 | Pasta dos documentos | Programa | PR | Sigla da spec / pasta no src | Fase | Documentos usados |
 |---|---|---|---|---|---|
 | `PR26. Solano Trindade` | Programa de Apoio a Estudos Étnico-raciais Solano Trindade | PR26 | `SolanoTrindade` (`programasApoioAPesquisa/SolanoTrindade/`), novo em 15/12 | **1. Gerado, com pendências** (`7c6ceff`). Pendências P58–P72 (a G3 foi resolvida em 21/12, e a G5 em 22/12) | canvas e plano (v2) consolidados |
-| `Pernambucana Inovadoras` | Pernambucanas Inovadoras | PR10 | `PernambucanasInovadoras` (`programasApoioAPesquisa/PernambucanasInovadoras/`), refeito em 23/12 | **1. Gerado, com pendências** (sem commit). P139–P143 | canvas [padronizado] [FE atualizados]; plano versão final [padronizado] |
-| `PR14. PPSUS` | PPSUS | PR14 | `PPSUS` (`programasApoioAPesquisa/PPSUS/`), refeito em 23/12; a pasta `metricasPPSUS/` ficou como estava | **1. Gerado, com pendências** (sem commit). P144–P154 | canvas [padronizado] [FE atualizados]; plano [padronizado] da oficina |
-| `PR18. IPECTI` | IPECTI | PR18 | `IPECTI` (`programasApoioAPesquisa/IPECTI/`), novo em 23/12 | **1. Gerado, com pendências** (sem commit). P155–P165 | canvas [padronizado] [FE atualizados]; plano [padronizado] da oficina |
-| `Cientista Arretado` | Cientista Arretado | PR6 | `CientistaArretado` (`programasApoioAPesquisa/CientistaArretado/`), refeito em 23/12 | **1. Gerado, com pendências** (sem commit). P166–P176 | canvas VERSÃO FINAL [FE atualizados]; plano VERSÃO FINAL 23.02.2026 |
-| `PR2. Laboratórios Multiusuários` | Laboratórios Multiusuários e Acervos | PR2 | `LabMultiusuarios` (`programasApoioAPesquisa/LabMultiusuarios/`), refeito em 23/12 | **1. Gerado, com pendências** (sem commit). P177–P184 | canvas (V5) [FE atualizados]; plano (V5) |
-| `PR22. Universal` | APQ Universal | PR22 | `APQUniversal` (`programasApoioAPesquisa/APQUniversal/`), novo em 23/12 | **1. Gerado, com pendências** (sem commit). P185–P193 | canvas (v2) [FE atualizados]; plano (v1), ainda rascunho |
+| `Pernambucana Inovadoras` | Pernambucanas Inovadoras | PR10 | `PernambucanasInovadoras` (`programasApoioAPesquisa/PernambucanasInovadoras/`), refeito em 23/12 | **1. Gerado, com pendências** (`3baa8c4`). P139–P143 | canvas [padronizado] [FE atualizados]; plano versão final [padronizado] |
+| `PR14. PPSUS` | PPSUS | PR14 | `PPSUS` (`programasApoioAPesquisa/PPSUS/`), refeito em 23/12; a pasta `metricasPPSUS/` ficou como estava | **1. Gerado, com pendências** (`3baa8c4`). P144–P154 e P194 | canvas [padronizado] [FE atualizados]; plano [padronizado] da oficina |
+| `PR18. IPECTI` | IPECTI | PR18 | `IPECTI` (`programasApoioAPesquisa/IPECTI/`), novo em 23/12 | **1. Gerado, com pendências** (`3baa8c4`). P155–P165 e P195 | canvas [padronizado] [FE atualizados]; plano [padronizado] da oficina |
+| `Cientista Arretado` | Cientista Arretado | PR6 | `CientistaArretado` (`programasApoioAPesquisa/CientistaArretado/`), refeito em 23/12 | **1. Gerado, com pendências** (`3baa8c4`). P166–P176 | canvas VERSÃO FINAL [FE atualizados]; plano VERSÃO FINAL 23.02.2026 |
+| `PR2. Laboratórios Multiusuários` | Laboratórios Multiusuários e Acervos | PR2 | `LabMultiusuarios` (`programasApoioAPesquisa/LabMultiusuarios/`), refeito em 23/12 | **1. Gerado, com pendências** (`3baa8c4`). P177–P184 | canvas (V5) [FE atualizados]; plano (V5) |
+| `PR22. Universal` | APQ Universal | PR22 | `APQUniversal` (`programasApoioAPesquisa/APQUniversal/`), novo em 23/12 | **1. Gerado, com pendências** (`3baa8c4`). P185–P193 | canvas (v2) [FE atualizados]; plano (v1), ainda rascunho |
 
 Fase: a do ciclo de cada programa (seção 9 do `METODO.md`); entre parênteses, o commit da geração (fase 1) ou da finalização (fase 4). No painel, as fases 1 a 3 aparecem como `pendente`.
 
@@ -43,7 +45,7 @@ Os sete programas do Squad 1 já entraram. Se chegar outro:
 
 1. Conferir se o programa já existe em `src/.../programas/`. Programa que já existe é **refeito** a partir dos documentos novos.
 2. Acrescentar a sigla na `ordem` do Squad 1 em `modelagem-programas-llm/geral.json`.
-3. Numerar as pendências a partir da próxima livre (ver o `METODO.md`; em 23/12 era a **P194**).
+3. Numerar as pendências a partir da próxima livre (ver o `METODO.md`; em 23/12 era a **P196**).
 
 ## O que caracteriza os documentos do Squad 1
 
@@ -73,6 +75,7 @@ O catálogo de códigos é mantido pela nossa equipe (`METODO.md`, seção 6). P
 | 21/12/2026 | Pendências divididas entre squad e equipe de modelagem (`METODO.md`, seção 6). No Solano Trindade, 9 ficam com o squad e 6 com a modelagem (P58, P59, P60, P62, P63, P71), além das G*. A ação da P58 deixou de pedir um catálogo mais novo, e a da P66 passou a ser trocar o FI2.14 pelo FI2.1. Painel republicado (versão `1797858370-5605`). |
 | 21/12/2026 | No lote de catálogo e ontologia do Squad 3, a G3 foi resolvida: o PC3.1 passou a ICT em geral, como no catálogo, e o Solano Trindade passou a ligá-lo (o canvas ficou sem 2 dos 6 parceiros, FORPROEX e ABPN, da P58). A faixa citada na P62 passou a AC1 a AC39. Painel republicado (versão `1797871360-dc74`). |
 
-| 23/12/2026 | Seis programas gerados na **fase 1**: Pernambucanas Inovadoras (PR10), PPSUS (PR14), Cientista Arretado (PR6) e Lab. Multiusuários (PR2) refeitos; IPECTI (PR18) e APQ Universal (PR22) novos, com `includes` no bundle. Pendências P139–P193 (55, 15 impedem). owlReason 48/0. Painel republicado (versão `1798034673-c262`). Documentos copiados para a pasta externa. Nada commitado. |
+| 23/12/2026 | Seis programas gerados na **fase 1**: Pernambucanas Inovadoras (PR10), PPSUS (PR14), Cientista Arretado (PR6) e Lab. Multiusuários (PR2) refeitos; IPECTI (PR18) e APQ Universal (PR22) novos, com `includes` no bundle. Pendências P139–P193 (55, 15 impedem). owlReason 48/0. Painel republicado (versão `1798034673-c262`). Documentos copiados para a pasta externa. Commit `3baa8c4`, com push. |
+| 23/12/2026 | Planos dos seis programas padronizados pelo catálogo como **sugestão** para a reunião com o squad, em alterações controladas (autor Claude), ao lado dos originais em `documentos/squad1/` e na pasta externa: títulos das métricas em itálico, fontes uma por linha com o código da métrica e a descrição do catálogo, métodos do Quadro 9, custo pelo Quadro 10, riscos e limitações no padrão. Rejeitar tudo devolve o original (texto e quebras de linha). Relatórios em `squad1/<SIGLA>/mudancas/`. Custos recalculados viraram as pendências P194 (PPSUS) e P195 (IPECTI). O `.oml` não muda até o squad aceitar, com uma exceção: a PA18.ME4 do Lab. Multiusuários, escrita PA18.M4, tinha ficado fora e entrou (owlReason 48/0). |
 
 Próximo: reunião com o squad (23/12, 17h); fase 2 (conferir) dos sete programas.

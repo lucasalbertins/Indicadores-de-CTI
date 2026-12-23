@@ -218,7 +218,7 @@
    "canvas": true,
    "plano": true,
    "rotulo": "PPSUS",
-   "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 11 pendências (2 impedem).",
+   "nota": "Refeito: PR14, em programasApoioAPesquisa/PPSUS, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 18 perguntas e 30 métricas (4 métricas sem fonte ficaram fora). 12 pendências (2 impedem).",
    "sigla": "PPSUS",
    "nome": "Programa Pesquisa para o SUS: gestão compartilhada em saúde (PPSUS) – Pernambuco",
    "pr": "PR14",
@@ -301,7 +301,7 @@
    "canvas": true,
    "plano": true,
    "rotulo": "IPECTI",
-   "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 11 pendências (3 impedem).",
+   "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 12 pendências (3 impedem).",
    "sigla": "IPECTI",
    "nome": "Programa Institutos Pernambucanos de Ciência, Tecnologia e Inovação (IPECTI)",
    "pr": "PR18",
@@ -467,7 +467,7 @@
    "canvas": true,
    "plano": true,
    "rotulo": "Lab. Multiusuários",
-   "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 62 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem).",
+   "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 63 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem).",
    "sigla": "LabMultiusuarios",
    "nome": "Programa de Apoio aos Laboratórios Multiusuários e Acervos Científicos",
    "pr": "PR2",
@@ -534,8 +534,8 @@
     },
     {
      "secao": "Métricas",
-     "doc": 62,
-     "oml": 62,
+     "doc": 63,
+     "oml": 63,
      "grupo": "Plano"
     }
    ],
@@ -2182,6 +2182,19 @@
    "situacao": "aberta"
   },
   {
+   "id": "P194",
+   "doc": "Plano",
+   "onde": "Custo das PA7, PA9, PA16 e PA17",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA7 passou de Baixo a Médio e PA9 de Alto a Médio (duas fontes secundárias); PA16 passou de Médio a Alto e PA17 de Baixo a Alto (têm levantamento primário, FI1.1). O .oml mantém o custo do squad até a confirmação.",
+   "acao": "Confirmar as classes de custo no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "programas": [
+    "PPSUS"
+   ],
+   "situacao": "aberta"
+  },
+  {
    "id": "P155",
    "programas": [
     "IPECTI"
@@ -2322,6 +2335,19 @@
    "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P195",
+   "doc": "Plano",
+   "onde": "Custo de 12 perguntas",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA1 e PA2 passaram de Baixo a Médio; PA6 e PA20 a PA24 de Alto a Médio (duas fontes secundárias); PA15 passou de Médio a Alto e PA17, PA18 e PA19 de Baixo a Alto (têm levantamento primário, FI1.1). O .oml mantém o custo do squad até a confirmação.",
+   "acao": "Confirmar as classes de custo no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "programas": [
+    "IPECTI"
+   ],
    "situacao": "aberta"
   },
   {
@@ -2539,7 +2565,7 @@
    ],
    "doc": "Plano",
    "onde": "Fontes com rótulo de outra métrica",
-   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3); PA18.ME3 (rotulada PA18.ME4).",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3).",
    "acao": "Corrigir os rótulos das fontes no plano.",
    "quem": "Squad",
    "gravidade": "ressalva",

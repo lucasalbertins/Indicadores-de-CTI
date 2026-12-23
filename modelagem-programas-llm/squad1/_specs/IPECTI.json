@@ -1482,7 +1482,7 @@
   "canvas": true,
   "plano": true,
   "rotulo": "IPECTI",
-  "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 11 pendências (3 impedem)."
+  "nota": "Novo na ontologia: PR18, em programasApoioAPesquisa/IPECTI, a partir do canvas \"versão final [padronizado]\" com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano \"versão final [padronizado]\" da oficina (não veio versão mais nova). O plano entrou com 24 perguntas e 41 métricas (2 métricas sem fonte ficaram fora). 12 pendências (3 impedem)."
  },
  "pendencias": [
   {
@@ -1626,6 +1626,19 @@
    "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P195",
+   "doc": "Plano",
+   "onde": "Custo de 12 perguntas",
+   "problema": "Na padronização, o custo de execução foi recalculado pelo Quadro 10 do catálogo a partir das fontes de cada pergunta: PA1 e PA2 passaram de Baixo a Médio; PA6 e PA20 a PA24 de Alto a Médio (duas fontes secundárias); PA15 passou de Médio a Alto e PA17, PA18 e PA19 de Baixo a Alto (têm levantamento primário, FI1.1). O .oml mantém o custo do squad até a confirmação.",
+   "acao": "Confirmar as classes de custo no documento, ou indicar outras.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "programas": [
+    "IPECTI"
+   ],
    "situacao": "aberta"
   }
  ]

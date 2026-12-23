@@ -757,7 +757,8 @@
     "metricas": [
      "PA18.ME1",
      "PA18.ME2",
-     "PA18.ME3"
+     "PA18.ME3",
+     "PA18.ME4"
     ],
     "es": ": verificar o número usuários atendidos do interior do estado nos Laboratórios Multiusuários após políticas de acesso subsidiado",
     "ma": [
@@ -1362,15 +1363,16 @@
     "descricao": "somatório dos usuários atendido nos Laboratórios Multiusuários e Acervos Científicos apoiados segundo município de localização, entre o 13º e 24º mês da assinatura do contrato, por edital/ano",
     "fontes": [
      "FI1.1"
-    ],
-    "formula": "a⟧ = período de análise de 12 meses",
-    "pend": [
-     {
-      "id": "P182",
-      "texto": "fonte rotulada com o código de outra métrica no plano; o .oml a atribuiu a esta.",
-      "excluir": false
-     }
     ]
+   },
+   {
+    "code": "PA18.ME4",
+    "nome": "Taxa de interiorização dos usuários",
+    "descricao": "taxa de participação percentual dos usuários dos Laboratórios Multiusuários e Acervos Científicos localizados em municípios no interior do estado (fora da RMR) em relação ao total de usuários dos Laboratórios Multiusuários e Acervos Científicos apoiados, antes e depois da execução do projeto, por edital/ano",
+    "fontes": [
+     "FI1.1"
+    ],
+    "formula": "a⟧ = período de análise de 12 meses"
    },
    {
     "code": "PA19.ME1",
@@ -1568,7 +1570,7 @@
   "canvas": true,
   "plano": true,
   "rotulo": "Lab. Multiusuários",
-  "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 62 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem)."
+  "nota": "Refeito: PR2, em programasApoioAPesquisa/LabMultiusuarios, a partir do canvas V5 (homologado, padronizado e revisado em 24/09/2026) com os fatores externos atualizados pela equipe de modelagem para a tabela final; plano V5. O plano entrou com 22 perguntas e 63 métricas (2 métricas sem fonte ficaram fora). 8 pendências (2 impedem)."
  },
  "pendencias": [
   {
@@ -1643,7 +1645,7 @@
    ],
    "doc": "Plano",
    "onde": "Fontes com rótulo de outra métrica",
-   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3); PA18.ME3 (rotulada PA18.ME4).",
+   "problema": "Fontes rotuladas com o código de outra métrica, inexistente na pergunta. O .oml as atribuiu à métrica da linha: PA10.ME3 (rotulada PA9.ME3).",
    "acao": "Corrigir os rótulos das fontes no plano.",
    "quem": "Squad",
    "gravidade": "ressalva",
