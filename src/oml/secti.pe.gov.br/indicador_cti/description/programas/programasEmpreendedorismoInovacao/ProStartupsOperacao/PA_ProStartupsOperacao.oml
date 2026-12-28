@@ -1,0 +1,363 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/PA_ProStartupsOperacao#> as PA_ProStartupsOperacao {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/ProStartupsOperacao#> as ProStartupsOperacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad2/Pró-Startups Operação/Plano de Avaliação Pró-Startups Operação v1.0 [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do Pró-Startups Operação"
+		base:id "PA-PR27"
+		base:versao "v1.0"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9
+	]
+
+	// Perguntas de Avaliação (PA)
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de conclusão de protótipos funcionais validados pelas startups apoiadas na fase Protótipo?"
+		base:id "PA1 - ProStartupsOperacao"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:temLimitacao PA1.LI1
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.CP1
+	]
+	// RESSALVA (P221): custo recalculado pelo Quadro 10 (era Médio).
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de formalização das startups apoiadas na fase Protótipo?"
+		base:id "PA2 - ProStartupsOperacao"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA2.ME1
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.CP2
+	]
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a participação de proponentes de grupos sub-representados e de startups do interior do Estado entre os projetos aprovados?"
+		base:id "PA3 - ProStartupsOperacao"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA3.ME1, PA3.ME2
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1, PA3.LI2
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.CP3
+	]
+	// RESSALVA (P220): resultado religado pelo sentido ao canvas de 05/12/2026.
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de lançamento de MVPs e de produtos validados com usuários reais pelas startups apoiadas, durante e até dezoito meses após a conclusão do projeto?"
+		base:id "PA4 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2, PA4.ME3
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1, PA4.LI2
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.MP1
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.MP2
+	]
+	// RESSALVA (P220): resultado religado pelo sentido ao canvas de 05/12/2026.
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução da monetização e da base de usuários das startups apoiadas entre seis e dezoito meses após a conclusão do projeto?"
+		base:id "PA5 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:temLimitacao PA5.LI1, PA5.LI2
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.MP3
+	]
+	// RESSALVA (P220): resultado religado pelo sentido ao canvas de 05/12/2026.
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi o avanço das startups apoiadas nos estágios de vinculação às Incubadoras entre seis e dezoito meses após a conclusão do projeto?"
+		base:id "PA6 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA6.ME1, PA6.ME2
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:temLimitacao PA6.LI1, PA6.LI2
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.MP4
+	]
+	// RESSALVA (P220): sobrevivência das startups não é mais resultado do canvas de 05/12/2026: a pergunta fica sem resultado.
+	instance PA7 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de sobrevivência das startups apoiadas após dezoito meses da conclusão do projeto?"
+		base:id "PA7 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA7.ME1
+		planoAvaliacao:temEscopo PA7.ES
+		planoAvaliacao:temMetodologia PA7.MA1
+		planoAvaliacao:temLimitacao PA7.LI1, PA7.LI2
+	]
+	// RESSALVA (P220): empregos e faturamento não são mais resultado do canvas de 05/12/2026: a pergunta fica sem resultado.
+	instance PA8 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução do número de empregos e do faturamento das startups apoiadas após dezoito meses da conclusão do projeto?"
+		base:id "PA8 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA8.ME1, PA8.ME2
+		planoAvaliacao:temEscopo PA8.ES
+		planoAvaliacao:temMetodologia PA8.MA1
+		planoAvaliacao:temLimitacao PA8.LI1, PA8.LI2
+	]
+	// RESSALVA (P220): resultado religado pelo sentido ao canvas de 05/12/2026.
+	instance PA9 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a absorção das soluções desenvolvidas pelas organizações dos setores econômicos contemplados nos temas do edital após dezoito meses da conclusão do projeto?"
+		base:id "PA9 - ProStartupsOperacao"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA9.ME1, PA9.ME2
+		planoAvaliacao:temEscopo PA9.ES
+		planoAvaliacao:temMetodologia PA9.MA1
+		planoAvaliacao:temLimitacao PA9.LI1, PA9.LI2
+		planoAvaliacao:alinhaComResultado ProStartupsOperacao:RE.LP1
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Taxa de Protótipos Validados"
+		base:descricao "Nº de protótipos concluídos e validados com potenciais adotantes sobre o nº de projetos contratados na fase Protótipo (por tema, por grande área do conhecimento, por RD)."
+		base:id "PA1.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Taxa de Formalização"
+		base:descricao "Nº de startups com CNPJ constituído após a fase Protótipo sobre o nº de projetos aprovados na fase Protótipo cujas startups não possuíam CNPJ na submissão (por tema, por RD)."
+		base:id "PA2.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Taxa de Pluralidade"
+		base:descricao "Nº de propostas aprovadas com pontuação adicional por perfil do/a Proponente (pessoa preta, indígena, quilombola, cigana, trans e/ou PCD) sobre o nº total de propostas aprovadas (por fase)."
+		base:id "PA3.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA3.ME2 : metricas:metrica [
+		base:nome "Taxa de Interiorização"
+		base:descricao "Nº de propostas aprovadas com Instituição Executora sediada fora da Região Metropolitana do Recife sobre o nº total de propostas aprovadas (por fase, por RD)."
+		base:id "PA3.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA4
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Taxa de MVPs Lançados"
+		base:descricao "Nº de MVPs lançados e testados com usuários reais sobre o nº de projetos contratados na fase MVP (por tema)."
+		base:id "PA4.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "NPS Médio"
+		base:descricao "Net Promoter Score médio dos produtos apoiados, ao final da fase Produto e entre 6 e 18 meses após a conclusão."
+		base:id "PA4.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA4.ME3 : metricas:metrica [
+		base:nome "Taxa de Produtos no Mercado"
+		base:descricao "Nº de produtos (bens/serviços) ofertados no mercado entre 6 e 18 meses após a conclusão sobre o nº de projetos contratados na fase Produto."
+		base:id "PA4.ME3 - ProStartupsOperacao"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Taxa de Monetização"
+		base:descricao "Nº de startups com modelo de monetização implementado e geração de receita sobre o nº de startups apoiadas na fase Produto."
+		base:id "PA5.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Taxa Crescim. Base de Usuários"
+		base:descricao "Nº de usuários/clientes ativos entre 6 e 18 meses após a conclusão sobre o observado ao final da fase Produto."
+		base:id "PA5.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA6
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Taxa de Avanço de Estágio"
+		base:descricao "Nº de startups que avançaram ao menos um estágio de vinculação (prospecção, pré-incubação, incubação, graduação) sobre o nº de startups apoiadas (por Incubadora, por RD)."
+		base:id "PA6.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+	instance PA6.ME2 : metricas:metrica [
+		base:nome "Qtde de Startups Graduadas"
+		base:descricao "Nº de startups apoiadas graduadas pelas Incubadoras (por Incubadora, por edição)."
+		base:id "PA6.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.8, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA7
+	// RESSALVA (P219): a fonte «CNPJ (Receita Federal) / JUCEPE» foi ligada ao FI2.6 (Base de Dados da JUCEPE), por aproximação.
+	instance PA7.ME1 : metricas:metrica [
+		base:nome "Taxa de Sobrevivência"
+		base:descricao "Nº de startups apoiadas com CNPJ ativo e em operação sobre o nº de startups contratadas, segundo a última fase alcançada (Protótipo, MVP ou Produto)."
+		base:id "PA7.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.6, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA8
+	instance PA8.ME1 : metricas:metrica [
+		base:nome "Taxa Crescim. Emprego"
+		base:descricao "Nº de empregados das startups apoiadas, no ano atual, sobre o observado no ano anterior."
+		base:id "PA8.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.2, fontesDadosPrimarios:FI1.1
+	]
+	instance PA8.ME2 : metricas:metrica [
+		base:nome "Taxa Crescim. Faturamento"
+		base:descricao "Faturamento anual das startups apoiadas, no ano atual, sobre o observado no ano anterior."
+		base:id "PA8.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA9
+	instance PA9.ME1 : metricas:metrica [
+		base:nome "Taxa de Absorção"
+		base:descricao "Nº de soluções adotadas por organizações dos setores temáticos do edital sobre o nº de produtos apoiados na fase Produto (por tema)."
+		base:id "PA9.ME1 - ProStartupsOperacao"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA9.ME2 : metricas:metrica [
+		base:nome "Qtde de Contratos com Adotantes"
+		base:descricao "Nº de contratos firmados pelas startups apoiadas com empresas e órgãos públicos dos setores temáticos (por tema, por RD)."
+		base:id "PA9.ME2 - ProStartupsOperacao"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar a efetividade dos ciclos intensivos da fase inicial na geração de protótipos validados e na progressão das startups para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA1.ES - ProStartupsOperacao"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - ProStartupsOperacao"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar o quanto o programa induziu a formalização de empreendimentos inovadores em Pernambuco, inclusive entre as startups que não avançaram para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA2.ES - ProStartupsOperacao"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - ProStartupsOperacao"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar se os mecanismos de pontuação adicional do edital contribuíram para a ampliação da pluralidade e da interiorização do empreendedorismo inovador no Estado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA3.ES - ProStartupsOperacao"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - ProStartupsOperacao"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar a efetividade do programa na transformação de protótipos em produtos validados e ofertados ao mercado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA4.ES - ProStartupsOperacao"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - ProStartupsOperacao"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar o quanto as estratégias de monetização e de aquisição de usuários desenvolvidas na fase Produto se sustentaram após o encerramento do apoio. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA5.ES - ProStartupsOperacao"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - ProStartupsOperacao"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar a contribuição do programa para o fortalecimento da relação entre startups e Incubadoras/ICTs da REPE, tendo como referência a condição de vínculo declarada na Carta de Anuência da fase Protótipo. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA6.ES - ProStartupsOperacao"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - ProStartupsOperacao"
+	]
+	instance PA7.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar se a progressão pelas fases do programa está associada à permanência das startups no mercado, por meio do acompanhamento das coortes de cada edição."
+		base:id "PA7.ES - ProStartupsOperacao"
+	]
+	instance PA7.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA7.MA1 - ProStartupsOperacao"
+	]
+	instance PA8.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se identificar o quanto a participação no programa contribuiu para a geração de empregos e o crescimento do faturamento das startups apoiadas, considerando a última fase alcançada. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA8.ES - ProStartupsOperacao"
+	]
+	instance PA8.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA8.MA1 - ProStartupsOperacao"
+	]
+	instance PA9.ES : planoAvaliacao:escopo [
+		base:descricao "Espera-se avaliar o quanto as soluções apoiadas foram incorporadas pelos setores econômicos do Estado, contribuindo para ganhos de produtividade e competitividade. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto."
+		base:id "PA9.ES - ProStartupsOperacao"
+	]
+	instance PA9.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA9.MA1 - ProStartupsOperacao"
+	]
+
+	// Limitações
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "As métricas de validação são definidas pela própria startup na proposta, o que gera heterogeneidade entre projetos."
+	]
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Como o CNPJ é condição para a contratação nas fases MVP e Produto, o indicador pode refletir o incentivo do apoio financeiro e não necessariamente a viabilidade do negócio."
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O indicador capta apenas proponentes que solicitaram a pontuação adicional, podendo subestimar a diversidade efetiva das equipes."
+	]
+	instance PA3.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Nas fases MVP e Produto a Instituição Executora passa a ser a própria startup, o que altera a base de cálculo da interiorização entre fases."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O NPS é calculado pela própria startup, com amostras pequenas e metodologias não padronizadas."
+	]
+	instance PA4.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dependência dos respondentes após o encerramento do apoio."
+	]
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Os dados de receitas e de usuários costumam ser confidenciais e autodeclaratórios."
+	]
+	instance PA5.LI2 : planoAvaliacao:limitacao [
+		base:descricao "O conceito de usuário/cliente ativo varia conforme o modelo de negócio de cada startup."
+	]
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Os critérios de enquadramento por estágio variam entre as Incubadoras."
+	]
+	instance PA6.LI2 : planoAvaliacao:limitacao [
+		base:descricao "O indicador se sobrepõe ao acompanhamento do Programa Pró-Startups Incubadoras, o que exige harmonização para evitar dupla contagem de resultados."
+	]
+	instance PA7.LI1 : planoAvaliacao:limitacao [
+		base:descricao "CNPJ ativo não garante que a empresa esteja efetivamente em operação, o que exige confirmação por levantamento primário."
+	]
+	instance PA7.LI2 : planoAvaliacao:limitacao [
+		base:descricao "O edital não prevê obrigação de resposta a pesquisas após o encerramento do projeto, o que aumenta o risco de perda de contato com as startups."
+	]
+	instance PA8.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Fatores macroeconômicos externos ao programa influenciam diretamente a empregabilidade e o faturamento."
+	]
+	instance PA8.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Startups em estágio inicial operam com poucos vínculos formais, o que limita a leitura via RAIS/CAGED."
+	]
+	instance PA9.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Os ganhos de produtividade e competitividade nos setores adotantes são de difícil mensuração e atribuição causal."
+	]
+	instance PA9.LI2 : planoAvaliacao:limitacao [
+		base:descricao "Dependência dos respondentes."
+	]
+}

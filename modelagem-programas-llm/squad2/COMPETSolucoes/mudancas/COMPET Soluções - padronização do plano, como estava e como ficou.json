@@ -1,0 +1,357 @@
+{
+ "programa": "COMPET Soluções",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "v2 Plano de Avaliação do Compet Soluções (Homologado)",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "v2 Plano de Avaliação do Compet Soluções (Homologado) [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "CS.PA1. Qual foi a evolução do número de projetos de PD&I ativos formalizados entre micro/pequenas empresas e instituições parceiras? | [RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Qual foi a evolução do número de projetos de PD&I ativos formalizados entre micro/pequenas empresas e instituições parceiras? | [PR19.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR19) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "CS.PA1.ME1 - Número de Projetos Contratados (por edital, faixa de submissão, perfil da instituição parceira e Região de Desenvolvimento).",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Número de Projetos Contratados (por edital, faixa de submissão, perfil da instituição parceira e Região de Desenvolvimento).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "CS.PA1.ME2 - Taxa de execução do orçamento global do edital.",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Taxa de execução do orçamento global do edital.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "CS.PA1.ME(1,2).FI2.1 - Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.»; a linha valia para PA1.ME1, PA1.ME2: uma linha por métrica; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "CS.PA1.ES:Avaliar a capacidade do programa de impulsionar parcerias e alocar eficientemente os recursos orçamentários disponíveis. | CS.PA1.MA1:Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Avaliar a capacidade do programa de impulsionar parcerias e alocar eficientemente os recursos orçamentários disponíveis. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "CS.PA1.CE.Baixo: A coleta de dados será feita em uma única fonte de dados secundários (AgilFAP).",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE.Baixo: A coleta de dados será feita em uma única fonte de dados secundários (AgilFAP).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "CS.PA1.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis nos atos de outorga. | CS.PA1.LI1: A assinatura e início do projeto não garantem o sucesso e a conclusão da inovação.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis nos atos de outorga. | PA1.LI1. A assinatura e início do projeto não garantem o sucesso e a conclusão da inovação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "CS.PA2. Qual foi a taxa de absorção das soluções desenvolvidas nas organizações parceiras após a conclusão do projeto? | [RE.MP1]",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2. Qual foi a taxa de absorção das soluções desenvolvidas nas organizações parceiras após a conclusão do projeto? | [PR19.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR19) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "CS.PA2.ME1 - Taxa de Absorção (por edital, por Tema/agrupamento econômico, por Região de Desenvolvimento).",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Taxa de Absorção (por edital, por Tema/agrupamento econômico, por Região de Desenvolvimento).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "CS.PA2.ME1.FI2.1 - Relatórios Técnicos (Parcial e Final) no Sistema AgilFAP (FACEPE). | CS.PA2.ME1.FI1.1 - Levantamento primário (formulários, questionários, entrevistas) nas organizações parceiras.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.»; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "CS.PA2.ES: | CS.PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "CS.PA2.CE.Alto: A coleta de dados será feita através de fontes de dados secundárias e de pelo menos um levantamento primário.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Alto: A coleta de dados será feita através de fontes de dados secundárias e de pelo menos um levantamento primário.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "CS.PA2.RI.Alto: Muitos dados necessários não estão disponíveis, exigindo coleta primária e dependendo da resposta da parceira após o edital. | CS.PA2.LI1: Pode haver viés de autodeclaração por parte da empresa parceira.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI.Alto: Muitos dados necessários não estão disponíveis, exigindo coleta primária e dependendo da resposta da parceira após o edital. | PA2.LI1. Pode haver viés de autodeclaração por parte da empresa parceira.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "CS.PA3. Qual foi o volume gerado de ativos de Propriedade Intelectual em médio prazo? | [RE.MP2]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Qual foi o volume gerado de ativos de Propriedade Intelectual em médio prazo? | [PR19.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «CS.» do código da pergunta (o número do programa vai no colchete do resultado); o RE.MP2 não existe no canvas; pelo sentido (PI e software registrados), é o RE.LP1, o único resultado de longo prazo do canvas; número do programa (PR19) acrescentado ao resultado.",
+   "pendencia": "P213"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "CS.PA3.ME1 - Número de patentes depositadas e programas de software registrados derivados das soluções.",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Número de patentes depositadas e programas de software registrados derivados das soluções.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "CS.PA3.ME1.FI2.1 - Sistema AgilFAP (FACEPE). | CS.PA3.ME1.FI2.2 - Base de dados do INPI (Instituto Nacional da Propriedade Industrial).",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI4.2 Repositório de Propriedade Intelectual do INPI",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «CS.»; descrição abreviada do catálogo; no catálogo, FI2.2 é a RAIS/CAGED; a base do INPI é o FI4.2.",
+   "pendencia": "P214"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "CS.PA3.ES: | CS.PA3.MA1: Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "CS.PA3.CE.Médio: Envolve cruzamento de relatórios internos com base de dados secundária externa (INPI).",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE.Médio: Envolve cruzamento de relatórios internos com base de dados secundária externa (INPI).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "CS.PA3.RI.Médio: Informações dependentes de notificação diligente por parte dos coordenadores ao final do projeto. | CS.PA3.LI1: O trâmite legal para concessão de patentes costuma ser superior ao horizonte temporal da avaliação.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI.Médio: Informações dependentes de notificação diligente por parte dos coordenadores ao final do projeto. | PA3.LI1. O trâmite legal para concessão de patentes costuma ser superior ao horizonte temporal da avaliação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "CS.PA4. Qual foi o impacto na geração de empregos e faturamento das Instituições Executoras e Parceiras em longo prazo? | [RE.LP2] [RE.LP3]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4. Qual foi o impacto na geração de empregos e faturamento das Instituições Executoras e Parceiras em longo prazo? | [PR19.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «CS.» do código da pergunta (o número do programa vai no colchete do resultado); o RE.LP2 e o RE.LP3 não existem no canvas; pelo sentido (empregos e faturamento), é o RE.LP1, o único resultado de longo prazo do canvas; número do programa (PR19) acrescentado ao resultado; os colchetes viraram um só, com «;» entre os resultados.",
+   "pendencia": "P213"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "CS.PA4.ME1 - Evolução do faturamento das MPEs e parceiras (por edital, Tema, Região).",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Evolução do faturamento das MPEs e parceiras (por edital, Tema, Região).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "CS.PA4.ME2 - Taxa de Empregabilidade (Nº de novos postos de trabalho / Vínculos formalizados).",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Taxa de Empregabilidade (Nº de novos postos de trabalho / Vínculos formalizados).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "CS.PA4.ME(1,2).FI1.1 - Levantamento primário (surveys) junto às empresas. | CS.PA4.ME(1,2).FI2.3 - Plataforma RAIS/CAGED (MTE).",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME1.FI2.2 Plataforma RAIS/CAGED (MTE) | PA4.ME2.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «CS.»; a linha valia para PA4.ME1, PA4.ME2: uma linha por métrica; descrição abreviada do catálogo; no catálogo, FI2.3 é o Diário Oficial; a RAIS/CAGED é o FI2.2; a RAIS/CAGED registra vínculos, não faturamento: comentário para o squad rever a fonte da PA4.ME1.",
+   "pendencia": "P214"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "CS.PA4.ES: | CS.PA4.MA1: Análise Descritiva: Método Longitudinal.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "CS.PA4.CE.Alto: A coleta requer estruturação de longo prazo com levantamento primário detalhado.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE.Alto: A coleta requer estruturação de longo prazo com levantamento primário detalhado.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "CS.PA4.RI.Alto: Ocorrerá atrito/perda de contato com parte das empresas após 18 meses da conclusão do programa. | CS.PA4.LI1: Fatores macroeconômicos externos ao programa têm forte influência direta sobre a empregabilidade e o faturamento do setor produtivo.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI.Alto: Ocorrerá atrito/perda de contato com parte das empresas após 18 meses da conclusão do programa. | PA4.LI1. Fatores macroeconômicos externos ao programa têm forte influência direta sobre a empregabilidade e o faturamento do setor produtivo.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «CS.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 3,
+  "paginas_depois": 3,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 107 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 4, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "Os códigos tinham o prefixo «CS.», que saiu; o número do programa (PR19) entrou nos colchetes dos resultados.",
+  "A PA3 citava o RE.MP2 e a PA4 o RE.LP2 e o RE.LP3, que o canvas não tem; as duas foram ligadas ao RE.LP1 (P213).",
+  "Códigos de fonte corrigidos: o INPI estava como FI2.2 e a RAIS/CAGED como FI2.3 (P214).",
+  "Fontes uma por linha; escopo e método nos Quadros 8 e 9; limitações numeradas PAn.LIk. Custos e riscos já seguiam os Quadros 10 e 11."
+ ]
+}

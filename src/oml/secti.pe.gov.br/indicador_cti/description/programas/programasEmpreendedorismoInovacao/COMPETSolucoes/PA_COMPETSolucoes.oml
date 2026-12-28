@@ -1,0 +1,162 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/COMPETSolucoes/PA_COMPETSolucoes#> as PA_COMPETSolucoes {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesInfraestruturaAtivosCTI#> as fontesInfraestruturaAtivosCTI
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/COMPETSolucoes/COMPETSolucoes#> as COMPETSolucoes
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad2/COMPET Soluções/v2 Plano de Avaliação do Compet Soluções (Homologado) [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do COMPET Soluções"
+		base:id "PA-PR19"
+		base:versao "v2 homologado"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4
+	]
+
+	// Perguntas de Avaliação (PA)
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução do número de projetos de PD&I ativos formalizados entre micro/pequenas empresas e instituições parceiras?"
+		base:id "PA1 - COMPETSolucoes"
+		planoAvaliacao:custo "Baixo"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:temLimitacao PA1.LI1
+		planoAvaliacao:alinhaComResultado COMPETSolucoes:RE.CP1
+	]
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de absorção das soluções desenvolvidas nas organizações parceiras após a conclusão do projeto?"
+		base:id "PA2 - COMPETSolucoes"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA2.ME1
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1
+		planoAvaliacao:alinhaComResultado COMPETSolucoes:RE.MP1
+	]
+	// RESSALVA (P213): citava o RE.MP2, que o canvas não tem; ligada ao RE.LP1.
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi o volume gerado de ativos de Propriedade Intelectual em médio prazo?"
+		base:id "PA3 - COMPETSolucoes"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Médio"
+		planoAvaliacao:temMetrica PA3.ME1
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1
+		planoAvaliacao:alinhaComResultado COMPETSolucoes:RE.LP1
+	]
+	// RESSALVA (P213): citava o RE.LP2 e o RE.LP3, que o canvas não tem; ligada ao RE.LP1.
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi o impacto na geração de empregos e faturamento das Instituições Executoras e Parceiras em longo prazo?"
+		base:id "PA4 - COMPETSolucoes"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1, PA4.ME2
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado COMPETSolucoes:RE.LP1
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Número de Projetos Contratados"
+		base:descricao "Número de Projetos Contratados (por edital, faixa de submissão, perfil da instituição parceira e Região de Desenvolvimento)"
+		base:id "PA1.ME1 - COMPETSolucoes"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Taxa de execução do orçamento global do edital"
+		base:descricao "Taxa de execução do orçamento global do edital"
+		base:id "PA1.ME2 - COMPETSolucoes"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1
+	]
+
+	// Métricas - PA2
+	// Fórmula: (Nº de soluções implantadas / Nº de projetos apoiados)
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Taxa de Absorção"
+		base:descricao "Taxa de Absorção (por edital, por Tema/agrupamento econômico, por Região de Desenvolvimento)"
+		base:id "PA2.ME1 - COMPETSolucoes"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA3
+	// RESSALVA (P214): o INPI estava como FI2.2 (RAIS/CAGED no catálogo); corrigido para FI4.2.
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Número de patentes depositadas e programas de software registrados derivados das soluções"
+		base:descricao "Número de patentes depositadas e programas de software registrados derivados das soluções"
+		base:id "PA3.ME1 - COMPETSolucoes"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesInfraestruturaAtivosCTI:FI4.2
+	]
+
+	// Métricas - PA4
+	// RESSALVA (P214): a RAIS/CAGED estava como FI2.3 (Diário Oficial no catálogo); corrigido para FI2.2, que não registra faturamento.
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Evolução do faturamento das MPEs e parceiras"
+		base:descricao "Evolução do faturamento das MPEs e parceiras (por edital, Tema, Região)"
+		base:id "PA4.ME1 - COMPETSolucoes"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.2
+	]
+	// RESSALVA (P214): a RAIS/CAGED estava como FI2.3 (Diário Oficial no catálogo); corrigido para FI2.2.
+	instance PA4.ME2 : metricas:metrica [
+		base:nome "Taxa de Empregabilidade"
+		base:descricao "Taxa de Empregabilidade (Nº de novos postos de trabalho / Vínculos formalizados)"
+		base:id "PA4.ME2 - COMPETSolucoes"
+		metricas:temFonte fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.2
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a capacidade do programa de impulsionar parcerias e alocar eficientemente os recursos orçamentários disponíveis. Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA1.ES - COMPETSolucoes"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - COMPETSolucoes"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a aplicação prática, a absorção e a efetividade das soluções (produtos/serviços/processos) na resolução dos desafios das parcerias. Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA2.ES - COMPETSolucoes"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - COMPETSolucoes"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a capacidade do programa em gerar proteção de propriedade intelectual e potencial de comercialização para as Instituições Executoras."
+		base:id "PA3.ES - COMPETSolucoes"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - COMPETSolucoes"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a evolução dos índices econômicos, a competitividade do Estado e o fortalecimento dos arranjos produtivos locais gerados pelo edital."
+		base:id "PA4.ES - COMPETSolucoes"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - COMPETSolucoes"
+	]
+
+	// Limitações
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A assinatura e início do projeto não garantem o sucesso e a conclusão da inovação."
+	]
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Pode haver viés de autodeclaração por parte da empresa parceira."
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O trâmite legal para concessão de patentes costuma ser superior ao horizonte temporal da avaliação."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Fatores macroeconômicos externos ao programa têm forte influência direta sobre a empregabilidade e o faturamento do setor produtivo."
+	]
+}

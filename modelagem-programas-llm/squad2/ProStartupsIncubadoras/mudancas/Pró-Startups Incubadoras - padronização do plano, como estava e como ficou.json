@@ -1,0 +1,402 @@
+{
+ "programa": "Pró-Startups Incubadoras",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Pró-Startups Incubadoras v1.0 - Claude",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Pró-Startups Incubadoras v1.0 - Claude [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA1.ME1.FI4.?: Base de associados e de ambientes certificados (CERNE) da Anprotec | PA1.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA1.ME2.FI4.?: Base de associados e de ambientes certificados (CERNE) da Anprotec",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME1.FI4.? Base de associados e de ambientes certificados (CERNE) da Anprotec | PA1.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME2.FI4.? Base de associados e de ambientes certificados (CERNE) da Anprotec",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; fonte sem código no catálogo (FI4.?): a linha fica.",
+   "pendencia": "P218"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Espera-se identificar a contribuição do programa para o fortalecimento e a ampliação da rede de ambientes pernambucanos de incubação e aceleração, inclusive com o surgimento de novos ambientes no interior do Estado. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Espera-se identificar a contribuição do programa para o fortalecimento e a ampliação da rede de ambientes pernambucanos de incubação e aceleração, inclusive com o surgimento de novos ambientes no interior do Estado. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Em vermelho no documento: pela convenção do squad, sai. A nota em vermelho diz que os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Em vermelho no documento: pela convenção do squad, sai. A nota em vermelho diz que os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "Os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Nota em vermelho: sai com as linhas do levantamento primário.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8: Planilhas de acompanhamento (SECTI, ambientes de incubação e outros) | PA2.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8: Planilhas de acompanhamento (SECTI, ambientes de incubação e outros)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; descrição abreviada do catálogo; a linha estava rotulada PA2.ME1, mas fica na PA2.ME2, logo depois da fonte dela; pela posição, é da PA2.ME2.",
+   "pendencia": "P217"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Espera-se identificar o quanto o programa ampliou o engajamento de startups e spin-offs acadêmicos às atividades dos ambientes de incubação e aceleração. A comparação será feita entre o momento da submissão e o sexto mês de execução, além da análise longitudinal entre editais. | PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar o quanto o programa ampliou o engajamento de startups e spin-offs acadêmicos às atividades dos ambientes de incubação e aceleração. A comparação será feita entre o momento da submissão e o sexto mês de execução, além da análise longitudinal entre editais. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.8) dá Médio (estava Alto); a regra transcrita muda junto.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Em vermelho no documento: pela convenção do squad, sai. A nota em vermelho diz que os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8: Planilhas de acompanhamento (SECTI, ambientes de incubação e outros)",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; o rótulo citava PA2.ME1, de outra pergunta; descrição abreviada do catálogo.",
+   "pendencia": "P217"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Espera-se avaliar se o programa contribuiu para a consolidação de uma rede de mentores pernambucanos vinculada aos ambientes de incubação e aceleração, observando sua permanência após o encerramento do apoio. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se avaliar se o programa contribuiu para a consolidação de uma rede de mentores pernambucanos vinculada aos ambientes de incubação e aceleração, observando sua permanência após o encerramento do apoio. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.8) dá Médio (estava Alto); a regra transcrita muda junto.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA3.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Em vermelho no documento: pela convenção do squad, sai. A nota em vermelho diz que os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "Os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Nota em vermelho: sai com as linhas do levantamento primário.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8: Planilhas de acompanhamento (SECTI, ambientes de incubação e outros) | PA4.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA4.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; o rótulo citava PA2.ME1, de outra pergunta; descrição abreviada do catálogo.",
+   "pendencia": "P217"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Espera-se identificar a contribuição do programa para a dinamização dos ambientes de inovação e para a troca de conhecimentos em todo o Estado, inclusive no interior. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se identificar a contribuição do programa para a dinamização dos ambientes de inovação e para a troca de conhecimentos em todo o Estado, inclusive no interior. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME1.FI4.?: Cadastro Nacional da Pessoa Jurídica – CNPJ (Receita Federal) / JUCEPE | PA2.ME1.FI2.8: Planilhas de acompanhamento (SECTI, ambientes de incubação e outros)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME1.FI2.6 Base de Dados da JUCEPE | PA5.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; sem código no documento (FI4.?); ligada ao FI2.6 do catálogo (Base de Dados da JUCEPE), por aproximação; o rótulo citava PA2.ME1, de outra pergunta; descrição abreviada do catálogo; ver também a P219.",
+   "pendencia": "P217"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Espera-se identificar o quanto o apoio aos ambientes de incubação e aceleração se converteu na formalização de novos negócios inovadores, inclusive spin-offs acadêmicos. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se identificar o quanto o apoio aos ambientes de incubação e aceleração se converteu na formalização de novos negócios inovadores, inclusive spin-offs acadêmicos. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Em vermelho no documento: pela convenção do squad, sai. A nota em vermelho diz que os levantamentos primários serão substituídos pela plataforma em desenvolvimento pela SECTI.",
+   "pendencia": "P215"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA6.ME1.FI2.8: Planilhas de acompanhamento (SECTI, FACEPE, ambientes de incubação e outros) | PA6.ME2.FI4.?: Cadastro Nacional da Pessoa Jurídica – CNPJ (Receita Federal) / JUCEPE | PA6.ME3.FI2.2: Plataforma RAIS/CAGED (MTE) | PA6.ME3.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME2.FI2.6 Base de Dados da JUCEPE | PA6.ME3.FI2.2 Plataforma RAIS/CAGED (MTE) | PA6.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; descrição abreviada do catálogo; sem código no documento (FI4.?); ligada ao FI2.6 do catálogo (Base de Dados da JUCEPE), por aproximação; a RAIS/CAGED não registra faturamento: comentário para o squad rever a fonte da PA6.ME3.",
+   "pendencia": "P219"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Espera-se avaliar se o apoio aos ambientes de incubação e aceleração contribuiu para a consolidação das startups pernambucanas, observando sua permanência no mercado e seu desempenho econômico. A comparação será longitudinal, por coorte de startups graduadas em cada edição do programa. | PA6.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se avaliar se o apoio aos ambientes de incubação e aceleração contribuiu para a consolidação das startups pernambucanas, observando sua permanência no mercado e seu desempenho econômico. A comparação será longitudinal, por coorte de startups graduadas em cada edição do programa. | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA7.ME1.FI4.?: Base de associados e de ambientes certificados (CERNE) da Anprotec",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA7.ME1.FI4.? Base de associados e de ambientes certificados (CERNE) da Anprotec",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; fonte sem código no catálogo (FI4.?): a linha fica.",
+   "pendencia": "P218"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Espera-se identificar a contribuição do programa para o aperfeiçoamento dos modelos de gestão adotados pelos ambientes pernambucanos de incubação e aceleração, tendo a certificação CERNE como evidência externa de maturidade. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA7.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Espera-se identificar a contribuição do programa para o aperfeiçoamento dos modelos de gestão adotados pelos ambientes pernambucanos de incubação e aceleração, tendo a certificação CERNE como evidência externa de maturidade. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA7.ME1. Fontes de renda alternativas dos ambientes: Volume de recursos captados ou aportados pelos ambientes (por edital, por ambiente, por RD).",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Fontes de renda alternativas dos ambientes: Volume de recursos captados ou aportados pelos ambientes (por edital, por ambiente, por RD).",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA8.ME1 (estava PA7.ME1)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA6.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O rótulo citava PA6.ME2, de outra pergunta.",
+   "pendencia": "P217"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Espera-se",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo)."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8. Qual foi a evolução do número de ambientes apoiados certificados pela Anprotec (modelo CERNE) 6 meses após a conclusão do projeto? [PR23.RE.LP4]",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8. Qual foi a evolução do número de ambientes apoiados certificados pela Anprotec (modelo CERNE) 6 meses após a conclusão do projeto? [PR23.RE.LP4]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança no texto. A pergunta repete a da PA7, mas o resultado (RE.LP4) e a métrica são sobre fontes de renda alternativas dos ambientes; o escopo e o método estão incompletos e faltam custo, risco e limitação. Fica fora do .oml até o squad completar.",
+   "pendencia": "P216"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 8,
+  "paginas_depois": 7,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 102 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 13, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "Pela convenção do squad, saíram as linhas em vermelho: cinco fontes de levantamento primário e duas notas sobre a plataforma da SECTI (P215). Sem elas, o custo da PA2 e da PA3 passou de Alto a Médio (Quadro 10).",
+  "Rótulos de fonte de outra métrica foram corrigidos pela posição (P217).",
+  "A base da Anprotec não tem código de fonte (P218); o CNPJ / JUCEPE foi ligado ao FI2.6 por aproximação (P219).",
+  "A PA8 está incompleta e repete a pergunta da PA7: ficou como estava, com comentário, e fora do .oml (P216). A métrica dela vinha como PA7.ME1 e passou a PA8.ME1.",
+  "Colchetes dos resultados, métodos, riscos e limitações já seguiam o catálogo.",
+  "Com as linhas vermelhas apagadas, o documento passou de 8 para 7 páginas."
+ ]
+}

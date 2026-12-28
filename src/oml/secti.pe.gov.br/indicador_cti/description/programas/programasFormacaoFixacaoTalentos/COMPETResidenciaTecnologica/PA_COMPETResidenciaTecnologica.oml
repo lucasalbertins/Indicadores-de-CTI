@@ -1,0 +1,192 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/PA_COMPETResidenciaTecnologica#> as PA_COMPETResidenciaTecnologica {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/COMPETResidenciaTecnologica#> as COMPETResidenciaTecnologica
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad2/COMPET Residência Tecnológica/v6 final padronizada Plano de Avaliação do Residência Tecnológica [revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do COMPET Residência Tecnológica"
+		base:id "PA-PR11"
+		base:versao "v6 final padronizada"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5
+	]
+
+	// Perguntas de Avaliação (PA)
+	// PENDENTE (P210): PA1.ME3 (Taxa de Continuidade das Parcerias) ficou fora: não tem fonte.
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Como foi a evolução das parcerias formalizadas entre ICTs e médias e grandes empresas pernambucanas até a conclusão do projeto?"
+		base:id "PA1 - COMPETResidenciaTecnologica"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:temLimitacao PA1.LI1
+		planoAvaliacao:alinhaComResultado COMPETResidenciaTecnologica:RE.CP1
+	]
+	// RESSALVA (P209): havia dois PA2.ME2; as métricas foram renumeradas para PA2.ME3 e PA2.ME4.
+	// PENDENTE (P210): PA2.ME2 (Taxa de Conclusão) ficou fora: não tem fonte.
+	// PENDENTE (P210): PA2.ME3 (Taxa de Interiorização da Formação) ficou fora: não tem fonte.
+	// PENDENTE (P210): PA2.ME4 (Taxa de Atratividade do Residente) ficou fora: não tem fonte.
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a ampliação do número de profissionais formados em cursos de Residência Tecnológica até um ano após a conclusão do projeto ?"
+		base:id "PA2 - COMPETResidenciaTecnologica"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA2.ME1
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1
+		planoAvaliacao:alinhaComResultado COMPETResidenciaTecnologica:RE.MP1
+	]
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de absorção das soluções tecnológicas desenvolvidas pelos projetos apoiados pelas empresas participantes após um ano da conclusão do projeto?"
+		base:id "PA3 - COMPETResidenciaTecnologica"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA3.ME1
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1
+		planoAvaliacao:alinhaComResultado COMPETResidenciaTecnologica:RE.LP2
+	]
+	// PENDENTE (P210): PA4.ME2 (Taxa de Empregabilidade nas Empresas Parceiras (ou outras empresas)) ficou fora: não tem fonte.
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de empregabilidade dos participantes em empresas pernambucanas até um ano após a conclusão do projeto ?"
+		base:id "PA4 - COMPETResidenciaTecnologica"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado COMPETResidenciaTecnologica:RE.LP1
+	]
+	// PENDENTE (P210): PA5.ME2 (Índice de Alavancagem de Recursos) ficou fora: não tem fonte.
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução do valor das contrapartidas financeiras captadas junto às empresas parceiras até a conclusão do projeto ?"
+		base:id "PA5 - COMPETResidenciaTecnologica"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:temLimitacao PA5.LI1, PA5.LI2, PA5.LI3
+		planoAvaliacao:alinhaComResultado COMPETResidenciaTecnologica:RE.CP2
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas"
+		base:descricao "Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas"
+		base:id "PA1.ME1 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Número Absoluto de Parcerias Criadas"
+		base:descricao "Número Absoluto de Parcerias Criadas"
+		base:id "PA1.ME2 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Número de Residentes Formados"
+		base:descricao "Número de Residentes Formados (por aderência socioeconômica, por ICT, por edital)"
+		base:id "PA2.ME1 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Taxa de Absorção de Soluções"
+		base:descricao "Taxa de Absorção de Soluções (por ano, por empresa)"
+		base:id "PA3.ME1 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA4
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Taxa de Empregabilidade Geral"
+		base:descricao "Taxa de Empregabilidade Geral (por edital, por aderência socioeconômica)"
+		base:id "PA4.ME1 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1, fontesSistemasBasesGovernamentais:FI2.2
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Valor Total de Contrapartida Captada"
+		base:descricao "Valor Total de Contrapartida Captada (por edital)"
+		base:id "PA5.ME1 - COMPETResidenciaTecnologica"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a contribuição do programa para induzir parcerias envolvendo ICTs e empresas. Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA1.ES - COMPETResidenciaTecnologica"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - COMPETResidenciaTecnologica"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Identificar a contribuição do programa para a formação de recursos humanos qualificados em nível lato sensu."
+		base:id "PA2.ES - COMPETResidenciaTecnologica"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - COMPETResidenciaTecnologica"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar o grau de contratações das soluções desenvolvidas nos projetos."
+		base:id "PA3.ES - COMPETResidenciaTecnologica"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - COMPETResidenciaTecnologica"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar inserção profissional dos participantes após a residência."
+		base:id "PA4.ES - COMPETResidenciaTecnologica"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - COMPETResidenciaTecnologica"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a evolução do valor captado via contrapartida financeira de médias e grandes empresas pernambucanas no âmbito do programa, bem como a capacidade de alavancagem de recursos privados em relação ao investimento público. A análise considerará a variação ao longo do tempo (por ano), entre editais e por empresa, permitindo identificar padrões de engajamento do setor produtivo e a atratividade do programa."
+		base:id "PA5.ES - COMPETResidenciaTecnologica"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - COMPETResidenciaTecnologica"
+	]
+
+	// Limitações
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O indicador mede número de projetos, mas não considera volume de recursos envolvido."
+	]
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O indicador mede formação, mas não necessariamente qualidade ou impacto da formação."
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Nem todas as soluções desenvolvidas são destinadas à implementação imediata."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Empregabilidade pode ser influenciada por fatores macroeconômicos externos ao programa."
+	]
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O indicador se restringe à contrapartida financeira formalmente registrada, não contemplando aportes não financeiros (ex.: infraestrutura, horas técnicas, cessão de equipe)."
+	]
+	instance PA5.LI2 : planoAvaliacao:limitacao [
+		base:descricao "A evolução da contrapartida pode ser influenciada por fatores externos ao programa, como condições macroeconômicas ou estratégias internas das empresas."
+	]
+	instance PA5.LI3 : planoAvaliacao:limitacao [
+		base:descricao "Diferenças no porte e setor das empresas podem gerar variações significativas nos valores aportados, dificultando comparações diretas."
+	]
+}

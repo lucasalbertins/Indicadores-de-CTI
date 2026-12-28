@@ -1,78 +1,51 @@
 description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/RedesInovacao/RedesInovacao#> as RedesInovacao {
-	
+
 	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/RedesInovacao/PA_RedesInovacao#> as PA_RedesInovacao
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
-	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
- 	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioEconomico#> as fatoresCenarioEconomico
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioInstitucionalLegal#> as fatoresCenarioInstitucionalLegal
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresCenarioSocialEducacional#> as fatoresCenarioSocialEducacional
-	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresDinamicaEcossistema#> as fatoresDinamicaEcossistema
- 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
- 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
- 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
- 	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
 	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
-	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
-	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
-	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
 	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
 	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
-	uses <http://www.w3.org/2001/XMLSchema#> as xsd
-	
+
+	// Fonte: documentos/squad2/Redes de Inovação/PR3 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx, lido com as alterações controladas aceitas (o canvas do squad foi padronizado pela equipe de modelagem).
 	instance CanvasPR3 : canvas:canvas [
 		base:nome "Canvas do Programa Redes de Inovação"
 		base:id "C-PR3"
-		base:versao "V1-Homologado"
-		base:dataCriacao "2026-05-27T00:00:00"^^xsd:dateTime
-		canvas:possuiParceiros parceirosGoverno:PC1.17, parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosAgenciasFomento:PC2.4
-		canvas:condicionadoPor fatoresCenarioInstitucionalLegal:FE2.OP1, fatoresCenarioSocialEducacional:FE4.OP1, fatoresDinamicaEcossistema:FE5.OP1, 
-		fatoresDinamicaEcossistema:FE5.OP2, fatoresDinamicaEcossistema:FE5.OP3, fatoresCenarioEconomico:FE1.AM1, fatoresDinamicaEcossistema:FE5.AM1
-		canvas:recebeEntradas entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5, entradasDadosSistemasPlataformas:EN2.1, 
-		entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.5, entradasInstrumentosLegaisNormativos:EN5.1
+		base:versao "v20261205 homologado e padronizado"
+		canvas:possuiParceiros parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.4, parceirosAgenciasFomento:PC2.3, parceirosGoverno:PC1.10
+		canvas:condicionadoPor fatoresExternos:FE.OP3, fatoresExternos:FE.OP9, fatoresExternos:FE.OP14, fatoresExternos:FE.OP15, fatoresExternos:FE.OP16, fatoresExternos:FE.AM2, fatoresExternos:FE.AM14, fatoresExternos:FE.AM27
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.3, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.5, entradasCapitalHumano:EN3.7, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.5
 		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
 		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
 		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.LP1, RE.LP2, RE.LP3, RE.LP4
 		canvas:buscaAtingirGeral OB.GE
 		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6, OB.ES7
 	]
-	
+
 	instance PR3 : programa:programaCTI [
 		base:nome "Redes de Inovação"
-		base:descricao "Foi criado para fomentar a criação e o fortalecimento de redes de colaboração entre diferentes instituições e setores, com o objetivo de 
-impulsionar atividades de pesquisa, desenvolvimento e inovação em Pernambuco"
+		base:descricao "Foi criado para fomentar a criação e o fortalecimento de redes de colaboração entre diferentes instituições e setores, com o objetivo de impulsionar atividades de pesquisa, desenvolvimento e inovação em Pernambuco"
 		base:id "PR3"
 		programa:temCanvas CanvasPR3
 		programa:temPlanoAvaliacao PA_RedesInovacao:PAV1
 	]
-	
-	// Relações Redes de Inovação --> Público-Alvo
-	relation instance PR3.direcionadoA.PU1.7 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosAcademiaICTs:PU1.7
-		base:tipo "direto"
-	]
-	relation instance PR3.direcionadoA.PU1.13 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosAcademiaICTs:PU1.13
-		base:tipo "indireto"
-	]
+
+	// Relações RedesInovacao --> Público-alvo
 	relation instance PR3.direcionadoA.PU1.14 : canvas:direcionadoA [
 		from CanvasPR3
 		to publicosAcademiaICTs:PU1.14
-		base:tipo "direto"
-	]
-	relation instance PR3.direcionadoA.PU2.2 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosGovernoInstituicoesPublicas:PU2.2
-		base:tipo "direto"
-	]
-	relation instance PR3.direcionadoA.PU2.3 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosGovernoInstituicoesPublicas:PU2.3
 		base:tipo "direto"
 	]
 	relation instance PR3.direcionadoA.PU3.2 : canvas:direcionadoA [
@@ -80,44 +53,43 @@ impulsionar atividades de pesquisa, desenvolvimento e inovação em Pernambuco"
 		to publicosEmpresasEmpreendedores:PU3.2
 		base:tipo "direto"
 	]
+	relation instance PR3.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR3
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "direto"
+	]
+	relation instance PR3.direcionadoA.PU3.7 : canvas:direcionadoA [
+		from CanvasPR3
+		to publicosEmpresasEmpreendedores:PU3.7
+		base:tipo "direto"
+	]
+	relation instance PR3.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR3
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "indireto"
+	]
 	relation instance PR3.direcionadoA.PU3.5 : canvas:direcionadoA [
 		from CanvasPR3
 		to publicosEmpresasEmpreendedores:PU3.5
 		base:tipo "indireto"
 	]
-	relation instance PR3.direcionadoA.PU4.1 : canvas:direcionadoA [
+	relation instance PR3.direcionadoA.PU4.9 : canvas:direcionadoA [
 		from CanvasPR3
-		to publicosAmbientesInovacao:PU4.1
-		base:tipo "indireto"
-	]
-	relation instance PR3.direcionadoA.PU4.6 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosAmbientesInovacao:PU4.6
-		base:tipo "indireto"
-	]
-	relation instance PR3.direcionadoA.PU4.7 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosAmbientesInovacao:PU4.7
-		base:tipo "indireto"
-	]
-	relation instance PR3.direcionadoA.PU4.8 : canvas:direcionadoA [
-		from CanvasPR3
-		to publicosAmbientesInovacao:PU4.8
+		to publicosAmbientesInovacao:PU4.9
 		base:tipo "indireto"
 	]
 	relation instance PR3.direcionadoA.PU5.2 : canvas:direcionadoA [
 		from CanvasPR3
 		to publicosSociedadeTerceiroSetor:PU5.2
-		base:tipo "direto"
+		base:tipo "indireto"
 	]
-	
+
 	// Objetivo Geral
 	instance OB.GE : canvas:ObjetivoGeral [
-		base:nome "Incentivar a criação e o fortalecimento de redes autossustentáveis que promovam e articulem atividades de inovação e integrem ICTs e demais 
-agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalecimento de seus ecossistemas"
+		base:nome "Incentivar a criação e o fortalecimento de redes autossustentáveis que promovam e articulem atividades de inovação e integrem ICTs e demais agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalecimento de seus ecossistemas"
 		base:id "OB.GE - RedesInovacao"
 	]
-	
+
 	// Objetivos Específicos
 	instance OB.ES1 : canvas:ObjetivoEspecifico [
 		base:nome "Impulsionar cooperações de CT&I e parcerias entre agentes do ecossistema de inovação, em redes autossustentáveis, aderentes às RDs do Estado"
@@ -125,7 +97,7 @@ agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalec
 		canvas:buscaAtingir RE.LP3, RE.LP4
 	]
 	instance OB.ES2 : canvas:ObjetivoEspecifico [
-		base:nome "Estimular ações de inovação aberta aderentes às RDs do Estado"
+		base:nome "Estimular ações de inovação aberta (hackathons, maratonas, match days, labs etc.), aderentes às RDs do Estado"
 		base:id "OB.ES2 - RedesInovacao"
 		canvas:buscaAtingir RE.MP1
 	]
@@ -152,13 +124,13 @@ agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalec
 	instance OB.ES7 : canvas:ObjetivoEspecifico [
 		base:nome "Apoiar articuladores que conectem o ecossistema às demais políticas de CT&I do Estado"
 		base:id "OB.ES7 - RedesInovacao"
+		canvas:buscaAtingir RE.LP3
 	]
-	
+
 	// Resultados Esperados
-	
-	// Curto Prazo
+	// Curto Prazo (Até 12 meses)
 	instance RE.CP1 : canvas:ResultadoEsperado [
-		base:nome "Indução de eventos de CT&I realizados pela rede  em todo o Estado, aderentes às RDs do Estado"
+		base:nome "Indução de eventos de CT&I realizados pela rede em todo o Estado, aderentes às RDs do Estado"
 		base:id "RE.CP1 - RedesInovacao"
 		canvas:prazo "curto"
 	]
@@ -167,8 +139,7 @@ agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalec
 		base:id "RE.CP2 - RedesInovacao"
 		canvas:prazo "curto"
 	]
-	
-	// Médio Prazo
+	// Médio Prazo (De 12 a 30 meses)
 	instance RE.MP1 : canvas:ResultadoEsperado [
 		base:nome "Ampliação do nº de ações de inovação aberta realizadas em todo o Estado"
 		base:id "RE.MP1 - RedesInovacao"
@@ -179,8 +150,8 @@ agentes do ecossistema, em consonância com as RDs do Estado, visando o fortalec
 		base:id "RE.MP2 - RedesInovacao"
 		canvas:prazo "médio"
 	]
-	
-	// Longo Prazo
+	// Longo Prazo (Até 6 meses após a conclusão)
+	// RESSALVA (P196): o longo prazo (até 6 meses após a conclusão) termina antes do médio (de 12 a 30 meses); prazos a rever pelo squad.
 	instance RE.LP1 : canvas:ResultadoEsperado [
 		base:nome "Ampliação do nº de transferências tecnológicas realizadas no Estado"
 		base:id "RE.LP1 - RedesInovacao"

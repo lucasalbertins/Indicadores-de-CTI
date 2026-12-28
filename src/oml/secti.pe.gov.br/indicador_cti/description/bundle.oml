@@ -39,6 +39,14 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/DesafiosGov/DesafiosGov#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Tecnova/Tecnova#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Tecnova/PA_Tecnova#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/COMPETSolucoes/COMPETSolucoes#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/COMPETSolucoes/PA_COMPETSolucoes#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/ProStartupsIncubadoras#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/PA_ProStartupsIncubadoras#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/ProStartupsOperacao#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/PA_ProStartupsOperacao#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Centelha/Centelha#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Centelha/PA_Centelha#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/AMD#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/AMD/PA_AMD#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/BFP/PA_BFP#>
@@ -48,6 +56,10 @@ description bundle <http://secti.pe.gov.br/indicador_cti/description/bundle#> as
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/BIA/PA_BIA#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PIBIC/PIBIC#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/PIBIC/PA_PIBIC#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/COMPETResidenciaTecnologica#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/PA_COMPETResidenciaTecnologica#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/COMPETSuperior#>
+	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/PA_COMPETSuperior#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/eCRIA/PA_eCRIA#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/eCRIA/eCRIA#>
 	includes <http://secti.pe.gov.br/indicador_cti/description/programas/programasInfraestrutura/PROUPE/PA_PROUPE#>

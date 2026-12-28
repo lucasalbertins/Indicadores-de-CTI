@@ -1,0 +1,171 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/ProStartupsOperacao#> as ProStartupsOperacao {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/PA_ProStartupsOperacao#> as PA_ProStartupsOperacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInfraestruturaFisica#> as entradasInfraestruturaFisica
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad2/Pró-Startups Operação/PR27 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx, lido com as alterações controladas aceitas (o canvas do squad foi padronizado pela equipe de modelagem).
+	instance CanvasPR27 : canvas:canvas [
+		base:nome "Canvas do Pró-Startups Operação"
+		base:id "C-PR27"
+		base:versao "v20261205 homologado e padronizado"
+		// PENDENTE (P199): PC? Usina Pernambucana de Inovação (Desafios.Day): fica fora (ver a pendência).
+		canvas:possuiParceiros parceirosAgenciasFomento:PC2.2, parceirosAgenciasFomento:PC2.3, parceirosGoverno:PC1.1, parceirosAmbientesInovacao:PC5.6, parceirosAcademiaICTs:PC3.1, parceirosEmpresas:PC4.7
+		// RESSALVA (P200): FE.OP19 classificação da revisão dos fatores externos, a validar com o squad.
+		// RESSALVA (P200): FE.AM2 classificação da revisão dos fatores externos, a validar com o squad.
+		// RESSALVA (P200): FE.AM12 classificação da revisão dos fatores externos, a validar com o squad.
+		canvas:condicionadoPor fatoresExternos:FE.OP3, fatoresExternos:FE.OP9, fatoresExternos:FE.OP14, fatoresExternos:FE.OP19, fatoresExternos:FE.AM2, fatoresExternos:FE.AM12, fatoresExternos:FE.AM30
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.4, entradasInfraestruturaFisica:EN4.3, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.7, entradasDadosSistemasPlataformas:EN2.1
+		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.MP1, RE.MP2, RE.MP3, RE.MP4, RE.LP1
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6
+	]
+
+	instance PR27 : programa:programaCTI [
+		base:nome "Pró-Startups Operação"
+		base:descricao "Pró-Startups Operação: fomenta ciclos intensivos de desenvolvimento de soluções inovadoras por startups pernambucanas de variados setores econômicos, com foco na formalização dos empreendimentos e na evolução de protótipos para produtos"
+		base:id "PR27"
+		programa:temCanvas CanvasPR27
+		programa:temPlanoAvaliacao PA_ProStartupsOperacao:PAV1
+	]
+
+	// Relações ProStartupsOperacao --> Público-alvo
+	relation instance PR27.direcionadoA.PU3.5 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosEmpresasEmpreendedores:PU3.5
+		base:tipo "direto"
+	]
+	relation instance PR27.direcionadoA.PU3.6 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosEmpresasEmpreendedores:PU3.6
+		base:tipo "direto"
+	]
+	relation instance PR27.direcionadoA.PU4.6 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosAmbientesInovacao:PU4.6
+		base:tipo "direto"
+	]
+	relation instance PR27.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "direto"
+	]
+	relation instance PR27.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+	relation instance PR27.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+	relation instance PR27.direcionadoA.PU4.9 : canvas:direcionadoA [
+		from CanvasPR27
+		to publicosAmbientesInovacao:PU4.9
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Fomentar ciclos intensivos de desenvolvimento de soluções inovadoras por startups pernambucanas de variados setores econômicos, com enfoque na formalização de empreendimentos inovadores e na evolução de protótipos para produtos, promovendo a dinamização socioeconômica do Estado"
+		base:id "OB.GE - ProStartupsOperacao"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar a progressão de soluções inovadoras do protótipo ao MVP e ao produto (bem/serviço)"
+		base:id "OB.ES1 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.CP1, RE.MP1, RE.MP2
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Induzir a formalização de startups pernambucanas"
+		base:id "OB.ES2 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.CP2
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer a relação entre startups e Incubadoras/ICTs integrantes da REPE"
+		base:id "OB.ES3 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.MP4
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a inserção no mercado e a consolidação das startups apoiadas"
+		base:id "OB.ES4 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.MP3
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular a pluralidade e a interiorização do empreendedorismo inovador no Estado"
+		base:id "OB.ES5 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.CP3
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Contribuir para a produtividade e a competitividade dos setores econômicos e para o desenvolvimento social de Pernambuco"
+		base:id "OB.ES6 - ProStartupsOperacao"
+		canvas:buscaAtingir RE.LP1
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (até metade do projeto (até 6 meses))
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Desenvolvimento de protótipos funcionais validados por startups pernambucanas"
+		base:id "RE.CP1 - ProStartupsOperacao"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Indução da formalização das startups apoiadas na fase Protótipo"
+		base:id "RE.CP2 - ProStartupsOperacao"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Indução da participação de proponentes de grupos sub-representados e de startups do interior do Estado"
+		base:id "RE.CP3 - ProStartupsOperacao"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo (até 6 meses a partir da conclusão do projeto (de 6 a 18 meses))
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Lançamento de MVPs validados"
+		base:id "RE.MP1 - ProStartupsOperacao"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Lançamento de produtos validados com usuários reais"
+		base:id "RE.MP2 - ProStartupsOperacao"
+		canvas:prazo "médio"
+	]
+	instance RE.MP3 : canvas:ResultadoEsperado [
+		base:nome "Implementação de modelos de monetização e crescimento da base de usuários das startups apoiadas"
+		base:id "RE.MP3 - ProStartupsOperacao"
+		canvas:prazo "médio"
+	]
+	instance RE.MP4 : canvas:ResultadoEsperado [
+		base:nome "Adesão das startups apoiadas aos programas das Incubadoras (prospecção, pré-incubação, incubação e graduação)"
+		base:id "RE.MP4 - ProStartupsOperacao"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo (após 6 meses a partir da conclusão do projeto (após 18 meses))
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Absorção das soluções desenvolvidas pelos setores econômicos dos temas do Edital"
+		base:id "RE.LP1 - ProStartupsOperacao"
+		canvas:prazo "longo"
+	]
+}

@@ -1,0 +1,496 @@
+{
+ "programa": "COMPET Residência Tecnológica",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "v6 final padronizada Plano de Avaliação do Residência Tecnológica",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "v6 final padronizada Plano de Avaliação do Residência Tecnológica [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PR3",
+   "texto_antigo": "PLANO DE AVALIAÇÃO DO PROGRAMA RESIDÊNCIA TECNOLÓGICA [PR3]",
+   "codigo_novo": "PR11",
+   "texto_novo": "PLANO DE AVALIAÇÃO DO PROGRAMA RESIDÊNCIA TECNOLÓGICA [PR11]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa no cabeçalho da página corrigido (PR3 → PR11), o mesmo do canvas e dos colchetes dos resultados."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR3.PA1. Como foi a evolução das parcerias formalizadas entre ICTs e médias e grandes empresas pernambucanas até a conclusão do projeto? ? | [RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Como foi a evolução das parcerias formalizadas entre ICTs e médias e grandes empresas pernambucanas até a conclusão do projeto? | [PR11.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o «?» repetido no fim da pergunta; sai o prefixo «PR3.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR11) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PR3.PA1.ME1 - Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas.",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PR3.PA1.ME2 – Número Absoluto de Parcerias Criadas",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Número Absoluto de Parcerias Criadas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME3",
+   "texto_antigo": "PR3.PA1.ME3 – Taxa de Continuidade das Parcerias (por ICT, por Empresa)",
+   "codigo_novo": "PA1.ME3",
+   "texto_novo": "PA1.ME3. Taxa de Continuidade das Parcerias (por ICT, por Empresa)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI1. AgilFAP (FACEPE) | PA1.ME(1,2).FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA1.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "FI1 é numeração local; pelo texto («AgilFAP (FACEPE)») é o FI2.1 do catálogo; a linha valia para PA1.ME1, PA1.ME2: uma linha por métrica."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR3.PA1.ES: Avaliar a contribuição do programa para induzir parcerias envolvendo ICTs e empresas. Comparação longitudinal ao longo das chamadas do programa. | PR3.PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Avaliar a contribuição do programa para induzir parcerias envolvendo ICTs e empresas. Comparação longitudinal ao longo das chamadas do programa. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR3.PA1.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR3.PA1.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR3.PA1.LI1: O indicador mede número de projetos, mas não considera volume de recursos envolvido.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA1.LI1. O indicador mede número de projetos, mas não considera volume de recursos envolvido.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR3.PA2. Qual foi a ampliação do número de profissionais formados em cursos de Residência Tecnológica até um ano após a conclusão do projeto ? | [RE.MP1]",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2. Qual foi a ampliação do número de profissionais formados em cursos de Residência Tecnológica até um ano após a conclusão do projeto ? | [PR11.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR11) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PR3.PA2.ME1 – Número de Residentes Formados (por aderência socioeconômica, por ICT, por edital)",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Número de Residentes Formados (por aderência socioeconômica, por ICT, por edital)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PR3.PA2.ME2 – Taxa de Conclusão (por aderência socioeconômica, por ICT, por edital)",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Taxa de Conclusão (por aderência socioeconômica, por ICT, por edital)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME3",
+   "texto_antigo": "PR3.PA2.ME2 – Taxa de Interiorização da Formação (por origem do parceiro, por RDE, por aderência socioeconômica, por edital)",
+   "codigo_novo": "PA2.ME3",
+   "texto_novo": "PA2.ME3. Taxa de Interiorização da Formação (por origem do parceiro, por RDE, por aderência socioeconômica, por edital)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o código PA2.ME2 já era de outra métrica da pergunta: renumerada para PA2.ME3 (P209); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME4",
+   "texto_antigo": "PR3.PA2.ME3 – Taxa de Atratividade do Residente (por Estado, por aderência socioeconômica, por edital)",
+   "codigo_novo": "PA2.ME4",
+   "texto_novo": "PA2.ME4. Taxa de Atratividade do Residente (por Estado, por aderência socioeconômica, por edital)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o código PA2.ME3 já era de outra métrica da pergunta: renumerada para PA2.ME4 (P209); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1. Sistema AgilFAP (FACEPE) | PA2.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) [nos registros acadêmicos da ICT]",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no padrão PAn.MEm.FIx.y; descrição abreviada do catálogo; itens que estavam colados na mesma linha passaram a uma linha cada."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR3.PA2.ES:Identificar a contribuição do programa para a formação de recursos humanos qualificados em nível lato sensu. | PR3.PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Identificar a contribuição do programa para a formação de recursos humanos qualificados em nível lato sensu. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR3.PA2.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR3.PA2.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR3.PA2.LI1: O indicador mede formação, mas não necessariamente qualidade ou impacto da formação.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA2.LI1. O indicador mede formação, mas não necessariamente qualidade ou impacto da formação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR3.PA3. Qual foi a taxa de absorção das soluções tecnológicas desenvolvidas pelos projetos apoiados pelas empresas participantes após um ano da conclusão do projeto? | [RE.LP2]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Qual foi a taxa de absorção das soluções tecnológicas desenvolvidas pelos projetos apoiados pelas empresas participantes após um ano da conclusão do projeto? | [PR11.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR11) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1 – Taxa de Absorção de Soluções (por ano, por empresa)",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Taxa de Absorção de Soluções (por ano, por empresa)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1. Sistema AgilFAP (FACEPE) | PA3.ME1FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) [nas empresas parceiras]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no padrão PAn.MEm.FIx.y; descrição abreviada do catálogo; itens que estavam colados na mesma linha passaram a uma linha cada."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR3.PA3.ES: Avaliar o grau de contratações  das soluções desenvolvidas nos projetos. | PR3.PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Avaliar o grau de contratações  das soluções desenvolvidas nos projetos. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR3.PA3.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR3.PA3.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR3.PA3.LI1: Nem todas as soluções desenvolvidas são destinadas à implementação imediata.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA3.LI1. Nem todas as soluções desenvolvidas são destinadas à implementação imediata.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR3.PA4. Qual foi a taxa de empregabilidade dos participantes em empresas pernambucanas até um ano após a conclusão do projeto ? | [RE.LP1]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4. Qual foi a taxa de empregabilidade dos participantes em empresas pernambucanas até um ano após a conclusão do projeto ? | [PR11.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR11) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PR3.PA4.ME1 – Taxa de Empregabilidade Geral (por edital, por aderência socioeconômica)",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Taxa de Empregabilidade Geral (por edital, por aderência socioeconômica)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PR3.PA4.ME2 – Taxa de Empregabilidade nas Empresas Parceiras (ou outras empresas) (por edital)",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Taxa de Empregabilidade nas Empresas Parceiras (ou outras empresas) (por edital)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.1. Sistema AgilFAP (FACEPE) | PA4.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) [nos registros acadêmicos da ICT] | PA4.ME1.FI2.2. Plataforma RAIS/CAGED (MTE)",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME1.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código no padrão PAn.MEm.FIx.y; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR3.PA4.ES:Avaliar inserção profissional dos participantes após a residência. | PR3.PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Avaliar inserção profissional dos participantes após a residência. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR3.PA4.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR3.PA4.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR3.PA4.LI1: Empregabilidade pode ser influenciada por fatores macroeconômicos externos ao programa.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA4.LI1. Empregabilidade pode ser influenciada por fatores macroeconômicos externos ao programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR3.PA5. Qual foi a evolução do valor das contrapartidas financeiras captadas junto às empresas parceiras até a conclusão do projeto ? | [RE.CP2]",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5. Qual foi a evolução do valor das contrapartidas financeiras captadas junto às empresas parceiras até a conclusão do projeto ? | [PR11.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR11) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PR3.PA5.ME1 – Valor Total de Contrapartida Captada (por edital)",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Valor Total de Contrapartida Captada (por edital)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PR3.PA5.ME2 – Índice de Alavancagem de Recursos (por edital, por empresa, por aderência socioeconômica)",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Índice de Alavancagem de Recursos (por edital, por empresa, por aderência socioeconômica)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto; métrica sem fonte: fica fora do .oml até o squad indicar a fonte.",
+   "pendencia": "P210"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME1.FI1.1: Levantamento primário junto às ICTs (por meio de instrumentos de formalização de parcerias)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR3.PA5.ES: Avaliar a evolução do valor captado via contrapartida financeira de médias e grandes empresas pernambucanas no âmbito do programa, bem como a capacidade de alavancagem de recursos privados em relação ao investimento público. A análise considerará a variação ao longo do tempo (por ano), entre editais e por empresa, permitindo identificar padrões de engajamento do setor produtivo e a atratividade do programa. | PR3.PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Avaliar a evolução do valor captado via contrapartida financeira de médias e grandes empresas pernambucanas no âmbito do programa, bem como a capacidade de alavancagem de recursos privados em relação ao investimento público. A análise considerará a variação ao longo do tempo (por ano), entre editais e por empresa, permitindo identificar padrões de engajamento do setor produtivo e a atratividade do programa. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR3.PA5.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR3.PA5.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR3.PA5.LI1: O indicador se restringe à contrapartida financeira formalmente registrada, não contemplando aportes não financeiros (ex.: infraestrutura, horas técnicas, cessão de equipe). | PR3.PA5.LI2: A evolução da contrapartida pode ser influenciada por fatores externos ao programa, como condições macroeconômicas ou estratégias internas das empresas. | PR3.PA5.LI3: Diferenças no porte e setor das empresas podem gerar variações significativas nos valores aportados, dificultando comparações diretas.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA5.LI1. O indicador se restringe à contrapartida financeira formalmente registrada, não contemplando aportes não financeiros (ex.: infraestrutura, horas técnicas, cessão de equipe). | PA5.LI2. A evolução da contrapartida pode ser influenciada por fatores externos ao programa, como condições macroeconômicas ou estratégias internas das empresas. | PA5.LI3. Diferenças no porte e setor das empresas podem gerar variações significativas nos valores aportados, dificultando comparações diretas.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR3.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 5,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 129 do documento novo (2 delas no cabeçalho da página, com o número do programa) são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 6, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O cabeçalho citava o PR3, que é o Redes de Inovação, e os códigos de pergunta, métrica, escopo, custo e risco tinham o prefixo «PR3.». O número do programa passou ao PR11, o do canvas, e vai só no colchete do resultado (P197).",
+  "Havia dois PA2.ME2: as métricas da PA2 foram renumeradas (P209).",
+  "Seis métricas não têm fonte e ficaram fora do .oml, com comentário (P210).",
+  "A fonte «FI1 AgilFAP» da PA1 passou ao FI2.1 do catálogo; as fontes ficaram uma por linha, com a descrição do catálogo.",
+  "Escopo e método nos Quadros 8 e 9; limitações numeradas PAn.LIk. Custos e riscos já seguiam os Quadros 10 e 11."
+ ]
+}

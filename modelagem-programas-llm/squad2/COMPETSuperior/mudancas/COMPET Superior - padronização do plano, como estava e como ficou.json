@@ -1,0 +1,542 @@
+{
+ "programa": "COMPET Superior",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "v3 Plano de Avaliação do Compet Superior homologada e padronizada",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "v3 Plano de Avaliação do Compet Superior homologada e padronizada [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PR4",
+   "texto_antigo": "PLANO DE AVALIAÇÃO DO PROGRAMA COMPET SUPERIOR [PR4]",
+   "codigo_novo": "PR15",
+   "texto_novo": "PLANO DE AVALIAÇÃO DO PROGRAMA COMPET SUPERIOR [PR15]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa no cabeçalho da página corrigido (PR4 → PR15), o mesmo do canvas e dos colchetes dos resultados."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR4.PA1. Qual foi a evolução do número de participantes certificados na primeira etapa da jornada de extensão tecnológica até a conclusão do projeto? | [RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1. Qual foi a evolução do número de participantes certificados na primeira etapa da jornada de extensão tecnológica até a conclusão do projeto? | [PR15.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR15) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PR4.PA1.ME1 – Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração) (por edital, por agrupamento de atividade econômica, por RDE)",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração) (por edital, por agrupamento de atividade econômica, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PR4.PA1.ME2 – Taxa de Certificação (por edital, por agrupamento de atividade econômica, por RDE)",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Taxa de Certificação (por edital, por agrupamento de atividade econômica, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR4.PA1.ME(1,2).FI2.1 Sistema AgilFAP (FACEPE) | PR4.PA1.ME(1,2).FI2.8 Planilhas de acompanhamento (IES)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA1.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; a linha valia para PA1.ME1, PA1.ME2: uma linha por métrica; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR4.PA1.ES:Avaliar a capacidade do programa de ampliar o acesso à formação inicial em desafios tecnológicos | PR4.PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Avaliar a capacidade do programa de ampliar o acesso à formação inicial em desafios tecnológicos | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR4.PA1.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.8) dá Médio (estava Alto); a regra transcrita muda junto.",
+   "pendencia": "P212"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PR4.PA1.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR4.PA1.LI1: A certificação não garante aquisição efetiva de competências.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA1.LI1. A certificação não garante aquisição efetiva de competências.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR4.PA2. Qual foi a evolução do número de participantes certificados na segunda etapa da jornada de extensão tecnológica até a conclusão do projeto? | [RE.CP2]",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2. Qual foi a evolução do número de participantes certificados na segunda etapa da jornada de extensão tecnológica até a conclusão do projeto? | [PR15.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR15) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PR4.PA2.ME1 – Número de Participantes Certificados na segunda etapa da jornada (por edital, por agrupamento de atividade econômica, por RDE)",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Número de Participantes Certificados na segunda etapa da jornada (por edital, por agrupamento de atividade econômica, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PR4.PA2.ME2 – Taxa de Conclusão da segunda etapa da jornada  (por edital, por área temática, por RDE)",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Taxa de Conclusão da segunda etapa da jornada  (por edital, por área temática, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR4.PA2.ME(1,2).FI2.1 Sistema AgilFAP (FACEPE) | PR4.PA2.ME(1,2).FI2.8 Planilhas de acompanhamento (IES)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA2.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; a linha valia para PA2.ME1, PA2.ME2: uma linha por métrica; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR4.PA2.ES:Avaliar a efetividade da segunda fase formativa | PR4.PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Avaliar a efetividade da segunda fase formativa | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR4.PA2.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.8) dá Médio (estava Alto); a regra transcrita muda junto.",
+   "pendencia": "P212"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PR4.PA2.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR4.PA2.LI1: A certificação não garante aquisição efetiva de competências.",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA2.LI1. A certificação não garante aquisição efetiva de competências.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR4.PA3. Qual foi a taxa de empregabilidade ou inserção em vínculos formais dos participantes até um ano após a conclusão do programa? | [RE.MP1]",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3. Qual foi a taxa de empregabilidade ou inserção em vínculos formais dos participantes até um ano após a conclusão do programa? | [PR15.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); número do programa (PR15) acrescentado ao resultado."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PR4.PA3.ME1 – Taxa de Empregabilidade (por edital, por agrupamento de atividade econômica, por RDE)",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Taxa de Empregabilidade (por edital, por agrupamento de atividade econômica, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR4.PA3.ME(1).FI2.1 Sistema AgilFAP (FACEPE) | PR4.PA3.ME1.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; sem os parênteses no número da métrica."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR4.PA3.ES:Avaliar a inserção profissional decorrente da participação no programa. | PR4.PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Avaliar a inserção profissional decorrente da participação no programa. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR4.PA3.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.2) dá Médio (estava Alto); a regra transcrita muda junto.",
+   "pendencia": "P212"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PR4.PA3.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR4.PA3.LI1: Fatores econômicos externos influenciam a empregabilidade.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA3.LI1. Fatores econômicos externos influenciam a empregabilidade.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR4.PA4. Qual foi a taxa de absorção das soluções desenvolvidas pelos participantes nas organizações parceiras até um ano após a conclusão do projeto? | [RE.LP1]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4. Qual foi a taxa de absorção das soluções desenvolvidas pelos participantes nas organizações parceiras até um ano após a conclusão do projeto? | [PR15.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); o horizonte da pergunta («até um ano após a conclusão») difere do longo prazo do canvas («após 1 ano da conclusão»): comentário para o squad alinhar; número do programa (PR15) acrescentado ao resultado.",
+   "pendencia": "P211"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PR4.PA4.ME1 – Taxa de Absorção (por edital, por agrupamento de atividade econômica, por RDE)",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Taxa de Absorção (por edital, por agrupamento de atividade econômica, por RDE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR4.PA4.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) [nas organizações parceiras]",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR4.PA4.ES:Avaliar a aplicação prática dos resultados do programa | PR4.PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Avaliar a aplicação prática dos resultados do programa | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR4.PA4.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PR4.PA4.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR4.PA4.LI1: Pode haver viés de autodeclaração",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA4.LI1. Pode haver viés de autodeclaração",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR4.PA5. Qual foi a evolução das parcerias formalizadas entre IES e agentes do ecossistema de inovação até um ano após a conclusão do projeto? | [RE.LP2]",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5. Qual foi a evolução das parcerias formalizadas entre IES e agentes do ecossistema de inovação até um ano após a conclusão do projeto? | [PR15.RE.LP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); o horizonte da pergunta («até um ano após a conclusão») difere do longo prazo do canvas («após 1 ano da conclusão»): comentário para o squad alinhar; número do programa (PR15) acrescentado ao resultado.",
+   "pendencia": "P211"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PR4.PA5.ME1 – Número de Parcerias Formalizadas (com e sem financiamento, por edital, por IES, por tipo de projeto [extensão])",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Número de Parcerias Formalizadas (com e sem financiamento, por edital, por IES, por tipo de projeto [extensão])",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME2",
+   "texto_antigo": "PR4.PA5.ME2 – Taxa de Continuidade das Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+   "codigo_novo": "PA5.ME2",
+   "texto_novo": "PA5.ME2. Taxa de Continuidade das Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME3",
+   "texto_antigo": "PR4.PA5.ME3 – Taxa de Novas Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+   "codigo_novo": "PA5.ME3",
+   "texto_novo": "PA5.ME3. Taxa de Novas Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR4.PA5.ME(1,2,3).FI2.1 Sistema AgilFAP (FACEPE) | PR4.PA5.ME(1,2,3).FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; a linha valia para PA5.ME1, PA5.ME2, PA5.ME3: uma linha por métrica."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR4.PA5.ES:Avaliar fortalecimento da interação universidade e os agentes do ecossistema de inovação | PR4.PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Avaliar fortalecimento da interação universidade e os agentes do ecossistema de inovação | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR4.PA5.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PR4.PA5.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PR4.PA5.LI1: Nem toda parceria formal gera cooperação efetiva.",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) | PA5.LI1. Nem toda parceria formal gera cooperação efetiva.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR4.PA6. Qual foi a taxa de progressão dos beneficiários para as iniciativas da trilha estadual de empreendedorismo inovador até um ano após a conclusão do programa?  [RE.LP3]",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6. Qual foi a taxa de progressão dos beneficiários para as iniciativas da trilha estadual de empreendedorismo inovador até um ano após a conclusão do programa? [PR15.RE.LP3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» do código da pergunta (o número do programa vai no colchete do resultado); o horizonte da pergunta («até um ano após a conclusão») difere do longo prazo do canvas («após 1 ano da conclusão»): comentário para o squad alinhar; número do programa (PR15) acrescentado ao resultado.",
+   "pendencia": "P211"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PR4.PA6.ME1 – Taxa de Progressão na Trilha (por edital, por agrupamento de atividade econômica, por IES, por programa de destino na trilha)",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Taxa de Progressão na Trilha (por edital, por agrupamento de atividade econômica, por IES, por programa de destino na trilha)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME2",
+   "texto_antigo": "PR4.PA6.ME2 – Taxa de Aprovação em Editais (por edital, por agrupamento de atividade econômica, por IES, por edital de destino)",
+   "codigo_novo": "PA6.ME2",
+   "texto_novo": "PA6.ME2. Taxa de Aprovação em Editais (por edital, por agrupamento de atividade econômica, por IES, por edital de destino)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); o travessão depois do código passa a ponto."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR4.PA6.ME(1,2).FI2.1 Sistema AgilFAP (FACEPE) | PR4.PA6.ME(1,2).FI2.6 Base de Dados da JUCEPE (ver outras bases nacionais que permitam a consulta de acordo societário - bases da receita/SERPRO)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME1.FI2.6 Base de Dados da JUCEPE | PA6.ME2.FI2.6 Base de Dados da JUCEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.»; a linha valia para PA6.ME1, PA6.ME2: uma linha por métrica; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR4.PA6.ES:Avaliar a capacidade do programa de preparar participantes para avançar na esteira estadual de empreendedorismo inovador por meio da análise longitudinal da trajetória dos participantes. | PR4.PA6.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Avaliar a capacidade do programa de preparar participantes para avançar na esteira estadual de empreendedorismo inovador por meio da análise longitudinal da trajetória dos participantes. | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR4.PA6.CE.Baixo: A coleta de dados será feita em uma única fonte de dados secundários",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); Quadro 10 do catálogo: 2 fontes secundárias (FI2.1, FI2.6) dá Médio (estava Baixo); a regra transcrita muda junto.",
+   "pendencia": "P212"
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PR4.PA6.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis | PR4.PA6.LI1: O sucesso na trilha depende também de características individuais e de fatores externos ao programa",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis | PA6.LI1. O sucesso na trilha depende também de características individuais e de fatores externos ao programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o prefixo «PR4.» (o número do programa vai só no colchete do resultado); limitação no padrão PAn.LIk."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 5,
+  "paginas_depois": 5,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 180 do documento novo (2 delas no cabeçalho da página, com o número do programa) são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 7, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O cabeçalho citava o PR4, que é o BFP, e os códigos tinham o prefixo «PR4.». O número do programa passou ao PR15, o do canvas, e vai só no colchete do resultado.",
+  "Custos recalculados pelo Quadro 10: PA1 a PA3 de Alto para Médio e PA6 de Baixo para Médio; a regra transcrita depois da classe acompanhou a mudança (P212).",
+  "As perguntas PA4 a PA6 falam em «até um ano após a conclusão», e o longo prazo do canvas é «após 1 ano da conclusão» (P211).",
+  "Fontes uma por linha, com a descrição do catálogo; escopo e método nos Quadros 8 e 9; limitações numeradas PAn.LIk."
+ ]
+}

@@ -17,6 +17,23 @@
    "nota": "Sete programas. Solano Trindade gerado em 15/12/2026; Pernambucanas Inovadoras, PPSUS, IPECTI, Cientista Arretado, Lab. Multiusuários e APQ Universal gerados em 23/12/2026, com os canvas de fatores externos atualizados pela equipe de modelagem e os planos da oficina. Os documentos do Squad 1 não passaram pela revisão de padronização."
   },
   {
+   "id": "squad2",
+   "nome": "Squad 2",
+   "pasta": "squad2",
+   "ordem": [
+    "RedesInovacao",
+    "DesafiosGov",
+    "COMPETResidenciaTecnologica",
+    "COMPETSuperior",
+    "COMPETSolucoes",
+    "ProStartupsIncubadoras",
+    "ProStartupsOperacao",
+    "Centelha"
+   ],
+   "nota": "Oito programas, com .oml gerado e validado em 28/12/2026 a partir dos canvas homologados de 05/12/2026 (13/12 no Pró-Startups Incubadoras; v1.0 no Centelha) e dos planos mais recentes, padronizados pela equipe de modelagem com alterações controladas e relatório \"como estava e como ficou\". Redes de Inovação e Desafios.gov substituem os .oml antigos do repositório; os outros seis são novos na ontologia.",
+   "programas": []
+  },
+  {
    "id": "squad3",
    "nome": "Squad 3",
    "pasta": "squad3",

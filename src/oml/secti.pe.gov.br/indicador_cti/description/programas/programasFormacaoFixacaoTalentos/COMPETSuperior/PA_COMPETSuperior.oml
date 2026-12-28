@@ -1,0 +1,240 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/PA_COMPETSuperior#> as PA_COMPETSuperior {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesDadosPrimarios#> as fontesDadosPrimarios
+	extends <http://secti.pe.gov.br/indicador_cti/description/fontesInformacao/fontesSistemasBasesGovernamentais#> as fontesSistemasBasesGovernamentais
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/COMPETSuperior#> as COMPETSuperior
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/planoAvaliacao#> as planoAvaliacao
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/metricas#> as metricas
+
+	// Fonte: documentos/squad2/COMPET Superior/v3 Plano de Avaliação do Compet Superior homologada e padronizada [revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).
+	instance PAV1 : planoAvaliacao:planoAvaliacao [
+		base:nome "Plano de Avaliação do COMPET Superior"
+		base:id "PA-PR15"
+		base:versao "v3 homologada e padronizada"
+		planoAvaliacao:temQuestaoAvaliacao PA1, PA2, PA3, PA4, PA5, PA6
+	]
+
+	// Perguntas de Avaliação (PA)
+	// RESSALVA (P212): custo recalculado pelo Quadro 10 (era Alto).
+	instance PA1 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução do número de participantes certificados na primeira etapa da jornada de extensão tecnológica até a conclusão do projeto?"
+		base:id "PA1 - COMPETSuperior"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA1.ME1, PA1.ME2
+		planoAvaliacao:temEscopo PA1.ES
+		planoAvaliacao:temMetodologia PA1.MA1
+		planoAvaliacao:temLimitacao PA1.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.CP1
+	]
+	// RESSALVA (P212): custo recalculado pelo Quadro 10 (era Alto).
+	instance PA2 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução do número de participantes certificados na segunda etapa da jornada de extensão tecnológica até a conclusão do projeto?"
+		base:id "PA2 - COMPETSuperior"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA2.ME1, PA2.ME2
+		planoAvaliacao:temEscopo PA2.ES
+		planoAvaliacao:temMetodologia PA2.MA1
+		planoAvaliacao:temLimitacao PA2.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.CP2
+	]
+	// RESSALVA (P212): custo recalculado pelo Quadro 10 (era Alto).
+	instance PA3 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de empregabilidade ou inserção em vínculos formais dos participantes até um ano após a conclusão do programa?"
+		base:id "PA3 - COMPETSuperior"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA3.ME1
+		planoAvaliacao:temEscopo PA3.ES
+		planoAvaliacao:temMetodologia PA3.MA1
+		planoAvaliacao:temLimitacao PA3.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.MP1
+	]
+	// RESSALVA (P211): a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão».
+	instance PA4 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de absorção das soluções desenvolvidas pelos participantes nas organizações parceiras até um ano após a conclusão do projeto?"
+		base:id "PA4 - COMPETSuperior"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA4.ME1
+		planoAvaliacao:temEscopo PA4.ES
+		planoAvaliacao:temMetodologia PA4.MA1
+		planoAvaliacao:temLimitacao PA4.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.LP1
+	]
+	// RESSALVA (P211): a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão».
+	instance PA5 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a evolução das parcerias formalizadas entre IES e agentes do ecossistema de inovação até um ano após a conclusão do projeto?"
+		base:id "PA5 - COMPETSuperior"
+		planoAvaliacao:custo "Alto"
+		planoAvaliacao:risco "Alto"
+		planoAvaliacao:temMetrica PA5.ME1, PA5.ME2, PA5.ME3
+		planoAvaliacao:temEscopo PA5.ES
+		planoAvaliacao:temMetodologia PA5.MA1
+		planoAvaliacao:temLimitacao PA5.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.LP2
+	]
+	// RESSALVA (P211): a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão».
+	// RESSALVA (P212): custo recalculado pelo Quadro 10 (era Baixo).
+	instance PA6 : planoAvaliacao:questaoAvaliacao [
+		base:nome "Qual foi a taxa de progressão dos beneficiários para as iniciativas da trilha estadual de empreendedorismo inovador até um ano após a conclusão do programa?"
+		base:id "PA6 - COMPETSuperior"
+		planoAvaliacao:custo "Médio"
+		planoAvaliacao:risco "Baixo"
+		planoAvaliacao:temMetrica PA6.ME1, PA6.ME2
+		planoAvaliacao:temEscopo PA6.ES
+		planoAvaliacao:temMetodologia PA6.MA1
+		planoAvaliacao:temLimitacao PA6.LI1
+		planoAvaliacao:alinhaComResultado COMPETSuperior:RE.LP3
+	]
+
+	// Métricas - PA1
+	instance PA1.ME1 : metricas:metrica [
+		base:nome "Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração)"
+		base:descricao "Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração) (por edital, por agrupamento de atividade econômica, por RDE)"
+		base:id "PA1.ME1 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA1.ME2 : metricas:metrica [
+		base:nome "Taxa de Certificação"
+		base:descricao "Taxa de Certificação (por edital, por agrupamento de atividade econômica, por RDE)"
+		base:id "PA1.ME2 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA2
+	instance PA2.ME1 : metricas:metrica [
+		base:nome "Número de Participantes Certificados na segunda etapa da jornada"
+		base:descricao "Número de Participantes Certificados na segunda etapa da jornada (por edital, por agrupamento de atividade econômica, por RDE)"
+		base:id "PA2.ME1 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+	instance PA2.ME2 : metricas:metrica [
+		base:nome "Taxa de Conclusão da segunda etapa da jornada"
+		base:descricao "Taxa de Conclusão da segunda etapa da jornada (por edital, por área temática, por RDE)"
+		base:id "PA2.ME2 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.8
+	]
+
+	// Métricas - PA3
+	instance PA3.ME1 : metricas:metrica [
+		base:nome "Taxa de Empregabilidade"
+		base:descricao "Taxa de Empregabilidade (por edital, por agrupamento de atividade econômica, por RDE)"
+		base:id "PA3.ME1 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.2
+	]
+
+	// Métricas - PA4
+	instance PA4.ME1 : metricas:metrica [
+		base:nome "Taxa de Absorção"
+		base:descricao "Taxa de Absorção (por edital, por agrupamento de atividade econômica, por RDE)"
+		base:id "PA4.ME1 - COMPETSuperior"
+		metricas:temFonte fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA5
+	instance PA5.ME1 : metricas:metrica [
+		base:nome "Número de Parcerias Formalizadas"
+		base:descricao "Número de Parcerias Formalizadas (com e sem financiamento, por edital, por IES, por tipo de projeto [extensão])"
+		base:id "PA5.ME1 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA5.ME2 : metricas:metrica [
+		base:nome "Taxa de Continuidade das Parcerias"
+		base:descricao "Taxa de Continuidade das Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])"
+		base:id "PA5.ME2 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+	instance PA5.ME3 : metricas:metrica [
+		base:nome "Taxa de Novas Parcerias"
+		base:descricao "Taxa de Novas Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])"
+		base:id "PA5.ME3 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesDadosPrimarios:FI1.1
+	]
+
+	// Métricas - PA6
+	instance PA6.ME1 : metricas:metrica [
+		base:nome "Taxa de Progressão na Trilha"
+		base:descricao "Taxa de Progressão na Trilha (por edital, por agrupamento de atividade econômica, por IES, por programa de destino na trilha)"
+		base:id "PA6.ME1 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.6
+	]
+	instance PA6.ME2 : metricas:metrica [
+		base:nome "Taxa de Aprovação em Editais"
+		base:descricao "Taxa de Aprovação em Editais (por edital, por agrupamento de atividade econômica, por IES, por edital de destino)"
+		base:id "PA6.ME2 - COMPETSuperior"
+		metricas:temFonte fontesSistemasBasesGovernamentais:FI2.1, fontesSistemasBasesGovernamentais:FI2.6
+	]
+
+	// Escopos e métodos
+	instance PA1.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a capacidade do programa de ampliar o acesso à formação inicial em desafios tecnológicos Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA1.ES - COMPETSuperior"
+	]
+	instance PA1.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA1.MA1 - COMPETSuperior"
+	]
+	instance PA2.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a efetividade da segunda fase formativa Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA2.ES - COMPETSuperior"
+	]
+	instance PA2.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA2.MA1 - COMPETSuperior"
+	]
+	instance PA3.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a inserção profissional decorrente da participação no programa. Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA3.ES - COMPETSuperior"
+	]
+	instance PA3.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA3.MA1 - COMPETSuperior"
+	]
+	instance PA4.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a aplicação prática dos resultados do programa Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA4.ES - COMPETSuperior"
+	]
+	instance PA4.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA4.MA1 - COMPETSuperior"
+	]
+	instance PA5.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar fortalecimento da interação universidade e os agentes do ecossistema de inovação Comparação longitudinal ao longo das chamadas do programa."
+		base:id "PA5.ES - COMPETSuperior"
+	]
+	instance PA5.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA5.MA1 - COMPETSuperior"
+	]
+	instance PA6.ES : planoAvaliacao:escopo [
+		base:descricao "Avaliar a capacidade do programa de preparar participantes para avançar na esteira estadual de empreendedorismo inovador por meio da análise longitudinal da trajetória dos participantes."
+		base:id "PA6.ES - COMPETSuperior"
+	]
+	instance PA6.MA1 : planoAvaliacao:metodoAvaliacao [
+		base:descricao "Análise Descritiva: Método Longitudinal"
+		base:id "PA6.MA1 - COMPETSuperior"
+	]
+
+	// Limitações
+	instance PA1.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A certificação não garante aquisição efetiva de competências."
+	]
+	instance PA2.LI1 : planoAvaliacao:limitacao [
+		base:descricao "A certificação não garante aquisição efetiva de competências."
+	]
+	instance PA3.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Fatores econômicos externos influenciam a empregabilidade."
+	]
+	instance PA4.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Pode haver viés de autodeclaração"
+	]
+	instance PA5.LI1 : planoAvaliacao:limitacao [
+		base:descricao "Nem toda parceria formal gera cooperação efetiva."
+	]
+	instance PA6.LI1 : planoAvaliacao:limitacao [
+		base:descricao "O sucesso na trilha depende também de características individuais e de fatores externos ao programa"
+	]
+}

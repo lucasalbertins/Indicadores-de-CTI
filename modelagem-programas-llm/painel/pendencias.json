@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-28",
  "squads": [
   {
    "id": "squad1",
@@ -14,6 +14,22 @@
     "CientistaArretado",
     "LabMultiusuarios",
     "APQUniversal"
+   ]
+  },
+  {
+   "id": "squad2",
+   "nome": "Squad 2",
+   "pasta": "squad2",
+   "nota": "Oito programas, com .oml gerado e validado em 28/12/2026 a partir dos canvas homologados de 05/12/2026 (13/12 no Pró-Startups Incubadoras; v1.0 no Centelha) e dos planos mais recentes, padronizados pela equipe de modelagem com alterações controladas e relatório \"como estava e como ficou\". Redes de Inovação e Desafios.gov substituem os .oml antigos do repositório; os outros seis são novos na ontologia.",
+   "programas": [
+    "RedesInovacao",
+    "DesafiosGov",
+    "COMPETResidenciaTecnologica",
+    "COMPETSuperior",
+    "COMPETSolucoes",
+    "ProStartupsIncubadoras",
+    "ProStartupsOperacao",
+    "Centelha"
    ]
   },
   {
@@ -627,6 +643,670 @@
     "programas/programasApoioAPesquisa/APQUniversal/PA_APQUniversal.oml"
    ],
    "squad": "squad1"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Redes de Inovação",
+   "nota": "Refeito: PR3, a partir do canvas de 05/12/2026 e do plano v4.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substituem o canvas e o plano antigos do repositório. O canvas já seguia o catálogo de códigos e a tabela final de fatores externos; os prazos dos resultados ficam para o squad (P196). O plano entrou com 9 perguntas e 18 métricas; as métricas não tinham título, e os títulos foram propostos pela modelagem (P206). 3 pendências (nenhuma impede).",
+   "sigla": "RedesInovacao",
+   "nome": "Redes de Inovação",
+   "pr": "PR3",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 10,
+     "oml": 10,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 18,
+     "oml": 18,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/RedesInovacao/RedesInovacao.oml",
+    "programas/programasEmpreendedorismoInovacao/RedesInovacao/PA_RedesInovacao.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Desafios.gov",
+   "nota": "Refeito: PR7, a partir do canvas de 05/12/2026 e do plano v4.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substituem o canvas e o plano antigos do repositório. O canvas já seguia o catálogo; mudou só um colchete de resultado que estava dentro de um objetivo. O plano entrou com 5 perguntas e 8 métricas; o cabeçalho trazia o PR2, corrigido para o PR7. 1 pendência (nenhuma impede).",
+   "sigla": "DesafiosGov",
+   "nome": "Desafios.gov",
+   "pr": "PR7",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/DesafiosGov/DesafiosGov.oml",
+    "programas/programasEmpreendedorismoInovacao/DesafiosGov/PA_DesafiosGov.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "COMPET Residência Tecnológica",
+   "nota": "Novo na ontologia: PR11, em programasFormacaoFixacaoTalentos, a partir do canvas de 05/12/2026, que já seguia o catálogo e não mudou, e do plano v6, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano usava o PR3 (que é o Redes de Inovação), corrigido para o PR11; o PR11 está também no plano do Espaços CRIA (P197). Entraram 5 perguntas e 6 métricas; 6 métricas sem fonte ficaram fora (P210). 3 pendências (1 impede).",
+   "sigla": "COMPETResidenciaTecnologica",
+   "nome": "COMPET Residência Tecnológica",
+   "pr": "PR11",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 12,
+     "oml": 6,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/COMPETResidenciaTecnologica.oml",
+    "programas/programasFormacaoFixacaoTalentos/COMPETResidenciaTecnologica/PA_COMPETResidenciaTecnologica.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "COMPET Superior",
+   "nota": "Novo na ontologia: PR15, em programasFormacaoFixacaoTalentos, a partir do canvas de 05/12/2026, que já seguia o catálogo e não mudou, e do plano v3, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano usava o PR4 (que é o BFP), corrigido para o PR15. Entraram 6 perguntas e 11 métricas; o custo de 4 perguntas foi recalculado pelo Quadro 10 (P212). 2 pendências (nenhuma impede).",
+   "sigla": "COMPETSuperior",
+   "nome": "COMPET Superior",
+   "pr": "PR15",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 11,
+     "oml": 11,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasFormacaoFixacaoTalentos/COMPETSuperior/COMPETSuperior.oml",
+    "programas/programasFormacaoFixacaoTalentos/COMPETSuperior/PA_COMPETSuperior.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "COMPET Soluções",
+   "nota": "Novo na ontologia: PR19, a partir do canvas de 05/12/2026, que já seguia o catálogo e não mudou, e do plano v2, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). Entraram 4 perguntas e 6 métricas; duas perguntas citavam resultados que o canvas não tem e foram ligadas ao RE.LP1 (P213). 2 pendências (nenhuma impede).",
+   "sigla": "COMPETSolucoes",
+   "nome": "COMPET Soluções",
+   "pr": "PR19",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 3,
+     "oml": 3,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/COMPETSolucoes/COMPETSolucoes.oml",
+    "programas/programasEmpreendedorismoInovacao/COMPETSolucoes/PA_COMPETSolucoes.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Pró-Startups Incubadoras",
+   "nota": "Novo na ontologia: PR23, a partir do canvas de 13/12/2026 e do plano v1.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). No canvas, a Anprotec ficou fora, por não ter código (P198). No plano, saíram as linhas em vermelho (P215); entraram 7 perguntas e 12 métricas, e a PA8, incompleta, ficou fora com a métrica dela (P216). 6 pendências (3 impedem).",
+   "sigla": "ProStartupsIncubadoras",
+   "nome": "Pró-Startups Incubadoras",
+   "pr": "PR23",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 7,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 4,
+     "oml": 4,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 8,
+     "oml": 7,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 8,
+     "oml": 7,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 13,
+     "oml": 12,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/ProStartupsIncubadoras.oml",
+    "programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/PA_ProStartupsIncubadoras.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Pró-Startups Operação",
+   "nota": "Novo na ontologia: PR27, a partir do canvas de 05/12/2026 e do plano v1.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). No canvas, a Usina Pernambucana de Inovação ficou fora, por não ter código (P199). O plano foi feito sobre o canvas v1.0: os resultados foram religados ao canvas de 05/12, e a PA7 e a PA8 ficaram sem resultado (P220). Entraram 9 perguntas e 16 métricas. 5 pendências (2 impedem).",
+   "sigla": "ProStartupsOperacao",
+   "nome": "Pró-Startups Operação",
+   "pr": "PR27",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 7,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 5,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 9,
+     "oml": 9,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 16,
+     "oml": 16,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/ProStartupsOperacao.oml",
+    "programas/programasEmpreendedorismoInovacao/ProStartupsOperacao/PA_ProStartupsOperacao.oml"
+   ],
+   "squad": "squad2"
+  },
+  {
+   "situacao": "pendente",
+   "canvas": true,
+   "plano": true,
+   "rotulo": "Centelha",
+   "nota": "Novo na ontologia: PR33, provisório (P201), a partir do canvas e do plano v1.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O canvas estava na numeração anterior ao catálogo e à tabela final; 4 itens sem código e a capacitação (AC6 e SA7) ficaram fora (P203, P205). Entraram 8 perguntas e 12 métricas; a PA5 e a PA8 ficaram sem resultado (P222), e 1 métrica só com fonte sem código ficou fora (P218). 8 pendências (4 impedem).",
+   "sigla": "Centelha",
+   "nome": "Centelha",
+   "pr": "PR33",
+   "cobertura": [
+    {
+     "secao": "Parceiros",
+     "doc": 8,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Fatores externos",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Entradas",
+     "doc": 12,
+     "oml": 11,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Atividades",
+     "doc": 7,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Saídas",
+     "doc": 7,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Públicos-alvo",
+     "doc": 6,
+     "oml": 5,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Objetivos específicos",
+     "doc": 6,
+     "oml": 6,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Resultados",
+     "doc": 7,
+     "oml": 7,
+     "grupo": "Canvas"
+    },
+    {
+     "secao": "Perguntas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Perguntas completas",
+     "doc": 8,
+     "oml": 8,
+     "grupo": "Plano"
+    },
+    {
+     "secao": "Métricas",
+     "doc": 13,
+     "oml": 12,
+     "grupo": "Plano"
+    }
+   ],
+   "arquivos": [
+    "programas/programasEmpreendedorismoInovacao/Centelha/Centelha.oml",
+    "programas/programasEmpreendedorismoInovacao/Centelha/PA_Centelha.oml"
+   ],
+   "squad": "squad2"
   },
   {
    "situacao": "pendente",
@@ -2712,6 +3392,360 @@
    "acao": "A equipe de modelagem padroniza os nomes (Quantidade/Taxa/Volume), reaproveitando os que já existem na ontologia.",
    "quem": "Modelagem",
    "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P196",
+   "programas": [
+    "RedesInovacao"
+   ],
+   "doc": "Canvas",
+   "onde": "Resultados: prazos",
+   "problema": "O longo prazo (até 6 meses após a conclusão) termina antes do médio (de 12 a 30 meses). O comentário do squad no canvas já pedia rever os prazos em meses. O .oml manteve os prazos do documento.",
+   "acao": "Rever as janelas de curto, médio e longo prazo no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P206",
+   "programas": [
+    "RedesInovacao"
+   ],
+   "doc": "Plano",
+   "onde": "Títulos das métricas",
+   "problema": "As métricas não tinham título. A padronização propôs títulos no padrão do catálogo (em itálico no documento); a definição é a do squad.",
+   "acao": "Confirmar ou ajustar os títulos.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P207",
+   "programas": [
+    "RedesInovacao"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes da PA9",
+   "problema": "A fonte da PA9.ME2 estava rotulada PA9.ME1. As duas métricas medem faturamento e têm a RAIS/CAGED (FI2.2) como fonte, mas a RAIS registra vínculos de emprego e salários, não faturamento.",
+   "acao": "Rever as fontes da PA9.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P208",
+   "programas": [
+    "DesafiosGov"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes da PA4 e da PA5",
+   "problema": "Na PA4, as duas métricas repetiam o mesmo par de fontes, cada linha com o rótulo de uma métrica: a padronização seguiu os rótulos (PA4.ME1 com o FI2.3, PA4.ME2 com o FI2.4) e tirou as linhas repetidas. Na PA5, a RAIS/CAGED (FI2.2) é fonte do faturamento (PA5.ME2) e da carteira de produtos e serviços (PA5.ME3), que ela não registra.",
+   "acao": "Confirmar as fontes da PA4 e rever as da PA5.ME2 e da PA5.ME3.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P197",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Número do programa",
+   "problema": "O canvas usa o PR11, livre na ontologia e adotado no .oml (o plano usava o PR3, que é o Redes de Inovação, e foi corrigido na padronização). O plano do Espaços CRIA (Squad 4) também usa o PR11 (P101).",
+   "acao": "Confirmar na lista do projeto qual programa é o PR11. Se não for o Residência Tecnológica, a equipe de modelagem troca no .oml.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P209",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Plano",
+   "onde": "PA2: numeração das métricas",
+   "problema": "Havia dois PA2.ME2. A padronização renumerou: a Taxa de Interiorização da Formação passou a PA2.ME3 e a Taxa de Atratividade do Residente a PA2.ME4.",
+   "acao": "Confirmar a numeração.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P210",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Seis métricas não têm fonte: PA1.ME3, PA2.ME2, PA2.ME3, PA2.ME4, PA4.ME2 e PA5.ME2. Ficaram fora do .oml, porque a ontologia exige pelo menos uma fonte por métrica.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo).",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P211",
+   "programas": [
+    "COMPETSuperior"
+   ],
+   "doc": "Plano",
+   "onde": "PA4 a PA6: horizonte",
+   "problema": "O longo prazo do canvas é «após 1 ano da conclusão do projeto»; as perguntas falam em «até um ano após a conclusão».",
+   "acao": "Alinhar o horizonte das perguntas com o dos resultados.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P212",
+   "programas": [
+    "COMPETSuperior"
+   ],
+   "doc": "Plano",
+   "onde": "Custo de execução da PA1, PA2, PA3 e PA6",
+   "problema": "O custo foi recalculado pela regra do Quadro 10, a partir das fontes: PA1 a PA3 de Alto para Médio e PA6 de Baixo para Médio (duas fontes secundárias em cada). A regra transcrita depois da classe acompanhou a mudança.",
+   "acao": "Confirmar o custo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P213",
+   "programas": [
+    "COMPETSolucoes"
+   ],
+   "doc": "Plano",
+   "onde": "PA3 e PA4: resultados",
+   "problema": "A PA3 citava o RE.MP2 e a PA4 o RE.LP2 e o RE.LP3, que o canvas não tem. As duas ficaram ligadas ao RE.LP1, o único resultado de longo prazo do canvas (empregos, portfólio, faturamento, PI e software).",
+   "acao": "Confirmar as ligações ou desdobrar o RE.LP1 no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P214",
+   "programas": [
+    "COMPETSolucoes"
+   ],
+   "doc": "Plano",
+   "onde": "Códigos das fontes da PA3 e da PA4",
+   "problema": "O INPI estava como FI2.2, que no catálogo é a RAIS/CAGED (o INPI é o FI4.2), e a RAIS/CAGED estava como FI2.3, que é o Diário Oficial (a RAIS é o FI2.2). A padronização corrigiu os códigos. A RAIS/CAGED é fonte também do faturamento (PA4.ME1), que ela não registra.",
+   "acao": "Confirmar os códigos e rever a fonte da PA4.ME1.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P198",
+   "programas": [
+    "ProStartupsIncubadoras"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros: Anprotec",
+   "problema": "A Anprotec não tem código no catálogo. O squad pediu a inclusão nos parceiros-chave e, se não for possível, o PC4.6 (Cooperativas, associações e outras organizações afins). Ficou fora do .oml.",
+   "acao": "Incluir um código de parceiro para a Anprotec ou ligá-la ao PC4.6.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P215",
+   "programas": [
+    "ProStartupsIncubadoras"
+   ],
+   "doc": "Plano",
+   "onde": "Linhas em vermelho e custos da PA2 e da PA3",
+   "problema": "Pela convenção do squad, saíram as linhas em vermelho: cinco fontes de levantamento primário (FI1.1), nas PA2, PA3, PA4 e PA6, e duas notas que dizem que esses levantamentos serão substituídos pela plataforma em desenvolvimento pela SECTI, que ainda não tem código no catálogo. Sem elas, o custo da PA2 e da PA3 foi recalculado de Alto para Médio (Quadro 10).",
+   "acao": "Confirmar a retirada e o custo. Quando a plataforma da SECTI existir, pedir o código da fonte.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P216",
+   "programas": [
+    "ProStartupsIncubadoras"
+   ],
+   "doc": "Plano",
+   "onde": "PA8",
+   "problema": "A PA8 repete a pergunta da PA7, mas o resultado (RE.LP4) e a métrica são sobre fontes de renda alternativas dos ambientes; o escopo e o método estão incompletos e faltam custo, risco e limitação. Ficou fora do .oml, com a métrica PA8.ME1.",
+   "acao": "Reescrever a pergunta e completar escopo, método, custo, risco e limitação.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P217",
+   "programas": [
+    "ProStartupsIncubadoras"
+   ],
+   "doc": "Plano",
+   "onde": "Rótulos das fontes e RAIS",
+   "problema": "Várias linhas de fonte tinham o rótulo de outra métrica (PA2.ME1 na PA2.ME2, na PA3, na PA4 e na PA5; PA6.ME2 na PA8): a padronização atribuiu cada fonte à métrica da posição. A RAIS/CAGED (FI2.2) é fonte do crescimento do faturamento (PA6.ME3), que ela não registra.",
+   "acao": "Confirmar as atribuições e rever a fonte da PA6.ME3.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P218",
+   "programas": [
+    "ProStartupsIncubadoras",
+    "Centelha"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes sem código",
+   "problema": "Não têm código no catálogo: a base de associados e de ambientes certificados (CERNE) da Anprotec (Pró-Startups Incubadoras, PA1.ME1, PA1.ME2 e PA7.ME1) e o Sistema Centelha (Centelha, PA1.ME1, PA1.ME2, PA3.ME2 e PA8.ME1). As linhas ficaram no documento; no .oml, as métricas ficaram só com as outras fontes, e a PA1.ME1 do Centelha, que só tem o Sistema Centelha, ficou fora.",
+   "acao": "Incluir as duas fontes no catálogo e na ontologia (FI).",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P219",
+   "programas": [
+    "ProStartupsIncubadoras",
+    "ProStartupsOperacao",
+    "Centelha"
+   ],
+   "doc": "Plano",
+   "onde": "CNPJ (Receita Federal) / JUCEPE",
+   "problema": "A fonte «CNPJ (Receita Federal) / JUCEPE», sem código no documento (FI4.?), foi ligada ao FI2.6 (Base de Dados da JUCEPE), por aproximação: Pró-Startups Incubadoras PA5.ME1 e PA6.ME2, Pró-Startups Operação PA7.ME1 e Centelha PA2.ME1 e PA6.ME1.",
+   "acao": "Decidir se o cadastro de CNPJ da Receita Federal ganha código próprio no catálogo ou se o FI2.6 basta.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P199",
+   "programas": [
+    "ProStartupsOperacao"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiros: Usina Pernambucana de Inovação",
+   "problema": "A Usina Pernambucana de Inovação (Desafios.Day) está como «PC?», sem código no catálogo. O comentário da revisão anterior sugere o PC5.8 (Hubs de Inovação), o PC5.9 (Ambientes promotores de inovação em geral) ou o PC1.10 (Secretarias e órgãos do governo estadual). Ficou fora do .oml.",
+   "acao": "Decidir o enquadramento ou incluir um código de parceiro.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P200",
+   "programas": [
+    "ProStartupsOperacao"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos FE.OP19, FE.AM2 e FE.AM12",
+   "problema": "Na revisão dos fatores externos, a articulação das incubadoras no INCUBA-REPE virou FE.OP19; a falta e o atraso de recursos viraram uma linha só, no FE.AM2; e a não formalização ou a prestação de contas não aprovada virou FE.AM12. Os comentários pedem a validação do squad. O .oml ligou os três como estão.",
+   "acao": "Validar as três classificações ou indicar outro fator da tabela final (para os atrasos que não forem do Fundo Inovar-PE, a alternativa é o FE.AM9).",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P220",
+   "programas": [
+    "ProStartupsOperacao"
+   ],
+   "doc": "Plano × canvas",
+   "onde": "Resultados das PA4 a PA9",
+   "problema": "O plano foi feito sobre o canvas v1.0. No canvas de 05/12/2026 os resultados de médio e longo prazo mudaram: a PA4 foi religada ao RE.MP1 e ao RE.MP2, a PA5 ao RE.MP3, a PA6 ao RE.MP4 e a PA9 ao RE.LP1. Sobrevivência das startups (PA7) e empregos e faturamento (PA8) não são mais resultado do canvas: as duas perguntas entraram no .oml sem resultado.",
+   "acao": "Confirmar as ligações e decidir se o canvas reinclui esses dois resultados ou se as perguntas mudam.",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P221",
+   "programas": [
+    "ProStartupsOperacao"
+   ],
+   "doc": "Plano",
+   "onde": "Custo de execução da PA2",
+   "problema": "O custo foi recalculado pela regra do Quadro 10: a PA2 tem uma só fonte secundária (FI2.1), custo Baixo (estava Médio).",
+   "acao": "Confirmar o custo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P201",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Número do programa",
+   "problema": "Os documentos traziam «PRx». O .oml usa o PR33, o próximo número livre na ontologia, provisório. Pela sequência do Squad 2 (PR3, PR7, PR11, ..., PR27), seria o PR31, hoje provisório do Espaço Ciência.",
+   "acao": "Confirmar o número na lista do projeto e pô-lo no título do canvas e do plano. Se não for o PR33, a equipe de modelagem troca no .oml.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P202",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Canvas",
+   "onde": "Parceiro, entradas e público ligados por aproximação",
+   "problema": "Cinco itens foram ligados ao código de sentido mais próximo: a SECTI, que estava como PC1.10 (secretarias em geral), ao PC1.1; o marco legal citado (leis federais), que estava como EN5.3, ao EN5.2; a contrapartida estadual, ao EN1.1 (Orçamento estadual - FACEPE); o Sistema Centelha, ao EN2.3 (Outros sistemas de informações); e as pessoas físicas empreendedoras, ao PU3.6 (Empreendedores inovadores).",
+   "acao": "Confirmar as cinco ligações ou indicar outro código do catálogo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P203",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Canvas",
+   "onde": "Itens sem código",
+   "problema": "Não têm código no catálogo: o CONFAP e a Fundação CERTI (parceiros), as Bolsas de Fomento Tecnológico e Extensão Inovadora do CNPq (entrada) e os bolsistas do CNPq (público direto). Ficaram no documento sem código e fora do .oml.",
+   "acao": "Incluir os códigos no catálogo e as instâncias na ontologia, ou indicar códigos existentes.",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P204",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Canvas",
+   "onde": "Fatores externos",
+   "problema": "Os fatores externos estavam na numeração anterior à tabela final (27/11/2026) e foram ligados pelo sentido. A desistência ou não formalização dos aprovados e as restrições de regularidade fiscal viraram uma linha só, no FE.AM12; a articulação nacional (FE?.OP4) foi ligada ao FE.OP5.",
+   "acao": "Validar os fatores da tabela final no canvas.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P205",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Canvas × ontologia",
+   "onde": "AC6 e SA7 (capacitação)",
+   "problema": "A capacitação dos proponentes e das empresas contratadas (AC6) e as capacitações realizadas (SA7) não têm atividade nem saída de mesmo sentido na ontologia. Ficaram fora do .oml.",
+   "acao": "Criar a atividade e a saída na ontologia (arquivos compartilhados, com autorização).",
+   "quem": "Modelagem",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P222",
+   "programas": [
+    "Centelha"
+   ],
+   "doc": "Plano × canvas",
+   "onde": "Resultados das PA5 e PA8",
+   "problema": "A tabela do plano segue a versão anterior do canvas. O canvas v1.0 não tem mais o RE.MP3 (captação de investimentos e de fomento, PA5) nem o RE.LP3 (impacto socioambiental, PA8), e tem o RE.CP3 (propostas com potencial de impacto socioambiental), ainda sem pergunta. A PA5 e a PA8 entraram no .oml sem resultado.",
+   "acao": "Ajustar as perguntas ou o canvas.",
+   "quem": "Squad",
+   "gravidade": "impede",
    "situacao": "aberta"
   },
   {

@@ -1,0 +1,77 @@
+{
+ "programa": "Redes de Inovação",
+ "squad": "Squad 2",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "versao_antes": "PR3 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "arquivo": "PR3 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES7",
+   "texto_antigo": "Apoiar articuladores que conectem o ecossistema às demais políticas de CT & I do Estado",
+   "codigo_novo": "OB.ES7",
+   "texto_novo": "Apoiar articuladores que conectem o ecossistema às demais políticas de CT&I do Estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Digitação: «CT & I» passa a «CT&I»."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP3",
+   "texto_antigo": "Ampliação do nº de redes de inovação ativas e autossustentáveis em todo Estado [OB.ES1]  e [OB.ES7]",
+   "codigo_novo": "RE.LP3",
+   "texto_novo": "Ampliação do nº de redes de inovação ativas e autossustentáveis em todo Estado [OB.ES{1,7}]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Os dois objetivos no padrão do catálogo, num colchete só ([OB.ES{1,7}]), como pede o comentário do squad."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "",
+   "texto_antigo": "LONGO PRAZO (LP) [Até 6 meses após a conclusão]:",
+   "codigo_novo": "",
+   "texto_novo": "LONGO PRAZO (LP) [Até 6 meses após a conclusão]:",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Prazos sem mudança no documento; ficam para o squad, com o comentário que já havia.",
+   "pendencia": "P196"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 5 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 2 comentários do documento recebido ficaram. O documento novo tem mais 1, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O canvas de 05/12/2026 já seguia o catálogo de códigos e a tabela final de fatores externos; nenhum código mudou.",
+  "Mudaram só o colchete do RE.LP3, que o próprio squad pediu para padronizar, e a grafia «CT & I» do OB.ES7.",
+  "Os prazos dos resultados ficam para o squad (P196). Os dois comentários do squad ficaram no documento."
+ ]
+}

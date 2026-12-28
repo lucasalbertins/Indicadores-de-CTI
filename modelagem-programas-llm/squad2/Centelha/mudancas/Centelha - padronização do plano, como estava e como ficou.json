@@ -1,0 +1,340 @@
+{
+ "programa": "Centelha",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Centelha 3 Pernambuco v1.0 - Claude",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Centelha 3 Pernambuco v1.0 - Claude [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PRx.RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR33.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI4.?: Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA1.ME2.FI4.?: Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA1.ME2.FI2.8: Planilhas de acompanhamento (SECTI, FACEPE e outros)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI4.? Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA1.ME2.FI4.? Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA1.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Fonte sem código no catálogo (FI4.?): a linha fica; descrição abreviada do catálogo.",
+   "pendencia": "P218"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Espera-se identificar a contribuição do programa para a mobilização e a qualificação de empreendedores inovadores no Estado. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Espera-se identificar a contribuição do programa para a mobilização e a qualificação de empreendedores inovadores no Estado. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PRx.RE.CP2]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR33.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI4.?: Cadastro Nacional da Pessoa Jurídica – CNPJ (Receita Federal) / JUCEPE | PA2.ME1.FI2.3: Diário Oficial do Estado (CEPE) | PA2.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.3: Diário Oficial do Estado (CEPE)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI2.6 Base de Dados da JUCEPE | PA2.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA2.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME2.FI2.3 Diário Oficial do Estado (CEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; sem código no documento (FI4.?); ligada ao FI2.6 do catálogo (Base de Dados da JUCEPE), por aproximação.",
+   "pendencia": "P219"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Espera-se identificar o quanto o programa converteu ideias inovadoras em empresas formalmente constituídas e contratadas em Pernambuco. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar o quanto o programa converteu ideias inovadoras em empresas formalmente constituídas e contratadas em Pernambuco. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PRx.RE.MP1]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR33.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA3.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME2.FI4.?: Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA3.ME2.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA3.ME2.FI4.? Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA3.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; fonte sem código no catálogo (FI4.?): a linha fica.",
+   "pendencia": "P218"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Espera-se avaliar a efetividade do apoio no desenvolvimento e na chegada ao mercado das soluções inovadoras financiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se avaliar a efetividade do apoio no desenvolvimento e na chegada ao mercado das soluções inovadoras financiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PRx.RE.MP2]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR33.RE.MP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA4.ME1.FI4.2: Repositório de Propriedade Intelectual do INPI",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME1.FI4.2 Repositório de Propriedade Intelectual do INPI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Espera-se identificar o quanto os projetos apoiados se converteram em pedidos de proteção da propriedade intelectual junto ao INPI, considerando a obrigação de notificação à FACEPE (item 19.6). A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se identificar o quanto os projetos apoiados se converteram em pedidos de proteção da propriedade intelectual junto ao INPI, considerando a obrigação de notificação à FACEPE (item 19.6). A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PRx.RE.MP3]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PRx.RE.MP3]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: a captação de investimentos e de fomento era o RE.MP3 e saiu do canvas. O squad decide entre reincluir o resultado no canvas ou ajustar a pergunta.",
+   "pendencia": "P222"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Espera-se avaliar se o apoio do programa funcionou como alavanca para novas rodadas de investimento e de fomento às empresas apoiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se avaliar se o apoio do programa funcionou como alavanca para novas rodadas de investimento e de fomento às empresas apoiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PRx.RE.LP1]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR33.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI4.?: Cadastro Nacional da Pessoa Jurídica – CNPJ (Receita Federal) / JUCEPE | PA6.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.6 Base de Dados da JUCEPE | PA6.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Sem código no documento (FI4.?); ligada ao FI2.6 do catálogo (Base de Dados da JUCEPE), por aproximação; sem os dois-pontos depois do código.",
+   "pendencia": "P219"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Espera-se avaliar se o programa contribuiu para a permanência no mercado das empresas apoiadas, por meio do acompanhamento das coortes de empresas de cada edição (Centelha 1, 2 e 3). | PA6.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se avaliar se o programa contribuiu para a permanência no mercado das empresas apoiadas, por meio do acompanhamento das coortes de empresas de cada edição (Centelha 1, 2 e 3). | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PRx.RE.LP2]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR33.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR33)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI2.2: Plataforma RAIS/CAGED (MTE) | PA7.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA7.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA7.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.2 Plataforma RAIS/CAGED (MTE) | PA7.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA7.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA7.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Espera-se identificar o quanto a participação no programa induziu a geração de empregos e o crescimento do faturamento das empresas apoiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA7.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Espera-se identificar o quanto a participação no programa induziu a geração de empregos e o crescimento do faturamento das empresas apoiadas. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[PRx.RE.LP3]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PRx.RE.LP3]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: o impacto socioambiental após a conclusão era o RE.LP3 e saiu do canvas, que agora tem o RE.CP3 (propostas com potencial de impacto, no curto prazo). O squad decide entre reincluir o resultado ou ajustar a pergunta.",
+   "pendencia": "P222"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI4.?: Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA8.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI4.? Sistema Centelha (plataforma nacional de submissão, avaliação e capacitação) | PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Fonte sem código no catálogo (FI4.?): a linha fica; sem os dois-pontos depois do código.",
+   "pendencia": "P218"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Espera-se avaliar se o potencial de impacto socioambiental declarado e avaliado na seleção (critério I das Fases 1 e 2) se concretizou após a implantação das soluções. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA8.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se avaliar se o potencial de impacto socioambiental declarado e avaliado na seleção (critério I das Fases 1 e 2) se concretizou após a implantação das soluções. A comparação será longitudinal entre as edições do Programa Centelha em Pernambuco. | PA8.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "",
+   "texto_antigo": "PLANO DE AVALIAÇÃO DO PROGRAMA CENTELHA 3 PERNAMBUCO [PRx]",
+   "codigo_novo": "",
+   "texto_novo": "PLANO DE AVALIAÇÃO DO PROGRAMA CENTELHA 3 PERNAMBUCO [PR33]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Número do programa (PR33), o provisório adotado no canvas.",
+   "pendencia": "P201"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 7,
+  "paginas_depois": 7,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 74 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 5, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O título e os colchetes citavam «PRx»; passaram ao PR33, provisório (P201).",
+  "A tabela do plano segue a versão anterior do canvas: a PA5 (RE.MP3) e a PA8 (RE.LP3) citam resultados que o canvas v1.0 não tem mais; ficaram como estavam, com comentário, e entram no .oml sem resultado. O RE.CP3 do canvas ainda não tem pergunta (P222).",
+  "O Sistema Centelha não tem código de fonte (P218): a PA1.ME1, que só tem essa fonte, ficou fora do .oml. O CNPJ / JUCEPE foi ligado ao FI2.6 por aproximação (P219).",
+  "Fontes sem os dois-pontos depois do código; escopo, método, custo e risco já seguiam o catálogo."
+ ]
+}

@@ -1,0 +1,859 @@
+{
+ "programa": "Centelha",
+ "squad": "Squad 2",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "versao_antes": "Canvas Centelha 3 Pernambuco v1.0 - Claude",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "arquivo": "Canvas Centelha 3 Pernambuco v1.0 - Claude [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Título",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  },
+  {
+   "nome": "Entradas (EN)",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Público-alvo (PU)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Atividades-chave (AC)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Saídas (SA)",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Resultados (RE)",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Título",
+   "codigo_antigo": "PRx",
+   "texto_antigo": "CANVAS DA ESTRATÉGIA DE PROGRAMAS DE CT&I – CENTELHA 3 PERNAMBUCO [PRx]",
+   "codigo_novo": "PR33",
+   "texto_novo": "CANVAS DA ESTRATÉGIA DE PROGRAMAS DE CT&I – CENTELHA 3 PERNAMBUCO [PR33]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Número provisório, o próximo livre na ontologia (P201).",
+   "pendencia": "P201"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "MCTI – Ministério da Ciência, Tecnologia e Inovação",
+   "codigo_novo": "PC1.12",
+   "texto_novo": "Ministério da CTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "MCTI no código do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "FINEP – Financiadora de Estudos e Projetos (FNDCT)",
+   "codigo_novo": "PC2.5",
+   "texto_novo": "FINEP",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "FINEP no código do catálogo; o FNDCT entra como entrada (EN1.7)."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "CNPq – Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "codigo_novo": "PC2.7",
+   "texto_novo": "CNPq/MCTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "CNPq no código do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC1.10",
+   "texto_antigo": "Secretarias e órgãos do governo estadual (SECTI)",
+   "codigo_novo": "PC1.1",
+   "texto_novo": "SECTI-PE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "A linha era PC1.10 (secretarias em geral), mas citava a SECTI, que tem código próprio.",
+   "pendencia": "P202"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC2.3",
+   "texto_antigo": "AGE",
+   "codigo_novo": "PC2.3",
+   "texto_novo": "AGE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem mudança no código; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC5.9",
+   "texto_antigo": "Ambientes Promotores de Inovação em geral (incubadoras e rede de parceiros do Programa)",
+   "codigo_novo": "PC5.9",
+   "texto_novo": "Ambientes Promotores de Inovação em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "CONFAP – Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa",
+   "codigo_novo": "",
+   "texto_novo": "CONFAP – Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no catálogo: fica sem código e fora do .oml até a equipe de modelagem incluir (P203).",
+   "pendencia": "P203"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "Fundação CERTI (metodologia e Sistema Centelha)",
+   "codigo_novo": "",
+   "texto_novo": "Fundação CERTI (metodologia e Sistema Centelha)",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no catálogo: fica sem código e fora do .oml até a equipe de modelagem incluir (P203).",
+   "pendencia": "P203"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN5.1",
+   "texto_antigo": "Estratégia estadual de CT&I",
+   "codigo_novo": "EN5.1",
+   "texto_novo": "Estratégia Estadual CT&I",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN5.3",
+   "texto_antigo": "Marco Legal de CT&I (Lei 10.973/2004, Decreto 9.283/2018, Lei 13.243/2016, LC 167/2019 – Inova Simples)",
+   "codigo_novo": "EN5.2",
+   "texto_novo": "Marco Legal Nacional de CT&I - Lei 10.973/2004, Lei 13.243/2016 etc.",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "As leis citadas são federais: é o marco legal nacional (EN5.2), não o estadual (EN5.3).",
+   "pendencia": "P202"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.?",
+   "texto_antigo": "Recursos federais de subvenção econômica – FNDCT/FINEP (R$ 3.008.000,00)",
+   "codigo_novo": "EN1.7",
+   "texto_novo": "Orçamento federal - FNDCT/Finep",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Código criado na ontologia em 21/12/2026 para o Tecnova; ainda falta no catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.?",
+   "texto_antigo": "Orçamento estadual – contrapartida estadual (R$ 1.066.666,66; ação 2047-1992 – Centelha)",
+   "codigo_novo": "EN1.1",
+   "texto_novo": "Orçamento estadual - FACEPE",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "A contrapartida estadual é executada pela FACEPE; ligada por aproximação.",
+   "pendencia": "P202"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.5",
+   "texto_antigo": "Contrapartida financeira dos proponentes (mínimo de 5% da subvenção)",
+   "codigo_novo": "EN1.5",
+   "texto_novo": "Contrapartida Financeira de instituições parceiras e proponentes",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.1",
+   "texto_antigo": "RH FACEPE",
+   "codigo_novo": "EN3.1",
+   "texto_novo": "RH FACEPE",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.2",
+   "texto_antigo": "RH SECTI",
+   "codigo_novo": "EN3.2",
+   "texto_novo": "RH SECTI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN3.7",
+   "texto_antigo": "Avaliadores externos e ad hoc",
+   "codigo_novo": "EN3.7",
+   "texto_novo": "Avaliadores externos e ad-hoc",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.1",
+   "texto_antigo": "Sistema AgilFAP",
+   "codigo_novo": "EN2.1",
+   "texto_novo": "Sistema AgilFAP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.?",
+   "texto_antigo": "Sistema Centelha (plataforma nacional de submissão e avaliação)",
+   "codigo_novo": "EN2.3",
+   "texto_novo": "Outros sistemas de informações (Sistema Centelha)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "O Sistema Centelha é um sistema de informação do programa: EN2.3, com o nome entre parênteses.",
+   "pendencia": "P202"
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN2.5",
+   "texto_antigo": "Documentos, propostas e projetos dos proponentes",
+   "codigo_novo": "EN2.5",
+   "texto_novo": "Documentos, propostas e projetos dos proponentes",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o ponto final."
+  },
+  {
+   "grupo": "Entradas (EN)",
+   "codigo_antigo": "EN1.?",
+   "texto_antigo": "Bolsas de Fomento Tecnológico e Extensão Inovadora – CNPq (até R$ 50.000,00 por projeto)",
+   "codigo_novo": "",
+   "texto_novo": "Bolsas de Fomento Tecnológico e Extensão Inovadora – CNPq (até R$ 50.000,00 por projeto)",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Orçamento federal do CNPq não tem código no catálogo: fica sem código e fora do .oml (P203).",
+   "pendencia": "P203"
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.GE",
+   "texto_antigo": "Estimular o empreendedorismo inovador e apoiar a geração de empresas de base tecnológica a partir da transformação de ideias inovadoras em negócios que incorporem novas tecnologias aos setores econômicos estratégicos de Pernambuco",
+   "codigo_novo": "OB.GE",
+   "texto_novo": "Estimular o empreendedorismo inovador e apoiar a geração de empresas de base tecnológica a partir da transformação de ideias inovadoras em negócios que incorporem novas tecnologias aos setores econômicos estratégicos de Pernambuco",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES1",
+   "texto_antigo": "Capacitar empreendedores para o desenvolvimento de produtos (bens e/ou serviços) ou processos inovadores",
+   "codigo_novo": "OB.ES1",
+   "texto_novo": "Capacitar empreendedores para o desenvolvimento de produtos (bens e/ou serviços) ou processos inovadores",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES2",
+   "texto_antigo": "Induzir a formalização de novas empresas de base tecnológica (startups) sediadas em Pernambuco",
+   "codigo_novo": "OB.ES2",
+   "texto_novo": "Induzir a formalização de novas empresas de base tecnológica (startups) sediadas em Pernambuco",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES3",
+   "texto_antigo": "Apoiar, por meio de subvenção econômica e bolsas, o desenvolvimento de produtos e processos inovadores aderentes aos setores econômicos estratégicos do Estado",
+   "codigo_novo": "OB.ES3",
+   "texto_novo": "Apoiar, por meio de subvenção econômica e bolsas, o desenvolvimento de produtos e processos inovadores aderentes aos setores econômicos estratégicos do Estado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES4",
+   "texto_antigo": "Promover a sobrevivência e a consolidação das empresas apoiadas",
+   "codigo_novo": "OB.ES4",
+   "texto_novo": "Promover a sobrevivência e a consolidação das empresas apoiadas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES5",
+   "texto_antigo": "Estimular o desenvolvimento de soluções com impacto socioambiental positivo",
+   "codigo_novo": "OB.ES5",
+   "texto_novo": "Estimular o desenvolvimento de soluções com impacto socioambiental positivo",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES6",
+   "texto_antigo": "Estimular a proteção da propriedade intelectual gerada pelas empresas apoiadas",
+   "codigo_novo": "OB.ES6",
+   "texto_novo": "Estimular a proteção da propriedade intelectual gerada pelas empresas apoiadas",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código, como no catálogo; sai o ponto e vírgula."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI?",
+   "texto_antigo": "Pessoas físicas empreendedoras (proponentes e equipes executoras) residentes em Pernambuco",
+   "codigo_novo": "PU3.6",
+   "texto_novo": "Empreendedores inovadores",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Pessoas físicas empreendedoras: PU3.6 Empreendedores inovadores.",
+   "pendencia": "P202"
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI3.5",
+   "texto_antigo": "Empresas de base tecnológica e startups (ME/EPP com até 12 meses de constituição)",
+   "codigo_novo": "PU3.5",
+   "texto_novo": "Empresas privadas - de base tecnológica e startups",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Sem o DI no código, como nos canvas homologados; descrição abreviada."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN4.1",
+   "texto_antigo": "Cidadão e sociedade em geral",
+   "codigo_novo": "PU5.1",
+   "texto_novo": "Cidadão e sociedade em geral",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "O código era PU4.1 (Parques Tecnológicos); o texto é o do PU5.1."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN4.9",
+   "texto_antigo": "Ambientes promotores de inovação em geral (incubadoras na pré-incubação)",
+   "codigo_novo": "PU4.9",
+   "texto_novo": "Ambientes promotores de inovação em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Sem o IN no código; descrição abreviada."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.IN3.2",
+   "texto_antigo": "Empresas privadas em geral dos setores econômicos estratégicos do Estado",
+   "codigo_novo": "PU3.2",
+   "texto_novo": "Empresas privadas em geral",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "Sem o IN no código; descrição abreviada."
+  },
+  {
+   "grupo": "Público-alvo (PU)",
+   "codigo_antigo": "PU.DI?",
+   "texto_antigo": "Bolsistas CNPq (modalidades DTI, EV e SET)",
+   "codigo_novo": "",
+   "texto_novo": "Bolsistas CNPq (modalidades DTI, EV e SET)",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Bolsistas CNPq não têm código no catálogo: fica sem código e fora do .oml (P203).",
+   "pendencia": "P203"
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC1",
+   "texto_antigo": "Gestão do ciclo de vida do Edital (elaboração, divulgação, julgamento em duas fases – Ideias Inovadoras e Projetos de Fomento –, resultado e contratação)",
+   "codigo_novo": "AC1",
+   "texto_novo": "Gestão do ciclo de vida do Edital (elaboração, divulgação, julgamento em duas fases – Ideias Inovadoras e Projetos de Fomento –, resultado e contratação)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC2",
+   "texto_antigo": "Acompanhamento técnico e financeiro (relatórios, visitas técnicas e prestação de contas)",
+   "codigo_novo": "AC2",
+   "texto_novo": "Acompanhamento técnico e financeiro (relatórios, visitas técnicas e prestação de contas)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC3",
+   "texto_antigo": "Manutenção evolutiva e corretiva do AgilFAP",
+   "codigo_novo": "AC3",
+   "texto_novo": "Manutenção evolutiva e corretiva do AgilFAP",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC4",
+   "texto_antigo": "Monitoramento dos indicadores de desempenho e impacto (pesquisas com as empresas por até 5 anos após o Programa)",
+   "codigo_novo": "AC4",
+   "texto_novo": "Monitoramento dos indicadores de desempenho e impacto (pesquisas com as empresas por até 5 anos após o Programa)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC5",
+   "texto_antigo": "Avaliação do Programa",
+   "codigo_novo": "AC5",
+   "texto_novo": "Avaliação do Programa",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC6",
+   "texto_antigo": "Capacitação dos proponentes (Fases 1 e 2) e das empresas contratadas",
+   "codigo_novo": "AC6",
+   "texto_novo": "Capacitação dos proponentes (Fases 1 e 2) e das empresas contratadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica. Não há atividade de mesmo sentido na ontologia: fica fora do .oml até a equipe de modelagem criar a instância.",
+   "pendencia": "P205"
+  },
+  {
+   "grupo": "Atividades-chave (AC)",
+   "codigo_antigo": "AC7",
+   "texto_antigo": "Gestão da concessão das bolsas CNPq (Acordo de Cooperação FACEPE–CNPq)",
+   "codigo_novo": "AC7",
+   "texto_novo": "Gestão da concessão das bolsas CNPq (Acordo de Cooperação FACEPE–CNPq)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai a pontuação do fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE4.OP1",
+   "texto_antigo": "Maior reconhecimento da importância das atividades de CT&I para a sociedade",
+   "codigo_novo": "FE.OP9",
+   "texto_novo": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código da numeração anterior passa ao da tabela final (27/11/2026).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE2.OP2",
+   "texto_antigo": "Aprimoramento do arcabouço legal de inovação (Marco Legal de CT&I, Inova Simples)",
+   "codigo_novo": "FE.OP3",
+   "texto_novo": "Aprimoramento do arcabouço legal de CT&I",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código da numeração anterior passa ao da tabela final (27/11/2026).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE5.OP3",
+   "texto_antigo": "Crescimento do nº de startups e ambientes de inovação no Estado",
+   "codigo_novo": "FE.OP14",
+   "texto_novo": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código da numeração anterior passa ao da tabela final (27/11/2026).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE?.OP4",
+   "texto_antigo": "Articulação nacional do Programa Centelha (MCTI, FINEP, CNPq, CONFAP) e sua rede de parceiros",
+   "codigo_novo": "FE.OP5",
+   "texto_novo": "Integração com políticas, estratégias e agendas nacionais e internacionais",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Articulação nacional do programa (MCTI, FINEP, CNPq, CONFAP): integração com agendas nacionais.",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE1.AM1",
+   "texto_antigo": "Indisponibilidade financeira dos recursos federais (FNDCT) ou da contrapartida estadual",
+   "codigo_novo": "FE.AM1",
+   "texto_novo": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código da numeração anterior passa ao da tabela final (27/11/2026).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE5.AM2",
+   "texto_antigo": "Alta taxa de mortalidade de empresas nascentes de base tecnológica",
+   "codigo_novo": "FE.AM30",
+   "texto_novo": "Alta taxa de mortalidade de startups e empresas nascentes de base tecnológica",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Código da numeração anterior passa ao da tabela final (27/11/2026).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE5.AM3",
+   "texto_antigo": "Desistência ou não formalização da empresa pelos proponentes aprovados no prazo de contratação",
+   "codigo_novo": "FE.AM12",
+   "texto_novo": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Desistência ou não formalização pelos aprovados e restrições de regularidade fiscal: descumprimento de regras pelos beneficiários (as duas linhas ficaram numa).",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE2.AM4",
+   "texto_antigo": "Restrições de regularidade fiscal e jurídica que impedem a contratação ou a liberação de parcelas",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Mesmo fator da linha anterior (FE.AM12): restrição de regularidade fiscal é descumprimento de regra pelo beneficiário.",
+   "pendencia": "P204"
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA1",
+   "texto_antigo": "Edital gerenciado com sucesso (até 200 ideias classificadas na Fase 1, até 100 projetos na Fase 2 e até 47 projetos contratados)",
+   "codigo_novo": "SA1",
+   "texto_novo": "Edital gerenciado com sucesso (até 200 ideias classificadas na Fase 1, até 100 projetos na Fase 2 e até 47 projetos contratados)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA2",
+   "texto_antigo": "Subvenções econômicas e bolsas CNPq implementadas e pagas de acordo com o planejamento",
+   "codigo_novo": "SA2",
+   "texto_novo": "Subvenções econômicas e bolsas CNPq implementadas e pagas de acordo com o planejamento",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA3",
+   "texto_antigo": "Relatórios parciais e final de acompanhamento",
+   "codigo_novo": "SA3",
+   "texto_novo": "Relatórios parciais e final de acompanhamento",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA4",
+   "texto_antigo": "AgilFAP em operação plena",
+   "codigo_novo": "SA4",
+   "texto_novo": "AgilFAP em operação plena",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA5",
+   "texto_antigo": "Infográfico atualizado de indicadores de desempenho e impacto",
+   "codigo_novo": "SA5",
+   "texto_novo": "Infográfico atualizado de indicadores de desempenho e impacto",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA6",
+   "texto_antigo": "Plano de avaliação do Programa executado",
+   "codigo_novo": "SA6",
+   "texto_novo": "Plano de avaliação do Programa executado",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica."
+  },
+  {
+   "grupo": "Saídas (SA)",
+   "codigo_antigo": "SA7",
+   "texto_antigo": "Capacitações realizadas para proponentes e empresas contratadas",
+   "codigo_novo": "SA7",
+   "texto_novo": "Capacitações realizadas para proponentes e empresas contratadas",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação no fim; o texto do squad fica. Não há saída de mesmo sentido na ontologia: fica fora do .oml até a equipe de modelagem criar a instância.",
+   "pendencia": "P205"
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "",
+   "texto_antigo": "CURTO PRAZO [até metade do projeto (até 6 meses)] (CP):",
+   "codigo_novo": "",
+   "texto_novo": "CURTO PRAZO (CP) [até metade do projeto (até 6 meses)]:",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sigla do prazo antes do intervalo, como nos canvas homologados."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "",
+   "texto_antigo": "MÉDIO PRAZO [até 6 meses a após da conclusão do projeto (de 6 a 18 meses)] (MP):",
+   "codigo_novo": "",
+   "texto_novo": "MÉDIO PRAZO (MP) [até 6 meses a partir da conclusão do projeto (de 6 a 18 meses)]:",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sigla antes do intervalo e digitação («a após da» passa a «a partir da»)."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "",
+   "texto_antigo": "LONGO PRAZO [após 6 meses a partir da conclusão do projeto (após 18 meses)] (LP):",
+   "codigo_novo": "",
+   "texto_novo": "LONGO PRAZO (LP) [após 6 meses a partir da conclusão do projeto (após 18 meses)]:",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sigla do prazo antes do intervalo, como nos canvas homologados."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP1",
+   "texto_antigo": "Indução de novos empreendedores capacitados e de ideias inovadoras submetidas em Pernambuco [OB.ES1]",
+   "codigo_novo": "RE.CP1",
+   "texto_novo": "Indução de novos empreendedores capacitados e de ideias inovadoras submetidas em Pernambuco [OB.ES1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP2",
+   "texto_antigo": "Indução da formalização de novas empresas de base tecnológica no Estado a partir das ideias aprovadas [OB.ES2]",
+   "codigo_novo": "RE.CP2",
+   "texto_novo": "Indução da formalização de novas empresas de base tecnológica no Estado a partir das ideias aprovadas [OB.ES2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.CP3",
+   "texto_antigo": "Indução de propostas com potencial de impacto socioambiental positivo gerado pelas soluções apoiadas [OB.ES5]",
+   "codigo_novo": "RE.CP3",
+   "texto_novo": "Indução de propostas com potencial de impacto socioambiental positivo gerado pelas soluções apoiadas [OB.ES5]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP1",
+   "texto_antigo": "Desenvolvimento e introdução no mercado de produtos e processos inovadores pelas empresas apoiadas [OB.ES3]",
+   "codigo_novo": "RE.MP1",
+   "texto_novo": "Desenvolvimento e introdução no mercado de produtos e processos inovadores pelas empresas apoiadas [OB.ES3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.MP2",
+   "texto_antigo": "Indução de pedidos de PI e de software registrados pelas empresas apoiadas [OB.ES6]",
+   "codigo_novo": "RE.MP2",
+   "texto_novo": "Indução de pedidos de PI e de software registrados pelas empresas apoiadas [OB.ES6]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP1",
+   "texto_antigo": "Indução da sobrevivência das empresas apoiadas [OB.ES4]",
+   "codigo_novo": "RE.LP1",
+   "texto_novo": "Indução da sobrevivência das empresas apoiadas [OB.ES4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  },
+  {
+   "grupo": "Resultados (RE)",
+   "codigo_antigo": "RE.LP2",
+   "texto_antigo": "Ampliação do nº de empregos e do faturamento das empresas apoiadas [OB.ES4]",
+   "codigo_novo": "RE.LP2",
+   "texto_novo": "Ampliação do nº de empregos e do faturamento das empresas apoiadas [OB.ES4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código e sem pontuação antes do colchete."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 177 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 9, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O canvas v1.0 foi montado a partir do edital e ainda não seguia o catálogo. Recebeu os códigos do catálogo (07/07/2026) e da tabela final de fatores externos (27/11/2026), com a descrição abreviada, no formato dos canvas homologados do Squad 2.",
+  "O título ganhou o PR33, número provisório (P201).",
+  "Ligações por aproximação, a confirmar com o squad (P202): SECTI (PC1.1), marco legal nacional (EN5.2), contrapartida estadual (EN1.1), Sistema Centelha (EN2.3) e pessoas físicas empreendedoras (PU3.6).",
+  "Ficam sem código, para a equipe de modelagem incluir no catálogo (P203): CONFAP, Fundação CERTI, as bolsas do CNPq (entrada) e os bolsistas do CNPq (público).",
+  "Os fatores externos estavam na numeração anterior à tabela final e foram ligados pelo sentido (P204); as duas ameaças sobre descumprimento pelos beneficiários viraram uma linha.",
+  "Atividades, saídas, objetivos e resultados mantêm o texto do squad; mudaram a pontuação e a ordem da sigla nos prazos. A capacitação (AC6 e SA7) não tem instância na ontologia (P205)."
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "pr": "PR7",
+ "nome": "Programa Desafios.gov",
+ "nome_doc": "Desafios.gov",
+ "nome_programa": "Desafios.gov",
+ "pasta": "DesafiosGov",
+ "categoria": "programasEmpreendedorismoInovacao",
+ "descricao": "Foi criado com o objetivo de apoiar micro e pequenas empresas (especialmente startups) a desenvolverem soluções inovadoras para desafios da gestão pública do estado de Pernambuco",
+ "fonte_canvas": "documentos/squad2/Desafios.gov/PR7 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx, lido com as alterações controladas aceitas (o canvas do squad foi padronizado pela equipe de modelagem).",
+ "fonte_plano": "documentos/squad2/Desafios.gov/Plano de Avaliação Desafios Gov v4.0 homologado e padronizado [revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "v20261205 homologado e padronizado",
+ "parceiros": [
+  {
+   "code": "PC2.2",
+   "local": "PC2.2",
+   "doc": "Fundo Inovar-PE"
+  },
+  {
+   "code": "PC2.3",
+   "local": "PC2.3",
+   "doc": "AGE"
+  },
+  {
+   "code": "PC1.10",
+   "local": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual"
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PC5.9",
+   "local": "PC5.9",
+   "doc": "Ambientes Promotores de Inovação em geral"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP3",
+   "local": "FE.OP3",
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.OP14",
+   "local": "FE.OP14",
+   "doc": "Crescimento do ecossistema de startups, empresas de base tecnológica e ambientes de inovação no estado"
+  },
+  {
+   "code": "FE.AM2",
+   "local": "FE.AM2",
+   "doc": "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE"
+  },
+  {
+   "code": "FE.AM8",
+   "local": "FE.AM8",
+   "doc": "Desconhecimento das diretrizes e normas do Marco Legal de CT&I relacionadas às compras públicas de inovação"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN5.1",
+   "local": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "code": "EN1.4",
+   "local": "EN1.4",
+   "doc": "Orçamento Estadual - Fundo Inovar-PE"
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceiras e proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "local": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI"
+  },
+  {
+   "code": "EN3.5",
+   "local": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "local": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida do Edital (elaboração, divulgação, julgamento, resultado e contratação)"
+  },
+  {
+   "code": "AC3",
+   "local": "AC2",
+   "doc": "Acompanhamento técnico e financeiro"
+  },
+  {
+   "code": "AC4",
+   "local": "AC3",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "code": "AC6",
+   "local": "AC4",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC5",
+   "doc": "Avaliação do Programa"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "Edital gerenciado com sucesso"
+  },
+  {
+   "code": "SA2",
+   "local": "SA2",
+   "doc": "Subvenções implementadas e pagas de acordo com o planejamento"
+  },
+  {
+   "code": "SA3",
+   "local": "SA3",
+   "doc": "Relatórios parciais e final de acompanhamento"
+  },
+  {
+   "code": "SA4",
+   "local": "SA4",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "code": "SA6",
+   "local": "SA5",
+   "doc": "Infográfico atualizado de indicadores de desempenho e impacto"
+  },
+  {
+   "code": "SA7",
+   "local": "SA6",
+   "doc": "Plano de avaliação do Programa executado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU2.2",
+   "tipo": "direto",
+   "local": "PU2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU3.5",
+   "tipo": "direto",
+   "local": "PU3.5",
+   "doc": "Empresas privadas - de base tecnológica e startups"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU5.1",
+   "doc": "Cidadão e sociedade em geral"
+  },
+  {
+   "code": "PU4.9",
+   "tipo": "indireto",
+   "local": "PU4.9",
+   "doc": "Ambientes promotores de inovação em geral"
+  }
+ ],
+ "og": "Apoiar MPEs pernambucanas em projetos de desenvolvimento e implantação de produtos, serviços e/ou processos inovadores que contemplem desafios de órgãos públicos do Estado de Pernambuco",
+ "oe": {
+  "OB.ES1": "Incentivar o desenvolvimento de projetos de PD&I aplicados a desafios de órgãos públicos do Estado de Pernambuco em parceria com empresas pernambucanas de base tecnológica",
+  "OB.ES2": "Promover a consolidação de empresas pernambucanas de base tecnológica especializadas em soluções de aprimoramento dos serviços públicos (govtechs), inclusive no interior do Estado",
+  "OB.ES3": "Impulsionar a formação de parcerias entre o setor público e o setor privado",
+  "OB.ES4": "Estimular a transferência tecnológica e de conhecimentos, inclusive para o setor público",
+  "OB.ES5": "Estimular oportunidades relacionadas ao Marco Legal de CT&I e às compras públicas de soluções inovadoras"
+ },
+ "janelas": {
+  "curto": "(até metade do projeto (até 6 meses))",
+  "médio": "(de 6 a 18 meses)",
+  "longo": "(após 18 meses)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1",
+    "OB.ES3"
+   ],
+   "nome": "Indução do nº de projetos de PD&I ativos que envolvam órgãos públicos da esfera estadual em parceria com empresas pernambucanas de base tecnológica"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2",
+    "OB.ES4",
+    "OB.ES5"
+   ],
+   "nome": "Absorção de soluções inovadoras por órgãos públicos do Estado de Pernambuco"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2",
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do nº de contratações por órgãos públicos do Estado de Pernambuco"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Ampliação do nº de empregos, do portfólio, do faturamento obtido, das PIs e software registrados por empresas pernambucanas de base tecnológica especializadas em soluções de aprimoramento dos serviços públicos, inclusive no interior"
+  }
+ ],
+ "plano": {
+  "versao": "v4.0 homologado e padronizado",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual foi a taxa de crescimento dos projetos de PD&I apoiados pelo programa que envolveram órgãos públicos estaduais até seis meses após o início da execução do projeto?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1"
+    ],
+    "es": "Espera-se identificar a efetiva contribuição do programa sobre o volume de projetos de PD&I cujas Secretarias e órgãos vinculados se envolvem. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O indicador é limitado à quantidade de projetos e não leva em consideração o montante de recursos envolvidos, cuja mensuração é ainda mais complexa."
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual foi a taxa de absorção das soluções desenvolvidas pelos projetos apoiados entre seis e dezoito meses após a conclusão do projeto?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA2.ME1"
+    ],
+    "es": "Espera-se identificar o quanto os projetos apoiados se converteram em soluções absorvidas pelo Estado. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "As informações são autodeclaratórias, o que demanda a validação por parte do órgão estadual que absorveu a solução."
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual foi o número de pedidos de propriedade intelectual decorrentes dos projetos apoiados após dezoito meses da conclusão do projeto?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Espera-se identificar o quanto os projetos apoiados se converteram em pedidos de propriedade intelectual junto ao INPI. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "O depósito de pedidos de PI pode ocorrer após a conclusão formal do projeto, o que pode levar à subestimação dos resultados diretamente atribuíveis ao programa no período de avaliação."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "O programa induziu a contratação de soluções pelo Estado junto às empresas apoiadas após dezoito meses da conclusão do projeto?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA4.ME1",
+     "PA4.ME2"
+    ],
+    "es": "Espera-se identificar o quanto os projetos apoiados se converteram em contratos firmados entre Estado e respectivas empresas. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "A celebração de contratos públicos pode ocorrer após longos trâmites administrativos e jurídicos, frequentemente ultrapassando o período de avaliação, o que pode subestimar os efeitos do programa."
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual foi a evolução do número de empregos, do faturamento e da carteira ofertada pelas empresas apoiadas no programa após dezoito meses da conclusão do projeto?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3"
+    ],
+    "es": "Espera-se identificar o quanto a participação no programa induziu o nº de empregos, o faturamento e a diversificação da carteira de produtos e serviços ofertada pelas empresas apoiadas.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "A pergunta de avaliação e suas métricas se restringem a informações sobre as govtechs apoiadas, mas a análise para o setor como um todo (govtechs no Estado) seria mais relevante, embora mais complexa."
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Taxa de Novos Projetos",
+    "descricao": "Nº de novos projetos apoiados pelo programa sobre o nº de projetos de PD&I vigentes com participação de Secretarias e órgãos vinculados.",
+    "fontes": [
+     "FI2.1",
+     "FI2.3",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Taxa de Absorção",
+    "descricao": "Nº de soluções absorvidas pelo Estado sobre o nº de projetos apoiados pelo programa.",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Qtde de PIs",
+    "descricao": "Nº de patentes depositadas e programas registrados a partir do apoio aos projetos.",
+    "fontes": [
+     "FI2.1",
+     "FI4.2"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Qtde de Contratos",
+    "descricao": "Nº de contratos firmados entre Estado e empresas apoiadas pelo programa.",
+    "fontes": [
+     "FI2.3"
+    ],
+    "pend": [
+     {
+      "id": "P208",
+      "texto": "as duas métricas da PA4 repetiam o mesmo par de fontes; ficou a do rótulo (FI2.3)."
+     }
+    ]
+   },
+   {
+    "code": "PA4.ME2",
+    "nome": "Valor Contratado",
+    "descricao": "Volume de recursos envolvidos em contratos firmados entre Estado e empresas apoiadas pelo programa.",
+    "fontes": [
+     "FI2.4"
+    ],
+    "pend": [
+     {
+      "id": "P208",
+      "texto": "as duas métricas da PA4 repetiam o mesmo par de fontes; ficou a do rótulo (FI2.4)."
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Taxa Crescim. Emprego",
+    "descricao": "Nº de empregados das empresas apoiadas, no ano atual, sobre o observado no ano anterior.",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa Crescim. Faturamento",
+    "descricao": "Faturamento anual das empresas apoiadas, no ano atual, sobre o observado no ano anterior.",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ],
+    "pend": [
+     {
+      "id": "P208",
+      "texto": "a RAIS/CAGED (FI2.2) não registra faturamento."
+     }
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa Crescim. Carteira",
+    "descricao": "Nº de produtos e serviços ofertados na carteira das empresas apoiadas, no ano atual, sobre o observado no ano anterior.",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ],
+    "pend": [
+     {
+      "id": "P208",
+      "texto": "a RAIS/CAGED (FI2.2) não registra a carteira de produtos e serviços."
+     }
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "Desafios.gov",
+  "nota": "Refeito: PR7, a partir do canvas de 05/12/2026 e do plano v4.0, padronizados pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"); substituem o canvas e o plano antigos do repositório. O canvas já seguia o catálogo; mudou só um colchete de resultado que estava dentro de um objetivo. O plano entrou com 5 perguntas e 8 métricas; o cabeçalho trazia o PR2, corrigido para o PR7. 1 pendência (nenhuma impede)."
+ },
+ "pendencias": [
+  {
+   "id": "P208",
+   "programas": [
+    "DesafiosGov"
+   ],
+   "doc": "Plano",
+   "onde": "Fontes da PA4 e da PA5",
+   "problema": "Na PA4, as duas métricas repetiam o mesmo par de fontes, cada linha com o rótulo de uma métrica: a padronização seguiu os rótulos (PA4.ME1 com o FI2.3, PA4.ME2 com o FI2.4) e tirou as linhas repetidas. Na PA5, a RAIS/CAGED (FI2.2) é fonte do faturamento (PA5.ME2) e da carteira de produtos e serviços (PA5.ME3), que ela não registra.",
+   "acao": "Confirmar as fontes da PA4 e rever as da PA5.ME2 e da PA5.ME3.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

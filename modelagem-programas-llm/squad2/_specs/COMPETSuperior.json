@@ -1,0 +1,604 @@
+{
+ "pr": "PR15",
+ "nome": "COMPET Superior",
+ "nome_doc": "COMPET Superior",
+ "nome_programa": "COMPET Superior",
+ "pasta": "COMPETSuperior",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "COMPET Superior: apoia jornadas formativas de extensão tecnológica que formam recursos humanos qualificados em nível de graduação, por meio de parcerias entre IES, empresas, cooperativas, órgãos de governo, associações e organizações do terceiro setor de Pernambuco",
+ "fonte_canvas": "documentos/squad2/COMPET Superior/PR15 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY.docx (já seguia o catálogo de códigos e a tabela final de fatores externos; a padronização não mudou nada).",
+ "fonte_plano": "documentos/squad2/COMPET Superior/v3 Plano de Avaliação do Compet Superior homologada e padronizada [revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "v20261205 homologado e padronizado",
+ "parceiros": [
+  {
+   "code": "PC3.3",
+   "local": "PC3.3",
+   "doc": "ICT / IES – Federais e Estaduais"
+  },
+  {
+   "code": "PC3.5",
+   "local": "PC3.5",
+   "doc": "ICT / IES – Privadas"
+  },
+  {
+   "code": "PC4.1",
+   "local": "PC4.1",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PC4.2",
+   "local": "PC4.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PC1.10",
+   "local": "PC1.10",
+   "doc": "Secretarias e órgãos do governo estadual"
+  },
+  {
+   "code": "PC4.6",
+   "local": "PC4.6",
+   "doc": "Cooperativas, associações e outras organizações afins"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP2",
+   "local": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
+   "code": "FE.OP3",
+   "local": "FE.OP3",
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM27",
+   "local": "FE.AM27",
+   "doc": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN5.1",
+   "local": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "code": "EN1.4",
+   "local": "EN1.4",
+   "doc": "Orçamento Estadual - Fundo Inovar-PE"
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceiras e proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "local": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI"
+  },
+  {
+   "code": "EN3.5",
+   "local": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "local": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida do Edital (elaboração, divulgação, julgamento, resultado e contratação)"
+  },
+  {
+   "code": "AC3",
+   "local": "AC2",
+   "doc": "Acompanhamento técnico e financeiro"
+  },
+  {
+   "code": "AC4",
+   "local": "AC3",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "code": "AC6",
+   "local": "AC4",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC5",
+   "doc": "Avaliação do Programa"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "Edital gerenciado com sucesso"
+  },
+  {
+   "code": "SA2",
+   "local": "SA2",
+   "doc": "Bolsas implementadas e pagas de acordo com o planejamento"
+  },
+  {
+   "code": "SA3",
+   "local": "SA3",
+   "doc": "Relatórios parciais e final de acompanhamento"
+  },
+  {
+   "code": "SA4",
+   "local": "SA4",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "code": "SA6",
+   "local": "SA5",
+   "doc": "Infográfico atualizado de indicadores de desempenho e impacto"
+  },
+  {
+   "code": "SA7",
+   "local": "SA6",
+   "doc": "Plano de avaliação do Programa executado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.10",
+   "tipo": "direto",
+   "local": "PU1.10",
+   "doc": "Estudantes de graduação"
+  },
+  {
+   "code": "PU1.5",
+   "tipo": "direto",
+   "local": "PU1.5",
+   "doc": "Professores de graduação"
+  },
+  {
+   "code": "PU2.5",
+   "tipo": "direto",
+   "local": "PU2.5",
+   "doc": "Instituições de Ensino e Pesquisa Públicas ou Privadas do Estado de Pernambuco"
+  },
+  {
+   "code": "PU3.1",
+   "tipo": "direto",
+   "local": "PU3.1",
+   "doc": "Empresas públicas em geral"
+  },
+  {
+   "code": "PU3.2",
+   "tipo": "direto",
+   "local": "PU3.2",
+   "doc": "Empresas privadas em geral"
+  },
+  {
+   "code": "PU2.2",
+   "tipo": "direto",
+   "local": "PU2.2",
+   "doc": "Órgãos do governo estadual"
+  },
+  {
+   "code": "PU3.7",
+   "tipo": "direto",
+   "local": "PU3.7",
+   "doc": "Cooperativas e associações e outras organizações afins"
+  },
+  {
+   "code": "PU5.2",
+   "tipo": "direto",
+   "local": "PU5.2",
+   "doc": "Terceiro Setor (ONGs, OSCIP, OS)"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU5.1",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Apoiar jornadas formativas por extensão tecnológica que contribuam para a formação de recursos humanos qualificados em nível de graduação, mediante parcerias entre IES, empresas, cooperativas, órgãos de governo, associações ou demais organizações do terceiro setor, no Estado de Pernambuco",
+ "oe": {
+  "OB.ES1": "Promover a formação de recursos humanos por extensão tecnológica, com enfoque em desafios aderentes à estrutura social e às cadeias produtivas do Estado, inclusive no interior",
+  "OB.ES2": "Incentivar a empregabilidade de recursos humanos qualificados",
+  "OB.ES3": "Impulsionar a formação de parcerias entre IES e demais agentes do ecossistema de inovação",
+  "OB.ES4": "Estimular o desenvolvimento de projetos extensionistas em IES",
+  "OB.ES5": "Preparar os recursos humanos beneficiados para progredir na trilha dos programas de empreendedorismo inovador do estado"
+ },
+ "janelas": {
+  "curto": "(até o final do projeto)",
+  "médio": "(até 1 ano após a conclusão do projeto)",
+  "longo": "(após 1 ano da conclusão do projeto)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação do nº de participantes certificados em cursos de curta duração com enfoque em desafios tecnológicos (primeira fase do Programa)"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação do nº de participantes certificados em jornadas de extensão tecnológica (segunda fase do Programa)"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Empregabilidade ou vínculo formal (ex. estágio) dos participantes em empresas integrantes dos projetos apoiados ou em outras empresas aderentes às temáticas dos projetos"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Absorção de novas soluções pelas empresas integrantes dos projetos apoiados"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3",
+    "OB.ES4"
+   ],
+   "nome": "Ampliação do nº de parcerias formalizadas entre IES e demais agentes do ecossistema de inovação, inclusive em projetos extensionistas"
+  },
+  {
+   "code": "RE.LP3",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES5"
+   ],
+   "nome": "Ampliação do número de propostas aprovadas pelo beneficiados pelo programa na trilha das iniciativas de empreendedorismo inovador do estado"
+  }
+ ],
+ "plano": {
+  "versao": "v3 homologada e padronizada",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Qual foi a evolução do número de participantes certificados na primeira etapa da jornada de extensão tecnológica até a conclusão do projeto?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Avaliar a capacidade do programa de ampliar o acesso à formação inicial em desafios tecnológicos Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Alto",
+    "li": [
+     "A certificação não garante aquisição efetiva de competências."
+    ],
+    "pend": [
+     {
+      "id": "P212",
+      "texto": "custo recalculado pelo Quadro 10 (era Alto)."
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual foi a evolução do número de participantes certificados na segunda etapa da jornada de extensão tecnológica até a conclusão do projeto?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA2.ME1",
+     "PA2.ME2"
+    ],
+    "es": "Avaliar a efetividade da segunda fase formativa Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Alto",
+    "li": [
+     "A certificação não garante aquisição efetiva de competências."
+    ],
+    "pend": [
+     {
+      "id": "P212",
+      "texto": "custo recalculado pelo Quadro 10 (era Alto)."
+     }
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual foi a taxa de empregabilidade ou inserção em vínculos formais dos participantes até um ano após a conclusão do programa?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Avaliar a inserção profissional decorrente da participação no programa. Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Alto",
+    "li": [
+     "Fatores econômicos externos influenciam a empregabilidade."
+    ],
+    "pend": [
+     {
+      "id": "P212",
+      "texto": "custo recalculado pelo Quadro 10 (era Alto)."
+     }
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual foi a taxa de absorção das soluções desenvolvidas pelos participantes nas organizações parceiras até um ano após a conclusão do projeto?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA4.ME1"
+    ],
+    "es": "Avaliar a aplicação prática dos resultados do programa Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Pode haver viés de autodeclaração"
+    ],
+    "pend": [
+     {
+      "id": "P211",
+      "texto": "a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão»."
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual foi a evolução das parcerias formalizadas entre IES e agentes do ecossistema de inovação até um ano após a conclusão do projeto?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA5.ME1",
+     "PA5.ME2",
+     "PA5.ME3"
+    ],
+    "es": "Avaliar fortalecimento da interação universidade e os agentes do ecossistema de inovação Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Nem toda parceria formal gera cooperação efetiva."
+    ],
+    "pend": [
+     {
+      "id": "P211",
+      "texto": "a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão»."
+     }
+    ]
+   },
+   {
+    "code": "PA6",
+    "nome": "Qual foi a taxa de progressão dos beneficiários para as iniciativas da trilha estadual de empreendedorismo inovador até um ano após a conclusão do programa?",
+    "re": [
+     "RE.LP3"
+    ],
+    "metricas": [
+     "PA6.ME1",
+     "PA6.ME2"
+    ],
+    "es": "Avaliar a capacidade do programa de preparar participantes para avançar na esteira estadual de empreendedorismo inovador por meio da análise longitudinal da trajetória dos participantes.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Médio",
+    "risco": "Baixo",
+    "li": [
+     "O sucesso na trilha depende também de características individuais e de fatores externos ao programa"
+    ],
+    "pend": [
+     {
+      "id": "P211",
+      "texto": "a pergunta fala em «até um ano após a conclusão»; o longo prazo do canvas é «após 1 ano da conclusão»."
+     },
+     {
+      "id": "P212",
+      "texto": "custo recalculado pelo Quadro 10 (era Baixo)."
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração)",
+    "descricao": "Número de Participantes Certificados na primeira etapa da jornada (curso de curta duração) (por edital, por agrupamento de atividade econômica, por RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Taxa de Certificação",
+    "descricao": "Taxa de Certificação (por edital, por agrupamento de atividade econômica, por RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Número de Participantes Certificados na segunda etapa da jornada",
+    "descricao": "Número de Participantes Certificados na segunda etapa da jornada (por edital, por agrupamento de atividade econômica, por RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA2.ME2",
+    "nome": "Taxa de Conclusão da segunda etapa da jornada",
+    "descricao": "Taxa de Conclusão da segunda etapa da jornada  (por edital, por área temática, por RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.8"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Taxa de Empregabilidade",
+    "descricao": "Taxa de Empregabilidade (por edital, por agrupamento de atividade econômica, por RDE)",
+    "fontes": [
+     "FI2.1",
+     "FI2.2"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Taxa de Absorção",
+    "descricao": "Taxa de Absorção (por edital, por agrupamento de atividade econômica, por RDE)",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Número de Parcerias Formalizadas",
+    "descricao": "Número de Parcerias Formalizadas (com e sem financiamento, por edital, por IES, por tipo de projeto [extensão])",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME2",
+    "nome": "Taxa de Continuidade das Parcerias",
+    "descricao": "Taxa de Continuidade das Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA5.ME3",
+    "nome": "Taxa de Novas Parcerias",
+    "descricao": "Taxa de Novas Parcerias (por tipo [com ou sem financiamento], por edital, por IES, por tipo de projeto [extensão])",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA6.ME1",
+    "nome": "Taxa de Progressão na Trilha",
+    "descricao": "Taxa de Progressão na Trilha (por edital, por agrupamento de atividade econômica, por IES, por programa de destino na trilha)",
+    "fontes": [
+     "FI2.1",
+     "FI2.6"
+    ]
+   },
+   {
+    "code": "PA6.ME2",
+    "nome": "Taxa de Aprovação em Editais",
+    "descricao": "Taxa de Aprovação em Editais (por edital, por agrupamento de atividade econômica, por IES, por edital de destino)",
+    "fontes": [
+     "FI2.1",
+     "FI2.6"
+    ]
+   }
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "COMPET Superior",
+  "nota": "Novo na ontologia: PR15, em programasFormacaoFixacaoTalentos, a partir do canvas de 05/12/2026, que já seguia o catálogo e não mudou, e do plano v3, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano usava o PR4 (que é o BFP), corrigido para o PR15. Entraram 6 perguntas e 11 métricas; o custo de 4 perguntas foi recalculado pelo Quadro 10 (P212). 2 pendências (nenhuma impede)."
+ },
+ "pendencias": [
+  {
+   "id": "P211",
+   "programas": [
+    "COMPETSuperior"
+   ],
+   "doc": "Plano",
+   "onde": "PA4 a PA6: horizonte",
+   "problema": "O longo prazo do canvas é «após 1 ano da conclusão do projeto»; as perguntas falam em «até um ano após a conclusão».",
+   "acao": "Alinhar o horizonte das perguntas com o dos resultados.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P212",
+   "programas": [
+    "COMPETSuperior"
+   ],
+   "doc": "Plano",
+   "onde": "Custo de execução da PA1, PA2, PA3 e PA6",
+   "problema": "O custo foi recalculado pela regra do Quadro 10, a partir das fontes: PA1 a PA3 de Alto para Médio e PA6 de Baixo para Médio (duas fontes secundárias em cada). A regra transcrita depois da classe acompanhou a mudança.",
+   "acao": "Confirmar o custo.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  }
+ ]
+}

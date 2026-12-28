@@ -1,0 +1,159 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/COMPETSuperior#> as COMPETSuperior {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasFormacaoFixacaoTalentos/COMPETSuperior/PA_COMPETSuperior#> as PA_COMPETSuperior
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad2/COMPET Superior/PR15 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY.docx (já seguia o catálogo de códigos e a tabela final de fatores externos; a padronização não mudou nada).
+	instance CanvasPR15 : canvas:canvas [
+		base:nome "Canvas do COMPET Superior"
+		base:id "C-PR15"
+		base:versao "v20261205 homologado e padronizado"
+		canvas:possuiParceiros parceirosAcademiaICTs:PC3.3, parceirosAcademiaICTs:PC3.5, parceirosEmpresas:PC4.1, parceirosEmpresas:PC4.2, parceirosGoverno:PC1.10, parceirosEmpresas:PC4.6
+		canvas:condicionadoPor fatoresExternos:FE.OP2, fatoresExternos:FE.OP3, fatoresExternos:FE.OP9, fatoresExternos:FE.AM1, fatoresExternos:FE.AM27
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.5, entradasDadosSistemasPlataformas:EN2.1
+		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
+		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.LP1, RE.LP2, RE.LP3
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5
+	]
+
+	instance PR15 : programa:programaCTI [
+		base:nome "COMPET Superior"
+		base:descricao "COMPET Superior: apoia jornadas formativas de extensão tecnológica que formam recursos humanos qualificados em nível de graduação, por meio de parcerias entre IES, empresas, cooperativas, órgãos de governo, associações e organizações do terceiro setor de Pernambuco"
+		base:id "PR15"
+		programa:temCanvas CanvasPR15
+		programa:temPlanoAvaliacao PA_COMPETSuperior:PAV1
+	]
+
+	// Relações COMPETSuperior --> Público-alvo
+	relation instance PR15.direcionadoA.PU1.10 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosAcademiaICTs:PU1.10
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU1.5 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosAcademiaICTs:PU1.5
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU2.5 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosGovernoInstituicoesPublicas:PU2.5
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU3.1 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosEmpresasEmpreendedores:PU3.1
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU3.7 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosEmpresasEmpreendedores:PU3.7
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU5.2 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosSociedadeTerceiroSetor:PU5.2
+		base:tipo "direto"
+	]
+	relation instance PR15.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR15
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Apoiar jornadas formativas por extensão tecnológica que contribuam para a formação de recursos humanos qualificados em nível de graduação, mediante parcerias entre IES, empresas, cooperativas, órgãos de governo, associações ou demais organizações do terceiro setor, no Estado de Pernambuco"
+		base:id "OB.GE - COMPETSuperior"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a formação de recursos humanos por extensão tecnológica, com enfoque em desafios aderentes à estrutura social e às cadeias produtivas do Estado, inclusive no interior"
+		base:id "OB.ES1 - COMPETSuperior"
+		canvas:buscaAtingir RE.CP1, RE.CP2, RE.LP1
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar a empregabilidade de recursos humanos qualificados"
+		base:id "OB.ES2 - COMPETSuperior"
+		canvas:buscaAtingir RE.MP1
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Impulsionar a formação de parcerias entre IES e demais agentes do ecossistema de inovação"
+		base:id "OB.ES3 - COMPETSuperior"
+		canvas:buscaAtingir RE.LP2
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular o desenvolvimento de projetos extensionistas em IES"
+		base:id "OB.ES4 - COMPETSuperior"
+		canvas:buscaAtingir RE.LP2
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Preparar os recursos humanos beneficiados para progredir na trilha dos programas de empreendedorismo inovador do estado"
+		base:id "OB.ES5 - COMPETSuperior"
+		canvas:buscaAtingir RE.LP3
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (até o final do projeto)
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de participantes certificados em cursos de curta duração com enfoque em desafios tecnológicos (primeira fase do Programa)"
+		base:id "RE.CP1 - COMPETSuperior"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de participantes certificados em jornadas de extensão tecnológica (segunda fase do Programa)"
+		base:id "RE.CP2 - COMPETSuperior"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo (até 1 ano após a conclusão do projeto)
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Empregabilidade ou vínculo formal (ex. estágio) dos participantes em empresas integrantes dos projetos apoiados ou em outras empresas aderentes às temáticas dos projetos"
+		base:id "RE.MP1 - COMPETSuperior"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo (após 1 ano da conclusão do projeto)
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Absorção de novas soluções pelas empresas integrantes dos projetos apoiados"
+		base:id "RE.LP1 - COMPETSuperior"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de parcerias formalizadas entre IES e demais agentes do ecossistema de inovação, inclusive em projetos extensionistas"
+		base:id "RE.LP2 - COMPETSuperior"
+		canvas:prazo "longo"
+	]
+	instance RE.LP3 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do número de propostas aprovadas pelo beneficiados pelo programa na trilha das iniciativas de empreendedorismo inovador do estado"
+		base:id "RE.LP3 - COMPETSuperior"
+		canvas:prazo "longo"
+	]
+}

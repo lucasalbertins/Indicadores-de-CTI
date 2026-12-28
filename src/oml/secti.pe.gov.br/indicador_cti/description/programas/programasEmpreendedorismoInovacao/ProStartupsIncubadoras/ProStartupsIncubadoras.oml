@@ -1,0 +1,171 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/ProStartupsIncubadoras#> as ProStartupsIncubadoras {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/ProStartupsIncubadoras/PA_ProStartupsIncubadoras#> as PA_ProStartupsIncubadoras
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAcademiaICTs#> as parceirosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosEmpresas#> as parceirosEmpresas
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAcademiaICTs#> as publicosAcademiaICTs
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosGovernoInstituicoesPublicas#> as publicosGovernoInstituicoesPublicas
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad2/Pró-Startups Incubadoras/PR23 - CANVA_v20261213_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx, lido com as alterações controladas aceitas (o canvas do squad foi padronizado pela equipe de modelagem).
+	instance CanvasPR23 : canvas:canvas [
+		base:nome "Canvas do Pró-Startups Incubadoras"
+		base:id "C-PR23"
+		base:versao "v20261213 homologado e padronizado"
+		// PENDENTE (P198): (sem código) Anprotec: fica fora (ver a pendência).
+		canvas:possuiParceiros parceirosAmbientesInovacao:PC5.6, parceirosAmbientesInovacao:PC5.7, parceirosAgenciasFomento:PC2.3, parceirosAcademiaICTs:PC3.1, parceirosAcademiaICTs:PC3.10, parceirosEmpresas:PC4.7
+		canvas:condicionadoPor fatoresExternos:FE.OP3, fatoresExternos:FE.OP9, fatoresExternos:FE.OP14, fatoresExternos:FE.AM2
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasOrcamentoFinanciamento:EN1.4, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.5, entradasDadosSistemasPlataformas:EN2.1
+		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
+		canvas:produzResultados RE.CP1, RE.CP2, RE.MP1, RE.MP2, RE.LP1, RE.LP2, RE.LP3, RE.LP4
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5
+	]
+
+	instance PR23 : programa:programaCTI [
+		base:nome "Pró-Startups Incubadoras"
+		base:descricao "Pró-Startups Incubadoras: fomenta ambientes de incubação e aceleração de Pernambuco em jornadas de consolidação e fortalecimento de startups pernambucanas, com suporte estratégico e operacional, troca de conhecimentos e desenvolvimento de soluções inovadoras de impacto"
+		base:id "PR23"
+		programa:temCanvas CanvasPR23
+		programa:temPlanoAvaliacao PA_ProStartupsIncubadoras:PAV1
+	]
+
+	// Relações ProStartupsIncubadoras --> Público-alvo
+	relation instance PR23.direcionadoA.PU4.6 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosAmbientesInovacao:PU4.6
+		base:tipo "direto"
+	]
+	relation instance PR23.direcionadoA.PU4.7 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosAmbientesInovacao:PU4.7
+		base:tipo "direto"
+	]
+	relation instance PR23.direcionadoA.PU1.14 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosAcademiaICTs:PU1.14
+		base:tipo "direto"
+	]
+	relation instance PR23.direcionadoA.PU2.6 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosGovernoInstituicoesPublicas:PU2.6
+		base:tipo "direto"
+	]
+	relation instance PR23.direcionadoA.PU3.5 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosEmpresasEmpreendedores:PU3.5
+		base:tipo "direto"
+	]
+	relation instance PR23.direcionadoA.PU1.13 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosAcademiaICTs:PU1.13
+		base:tipo "indireto"
+	]
+	relation instance PR23.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+	relation instance PR23.direcionadoA.PU3.7 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosEmpresasEmpreendedores:PU3.7
+		base:tipo "indireto"
+	]
+	relation instance PR23.direcionadoA.PU2.2 : canvas:direcionadoA [
+		from CanvasPR23
+		to publicosGovernoInstituicoesPublicas:PU2.2
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Fomentar ambientes de incubação e aceleração de empresas de Pernambuco em jornadas de consolidação e fortalecimento de startups pernambucanas, com suporte estratégico e operacional, e viabilização da troca de conhecimentos e do desenvolvimento de soluções inovadoras de impacto"
+		base:id "OB.GE - ProStartupsIncubadoras"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Fortalecer os ambientes pernambucanos de incubação e aceleração de empresas, inclusive no interior do Estado"
+		base:id "OB.ES1 - ProStartupsIncubadoras"
+		canvas:buscaAtingir RE.CP1, RE.MP1, RE.MP2, RE.LP3, RE.LP4
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar o surgimento de novos ambientes de incubação de empresas em Pernambuco, inclusive no interior do Estado"
+		base:id "OB.ES2 - ProStartupsIncubadoras"
+		canvas:buscaAtingir RE.CP1
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Ampliar o engajamento de startups pernambucanas às atividades promovidas por ambientes de incubação e aceleração"
+		base:id "OB.ES3 - ProStartupsIncubadoras"
+		canvas:buscaAtingir RE.CP2, RE.MP2, RE.LP1, RE.LP2
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover o surgimento de novas spin-offs acadêmicos"
+		base:id "OB.ES4 - ProStartupsIncubadoras"
+		canvas:buscaAtingir RE.CP2, RE.LP1
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Incentivar o aperfeiçoamento dos modelos de gestão adotados nos ambientes pernambucanos de incubação e aceleração"
+		base:id "OB.ES5 - ProStartupsIncubadoras"
+		canvas:buscaAtingir RE.LP3, RE.LP4
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (até metade do projeto (até 6 meses))
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de ambientes pernambucanos de incubação e aceleração associados à Anprotec"
+		base:id "RE.CP1 - ProStartupsIncubadoras"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Indução da adesão de spin-offs acadêmicos e startups aos ambientes pernambucanos de incubação na qualidade de prospectadas, pré-incubadas ou incubadas"
+		base:id "RE.CP2 - ProStartupsIncubadoras"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo (até 6 meses a partir da conclusão do projeto (de 6 a 18 meses))
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Consolidação da rede de mentores pernambucanos vinculados aos ambientes de incubação e aceleração do Estado"
+		base:id "RE.MP1 - ProStartupsIncubadoras"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Indução de eventos promovidos pelos ambientes de inovação realizados em todo o Estado"
+		base:id "RE.MP2 - ProStartupsIncubadoras"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo (após 6 meses a partir da conclusão do projeto (após 18 meses))
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de startups formalizadas no Estado"
+		base:id "RE.LP1 - ProStartupsIncubadoras"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de startups graduadas, atuantes, e com faturamento após três anos de incubação"
+		base:id "RE.LP2 - ProStartupsIncubadoras"
+		canvas:prazo "longo"
+	]
+	instance RE.LP3 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de ambientes pernambucanos de incubação e aceleração certificados pela Anprotec"
+		base:id "RE.LP3 - ProStartupsIncubadoras"
+		canvas:prazo "longo"
+	]
+	instance RE.LP4 : canvas:ResultadoEsperado [
+		base:nome "Consolidação de formas de renda recorrente para sustentabilidade financeira complementar dos ambientes"
+		base:id "RE.LP4 - ProStartupsIncubadoras"
+		canvas:prazo "longo"
+	]
+}

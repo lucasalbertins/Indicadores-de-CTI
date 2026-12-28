@@ -1,0 +1,166 @@
+description <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Centelha/Centelha#> as Centelha {
+
+	extends <http://secti.pe.gov.br/indicador_cti/description/programas/programasEmpreendedorismoInovacao/Centelha/PA_Centelha#> as PA_Centelha
+	extends <http://secti.pe.gov.br/indicador_cti/description/atividadesChave#> as atividadeChave
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasCapitalHumano#> as entradasCapitalHumano
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasDadosSistemasPlataformas#> as entradasDadosSistemasPlataformas
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasInstrumentosLegaisNormativos#> as entradasInstrumentosLegaisNormativos
+	extends <http://secti.pe.gov.br/indicador_cti/description/entradas/entradasOrcamentoFinanciamento#> as entradasOrcamentoFinanciamento
+	extends <http://secti.pe.gov.br/indicador_cti/description/fatoresExternos/fatoresExternos#> as fatoresExternos
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAgenciasFomento#> as parceirosAgenciasFomento
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosAmbientesInovacao#> as parceirosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/parceirosChave/parceirosGoverno#> as parceirosGoverno
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosAmbientesInovacao#> as publicosAmbientesInovacao
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosEmpresasEmpreendedores#> as publicosEmpresasEmpreendedores
+	extends <http://secti.pe.gov.br/indicador_cti/description/publicosAlvo/publicosSociedadeTerceiroSetor#> as publicosSociedadeTerceiroSetor
+	extends <http://secti.pe.gov.br/indicador_cti/description/saidas#> as saida
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/base#> as base
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/DesignAvaliacao/canvas#> as canvas
+	uses <http://secti.pe.gov.br/indicador_cti/vocabulary/programa#> as programa
+
+	// Fonte: documentos/squad2/Centelha/Canvas Centelha 3 Pernambuco v1.0 - Claude [padronizado][revisão Claude].docx, lido com as alterações controladas aceitas (o canvas do squad foi padronizado pela equipe de modelagem).
+	instance CanvasPR33 : canvas:canvas [
+		base:nome "Canvas do Programa Centelha 3 Pernambuco"
+		base:id "C-PR33"
+		base:versao "v1.0"
+		// PENDENTE (P203): (sem código) CONFAP: fica fora (ver a pendência).
+		// PENDENTE (P203): (sem código) Fundação CERTI: fica fora (ver a pendência).
+		// RESSALVA (P202): PC1.1 estava como PC1.10 (Secretarias e órgãos do governo estadual), citando a SECTI: ligado ao PC1.1 (SECTI-PE).
+		canvas:possuiParceiros parceirosGoverno:PC1.12, parceirosAgenciasFomento:PC2.5, parceirosAgenciasFomento:PC2.7, parceirosGoverno:PC1.1, parceirosAgenciasFomento:PC2.3, parceirosAmbientesInovacao:PC5.9
+		// RESSALVA (P204): FE.OP9 era FE4.OP1, da numeração anterior à tabela final.
+		// RESSALVA (P204): FE.OP3 era FE2.OP2, da numeração anterior à tabela final.
+		// RESSALVA (P204): FE.OP14 era FE5.OP3, da numeração anterior à tabela final.
+		// RESSALVA (P204): FE.OP5 articulação nacional do programa, sem código completo no documento (FE?.OP4): ligada pelo sentido.
+		// RESSALVA (P204): FE.AM1 era FE1.AM1, da numeração anterior à tabela final.
+		// RESSALVA (P204): FE.AM30 era FE5.AM2, da numeração anterior à tabela final.
+		// RESSALVA (P204): FE.AM12 junta o FE5.AM3 (desistência ou não formalização) e o FE2.AM4 (regularidade fiscal) da numeração anterior.
+		canvas:condicionadoPor fatoresExternos:FE.OP9, fatoresExternos:FE.OP3, fatoresExternos:FE.OP14, fatoresExternos:FE.OP5, fatoresExternos:FE.AM1, fatoresExternos:FE.AM30, fatoresExternos:FE.AM12
+		// RESSALVA (P202): EN5.2 estava como EN5.3 (marco legal estadual), mas as leis citadas são federais: ligado ao EN5.2.
+		// RESSALVA (P202): EN1.1 contrapartida estadual, sem código no documento: ligada ao EN1.1 (Orçamento estadual - FACEPE), por aproximação.
+		// PENDENTE (P203): (sem código) Bolsas de Fomento Tecnológico e Extensão Inovadora do CNPq: fica fora (ver a pendência).
+		// RESSALVA (P202): EN2.3 Sistema Centelha, sem código no documento: ligado ao EN2.3 (Outros sistemas de informações).
+		canvas:recebeEntradas entradasInstrumentosLegaisNormativos:EN5.1, entradasInstrumentosLegaisNormativos:EN5.2, entradasOrcamentoFinanciamento:EN1.7, entradasOrcamentoFinanciamento:EN1.1, entradasOrcamentoFinanciamento:EN1.5, entradasCapitalHumano:EN3.1, entradasCapitalHumano:EN3.2, entradasCapitalHumano:EN3.7, entradasDadosSistemasPlataformas:EN2.1, entradasDadosSistemasPlataformas:EN2.3, entradasDadosSistemasPlataformas:EN2.5
+		// PENDENTE (P205): AC6 Capacitação dos proponentes (Fases 1 e 2) e das empresas contratadas: fica fora (ver a pendência).
+		canvas:executa atividadeChave:AC1, atividadeChave:AC3, atividadeChave:AC4, atividadeChave:AC6, atividadeChave:AC7, atividadeChave:AC2
+		// PENDENTE (P205): SA7 Capacitações realizadas para proponentes e empresas contratadas: fica fora (ver a pendência).
+		canvas:geraSaidas saida:SA1, saida:SA2, saida:SA3, saida:SA4, saida:SA6, saida:SA7
+		canvas:produzResultados RE.CP1, RE.CP2, RE.CP3, RE.MP1, RE.MP2, RE.LP1, RE.LP2
+		canvas:buscaAtingirGeral OB.GE
+		canvas:buscaAtingirEspecifico OB.ES1, OB.ES2, OB.ES3, OB.ES4, OB.ES5, OB.ES6
+	]
+
+	instance PR33 : programa:programaCTI [
+		base:nome "Centelha"
+		base:descricao "Centelha 3 Pernambuco: estimula o empreendedorismo inovador e apoia a geração de empresas de base tecnológica a partir da transformação de ideias inovadoras em negócios que incorporem novas tecnologias aos setores econômicos estratégicos de Pernambuco"
+		base:id "PR33"
+		programa:temCanvas CanvasPR33
+		programa:temPlanoAvaliacao PA_Centelha:PAV1
+	]
+
+	// Relações Centelha --> Público-alvo
+	// RESSALVA (P202): PU3.6 pessoas físicas empreendedoras, sem código no documento: ligado ao PU3.6 (Empreendedores inovadores).
+	relation instance PR33.direcionadoA.PU3.6 : canvas:direcionadoA [
+		from CanvasPR33
+		to publicosEmpresasEmpreendedores:PU3.6
+		base:tipo "direto"
+	]
+	relation instance PR33.direcionadoA.PU3.5 : canvas:direcionadoA [
+		from CanvasPR33
+		to publicosEmpresasEmpreendedores:PU3.5
+		base:tipo "direto"
+	]
+	// PENDENTE (P203): (sem código) Bolsistas CNPq (DTI, EV e SET): fica fora (ver a pendência).
+	relation instance PR33.direcionadoA.PU5.1 : canvas:direcionadoA [
+		from CanvasPR33
+		to publicosSociedadeTerceiroSetor:PU5.1
+		base:tipo "indireto"
+	]
+	relation instance PR33.direcionadoA.PU4.9 : canvas:direcionadoA [
+		from CanvasPR33
+		to publicosAmbientesInovacao:PU4.9
+		base:tipo "indireto"
+	]
+	relation instance PR33.direcionadoA.PU3.2 : canvas:direcionadoA [
+		from CanvasPR33
+		to publicosEmpresasEmpreendedores:PU3.2
+		base:tipo "indireto"
+	]
+
+	// Objetivo Geral
+	instance OB.GE : canvas:ObjetivoGeral [
+		base:nome "Estimular o empreendedorismo inovador e apoiar a geração de empresas de base tecnológica a partir da transformação de ideias inovadoras em negócios que incorporem novas tecnologias aos setores econômicos estratégicos de Pernambuco"
+		base:id "OB.GE - Centelha"
+	]
+
+	// Objetivos Específicos
+	instance OB.ES1 : canvas:ObjetivoEspecifico [
+		base:nome "Capacitar empreendedores para o desenvolvimento de produtos (bens e/ou serviços) ou processos inovadores"
+		base:id "OB.ES1 - Centelha"
+		canvas:buscaAtingir RE.CP1
+	]
+	instance OB.ES2 : canvas:ObjetivoEspecifico [
+		base:nome "Induzir a formalização de novas empresas de base tecnológica (startups) sediadas em Pernambuco"
+		base:id "OB.ES2 - Centelha"
+		canvas:buscaAtingir RE.CP2
+	]
+	instance OB.ES3 : canvas:ObjetivoEspecifico [
+		base:nome "Apoiar, por meio de subvenção econômica e bolsas, o desenvolvimento de produtos e processos inovadores aderentes aos setores econômicos estratégicos do Estado"
+		base:id "OB.ES3 - Centelha"
+		canvas:buscaAtingir RE.MP1
+	]
+	instance OB.ES4 : canvas:ObjetivoEspecifico [
+		base:nome "Promover a sobrevivência e a consolidação das empresas apoiadas"
+		base:id "OB.ES4 - Centelha"
+		canvas:buscaAtingir RE.LP1, RE.LP2
+	]
+	instance OB.ES5 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular o desenvolvimento de soluções com impacto socioambiental positivo"
+		base:id "OB.ES5 - Centelha"
+		canvas:buscaAtingir RE.CP3
+	]
+	instance OB.ES6 : canvas:ObjetivoEspecifico [
+		base:nome "Estimular a proteção da propriedade intelectual gerada pelas empresas apoiadas"
+		base:id "OB.ES6 - Centelha"
+		canvas:buscaAtingir RE.MP2
+	]
+
+	// Resultados Esperados
+	// Curto Prazo (até metade do projeto (até 6 meses))
+	instance RE.CP1 : canvas:ResultadoEsperado [
+		base:nome "Indução de novos empreendedores capacitados e de ideias inovadoras submetidas em Pernambuco"
+		base:id "RE.CP1 - Centelha"
+		canvas:prazo "curto"
+	]
+	instance RE.CP2 : canvas:ResultadoEsperado [
+		base:nome "Indução da formalização de novas empresas de base tecnológica no Estado a partir das ideias aprovadas"
+		base:id "RE.CP2 - Centelha"
+		canvas:prazo "curto"
+	]
+	instance RE.CP3 : canvas:ResultadoEsperado [
+		base:nome "Indução de propostas com potencial de impacto socioambiental positivo gerado pelas soluções apoiadas"
+		base:id "RE.CP3 - Centelha"
+		canvas:prazo "curto"
+	]
+	// Médio Prazo (até 6 meses a partir da conclusão do projeto (de 6 a 18 meses))
+	instance RE.MP1 : canvas:ResultadoEsperado [
+		base:nome "Desenvolvimento e introdução no mercado de produtos e processos inovadores pelas empresas apoiadas"
+		base:id "RE.MP1 - Centelha"
+		canvas:prazo "médio"
+	]
+	instance RE.MP2 : canvas:ResultadoEsperado [
+		base:nome "Indução de pedidos de PI e de software registrados pelas empresas apoiadas"
+		base:id "RE.MP2 - Centelha"
+		canvas:prazo "médio"
+	]
+	// Longo Prazo (após 6 meses a partir da conclusão do projeto (após 18 meses))
+	instance RE.LP1 : canvas:ResultadoEsperado [
+		base:nome "Indução da sobrevivência das empresas apoiadas"
+		base:id "RE.LP1 - Centelha"
+		canvas:prazo "longo"
+	]
+	instance RE.LP2 : canvas:ResultadoEsperado [
+		base:nome "Ampliação do nº de empregos e do faturamento das empresas apoiadas"
+		base:id "RE.LP2 - Centelha"
+		canvas:prazo "longo"
+	]
+}

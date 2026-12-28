@@ -1,0 +1,393 @@
+{
+ "programa": "Pró-Startups Operação",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Pró-Startups Operação v1.0",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Pró-Startups Operação v1.0 [padronizado][revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PRx.RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR27.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR27)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Espera-se identificar a efetividade dos ciclos intensivos da fase inicial na geração de protótipos validados e na progressão das startups para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Espera-se identificar a efetividade dos ciclos intensivos da fase inicial na geração de protótipos validados e na progressão das startups para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PRx.RE.CP2]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR27.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR27)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Espera-se identificar o quanto o programa induziu a formalização de empreendimentos inovadores em Pernambuco, inclusive entre as startups que não avançaram para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar o quanto o programa induziu a formalização de empreendimentos inovadores em Pernambuco, inclusive entre as startups que não avançaram para as fases seguintes. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Baixo: A coleta de dados será feita em uma única fonte de dados secundários",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Quadro 10 do catálogo: 1 fonte secundária (FI2.1) dá Baixo (estava Médio); a regra transcrita muda junto.",
+   "pendencia": "P221"
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PRx.RE.CP3]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR27.RE.CP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PRx → PR27)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA3.ME2.FI2.1: Sistema AgilFAP (FACEPE)",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME2.FI2.1 Sistema AgilFAP (FACEPE)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Espera-se avaliar se os mecanismos de pontuação adicional do edital contribuíram para a ampliação da pluralidade e da interiorização do empreendedorismo inovador no Estado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se avaliar se os mecanismos de pontuação adicional do edital contribuíram para a ampliação da pluralidade e da interiorização do empreendedorismo inovador no Estado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PRx.RE.MP1]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR27.RE.MP1; PR27.RE.MP2]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "O canvas de 05/12 separou os MVPs (RE.MP1) dos produtos validados (RE.MP2), e a pergunta trata dos dois; número do programa corrigido (PRx → PR27).",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA4.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME3.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA4.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA4.ME3.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Espera-se avaliar a efetividade do programa na transformação de protótipos em produtos validados e ofertados ao mercado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se avaliar a efetividade do programa na transformação de protótipos em produtos validados e ofertados ao mercado. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PRx.RE.MP2]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR27.RE.MP3]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Monetização e base de usuários é o RE.MP3 no canvas de 05/12 (era o RE.MP2 no canvas v1.0); número do programa corrigido (PRx → PR27).",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA5.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Espera-se identificar o quanto as estratégias de monetização e de aquisição de usuários desenvolvidas na fase Produto se sustentaram após o encerramento do apoio. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se identificar o quanto as estratégias de monetização e de aquisição de usuários desenvolvidas na fase Produto se sustentaram após o encerramento do apoio. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PRx.RE.MP3]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR27.RE.MP4]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Avanço nos estágios das Incubadoras é o RE.MP4 no canvas de 05/12 (era o RE.MP3 no canvas v1.0); número do programa corrigido (PRx → PR27).",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA6.ME1.FI2.8: Planilhas de acompanhamento (SECTI, FACEPE, Incubadoras e outros) | PA6.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA6.ME2.FI2.8: Planilhas de acompanhamento (SECTI, FACEPE, Incubadoras e outros) | PA6.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA6.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA6.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros) | PA6.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; descrição abreviada do catálogo."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Espera-se avaliar a contribuição do programa para o fortalecimento da relação entre startups e Incubadoras/ICTs da REPE, tendo como referência a condição de vínculo declarada na Carta de Anuência da fase Protótipo. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA6.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se avaliar a contribuição do programa para o fortalecimento da relação entre startups e Incubadoras/ICTs da REPE, tendo como referência a condição de vínculo declarada na Carta de Anuência da fase Protótipo. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PRx.RE.LP1]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PRx.RE.LP1]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: a sobrevivência das startups era o RE.LP1 do canvas v1.0 e saiu do canvas de 05/12, cujo RE.LP1 é a absorção das soluções. O squad decide entre reincluir o resultado no canvas ou ajustar a pergunta.",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ME1.FI4.?: Cadastro Nacional da Pessoa Jurídica – CNPJ (Receita Federal) / JUCEPE | PA7.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ME1.FI2.6 Base de Dados da JUCEPE | PA7.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no documento (FI4.?); ligada ao FI2.6 do catálogo (Base de Dados da JUCEPE), por aproximação; sem os dois-pontos depois do código.",
+   "pendencia": "P219"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Espera-se avaliar se a progressão pelas fases do programa está associada à permanência das startups no mercado, por meio do acompanhamento das coortes de cada edição. | PA7.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Espera-se avaliar se a progressão pelas fases do programa está associada à permanência das startups no mercado, por meio do acompanhamento das coortes de cada edição. | PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[PRx.RE.LP2]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PRx.RE.LP2]",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: empregos e faturamento eram o RE.LP2 do canvas v1.0 e saíram do canvas de 05/12. O squad decide entre reincluir o resultado no canvas ou ajustar a pergunta.",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ME1.FI2.2: Plataforma RAIS/CAGED (MTE) | PA8.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ME1.FI2.2 Plataforma RAIS/CAGED (MTE) | PA8.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA8.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Espera-se identificar o quanto a participação no programa contribuiu para a geração de empregos e o crescimento do faturamento das startups apoiadas, considerando a última fase alcançada. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA8.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se identificar o quanto a participação no programa contribuiu para a geração de empregos e o crescimento do faturamento das startups apoiadas, considerando a última fase alcançada. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA8.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "[PRx.RE.LP3]",
+   "codigo_novo": "PA9",
+   "texto_novo": "[PR27.RE.LP1]",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Absorção das soluções é o RE.LP1 no canvas de 05/12 (era o RE.LP3 no canvas v1.0); número do programa corrigido (PRx → PR27).",
+   "pendencia": "P220"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA9.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME2.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA9.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ES: Espera-se avaliar o quanto as soluções apoiadas foram incorporadas pelos setores econômicos do Estado, contribuindo para ganhos de produtividade e competitividade. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA9.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ES. Espera-se avaliar o quanto as soluções apoiadas foram incorporadas pelos setores econômicos do Estado, contribuindo para ganhos de produtividade e competitividade. A comparação será longitudinal entre as edições do Pró-Startups Operação (Editais nº 18/2025 e nº 33/2026), além da análise de progressão entre as fases Protótipo, MVP e Produto. | PA9.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "",
+   "texto_antigo": "PLANO DE AVALIAÇÃO DO PROGRAMA PRÓ-STARTUPS OPERAÇÃO [PRx]",
+   "codigo_novo": "",
+   "texto_novo": "PLANO DE AVALIAÇÃO DO PROGRAMA PRÓ-STARTUPS OPERAÇÃO [PR27]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa (PR27), o mesmo do canvas homologado."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 8,
+  "paginas_depois": 8,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 95 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 9, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "Os colchetes citavam «PRx»; passaram ao PR27, o número do canvas homologado.",
+  "O plano foi feito sobre o canvas v1.0. Os resultados foram religados pelo sentido ao canvas de 05/12/2026: PA4 ao RE.MP1 e ao RE.MP2, PA5 ao RE.MP3, PA6 ao RE.MP4 e PA9 ao RE.LP1. A PA7 (sobrevivência) e a PA8 (empregos e faturamento) ficaram como estavam, com comentário, e entram no .oml sem resultado (P220).",
+  "O custo da PA2 passou de Médio a Baixo pelo Quadro 10 (P221).",
+  "O CNPJ / JUCEPE da PA7 foi ligado ao FI2.6 por aproximação (P219). Fontes sem os dois-pontos depois do código.",
+  "A tabela de rastreabilidade do fim segue o canvas v1.0 e ganhou um comentário que aponta as mudanças (P220)."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "programa": "Desafios.gov",
+ "squad": "Squad 2",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "versao_antes": "PR7 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "arquivo": "PR7 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Objetivos (OB)",
+   "cor": "cinza"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Objetivos (OB)",
+   "codigo_antigo": "OB.ES3",
+   "texto_antigo": "Impulsionar a formação de parcerias entre o setor público e o setor privado [RE.CP1]",
+   "codigo_novo": "OB.ES3",
+   "texto_novo": "Impulsionar a formação de parcerias entre o setor público e o setor privado",
+   "marcas": [
+    "mesmo item",
+    "detalhe sai da linha"
+   ],
+   "justificativa": "O colchete [RE.CP1] sai do objetivo: a associação fica no resultado, que já cita o OB.ES3 ([OB.ES{1,3}])."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 1 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo também não tem: as mudanças estão nas alterações controladas."
+ },
+ "notas": [
+  "O canvas de 05/12/2026 já seguia o catálogo de códigos e a tabela final de fatores externos; nenhum código mudou.",
+  "Só saiu do OB.ES3 o colchete [RE.CP1]: resultado não vai no objetivo, e o RE.CP1 já cita o OB.ES3."
+ ]
+}

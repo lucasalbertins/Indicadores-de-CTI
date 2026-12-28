@@ -1,0 +1,521 @@
+{
+ "pr": "PR11",
+ "nome": "COMPET Residência Tecnológica",
+ "nome_doc": "COMPET Residência Tecnológica",
+ "nome_programa": "COMPET Residência Tecnológica",
+ "pasta": "COMPETResidenciaTecnologica",
+ "categoria": "programasFormacaoFixacaoTalentos",
+ "descricao": "COMPET Residência Tecnológica: apoia cursos de residência tecnológica que formam recursos humanos qualificados em nível de pós-graduação lato sensu, por meio de parcerias entre ICTs e médias e grandes empresas pernambucanas",
+ "fonte_canvas": "documentos/squad2/COMPET Residência Tecnológica/PR11 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY.docx (já seguia o catálogo de códigos e a tabela final de fatores externos; a padronização não mudou nada).",
+ "fonte_plano": "documentos/squad2/COMPET Residência Tecnológica/v6 final padronizada Plano de Avaliação do Residência Tecnológica [revisão Claude].docx, lido com as alterações controladas aceitas (o plano do squad foi padronizado pela equipe de modelagem).",
+ "canvas_versao": "v20261205 homologado e padronizado",
+ "parceiros": [
+  {
+   "code": "PC3.1",
+   "local": "PC3.1",
+   "doc": "ICT em geral"
+  },
+  {
+   "code": "PC3.2",
+   "local": "PC3.2",
+   "doc": "IES em geral"
+  },
+  {
+   "code": "PC4.4",
+   "local": "PC4.4",
+   "doc": "Empresas privadas – Médias e Grandes"
+  },
+  {
+   "code": "PC2.10",
+   "local": "PC2.10",
+   "doc": "Fundações de apoio das IES e ICTs"
+  }
+ ],
+ "fe": [
+  {
+   "code": "FE.OP2",
+   "local": "FE.OP2",
+   "doc": "Demanda crescente do mercado por soluções tecnológicas, inovação e ganho de competitividade"
+  },
+  {
+   "code": "FE.OP3",
+   "local": "FE.OP3",
+   "doc": "Aprimoramento do arcabouço legal de CT&I"
+  },
+  {
+   "code": "FE.OP9",
+   "local": "FE.OP9",
+   "doc": "Maior reconhecimento da importância das atividades de CT&I para e pela sociedade, empresas e governo"
+  },
+  {
+   "code": "FE.AM1",
+   "local": "FE.AM1",
+   "doc": "Corte ou contingenciamento orçamentário e financeiro da CT&I impactando na continuidade do programa"
+  },
+  {
+   "code": "FE.AM27",
+   "local": "FE.AM27",
+   "doc": "Baixo engajamento de atores do ecossistema de CT&I nas ações do programa"
+  }
+ ],
+ "entradas": [
+  {
+   "code": "EN5.1",
+   "local": "EN5.1",
+   "doc": "Estratégia Estadual CT&I"
+  },
+  {
+   "code": "EN1.4",
+   "local": "EN1.4",
+   "doc": "Orçamento Estadual - Fundo Inovar-PE"
+  },
+  {
+   "code": "EN1.5",
+   "local": "EN1.5",
+   "doc": "Contrapartida Financeira de instituições parceiras e proponentes"
+  },
+  {
+   "code": "EN3.1",
+   "local": "EN3.1",
+   "doc": "RH FACEPE"
+  },
+  {
+   "code": "EN3.2",
+   "local": "EN3.2",
+   "doc": "RH SECTI"
+  },
+  {
+   "code": "EN3.5",
+   "local": "EN3.5",
+   "doc": "Câmaras de assessoramento da FACEPE"
+  },
+  {
+   "code": "EN2.1",
+   "local": "EN2.1",
+   "doc": "Sistema AgilFAP"
+  }
+ ],
+ "atividades": [
+  {
+   "code": "AC1",
+   "local": "AC1",
+   "doc": "Gestão do ciclo de vida do Edital (elaboração, divulgação, julgamento, resultado e contratação)"
+  },
+  {
+   "code": "AC3",
+   "local": "AC2",
+   "doc": "Acompanhamento técnico e financeiro"
+  },
+  {
+   "code": "AC4",
+   "local": "AC3",
+   "doc": "Manutenção evolutiva e corretiva do AgilFAP"
+  },
+  {
+   "code": "AC6",
+   "local": "AC4",
+   "doc": "Monitoramento dos indicadores de desempenho e impacto"
+  },
+  {
+   "code": "AC7",
+   "local": "AC5",
+   "doc": "Avaliação do Programa"
+  }
+ ],
+ "saidas": [
+  {
+   "code": "SA1",
+   "local": "SA1",
+   "doc": "Edital gerenciado com sucesso"
+  },
+  {
+   "code": "SA2",
+   "local": "SA2",
+   "doc": "Bolsas implementadas e pagas de acordo com o planejamento"
+  },
+  {
+   "code": "SA3",
+   "local": "SA3",
+   "doc": "Relatórios parciais e final de acompanhamento"
+  },
+  {
+   "code": "SA4",
+   "local": "SA4",
+   "doc": "AgilFAP em operação plena"
+  },
+  {
+   "code": "SA6",
+   "local": "SA5",
+   "doc": "Infográfico atualizado de indicadores de desempenho e impacto"
+  },
+  {
+   "code": "SA7",
+   "local": "SA6",
+   "doc": "Plano de avaliação do Programa executado"
+  }
+ ],
+ "publicos": [
+  {
+   "code": "PU1.11",
+   "tipo": "direto",
+   "local": "PU1.11",
+   "doc": "Estudantes de pós-graduação lato sensu"
+  },
+  {
+   "code": "PU1.6",
+   "tipo": "direto",
+   "local": "PU1.6",
+   "doc": "Professores de pós-graduação"
+  },
+  {
+   "code": "PU1.14",
+   "tipo": "direto",
+   "local": "PU1.14",
+   "doc": "ICTs em geral"
+  },
+  {
+   "code": "PU1.15",
+   "tipo": "direto",
+   "local": "PU1.15",
+   "doc": "PPGs"
+  },
+  {
+   "code": "PU3.4",
+   "tipo": "direto",
+   "local": "PU3.4",
+   "doc": "Empresas privadas – Médias e Grandes"
+  },
+  {
+   "code": "PU5.1",
+   "tipo": "indireto",
+   "local": "PU5.1",
+   "doc": "Cidadão e sociedade em geral"
+  }
+ ],
+ "og": "Apoiar a execução de Cursos de Residência Tecnológica que contribuam para a formação de recursos humanos qualificados em nível de pós-graduação lato sensu, mediante parcerias entre ICTs e médias e grandes empresas pernambucanas",
+ "oe": {
+  "OB.ES1": "Promover a formação de recursos humanos em nível de pós-graduação lato sensu, com enfoque em desafios tecnológicos aderentes às cadeias produtivas do Estado",
+  "OB.ES2": "Estimular conhecimentos e capacidades técnicas que incrementem a competitividade das empresas parceiras e cadeias produtivas, inclusive no interior do Estado",
+  "OB.ES3": "Incentivar a empregabilidade de recursos humanos qualificados em médias e grandes empresas pernambucanas",
+  "OB.ES4": "Impulsionar e diversificar as parcerias entre ICTs e o setor privado"
+ },
+ "janelas": {
+  "curto": "(até o final do projeto)",
+  "médio": "(até 1 ano após a conclusão do projeto)",
+  "longo": "(após 1 ano da conclusão do projeto)"
+ },
+ "re": [
+  {
+   "code": "RE.CP1",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Indução do nº de parcerias formalizadas que envolvam ICTs e médias e grandes empresas pernambucanas"
+  },
+  {
+   "code": "RE.CP2",
+   "prazo": "curto",
+   "ob": [
+    "OB.ES4"
+   ],
+   "nome": "Captação de contrapartida financeira de médias e grandes empresas pernambucanas para formação de recursos humanos"
+  },
+  {
+   "code": "RE.MP1",
+   "prazo": "médio",
+   "ob": [
+    "OB.ES1"
+   ],
+   "nome": "Ampliação do nº de pós-graduados formados no Estado, em nível de pós-graduação lato sensu"
+  },
+  {
+   "code": "RE.LP1",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES3"
+   ],
+   "nome": "Indução da empregabilidade de participantes nas empresas parceiras ou em outras empresas pernambucanas"
+  },
+  {
+   "code": "RE.LP2",
+   "prazo": "longo",
+   "ob": [
+    "OB.ES2"
+   ],
+   "nome": "Absorção de novas soluções pelas empresas integrantes dos projetos apoiados"
+  }
+ ],
+ "plano": {
+  "versao": "v6 final padronizada",
+  "pas": [
+   {
+    "code": "PA1",
+    "nome": "Como foi a evolução das parcerias formalizadas entre ICTs e médias e grandes empresas pernambucanas até a conclusão do projeto?",
+    "re": [
+     "RE.CP1"
+    ],
+    "metricas": [
+     "PA1.ME1",
+     "PA1.ME2"
+    ],
+    "es": "Avaliar a contribuição do programa para induzir parcerias envolvendo ICTs e empresas. Comparação longitudinal ao longo das chamadas do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O indicador mede número de projetos, mas não considera volume de recursos envolvido."
+    ],
+    "pend": [
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA1.ME3 (Taxa de Continuidade das Parcerias) ficou fora: não tem fonte."
+     }
+    ]
+   },
+   {
+    "code": "PA2",
+    "nome": "Qual foi a ampliação do número de profissionais formados em cursos de Residência Tecnológica até um ano após a conclusão do projeto ?",
+    "re": [
+     "RE.MP1"
+    ],
+    "metricas": [
+     "PA2.ME1"
+    ],
+    "es": "Identificar a contribuição do programa para a formação de recursos humanos qualificados em nível lato sensu.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O indicador mede formação, mas não necessariamente qualidade ou impacto da formação."
+    ],
+    "pend": [
+     {
+      "id": "P209",
+      "texto": "havia dois PA2.ME2; as métricas foram renumeradas para PA2.ME3 e PA2.ME4."
+     },
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA2.ME2 (Taxa de Conclusão) ficou fora: não tem fonte."
+     },
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA2.ME3 (Taxa de Interiorização da Formação) ficou fora: não tem fonte."
+     },
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA2.ME4 (Taxa de Atratividade do Residente) ficou fora: não tem fonte."
+     }
+    ]
+   },
+   {
+    "code": "PA3",
+    "nome": "Qual foi a taxa de absorção das soluções tecnológicas desenvolvidas pelos projetos apoiados pelas empresas participantes após um ano da conclusão do projeto?",
+    "re": [
+     "RE.LP2"
+    ],
+    "metricas": [
+     "PA3.ME1"
+    ],
+    "es": "Avaliar o grau de contratações  das soluções desenvolvidas nos projetos.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Nem todas as soluções desenvolvidas são destinadas à implementação imediata."
+    ]
+   },
+   {
+    "code": "PA4",
+    "nome": "Qual foi a taxa de empregabilidade dos participantes em empresas pernambucanas até um ano após a conclusão do projeto ?",
+    "re": [
+     "RE.LP1"
+    ],
+    "metricas": [
+     "PA4.ME1"
+    ],
+    "es": "Avaliar inserção profissional dos participantes após a residência.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "Empregabilidade pode ser influenciada por fatores macroeconômicos externos ao programa."
+    ],
+    "pend": [
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA4.ME2 (Taxa de Empregabilidade nas Empresas Parceiras (ou outras empresas)) ficou fora: não tem fonte."
+     }
+    ]
+   },
+   {
+    "code": "PA5",
+    "nome": "Qual foi a evolução do valor das contrapartidas financeiras captadas junto às empresas parceiras até a conclusão do projeto ?",
+    "re": [
+     "RE.CP2"
+    ],
+    "metricas": [
+     "PA5.ME1"
+    ],
+    "es": "Avaliar a evolução do valor captado via contrapartida financeira de médias e grandes empresas pernambucanas no âmbito do programa, bem como a capacidade de alavancagem de recursos privados em relação ao investimento público. A análise considerará a variação ao longo do tempo (por ano), entre editais e por empresa, permitindo identificar padrões de engajamento do setor produtivo e a atratividade do programa.",
+    "ma": [
+     {
+      "code": "MA1",
+      "nome": "Análise Descritiva: Método Longitudinal"
+     }
+    ],
+    "custo": "Alto",
+    "risco": "Alto",
+    "li": [
+     "O indicador se restringe à contrapartida financeira formalmente registrada, não contemplando aportes não financeiros (ex.: infraestrutura, horas técnicas, cessão de equipe).",
+     "A evolução da contrapartida pode ser influenciada por fatores externos ao programa, como condições macroeconômicas ou estratégias internas das empresas.",
+     "Diferenças no porte e setor das empresas podem gerar variações significativas nos valores aportados, dificultando comparações diretas."
+    ],
+    "pend": [
+     {
+      "id": "P210",
+      "excluir": true,
+      "texto": "PA5.ME2 (Índice de Alavancagem de Recursos) ficou fora: não tem fonte."
+     }
+    ]
+   }
+  ],
+  "metricas": [
+   {
+    "code": "PA1.ME1",
+    "nome": "Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas",
+    "descricao": "Taxa de Parcerias Formais entre ICTs e médias e grandes empresas pernambucanas",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA1.ME2",
+    "nome": "Número Absoluto de Parcerias Criadas",
+    "descricao": "Número Absoluto de Parcerias Criadas",
+    "fontes": [
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA2.ME1",
+    "nome": "Número de Residentes Formados",
+    "descricao": "Número de Residentes Formados (por aderência socioeconômica, por ICT, por edital)",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA3.ME1",
+    "nome": "Taxa de Absorção de Soluções",
+    "descricao": "Taxa de Absorção de Soluções (por ano, por empresa)",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   },
+   {
+    "code": "PA4.ME1",
+    "nome": "Taxa de Empregabilidade Geral",
+    "descricao": "Taxa de Empregabilidade Geral (por edital, por aderência socioeconômica)",
+    "fontes": [
+     "FI2.1",
+     "FI1.1",
+     "FI2.2"
+    ]
+   },
+   {
+    "code": "PA5.ME1",
+    "nome": "Valor Total de Contrapartida Captada",
+    "descricao": "Valor Total de Contrapartida Captada (por edital)",
+    "fontes": [
+     "FI2.1",
+     "FI1.1"
+    ]
+   }
+  ],
+  "metricas_fora": [
+   "PA1.ME3",
+   "PA2.ME2",
+   "PA2.ME3",
+   "PA2.ME4",
+   "PA4.ME2",
+   "PA5.ME2"
+  ]
+ },
+ "painel": {
+  "situacao": "pendente",
+  "canvas": true,
+  "plano": true,
+  "rotulo": "COMPET Residência Tecnológica",
+  "nota": "Novo na ontologia: PR11, em programasFormacaoFixacaoTalentos, a partir do canvas de 05/12/2026, que já seguia o catálogo e não mudou, e do plano v6, padronizado pela equipe de modelagem (alterações controladas e relatório \"como estava e como ficou\"). O plano usava o PR3 (que é o Redes de Inovação), corrigido para o PR11; o PR11 está também no plano do Espaços CRIA (P197). Entraram 5 perguntas e 6 métricas; 6 métricas sem fonte ficaram fora (P210). 3 pendências (1 impede)."
+ },
+ "pendencias": [
+  {
+   "id": "P197",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Canvas e plano",
+   "onde": "Número do programa",
+   "problema": "O canvas usa o PR11, livre na ontologia e adotado no .oml (o plano usava o PR3, que é o Redes de Inovação, e foi corrigido na padronização). O plano do Espaços CRIA (Squad 4) também usa o PR11 (P101).",
+   "acao": "Confirmar na lista do projeto qual programa é o PR11. Se não for o Residência Tecnológica, a equipe de modelagem troca no .oml.",
+   "quem": "Modelagem",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P209",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Plano",
+   "onde": "PA2: numeração das métricas",
+   "problema": "Havia dois PA2.ME2. A padronização renumerou: a Taxa de Interiorização da Formação passou a PA2.ME3 e a Taxa de Atratividade do Residente a PA2.ME4.",
+   "acao": "Confirmar a numeração.",
+   "quem": "Squad",
+   "gravidade": "ressalva",
+   "situacao": "aberta"
+  },
+  {
+   "id": "P210",
+   "programas": [
+    "COMPETResidenciaTecnologica"
+   ],
+   "doc": "Plano",
+   "onde": "Métricas sem fonte",
+   "problema": "Seis métricas não têm fonte: PA1.ME3, PA2.ME2, PA2.ME3, PA2.ME4, PA4.ME2 e PA5.ME2. Ficaram fora do .oml, porque a ontologia exige pelo menos uma fonte por métrica.",
+   "acao": "Indicar a fonte de cada uma (código FI do catálogo).",
+   "quem": "Squad",
+   "gravidade": "impede",
+   "situacao": "aberta"
+  }
+ ]
+}

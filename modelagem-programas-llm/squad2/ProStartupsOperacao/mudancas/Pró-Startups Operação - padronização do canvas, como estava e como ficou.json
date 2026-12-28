@@ -1,0 +1,98 @@
+{
+ "programa": "Pró-Startups Operação",
+ "squad": "Squad 2",
+ "documento": "Canvas da Estratégia",
+ "secao": "Padronização do canvas",
+ "versao_antes": "PR27 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY",
+ "versao_depois": "catálogo de códigos (07/07/2026) e tabela final de fatores externos (27/11/2026); o texto do squad fica",
+ "referencia": "catálogo e tabela final",
+ "arquivo": "PR27 - CANVA_v20261205_HOMOLOGADO_E_PADRONIZADO_AGY [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "item",
+   "itens"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Fatores externos – Oportunidades (OP)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fatores externos – Ameaças (AM)",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Parceiros-chave (PC)",
+   "cor": "azul"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Fatores externos – Oportunidades (OP)",
+   "codigo_antigo": "FE.OP19",
+   "texto_antigo": "Articulação e formação de redes cooperativas no sistema estadual de CT&I",
+   "codigo_novo": "FE.OP19",
+   "texto_novo": "Articulação e formação de redes cooperativas no sistema estadual de CT&I",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: o comentário anterior, da revisão dos fatores externos, pede a validação do squad.",
+   "pendencia": "P200"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM2",
+   "texto_antigo": "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE",
+   "codigo_novo": "FE.AM2",
+   "texto_novo": "Indisponibilidade, limitação ou atraso dos recursos do Fundo Inovar-PE",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: o comentário anterior, da revisão dos fatores externos, pede a validação do squad.",
+   "pendencia": "P200"
+  },
+  {
+   "grupo": "Fatores externos – Ameaças (AM)",
+   "codigo_antigo": "FE.AM12",
+   "texto_antigo": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I",
+   "codigo_novo": "FE.AM12",
+   "texto_novo": "Descumprimento de regras e contrapartidas pelos beneficiários do programa de CT&I",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem mudança: o comentário anterior, da revisão dos fatores externos, pede a validação do squad.",
+   "pendencia": "P200"
+  },
+  {
+   "grupo": "Parceiros-chave (PC)",
+   "codigo_antigo": "PC?",
+   "texto_antigo": "Usina Pernambucana de Inovação (Desafios.Day)",
+   "codigo_novo": "",
+   "texto_novo": "Usina Pernambucana de Inovação (Desafios.Day)",
+   "marcas": [
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem código no catálogo; fica no documento e fora do .oml até a decisão da equipe de modelagem.",
+   "pendencia": "P199"
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 2,
+  "paginas_depois": 2,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 0 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo.",
+  "comentarios_mantidos": "Os 5 comentários do documento recebido ficaram. O documento novo tem mais 1, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O canvas de 05/12/2026 já seguia o catálogo de códigos e a tabela final de fatores externos; nenhum código mudou.",
+  "A Usina Pernambucana de Inovação, sem código no catálogo, fica como está e vai para a equipe de modelagem (P199).",
+  "Os cinco comentários anteriores ficaram: três fatores externos a validar (P200) e a diferença de resultados de longo prazo entre canvas e plano, tratada no plano."
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "programa": "Desafios.gov",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Desafios Gov v4.0 homologado e padronizado",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Desafios Gov v4.0 homologado e padronizado [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PR2",
+   "texto_antigo": "PLANO DE AVALIAÇÃO DO PROGRAMA DESAFIOS.GOV [PR2]",
+   "codigo_novo": "PR7",
+   "texto_novo": "PLANO DE AVALIAÇÃO DO PROGRAMA DESAFIOS.GOV [PR7]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa no cabeçalho da página corrigido (PR2 → PR7), o mesmo do canvas e dos colchetes dos resultados."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PR2.RE.CP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR7.RE.CP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR2 → PR7)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA1.ME1.FI2.3: Diário Oficial do Estado (CEPE) | PA1.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA1.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA1.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Espera-se identificar a efetiva contribuição do programa sobre o volume de projetos de PD&I cujas Secretarias e órgãos vinculados se envolvem. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Espera-se identificar a efetiva contribuição do programa sobre o volume de projetos de PD&I cujas Secretarias e órgãos vinculados se envolvem. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PR2.RE.MP1]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR7.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR2 → PR7)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA2.ME1.FI1.1: Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA2.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Espera-se identificar o quanto os projetos apoiados se converteram em soluções absorvidas pelo Estado. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar o quanto os projetos apoiados se converteram em soluções absorvidas pelo Estado. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.C.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA2.CE (estava PA2.C)."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PR2.RE.LP2]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR7.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR2 → PR7)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA3.ME1.FI4.2: Repositório de Propriedade Intelectual do INPI",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA3.ME1.FI4.2 Repositório de Propriedade Intelectual do INPI",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES: Espera-se identificar o quanto os projetos apoiados se converteram em pedidos de propriedade intelectual junto ao INPI. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se identificar o quanto os projetos apoiados se converteram em pedidos de propriedade intelectual junto ao INPI. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA1.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.CE.Médio: A coleta de dados será feita em duas fontes de dados secundárias",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA3.CE (estava PA1.CE)."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA4.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis | PA3.LI1: O depósito de pedidos de PI pode ocorrer após a conclusão formal do projeto, o que pode levar à subestimação dos resultados diretamente atribuíveis ao programa no período de avaliação.",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.RI.Baixo: Todos os dados necessários para avaliação já estão disponíveis | PA3.LI1. O depósito de pedidos de PI pode ocorrer após a conclusão formal do projeto, o que pode levar à subestimação dos resultados diretamente atribuíveis ao programa no período de avaliação.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código corrigido para PA3.RI (estava PA4.RI); limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PR2.RE.LP1]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR7.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR2 → PR7)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME2.FI2.4: Portal da Transparência de Pernambuco",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Linha repetida: a mesma fonte, com o rótulo da PA4.ME2, está logo abaixo, na PA4.ME2. Como dizem os rótulos, a PA4.ME1 fica com o Diário Oficial (FI2.3) e a PA4.ME2 com o Portal da Transparência (FI2.4).",
+   "pendencia": "P208"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.3: Diário Oficial do Estado (CEPE)",
+   "codigo_novo": "",
+   "texto_novo": "",
+   "marcas": [
+    "removido",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Linha repetida: a mesma fonte, com o rótulo da PA4.ME1, já está na PA4.ME1, logo acima.",
+   "pendencia": "P208"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ME1.FI2.3: Diário Oficial do Estado (CEPE) | PA4.ME2.FI2.4: Portal da Transparência de Pernambuco",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ME1.FI2.3 Diário Oficial do Estado (CEPE) | PA4.ME2.FI2.4 Portal da Transparência de Pernambuco",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código."
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Espera-se identificar o quanto os projetos apoiados se converteram em contratos firmados entre Estado e respectivas empresas. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se identificar o quanto os projetos apoiados se converteram em contratos firmados entre Estado e respectivas empresas. A comparação será longitudinal (ao longo dos anos) de execução do próprio programa. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.LI1: A celebração de contratos públicos pode ocorrer após longos trâmites administrativos e jurídicos, frequentemente ultrapassando o período de avaliação, o que pode subestimar os efeitos do programa.",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.LI1. A celebração de contratos públicos pode ocorrer após longos trâmites administrativos e jurídicos, frequentemente ultrapassando o período de avaliação, o que pode subestimar os efeitos do programa.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PR2.RE.LP2]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR7.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR2 → PR7)."
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ME1.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME1.FI2.2: Plataforma RAIS/CAGED (MTE) | PA5.ME2.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME2.FI2.2: Plataforma RAIS/CAGED (MTE) | PA5.ME3.FI2.1: Sistema AgilFAP (FACEPE) | PA5.ME3.FI2.2: Plataforma RAIS/CAGED (MTE)",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ME1.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME1.FI2.2 Plataforma RAIS/CAGED (MTE) | PA5.ME2.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME2.FI2.2 Plataforma RAIS/CAGED (MTE) | PA5.ME3.FI2.1 Sistema AgilFAP (FACEPE) | PA5.ME3.FI2.2 Plataforma RAIS/CAGED (MTE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Sem os dois-pontos depois do código; a RAIS/CAGED não registra faturamento nem carteira de produtos: comentário para o squad rever as fontes da PA5.ME2 e da PA5.ME3.",
+   "pendencia": "P208"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Espera-se identificar o quanto a participação no programa induziu o nº de empregos, o faturamento e a diversificação da carteira de produtos e serviços ofertada pelas empresas apoiadas. | PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se identificar o quanto a participação no programa induziu o nº de empregos, o faturamento e a diversificação da carteira de produtos e serviços ofertada pelas empresas apoiadas. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 3,
+  "paginas_depois": 3,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 61 do documento novo (2 delas no cabeçalho da página, com o número do programa) são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 4, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "O cabeçalho e os colchetes dos resultados citavam o PR2, que é o Lab. Multiusuários; passaram ao PR7, o número do canvas.",
+  "Códigos corrigidos: o custo da PA2 vinha como PA2.C, o da PA3 como PA1.CE e o risco da PA3 como PA4.RI.",
+  "Na PA4, as duas métricas repetiam o mesmo par de fontes; seguindo os rótulos, cada uma ficou com uma, e as linhas repetidas saíram (P208). Na PA5, a RAIS/CAGED é fonte de faturamento e de carteira de produtos, que ela não registra (P208).",
+  "Fontes sem os dois-pontos depois do código; escopo e método nos Quadros 8 e 9; limitações numeradas PAn.LIk.",
+  "Custos e riscos já seguiam os Quadros 10 e 11; nenhuma classe mudou."
+ ]
+}

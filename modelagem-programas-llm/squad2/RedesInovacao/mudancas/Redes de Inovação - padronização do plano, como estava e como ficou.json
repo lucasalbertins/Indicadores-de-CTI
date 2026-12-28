@@ -1,0 +1,551 @@
+{
+ "programa": "Redes de Inovação",
+ "squad": "Squad 2",
+ "documento": "Plano de Avaliação",
+ "secao": "Padronização do plano",
+ "versao_antes": "Plano de Avaliação Redes de Inovação v4.0 Homologado e Padronizado",
+ "versao_depois": "catálogo de códigos (07/07/2026): código e título das métricas, fontes com código e descrição abreviada, Quadros 9 a 11",
+ "referencia": "catálogo",
+ "arquivo": "Plano de Avaliação Redes de Inovação v4.0 Homologado e Padronizado [revisão Claude].docx",
+ "rotulos": {
+  "item": [
+   "código",
+   "códigos"
+  ]
+ },
+ "grupos": [
+  {
+   "nome": "Resultados associados",
+   "cor": "azul"
+  },
+  {
+   "nome": "Métricas: códigos e títulos",
+   "cor": "roxo"
+  },
+  {
+   "nome": "Escopo e método",
+   "cor": "cinza"
+  },
+  {
+   "nome": "Risco e limitação",
+   "cor": "vermelho"
+  },
+  {
+   "nome": "Custo (CE)",
+   "cor": "verde"
+  },
+  {
+   "nome": "Fontes (FI)",
+   "cor": "laranja"
+  }
+ ],
+ "linhas": [
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "[PR1.RE.CP1] | [PR1.RE.MP1]",
+   "codigo_novo": "PA1",
+   "texto_novo": "[PR3.RE.CP1; PR3.RE.MP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3); os colchetes viraram um só, com «;» entre os resultados."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME1",
+   "texto_antigo": "PA1.M1. Número de ações de inovação aberta (por edital, por tipo de ação).",
+   "codigo_novo": "PA1.ME1",
+   "texto_novo": "PA1.ME1. Quantidade Ações Inovação Aberta: Número de ações de inovação aberta (por edital, por tipo de ação).",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME2",
+   "texto_antigo": "PA1.M2. Número de participantes (por evento, por edital)",
+   "codigo_novo": "PA1.ME2",
+   "texto_novo": "PA1.ME2. Quantidade Participantes Eventos: Número de participantes (por evento, por edital)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA1.ME3",
+   "texto_antigo": "PA1.M3. Quantos produtos (POC, MVP, ou soluções) foram gerados em decorrência dos eventos (por edital)?",
+   "codigo_novo": "PA1.ME3",
+   "texto_novo": "PA1.ME3. Quantidade Produtos Gerados nos Eventos: Quantos produtos (POC, MVP, ou soluções) foram gerados em decorrência dos eventos (por edital)?",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.ES: Espera-se identificar a efetiva contribuição do Programa Redes de Inovação para a ampliação da realização de ações de inovação aberta no Estado, considerando a diversidade de formatos (hackathons, maratonas, match days, workshops etc.). A comparação será longitudinal (ao longo dos anos) do próprio Redes de Inovação. | PA1.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.ES. Espera-se identificar a efetiva contribuição do Programa Redes de Inovação para a ampliação da realização de ações de inovação aberta no Estado, considerando a diversidade de formatos (hackathons, maratonas, match days, workshops etc.). A comparação será longitudinal (ao longo dos anos) do próprio Redes de Inovação. | PA1.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA1",
+   "texto_antigo": "PA1.LI1: Dependência dos respondentes para obtenção das informações.",
+   "codigo_novo": "PA1",
+   "texto_novo": "PA1.LI1. Dependência dos respondentes para obtenção das informações.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "[PR1.RE.CP2]",
+   "codigo_novo": "PA2",
+   "texto_novo": "[PR3.RE.CP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME1",
+   "texto_antigo": "PA2.ME1. Número de projetos de CT&I alavancados pelas redes apoiadas (por edital, por rede,  por RDE)",
+   "codigo_novo": "PA2.ME1",
+   "texto_novo": "PA2.ME1. Quantidade Projetos CT&I Alavancados: Número de projetos de CT&I alavancados pelas redes apoiadas (por edital, por rede,  por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA2.ME2",
+   "texto_antigo": "PA2.ME2. Valor alavancado pelas redes apoiadas (por rede, por edital, por RDE)",
+   "codigo_novo": "PA2.ME2",
+   "texto_novo": "PA2.ME2. Valor Alavancado pelas Redes: Valor alavancado pelas redes apoiadas (por rede, por edital, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA2",
+   "texto_antigo": "PA2.ES: Espera-se identificar a contribuição das Redes de Inovação para a ampliação da geração e da captação de projetos de CT&I nas áreas estratégicas apoiadas. A comparação será longitudinal entre os editais do próprio programa. | PA2.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA2",
+   "texto_novo": "PA2.ES. Espera-se identificar a contribuição das Redes de Inovação para a ampliação da geração e da captação de projetos de CT&I nas áreas estratégicas apoiadas. A comparação será longitudinal entre os editais do próprio programa. | PA2.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "[PR1.RE.MP2]",
+   "codigo_novo": "PA3",
+   "texto_novo": "[PR3.RE.MP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME1",
+   "texto_antigo": "PA3.ME1. Número de startups geradas em função das redes apoiadas no edital (por edital, por rede, por RDE)",
+   "codigo_novo": "PA3.ME1",
+   "texto_novo": "PA3.ME1. Quantidade Startups Geradas: Número de startups geradas em função das redes apoiadas no edital (por edital, por rede, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA3.ME2",
+   "texto_antigo": "PA3.M2. Número de startups geradas que já tiveram contratos e faturamento (por edital, por rede, por RDE)",
+   "codigo_novo": "PA3.ME2",
+   "texto_novo": "PA3.ME2. Quantidade Startups com Contratos e Faturamento: Número de startups geradas que já tiveram contratos e faturamento (por edital, por rede, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA3",
+   "texto_antigo": "PA3.ES:Espera-se identificar a contribuição das redes apoiadas para a geração de startups no estado de Pernambuco. A análise considerará a evolução desse indicador ao longo das edições do programa. | PA3.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA3",
+   "texto_novo": "PA3.ES. Espera-se identificar a contribuição das redes apoiadas para a geração de startups no estado de Pernambuco. A análise considerará a evolução desse indicador ao longo das edições do programa. | PA3.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "[PR1.RE.LP3]",
+   "codigo_novo": "PA4",
+   "texto_novo": "[PR3.RE.LP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME1",
+   "texto_antigo": "PA4.ME1. Número de atores (startup, indústria, ICTs, órgãos públicos, organizações civis, etc) em cada rede, na submissão (por edital, por modalidade, por setor econômico e por RDE)",
+   "codigo_novo": "PA4.ME1",
+   "texto_novo": "PA4.ME1. Quantidade Atores Rede na Submissão: Número de atores (startup, indústria, ICTs, órgãos públicos, organizações civis, etc) em cada rede, na submissão (por edital, por modalidade, por setor econômico e por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA4.ME2",
+   "texto_antigo": "PA4.ME2. Número de atores (startup, indústria, ICTs, órgãos públicos, organizações civis, etc) em cada rede, ao final do projeto por modalidade e por setor econômico",
+   "codigo_novo": "PA4.ME2",
+   "texto_novo": "PA4.ME2. Quantidade Atores Rede ao Final: Número de atores (startup, indústria, ICTs, órgãos públicos, organizações civis, etc) em cada rede, ao final do projeto por modalidade e por setor econômico",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA4",
+   "texto_antigo": "PA4.ES: Espera-se avaliar se o Programa Redes de Inovação contribuiu para a ampliação e diversificação dos atores participantes das redes (ICTs, startups, indústrias, órgãos públicos, organizações civis e outros), fortalecendo a articulação dos ecossistemas. A comparação será feita entre o momento da submissão e o final do projeto, além da análise longitudinal entre editais. | PA4.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA4",
+   "texto_novo": "PA4.ES. Espera-se avaliar se o Programa Redes de Inovação contribuiu para a ampliação e diversificação dos atores participantes das redes (ICTs, startups, indústrias, órgãos públicos, organizações civis e outros), fortalecendo a articulação dos ecossistemas. A comparação será feita entre o momento da submissão e o final do projeto, além da análise longitudinal entre editais. | PA4.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "[PR1.RE.LP1]",
+   "codigo_novo": "PA5",
+   "texto_novo": "[PR3.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA5.ME1",
+   "texto_antigo": "PA5.ME1. Número de transferências de tecnologia ou licenciamentos que foram realizadas (por edital, por setor econômico, por rede)",
+   "codigo_novo": "PA5.ME1",
+   "texto_novo": "PA5.ME1. Quantidade Transferências Tecnologia e Licenciamentos: Número de transferências de tecnologia ou licenciamentos que foram realizadas (por edital, por setor econômico, por rede)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.ES: Espera-se identificar a contribuição das redes apoiadas para a transformação de resultados de projetos de CT&I em transferências tecnológicas e licenciamentos. A análise observará a evolução desse indicador ao longo das edições do programa. | PA5.MA1: Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.ES. Espera-se identificar a contribuição das redes apoiadas para a transformação de resultados de projetos de CT&I em transferências tecnológicas e licenciamentos. A análise observará a evolução desse indicador ao longo das edições do programa. | PA5.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Custo (CE)",
+   "codigo_antigo": "PA5",
+   "texto_antigo": "PA5.CE. Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "codigo_novo": "PA5",
+   "texto_novo": "PA5.CE.Alto: A coleta de dados será feita através de mais de 2 de fontes de dados secundárias ou de pelo menos um levantamento primário",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Código e classe no formato do Quadro 10 (PAn.CE.Classe)."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "[PR1.RE.LP1]",
+   "codigo_novo": "PA6",
+   "texto_novo": "[PR3.RE.LP1]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA6.ME1",
+   "texto_antigo": "PA6.ME1. Número de inovações foram incorporadas nos processos produtivos (por edital, setor econômico, por RDE)",
+   "codigo_novo": "PA6.ME1",
+   "texto_novo": "PA6.ME1. Quantidade Inovações Incorporadas: Número de inovações foram incorporadas nos processos produtivos (por edital, setor econômico, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA6",
+   "texto_antigo": "PA6.ES: Espera-se identificar a contribuição das Redes de Inovação para a incorporação de inovações nos processos produtivos das organizações envolvidas, com potencial impacto em produtividade. A comparação será longitudinal entre os editais do programa. | PA6.MA1:  Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA6",
+   "texto_novo": "PA6.ES. Espera-se identificar a contribuição das Redes de Inovação para a incorporação de inovações nos processos produtivos das organizações envolvidas, com potencial impacto em produtividade. A comparação será longitudinal entre os editais do programa. | PA6.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "[PR1.RE.LP4]",
+   "codigo_novo": "PA7",
+   "texto_novo": "[PR3.RE.LP4]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME1",
+   "texto_antigo": "PA7.ME1. Número de artigos ao longo do projeto (por edital, por rede)",
+   "codigo_novo": "PA7.ME1",
+   "texto_novo": "PA7.ME1. Quantidade Artigos Grupos de Pesquisa: Número de artigos ao longo do projeto (por edital, por rede)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA7.ME2",
+   "texto_antigo": "PA7.ME2. Número de PI (patentes e softwares) ao longo do projeto (por edital, por rede)",
+   "codigo_novo": "PA7.ME2",
+   "texto_novo": "PA7.ME2. Quantidade PI Patentes e Softwares: Número de PI (patentes e softwares) ao longo do projeto (por edital, por rede)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.ES: Espera-se avaliar se o programa contribuiu para o fortalecimento da produção científica e tecnológica dos grupos de pesquisa vinculados às redes apoiadas. A análise considerará a variação antes e após o apoio, além da evolução entre edições do programa. | PA7.MA1:  Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.ES. Espera-se avaliar se o programa contribuiu para o fortalecimento da produção científica e tecnológica dos grupos de pesquisa vinculados às redes apoiadas. A análise considerará a variação antes e após o apoio, além da evolução entre edições do programa. | PA7.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA7",
+   "texto_antigo": "PA7.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários) s",
+   "codigo_novo": "PA7",
+   "texto_novo": "PA7.RI.Alto: Muitos ou todos os dados necessários para a avaliação não estão disponíveis (ex.: requer a coleta de dados primários)",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Sai o «s» solto no fim da linha."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "[PR1.RE.LP3]",
+   "codigo_novo": "PA8",
+   "texto_novo": "[PR3.RE.LP3]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME1",
+   "texto_antigo": "PA8.ME1. Valor dos recursos captados por rede junto à órgãos de fomento (por edital, por rede, por RDE)",
+   "codigo_novo": "PA8.ME1",
+   "texto_novo": "PA8.ME1. Valor Recursos Captados Órgãos de Fomento: Valor dos recursos captados por rede junto à órgãos de fomento (por edital, por rede, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME2",
+   "texto_antigo": "PA8.ME2. Valor dos recursos captados por rede em acordos de parceria (por edital, por rede, por setor econômico)",
+   "codigo_novo": "PA8.ME2",
+   "texto_novo": "PA8.ME2. Valor Recursos Captados Acordos de Parceria: Valor dos recursos captados por rede em acordos de parceria (por edital, por rede, por setor econômico)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA8.ME3",
+   "texto_antigo": "PA8.ME3. Valor dos recursos captados por treinamentos, eventos e ações da rede (por edital, por rede, por evento, por ação da rede)",
+   "codigo_novo": "PA8.ME3",
+   "texto_novo": "PA8.ME3. Valor Recursos Captados Treinamentos e Eventos: Valor dos recursos captados por treinamentos, eventos e ações da rede (por edital, por rede, por evento, por ação da rede)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.ES: Espera-se identificar a contribuição do Programa Redes de Inovação para o fortalecimento da sustentabilidade financeira das redes apoiadas, considerando sua capacidade de captar recursos após o período de apoio. A comparação será longitudinal entre as redes apoiadas em diferentes editais. | PA8.MA1:  Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.ES. Espera-se identificar a contribuição do Programa Redes de Inovação para o fortalecimento da sustentabilidade financeira das redes apoiadas, considerando sua capacidade de captar recursos após o período de apoio. A comparação será longitudinal entre as redes apoiadas em diferentes editais. | PA8.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  },
+  {
+   "grupo": "Risco e limitação",
+   "codigo_antigo": "PA8",
+   "texto_antigo": "PA8.LI2.Dependência dos respondentes.",
+   "codigo_novo": "PA8",
+   "texto_novo": "PA8.LI2. Dependência dos respondentes.",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Limitação no padrão PAn.LIk."
+  },
+  {
+   "grupo": "Resultados associados",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "[PR1.RE.LP2]",
+   "codigo_novo": "PA9",
+   "texto_novo": "[PR3.RE.LP2]",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Número do programa corrigido (PR1 → PR3)."
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME1",
+   "texto_antigo": "PA9.ME1. Valor do faturamento das empresas no começo do projeto (por edital, por rede, por RDE)",
+   "codigo_novo": "PA9.ME1",
+   "texto_novo": "PA9.ME1. Valor Faturamento Empresas no Início: Valor do faturamento das empresas no começo do projeto (por edital, por rede, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Métricas: códigos e títulos",
+   "codigo_antigo": "PA9.ME2",
+   "texto_antigo": "PA9.ME2. Valor do faturamento das empresas ao final do projeto (por edital, por rede, por RDE)",
+   "codigo_novo": "PA9.ME2",
+   "texto_novo": "PA9.ME2. Valor Faturamento Empresas ao Final: Valor do faturamento das empresas ao final do projeto (por edital, por rede, por RDE)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad"
+   ],
+   "justificativa": "Título em itálico proposto pela modelagem (padrão do catálogo); a definição é a do squad.",
+   "pendencia": "P206"
+  },
+  {
+   "grupo": "Fontes (FI)",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ME1.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME1.FI2.2 Plataforma RAIS/CAGED (MTE) | PA9.ME1.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ME2.FI1.1 Levantamento primário (formulários, questionários, entrevistas, surveys) | PA9.ME2.FI2.2 Plataforma RAIS/CAGED (MTE) | PA9.ME2.FI2.8 Planilhas de acompanhamento (SECTI, FACEPE, ICTs e outros)",
+   "marcas": [
+    "mesmo item",
+    "confirmar com o squad",
+    "comentário no .docx"
+   ],
+   "justificativa": "O rótulo citava PA9.ME1, que não é a métrica da linha; a RAIS/CAGED não registra faturamento: comentário para o squad rever a fonte.",
+   "pendencia": "P207"
+  },
+  {
+   "grupo": "Escopo e método",
+   "codigo_antigo": "PA9",
+   "texto_antigo": "PA9.ES: Espera-se avaliar se a participação nas Redes de Inovação contribuiu para o fortalecimento econômico das empresas envolvidas, observado por meio da evolução do faturamento ao longo do tempo. A análise considerará a variação do faturamento antes e após a participação das empresas no próprio programa, em cada edição. | PA9.MA1:  Análise Descritiva: Método Longitudinal",
+   "codigo_novo": "PA9",
+   "texto_novo": "PA9.ES. Espera-se avaliar se a participação nas Redes de Inovação contribuiu para o fortalecimento econômico das empresas envolvidas, observado por meio da evolução do faturamento ao longo do tempo. A análise considerará a variação do faturamento antes e após a participação das empresas no próprio programa, em cada edição. | PA9.MA1. Análise Descritiva: Método Longitudinal",
+   "marcas": [
+    "mesmo item"
+   ],
+   "justificativa": "Ponto depois do código (Quadro 8 do catálogo); método com o código e o nome do Quadro 9."
+  }
+ ],
+ "conferencia": {
+  "codigos_iguais_referencia": true,
+  "sem_repeticao": true,
+  "resto_sem_alteracao": true,
+  "paginas_antes": 6,
+  "paginas_depois": 6,
+  "revisoes_pendentes": "O documento recebido não tinha alterações controladas. As 90 do documento novo são da padronização (autor Claude); rejeitar tudo devolve o original, conferido parágrafo a parágrafo, com as quebras de linha.",
+  "comentarios_mantidos": "O documento recebido não tinha comentários. O documento novo tem 3, curtos, nos pontos a conferir, cada um com o id da pendência."
+ },
+ "notas": [
+  "As métricas não tinham título: ganharam título em itálico proposto pela modelagem, no padrão do catálogo; a definição é a do squad (P206).",
+  "Os colchetes dos resultados citavam o PR1, que é o PBPG; passaram ao PR3, o número do canvas. Os dois colchetes da PA1 viraram um só.",
+  "Escopo com ponto depois do código (Quadro 8) e método com o código e o nome do Quadro 9; limitações numeradas PAn.LIk.",
+  "A fonte da PA9.ME2 estava rotulada PA9.ME1, e a RAIS/CAGED é fonte de faturamento, que ela não registra (P207).",
+  "Custos e riscos já seguiam os Quadros 10 e 11; nenhuma classe mudou."
+ ]
+}
